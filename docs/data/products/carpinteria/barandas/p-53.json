@@ -22,7 +22,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
-          "cost_price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -40,7 +39,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
-          "cost_price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -58,10 +56,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
-          "cost_price": 60000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true,
+          "logisticaEnabled": false,
           "material": "",
           "espesor": "",
           "armado": "",
@@ -76,7 +73,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 40000,
-          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -94,7 +90,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 35000,
-          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -126,7 +121,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
-          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -144,7 +138,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 55000,
-          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -219,7 +212,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795883326668,
   "optional_variant": {
     "label": "Espesor del tirante (opcional)",
     "options": [
@@ -246,9 +239,5 @@
   },
   "primaryCatId": "Barandas",
   "history": [],
-  "rubro": "carpinteria",
-  "views": 5,
-  "categories": [
-    "Barandas"
-  ]
+  "rubro": "carpinteria"
 }

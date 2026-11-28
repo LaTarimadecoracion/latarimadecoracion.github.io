@@ -24,6 +24,7 @@ minify-local.js
 # Distribuidores y catalogos externos de trabajo local
 Catalogo/
 catalogo/
+_archivo_local/
 _dev/mp-secret.json
 js/products-data.js
 docs/js/products-data.js

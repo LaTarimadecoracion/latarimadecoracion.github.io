@@ -13560,7 +13560,7 @@ const productsData = [
                                 "cost_price": 60000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true,
+                                "logisticaEnabled": false,
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
@@ -13718,7 +13718,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795883326668,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -13745,8 +13745,7 @@ const productsData = [
                 },
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 5
+                "rubro": "carpinteria"
             },
             {
                 "id": "54",

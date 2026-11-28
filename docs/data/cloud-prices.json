@@ -1,0 +1,32 @@
+{
+  "updatedAt": 1795883328033,
+  "updatedBy": "admin",
+  "products": {
+    "53": {
+      "price": 0,
+      "variants": {
+        "200 x 60 cm": {
+          "price": 85000,
+          "cost_price": 85000
+        },
+        "190 x 60 cm": {
+          "price": 85000,
+          "cost_price": 85000
+        },
+        "140 x 60 cm": {
+          "price": 60000,
+          "cost_price": 60000
+        },
+        "110 x 60 cm": {
+          "price": 60000,
+          "cost_price": 10000
+        },
+        "70 x 60 cm": {
+          "price": 55000,
+          "cost_price": 10000
+        }
+      }
+    }
+  },
+  "workshop": null
+}
