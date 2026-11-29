@@ -19335,7 +19335,11 @@ const productsData = [
                                 "cost_price": 18000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -19348,6 +19352,7 @@ const productsData = [
                     "logisticaMaxUnits": 2,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 20,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -19359,12 +19364,10 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795984982901,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 21,
-                "price": 30000
+                "rubro": "carpinteria"
             },
             {
                 "id": "1793239693996",
@@ -20326,7 +20329,11 @@ const productsData = [
                                 "cost_price": 33000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -20336,7 +20343,7 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
-                    "logisticaMaxUnits": 1,
+                    "logisticaMaxUnits": 2,
                     "fleteEnabled": true,
                     "fleteCost": 0,
                     "otroEnabled": false,
@@ -20350,12 +20357,10 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795985161420,
                 "primaryCatId": "muebles",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 5,
-                "price": 25000
+                "rubro": "carpinteria"
             },
             {
                 "id": "1793485821041",
@@ -20387,7 +20392,11 @@ const productsData = [
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -20397,6 +20406,7 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
                     "fleteEnabled": true,
                     "fleteCost": 0,
                     "otroEnabled": false,
@@ -20410,13 +20420,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795985146165,
                 "primaryCatId": "muebles",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 5,
-                "price": 25000
+                "rubro": "carpinteria"
             }
         ]
     },

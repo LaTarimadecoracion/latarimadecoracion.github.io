@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795905742204,
+  "updatedAt": 1795985162449,
   "updatedBy": "admin",
   "products": {
     "45": {
@@ -223,6 +223,33 @@
         "4 Unidades": {
           "price": 88000,
           "cost_price": 88000
+        }
+      }
+    },
+    "F3": {
+      "price": 0,
+      "variants": {
+        "Mesita": {
+          "price": 30000,
+          "cost_price": 18000
+        }
+      }
+    },
+    "1793485821041": {
+      "price": 0,
+      "variants": {
+        "Estándar": {
+          "price": 25000,
+          "cost_price": 10000
+        }
+      }
+    },
+    "4G": {
+      "price": 0,
+      "variants": {
+        "30 x 30": {
+          "price": 25000,
+          "cost_price": 33000
         }
       }
     }

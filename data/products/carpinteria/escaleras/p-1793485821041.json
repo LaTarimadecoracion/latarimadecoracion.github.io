@@ -28,7 +28,11 @@
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -38,6 +42,7 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
     "fleteEnabled": true,
     "fleteCost": 0,
     "otroEnabled": false,
@@ -51,14 +56,9 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795985146165,
   "primaryCatId": "muebles",
   "history": [],
   "visible": true,
-  "rubro": "carpinteria",
-  "views": 5,
-  "price": 25000,
-  "categories": [
-    "muebles"
-  ]
+  "rubro": "carpinteria"
 }

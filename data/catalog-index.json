@@ -5040,9 +5040,7 @@
     "title": "Mesita de luz - Angosta",
     "rubro": "carpinteria",
     "primaryCatId": "camas-madera-pino",
-    "categories": [
-      "camas-madera-pino"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 30000,
     "image": "img/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
@@ -5072,9 +5070,7 @@
     "title": "Banco Banquito Escalera Niños Infantil",
     "rubro": "carpinteria",
     "primaryCatId": "muebles",
-    "categories": [
-      "muebles"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 25000,
     "image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
@@ -5088,9 +5084,7 @@
     "title": "Banco Banquito Escalera",
     "rubro": "carpinteria",
     "primaryCatId": "muebles",
-    "categories": [
-      "muebles"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 25000,
     "image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",

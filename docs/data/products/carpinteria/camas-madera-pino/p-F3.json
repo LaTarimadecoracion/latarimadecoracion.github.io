@@ -25,7 +25,11 @@
           "price": 30000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -38,6 +42,7 @@
     "logisticaMaxUnits": 2,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 20,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -49,13 +54,8 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795984982901,
   "primaryCatId": "camas-madera-pino",
   "history": [],
-  "rubro": "carpinteria",
-  "views": 21,
-  "price": 30000,
-  "categories": [
-    "camas-madera-pino"
-  ]
+  "rubro": "carpinteria"
 }
