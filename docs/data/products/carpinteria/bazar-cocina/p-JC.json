@@ -7,6 +7,7 @@
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
       "images_list": [
         "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
@@ -24,7 +25,11 @@
           "price": 8000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -34,8 +39,10 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 10,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -47,14 +54,8 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905678950,
   "primaryCatId": "bazar-cocina",
   "history": [],
-  "views": 3,
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores",
-    "bazar-cocina"
-  ],
   "rubro": "carpinteria"
 }

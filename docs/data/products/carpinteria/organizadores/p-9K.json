@@ -46,8 +46,10 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 10,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -65,13 +67,8 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905645918,
   "primaryCatId": "Organizadores",
   "history": [],
-  "views": 26,
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores"
-  ],
   "rubro": "carpinteria"
 }

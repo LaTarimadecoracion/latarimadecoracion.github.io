@@ -42,8 +42,10 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 10,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -55,16 +57,9 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905621126,
   "primaryCatId": "Organizadores",
   "history": [],
   "visible": true,
-  "order": 1,
-  "views": 0,
-  "price": 33000,
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores"
-  ],
   "rubro": "carpinteria"
 }

@@ -1,11 +1,13 @@
 {
   "id": "7C",
+  "shortId": "3K",
   "title": "Repisa-estante de pared con toallero",
   "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
   "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
       "images_list": [
         "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
@@ -28,6 +30,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "volumeDiscounts": [
             {
               "minQty": 10,
@@ -41,13 +47,13 @@
     }
   ],
   "tags": [],
-  "estimatedWeight": 2.5,
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
     "logisticaMaxUnits": 2,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 10,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -65,16 +71,9 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905656322,
   "primaryCatId": "Estantes",
   "history": [],
   "visible": true,
-  "views": 3,
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores",
-    "Estantes"
-  ],
-  "rubro": "carpinteria",
-  "price": 25000
+  "rubro": "carpinteria"
 }

@@ -60,7 +60,7 @@
           "price": 45000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true,
+          "logisticaEnabled": false,
           "material": "",
           "espesor": "",
           "armado": "",
@@ -77,7 +77,7 @@
           "price": 45000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true,
+          "logisticaEnabled": false,
           "material": "",
           "espesor": "",
           "armado": "",
@@ -397,12 +397,8 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795883495922,
   "primaryCatId": "Barandas",
   "history": [],
-  "rubro": "carpinteria",
-  "views": 3,
-  "categories": [
-    "Barandas"
-  ]
+  "rubro": "carpinteria"
 }

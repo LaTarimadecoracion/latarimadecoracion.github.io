@@ -1,11 +1,13 @@
 {
   "id": "49",
+  "shortId": "3K",
   "title": "Organizador Tribuna X3",
   "description": "Fanales, bandejas y complementos artesanales únicos.",
   "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
       "images_list": [
         "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
@@ -20,9 +22,15 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
+          "price": 9000,
+          "cost_price": 9000,
           "legend": "",
           "showPrice": true,
-          "price": 9000
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -80,23 +88,26 @@
     "muebles para casa",
     "envios a todo el pais"
   ],
-  "last_modified": 1795719905445,
-  "primaryCatId": "Organizadores",
-  "views": 1,
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 5,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "fleteMaxUnits": 10,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,
     "creditEnabled": true
   },
-  "shippingConfig": {
-    "logisticaEnabled": true,
-    "fleteEnabled": true,
-    "otroEnabled": false,
-    "logisticaMaxUnits": 10
-  },
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores"
-  ],
+  "quantityDiscounts": [],
+  "last_modified": 1795905665814,
+  "primaryCatId": "Organizadores",
+  "history": [],
   "rubro": "carpinteria"
 }

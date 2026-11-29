@@ -5,10 +5,7 @@
     "title": "Organizador  Estante De Baño/cocina Pino",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 33000,
     "image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
@@ -52,14 +49,11 @@
   },
   {
     "id": "56",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Baranda: Desmontable con bulones - Especial",
     "rubro": "carpinteria",
     "primaryCatId": "Barandas",
-    "categories": [
-      "carpinteria-todos",
-      "Barandas"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 0,
     "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
@@ -348,11 +342,7 @@
     "title": "Porta Rollo De Cocina Con Base Madera",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores",
-      "bazar-cocina"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 8000,
     "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
@@ -1453,15 +1443,11 @@
   },
   {
     "id": "7C",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Repisa-estante de pared con toallero",
     "rubro": "carpinteria",
     "primaryCatId": "Estantes",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores",
-      "Estantes"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 25000,
     "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
@@ -1546,14 +1532,11 @@
   },
   {
     "id": "46",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Mueble Multifunción - Estilo Nórdico",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 30000,
     "image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
@@ -2133,10 +2116,7 @@
     "title": "Exhibidor Organizador 3 Estantes De Madera",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 30000,
     "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
@@ -2251,14 +2231,11 @@
   },
   {
     "id": "49",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Organizador Tribuna X3",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 9000,
     "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
@@ -2395,10 +2372,7 @@
     "title": "Exhibidor Organizador 4 Estantes De Madera",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 33000,
     "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
@@ -4260,10 +4234,7 @@
     "title": "Pizarra Pizarron Para Colgar X3",
     "rubro": "carpinteria",
     "primaryCatId": "cat-28-mvay9cq6",
-    "categories": [
-      "carpinteria-todos",
-      "cat-28-mvay9cq6"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 20500,
     "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
@@ -4285,10 +4256,7 @@
     "title": "Pizarra Pizarron Cartel Doble Hoja",
     "rubro": "carpinteria",
     "primaryCatId": "cat-28-mvay9cq6",
-    "categories": [
-      "carpinteria-todos",
-      "cat-28-mvay9cq6"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 26000,
     "image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
@@ -4406,10 +4374,7 @@
     "title": "4 Maceteros Canasta Organizadores En Junco",
     "rubro": "carpinteria",
     "primaryCatId": "Organizadores",
-    "categories": [
-      "carpinteria-todos",
-      "Organizadores"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 88000,
     "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
@@ -4526,9 +4491,7 @@
     "title": "Baranda: Desmontable Clásica",
     "rubro": "carpinteria",
     "primaryCatId": "Barandas",
-    "categories": [
-      "Barandas"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 60000,
     "image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
@@ -4714,9 +4677,7 @@
     "title": "Baranda: Para camas Sommier",
     "rubro": "carpinteria",
     "primaryCatId": "Barandas",
-    "categories": [
-      "Barandas"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 75000,
     "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
@@ -4830,14 +4791,12 @@
   },
   {
     "id": "1792123134173",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
     "rubro": "carpinteria",
     "primaryCatId": "cat-28-mvay9cq6",
-    "categories": [
-      "cat-28-mvay9cq6"
-    ],
-    "subcategoria": "pizarras",
+    "categories": [],
+    "subcategoria": "",
     "price": 30500,
     "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
     "tags": [],
@@ -4850,9 +4809,7 @@
     "title": "Pizarra Pizarron Cartel Para Colgar 95x54",
     "rubro": "carpinteria",
     "primaryCatId": "cat-28-mvay9cq6",
-    "categories": [
-      "cat-28-mvay9cq6"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 22000,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_758814-MLA119483920383_102026-O.webp",

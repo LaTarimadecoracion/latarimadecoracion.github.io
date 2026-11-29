@@ -58,6 +58,8 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
+    "logisticaFreeMinUnits": 10,
     "fleteEnabled": true,
     "fleteCost": 0,
     "otroEnabled": false,
@@ -77,7 +79,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905704822,
   "primaryCatId": "Organizadores",
   "history": [
     {
@@ -85,12 +87,6 @@
       "timestamp": 1792887338346,
       "details": "Importado como borrador desde Mercado Libre (MLA4087248102)"
     }
-  ],
-  "price": 88000,
-  "views": 6,
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores"
   ],
   "rubro": "carpinteria"
 }

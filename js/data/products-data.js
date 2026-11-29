@@ -8,71 +8,6 @@ const productsData = [
         "order": 0,
         "products": [
             {
-                "id": "1794021715927",
-                "shortId": "3O",
-                "title": "Organizador  Estante De Baño/cocina Pino",
-                "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
-                "image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "description": "",
-                        "cover_image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
-                        "images_list": [
-                            "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
-                            "img/organizador-estante-de-bano-cocina-pino/1794021715184-3-imagen.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952792-edit_1794021950818webp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952801-edit_1794021944292webp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 33000,
-                                "cost_price": 14000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "history": [],
-                "visible": true,
-                "order": 1,
-                "views": 0,
-                "price": 33000
-            },
-            {
                 "id": "1794021665338",
                 "title": "Caja De Madera Organizadora Multiuso",
                 "description": "",
@@ -169,90 +104,6 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "last_modified": 1795719905445
-            },
-            {
-                "id": "56",
-                "title": "Baranda: Desmontable con bulones - Especial",
-                "description": "",
-                "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-                        "images_list": [
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399631066-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "170 x 55 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": "",
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": false
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "baranda",
-                    "barandas",
-                    "baranda reforzada",
-                    "baranda geriatricos",
-                    "baranda adultos",
-                    "baranda ancianos",
-                    "seguridad",
-                    "anticaida",
-                    "madera",
-                    "pino",
-                    "cama ortopedica",
-                    "reforzado",
-                    "clinica",
-                    "hospital",
-                    "barrera",
-                    "varanda",
-                    "varandas",
-                    "barada",
-                    "baradas",
-                    "baranda de seguridad adultos",
-                    "barrera adultos",
-                    "protector adultos",
-                    "reja para cuna",
-                    "barandilla adultos",
-                    "baranda ortopedica",
-                    "baranda reforzada pino",
-                    "baranda reforzada madera"
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Barandas",
-                "history": [],
-                "visible": true,
-                "views": 3,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 1
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Barandas"
-                ],
-                "rubro": "carpinteria"
             },
             {
                 "id": "57",
@@ -747,67 +598,6 @@ const productsData = [
                 "categories": [
                     "carpinteria-todos",
                     "Juguetes",
-                    "bazar-cocina"
-                ],
-                "rubro": "carpinteria"
-            },
-            {
-                "id": "JC",
-                "shortId": "3D",
-                "title": "Porta Rollo De Cocina Con Base Madera",
-                "description": "Lo que tenés que saber de este producto\nLa base mide 12cm.\nHecho de: pino.",
-                "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                        "images_list": [
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932957-imagenwebp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Porta Rollo",
-                                "link": "https://www.mercadolibre.com.ar/porta-rollo-de-cocina-con-base-madera/up/MLAU5309185446?pdp_filters=item_id:MLA3995248568",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 8000,
-                                "cost_price": "",
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "bazar-cocina",
-                "history": [],
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria"
@@ -2935,87 +2725,6 @@ const productsData = [
                 "views": 8
             },
             {
-                "id": "7C",
-                "title": "Repisa-estante de pared con toallero",
-                "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
-                "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                        "images_list": [
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001628-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001772-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001907-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916002040-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Unico",
-                                "link": "https://www.mercadolibre.com.ar/repisaestante-de-pared--con-toallero--madera-de-pino/up/MLAU5148491060?pdp_filters=item_id:MLA2073887919",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 25000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "estimatedWeight": 2.5,
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 10,
-                        "discountPercent": 25,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Estantes",
-                "history": [],
-                "visible": true,
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "Estantes",
-                    "Hogar"
-                ],
-                "rubro": "carpinteria",
-                "price": 25000
-            },
-            {
                 "id": "7D",
                 "shortId": "37",
                 "title": "Estante Repisa Casita X 3 Unidades",
@@ -3268,116 +2977,6 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "views": 3
-            },
-            {
-                "id": "46",
-                "title": "Mueble Multifunción - Estilo Nórdico",
-                "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
-                "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
-                "image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
-                        "images_list": [
-                            "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094497-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094652-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094874-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "60 x 45 x 30 cm",
-                                "link": "https://www.mercadolibre.com.ar/mueble-multifuncion--estilo-nordico/up/MLAU3500170200",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 30000,
-                                "cost_price": 6500,
-                                "legend": "",
-                                "showPrice": true
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "mueble",
-                    "multifunción",
-                    "estilo",
-                    "nórdico",
-                    "carpintería",
-                    "madera",
-                    "pino",
-                    "carpinteria",
-                    "rustico",
-                    "natural",
-                    "hogar",
-                    "casa",
-                    "decoracion",
-                    "calidad",
-                    "diseño",
-                    "artesanal",
-                    "comprar",
-                    "tienda",
-                    "envio",
-                    "seguro",
-                    "fuerte",
-                    "resistente",
-                    "lindo",
-                    "util",
-                    "practico",
-                    "mueble de madera",
-                    "mueble de pino",
-                    "mueble mueble",
-                    "carpintería  mueble",
-                    "multifunción de madera",
-                    "multifunción de pino",
-                    "mueble multifunción",
-                    "carpintería  multifunción",
-                    "estilo de madera",
-                    "estilo de pino",
-                    "mueble estilo",
-                    "carpintería  estilo",
-                    "nórdico de madera",
-                    "nórdico de pino",
-                    "mueble nórdico",
-                    "carpintería  nórdico",
-                    "carpintería de madera",
-                    "carpintería de pino",
-                    "mueble carpintería",
-                    "carpintería  carpintería",
-                    "carpinteria artesanal",
-                    "decoracion del hogar",
-                    "mueble rustico",
-                    "mueble natural",
-                    "hecho a mano"
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "views": 3,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 1
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "Mesas-madera",
-                    "Hogar"
-                ],
-                "rubro": "carpinteria",
-                "category": "Organizadores",
-                "price": 30000
             },
             {
                 "id": "79",
@@ -4742,118 +4341,6 @@ const productsData = [
                 "rubro": "carpinteria"
             },
             {
-                "id": "45",
-                "shortId": "3E",
-                "title": "Exhibidor Organizador 3 Estantes De Madera",
-                "description": "",
-                "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "description": "",
-                        "cover_image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
-                        "images_list": [
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546875-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546905-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546912-imagenwebp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Único",
-                                "link": "https://www.mercadolibre.com.ar/exhibidor-organizador-3-estantes-de-madera/p/MLA2107815138?pdp_filters=item_id:MLA2124213415",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 30000,
-                                "cost_price": 30000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "verdulero",
-                    "verduras",
-                    "organizar",
-                    "mueble de cocina",
-                    "cosina",
-                    "frutas",
-                    "frutero",
-                    "candry",
-                    "bar",
-                    "verduleros",
-                    "verdulero mediano",
-                    "verdulero madera",
-                    "verdulero pino",
-                    "cocina",
-                    "cajones",
-                    "verdulería",
-                    "frutería",
-                    "organizador cocina",
-                    "mueble cocina",
-                    "carro verdulero",
-                    "berdulero",
-                    "berdulería",
-                    "verdulero de pino",
-                    "verdulero de madera",
-                    "verdulería de cocina",
-                    "cesta de verduras",
-                    "cajonera de pino",
-                    "carro de cocina",
-                    "mueble para verduras",
-                    "cajon verdulero",
-                    "organizacion de alimentos",
-                    "despensa de pino",
-                    "verdulero rustico",
-                    "verdulero con cajones",
-                    "cesta de frutas"
-                ],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 1,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 1,
-                        "discountPercent": 15,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "history": [],
-                "views": 5
-            },
-            {
                 "id": "48",
                 "shortId": "3M",
                 "title": "Estante Esquinero Torneado 3 Estantes",
@@ -4976,108 +4463,6 @@ const productsData = [
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "views": 22
-            },
-            {
-                "id": "49",
-                "title": "Organizador Tribuna X3",
-                "description": "Fanales, bandejas y complementos artesanales únicos.",
-                "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
-                        "images_list": [
-                            "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
-                            "img/organizadores/organizador-tribuna-x3/1780323408690-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Único",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "legend": "",
-                                "showPrice": true,
-                                "price": 9000
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "organizador",
-                    "tribuna",
-                    "carpintería",
-                    "madera",
-                    "pino",
-                    "carpinteria",
-                    "rustico",
-                    "natural",
-                    "mueble",
-                    "hogar",
-                    "casa",
-                    "decoracion",
-                    "calidad",
-                    "diseño",
-                    "artesanal",
-                    "comprar",
-                    "tienda",
-                    "envio",
-                    "seguro",
-                    "fuerte",
-                    "resistente",
-                    "lindo",
-                    "util",
-                    "practico",
-                    "duradero",
-                    "organizador de madera",
-                    "organizador de pino",
-                    "mueble organizador",
-                    "carpintería  organizador",
-                    "tribuna de madera",
-                    "tribuna de pino",
-                    "mueble tribuna",
-                    "carpintería  tribuna",
-                    "carpintería de madera",
-                    "carpintería de pino",
-                    "mueble carpintería",
-                    "carpintería  carpintería",
-                    "mueble de madera",
-                    "mueble de pino",
-                    "carpinteria artesanal",
-                    "decoracion del hogar",
-                    "mueble rustico",
-                    "mueble natural",
-                    "hecho a mano",
-                    "muebles de calidad",
-                    "diseño artesanal",
-                    "mueble util",
-                    "mueble practico",
-                    "muebles para casa",
-                    "envios a todo el pais"
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "views": 1,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 10
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores"
-                ],
-                "rubro": "carpinteria"
             },
             {
                 "id": "4B",
@@ -5460,79 +4845,6 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Estantes"
-            },
-            {
-                "id": "9K",
-                "shortId": "3E",
-                "title": "Exhibidor Organizador 4 Estantes De Madera",
-                "description": "",
-                "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "",
-                        "description": "",
-                        "cover_image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
-                        "images_list": [
-                            "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790738317690-edit_1790738316527webp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Natural",
-                                "link": "https://www.mercadolibre.com.ar/exhibidor-organizador-4-estantes-de-madera/up/MLAU5177919188?pdp_filters=item_id:MLA3941252298",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 33000,
-                                "cost_price": 23000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 1,
-                        "discountPercent": 15,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "history": [],
-                "views": 26
             },
             {
                 "id": "31",
@@ -9558,136 +8870,6 @@ const productsData = [
                 "views": 0
             },
             {
-                "id": "1792887338334",
-                "shortId": "3R",
-                "title": "Pizarra Pizarron Para Colgar X3",
-                "description": "Publicación importada desde Mercado Libre (MLA3946726502).",
-                "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "",
-                        "description": "",
-                        "cover_image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
-                        "images_list": [
-                            "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479566823-imagenwebp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Pizzaron x3",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 20500,
-                                "cost_price": "",
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "borrador",
-                    "mercado libre",
-                    "mla3946726502",
-                    "pizarra",
-                    "pizarron",
-                    "para",
-                    "colgar"
-                ],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "cat-28-mvay9cq6",
-                "history": [
-                    {
-                        "type": "import_ml",
-                        "timestamp": 1792887338333,
-                        "details": "Importado como borrador desde Mercado Libre (MLA3946726502)"
-                    }
-                ],
-                "views": 4,
-                "price": 20500
-            },
-            {
-                "id": "1792154576619",
-                "shortId": "3R",
-                "title": "Pizarra Pizarron Cartel Doble Hoja",
-                "description": "PIZARRA CABALLETE DE MADERA – 80 x 50 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\n\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 80 cm\nAncho: 50 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nLas imagenes son ilustrativas.\n\nSin garantía",
-                "image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "description": "",
-                        "cover_image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
-                        "images_list": [
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700368-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479738312-edit_1793479717508webp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja/up/MLAU5507345905",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 26000,
-                                "cost_price": 11500,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "cat-28-mvay9cq6",
-                "history": [],
-                "visible": true,
-                "views": 3,
-                "price": 26000
-            },
-            {
                 "id": "1792887338351",
                 "shortId": "3Q",
                 "title": "Mesa De Madera Plegable Jardín Camping",
@@ -10063,98 +9245,6 @@ const productsData = [
                     }
                 ],
                 "views": 23
-            },
-            {
-                "id": "1792887338354",
-                "shortId": "3O",
-                "title": "4 Maceteros Canasta Organizadores En Junco",
-                "description": "Publicación importada desde Mercado Libre (MLA4087248102).",
-                "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "",
-                        "description": "",
-                        "cover_image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
-                        "images_list": [
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225824-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225831-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225839-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225845-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494240972-edit_1793494239519webp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "4 Unidades",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-4087248102",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 88000,
-                                "cost_price": 88000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "borrador",
-                    "mercado libre",
-                    "mla4087248102",
-                    "maceteros",
-                    "canasta",
-                    "organizadores",
-                    "junco"
-                ],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 1,
-                        "discountPercent": 15,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "history": [
-                    {
-                        "type": "import_ml",
-                        "timestamp": 1792887338346,
-                        "details": "Importado como borrador desde Mercado Libre (MLA4087248102)"
-                    }
-                ],
-                "price": 88000,
-                "views": 6
             },
             {
                 "id": "1792887338348",
@@ -12494,7 +11584,7 @@ const productsData = [
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true,
+                                "logisticaEnabled": false,
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
@@ -12933,7 +12023,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795883511602,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -12960,8 +12050,7 @@ const productsData = [
                 },
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 95
+                "rubro": "carpinteria"
             },
             {
                 "id": "52",
@@ -13812,7 +12901,7 @@ const productsData = [
                                 "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true,
+                                "logisticaEnabled": false,
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
@@ -13830,7 +12919,7 @@ const productsData = [
                                 "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true,
+                                "logisticaEnabled": false,
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
@@ -14163,11 +13252,10 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795883495922,
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 3
+                "rubro": "carpinteria"
             },
             {
                 "id": "55",
@@ -14433,12 +13521,14 @@ const productsData = [
             },
             {
                 "id": "56",
+                "shortId": "3K",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
                 "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
                         "images_list": [
                             "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
@@ -14458,7 +13548,12 @@ const productsData = [
                                 "price": "",
                                 "cost_price": 10000,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -14493,26 +13588,27 @@ const productsData = [
                     "baranda reforzada pino",
                     "baranda reforzada madera"
                 ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Barandas",
-                "history": [],
-                "visible": true,
-                "views": 3,
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 1
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Barandas"
-                ],
+                "quantityDiscounts": [],
+                "last_modified": 1795883524746,
+                "primaryCatId": "Barandas",
+                "history": [],
+                "visible": true,
                 "rubro": "carpinteria"
             },
             {
@@ -14798,15 +13894,14 @@ const productsData = [
         "products": [
             {
                 "id": "1792123134173",
+                "shortId": "3K",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
                 "description": "PIZARRA  DE MADERA – 100 x 45 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\n\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 100 cm\nAncho: 45 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nLas imagenes son ilustrativas.\n\nSin garantía",
                 "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "cat-28-mvay9cq6",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
+                        "description": "",
                         "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
                         "images_list": [
                             "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
@@ -14820,34 +13915,51 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "Estándar",
-                                "price": 30500,
-                                "cost_price": 15500,
                                 "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-vereda/up/MLAU5156448073",
+                                "default": true,
+                                "hidden": false,
                                 "linkLabel": "Ver en Mercado Libre",
                                 "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
                                 "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                "price": 30500,
+                                "cost_price": 15500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
-                        ]
+                        ],
+                        "hidden": false
                     }
                 ],
-                "rubro": "carpinteria",
-                "views": 6,
-                "categories": [
-                    "carpinteria-todos",
-                    "cat-28-mvay9cq6"
-                ],
-                "subcategoria": "pizarras",
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "fleteMaxUnits": 10,
+                    "fleteFreeMinUnits": 50,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "price": 30500,
-                "last_modified": 1795719905445
+                "quantityDiscounts": [],
+                "last_modified": 1795905548663,
+                "primaryCatId": "cat-28-mvay9cq6",
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792154576619",
@@ -14878,7 +13990,11 @@ const productsData = [
                                 "cost_price": 11500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -14888,8 +14004,11 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 20,
+                    "fleteFreeMinUnits": 50,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -14901,12 +14020,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905563510,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
-                "views": 3,
-                "price": 26000
+                "rubro": "carpinteria"
             },
             {
                 "id": "S3",
@@ -14939,7 +14057,11 @@ const productsData = [
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -14949,8 +14071,11 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 20,
+                    "fleteFreeMinUnits": 50,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -14962,12 +14087,10 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905577974,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 2,
-                "price": 22000
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338334",
@@ -14994,10 +14117,14 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 20500,
-                                "cost_price": "",
+                                "cost_price": 20500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -15015,8 +14142,11 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 20,
+                    "fleteFreeMinUnits": 50,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -15028,7 +14158,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905587679,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [
                     {
@@ -15037,8 +14167,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3946726502)"
                     }
                 ],
-                "views": 4,
-                "price": 20500
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -16237,8 +15366,10 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -16250,13 +15381,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905621126,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "visible": true,
-                "order": 1,
-                "views": 0,
-                "price": 33000
+                "rubro": "carpinteria"
             },
             {
                 "id": "45",
@@ -16348,6 +15477,7 @@ const productsData = [
                     "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -16365,10 +15495,10 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905637206,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 5
+                "rubro": "carpinteria"
             },
             {
                 "id": "9K",
@@ -16419,8 +15549,10 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -16438,101 +15570,21 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905645918,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 26
-            },
-            {
-                "id": "7C",
-                "title": "Repisa-estante de pared con toallero",
-                "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
-                "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                        "images_list": [
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001628-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001772-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001907-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916002040-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Unico",
-                                "link": "https://www.mercadolibre.com.ar/repisaestante-de-pared--con-toallero--madera-de-pino/up/MLAU5148491060?pdp_filters=item_id:MLA2073887919",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 25000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "estimatedWeight": 2.5,
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 10,
-                        "discountPercent": 25,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Estantes",
-                "history": [],
-                "visible": true,
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "Estantes",
-                    "Hogar"
-                ],
-                "rubro": "carpinteria",
-                "order": 4,
-                "price": 25000
+                "rubro": "carpinteria"
             },
             {
                 "id": "49",
+                "shortId": "3K",
                 "title": "Organizador Tribuna X3",
                 "description": "Fanales, bandejas y complementos artesanales únicos.",
                 "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
                         "images_list": [
                             "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
@@ -16547,9 +15599,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
+                                "price": 9000,
+                                "cost_price": 9000,
                                 "legend": "",
                                 "showPrice": true,
-                                "price": 9000
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -16607,66 +15665,13 @@ const productsData = [
                     "muebles para casa",
                     "envios a todo el pais"
                 ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "views": 1,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 10
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores"
-                ],
-                "rubro": "carpinteria",
-                "order": 7
-            },
-            {
-                "id": "JC",
-                "shortId": "3D",
-                "title": "Porta Rollo De Cocina Con Base Madera",
-                "description": "Lo que tenés que saber de este producto\nLa base mide 12cm.\nHecho de: pino.",
-                "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                        "images_list": [
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932957-imagenwebp.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Porta Rollo",
-                                "link": "https://www.mercadolibre.com.ar/porta-rollo-de-cocina-con-base-madera/up/MLAU5309185446?pdp_filters=item_id:MLA3995248568",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 8000,
-                                "cost_price": "",
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 5,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -16678,17 +15683,10 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "bazar-cocina",
+                "last_modified": 1795905665814,
+                "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "bazar-cocina"
-                ],
-                "rubro": "carpinteria",
-                "order": 8
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338354",
@@ -16751,6 +15749,8 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "logisticaFreeMinUnits": 10,
                     "fleteEnabled": true,
                     "fleteCost": 0,
                     "otroEnabled": false,
@@ -16770,7 +15770,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905704822,
                 "primaryCatId": "Organizadores",
                 "history": [
                     {
@@ -16779,8 +15779,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA4087248102)"
                     }
                 ],
-                "price": 88000,
-                "views": 6
+                "rubro": "carpinteria"
             },
             {
                 "id": "41",
@@ -17198,6 +16197,7 @@ const productsData = [
             },
             {
                 "id": "46",
+                "shortId": "3K",
                 "title": "Mueble Multifunción - Estilo Nórdico",
                 "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
                 "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
@@ -17205,6 +16205,7 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
                         "images_list": [
                             "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
@@ -17224,7 +16225,12 @@ const productsData = [
                                 "price": 30000,
                                 "cost_price": 6500,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -17282,30 +16288,28 @@ const productsData = [
                     "mueble natural",
                     "hecho a mano"
                 ],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Organizadores",
-                "views": 3,
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "fleteMaxUnits": 10,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "fleteEnabled": true,
-                    "otroEnabled": false,
-                    "logisticaMaxUnits": 1
-                },
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "Mesas-madera",
-                    "Hogar"
-                ],
-                "rubro": "carpinteria",
-                "category": "Organizadores",
-                "order": 15,
-                "price": 30000
+                "quantityDiscounts": [],
+                "last_modified": 1795905741222,
+                "primaryCatId": "Organizadores",
+                "history": [],
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -17978,12 +16982,14 @@ const productsData = [
             },
             {
                 "id": "7C",
+                "shortId": "3K",
                 "title": "Repisa-estante de pared con toallero",
                 "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
                 "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
                         "images_list": [
                             "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
@@ -18006,6 +17012,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "volumeDiscounts": [
                                     {
                                         "minQty": 10,
@@ -18019,13 +17029,13 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "estimatedWeight": 2.5,
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
                     "logisticaMaxUnits": 2,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -18043,19 +17053,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905656322,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "Estantes",
-                    "Hogar"
-                ],
-                "rubro": "carpinteria",
-                "price": 25000
+                "rubro": "carpinteria"
             },
             {
                 "id": "4E",
@@ -25810,6 +24812,7 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
                         "images_list": [
                             "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
@@ -25825,10 +24828,14 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 8000,
-                                "cost_price": "",
+                                "cost_price": 8000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -25838,8 +24845,10 @@ const productsData = [
                 "shippingConfig": {
                     "logisticaEnabled": true,
                     "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
                     "fleteEnabled": true,
                     "fleteCost": 0,
+                    "fleteMaxUnits": 10,
                     "otroEnabled": false,
                     "otroLabel": "A convenir",
                     "otroCost": 0,
@@ -25851,15 +24860,9 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1795905678950,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
-                "views": 3,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "bazar-cocina"
-                ],
                 "rubro": "carpinteria"
             },
             {

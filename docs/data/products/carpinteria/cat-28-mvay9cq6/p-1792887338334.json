@@ -25,7 +25,11 @@
           "price": 20500,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -43,8 +47,11 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 20,
+    "fleteFreeMinUnits": 50,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -56,7 +63,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905587679,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [
     {
@@ -64,12 +71,6 @@
       "timestamp": 1792887338333,
       "details": "Importado como borrador desde Mercado Libre (MLA3946726502)"
     }
-  ],
-  "views": 4,
-  "price": 20500,
-  "categories": [
-    "carpinteria-todos",
-    "cat-28-mvay9cq6"
   ],
   "rubro": "carpinteria"
 }

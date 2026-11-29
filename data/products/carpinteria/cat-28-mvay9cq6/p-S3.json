@@ -29,7 +29,11 @@
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -39,8 +43,11 @@
   "shippingConfig": {
     "logisticaEnabled": true,
     "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
     "fleteEnabled": true,
     "fleteCost": 0,
+    "fleteMaxUnits": 20,
+    "fleteFreeMinUnits": 50,
     "otroEnabled": false,
     "otroLabel": "A convenir",
     "otroCost": 0,
@@ -52,13 +59,8 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1795905577974,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
-  "rubro": "carpinteria",
-  "views": 2,
-  "price": 22000,
-  "categories": [
-    "cat-28-mvay9cq6"
-  ]
+  "rubro": "carpinteria"
 }

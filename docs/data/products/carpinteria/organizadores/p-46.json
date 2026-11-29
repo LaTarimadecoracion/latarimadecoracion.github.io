@@ -1,5 +1,6 @@
 {
   "id": "46",
+  "shortId": "3K",
   "title": "Mueble Multifunción - Estilo Nórdico",
   "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
   "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
@@ -7,6 +8,7 @@
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
       "images_list": [
         "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
@@ -25,7 +27,12 @@
           "highlight": false,
           "price": 30000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -83,25 +90,26 @@
     "mueble natural",
     "hecho a mano"
   ],
-  "last_modified": 1795719905445,
-  "primaryCatId": "Organizadores",
-  "views": 3,
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "fleteMaxUnits": 10,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,
     "creditEnabled": true
   },
-  "shippingConfig": {
-    "logisticaEnabled": true,
-    "fleteEnabled": true,
-    "otroEnabled": false,
-    "logisticaMaxUnits": 1
-  },
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores"
-  ],
-  "rubro": "carpinteria",
-  "category": "Organizadores",
-  "price": 30000
+  "quantityDiscounts": [],
+  "last_modified": 1795905741222,
+  "primaryCatId": "Organizadores",
+  "history": [],
+  "rubro": "carpinteria"
 }

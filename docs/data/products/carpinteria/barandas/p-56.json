@@ -1,11 +1,13 @@
 {
   "id": "56",
+  "shortId": "3K",
   "title": "Baranda: Desmontable con bulones - Especial",
   "description": "",
   "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
       "images_list": [
         "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
@@ -24,7 +26,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "logisticaEnabled": false,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -59,25 +66,26 @@
     "baranda reforzada pino",
     "baranda reforzada madera"
   ],
-  "last_modified": 1795719905445,
-  "primaryCatId": "Barandas",
-  "history": [],
-  "visible": true,
-  "views": 3,
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,
     "creditEnabled": true
   },
-  "shippingConfig": {
-    "logisticaEnabled": false,
-    "fleteEnabled": true,
-    "otroEnabled": false,
-    "logisticaMaxUnits": 1
-  },
-  "categories": [
-    "carpinteria-todos",
-    "Barandas"
-  ],
+  "quantityDiscounts": [],
+  "last_modified": 1795883524746,
+  "primaryCatId": "Barandas",
+  "history": [],
+  "visible": true,
   "rubro": "carpinteria"
 }

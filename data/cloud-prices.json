@@ -1,7 +1,75 @@
 {
-  "updatedAt": 1795883328033,
+  "updatedAt": 1795905742204,
   "updatedBy": "admin",
   "products": {
+    "45": {
+      "price": 0,
+      "variants": {
+        "Único": {
+          "price": 30000,
+          "cost_price": 30000
+        }
+      }
+    },
+    "46": {
+      "price": 0,
+      "variants": {
+        "60 x 45 x 30 cm": {
+          "price": 30000,
+          "cost_price": 6500
+        }
+      }
+    },
+    "49": {
+      "price": 0,
+      "variants": {
+        "Único": {
+          "price": 9000,
+          "cost_price": 9000
+        }
+      }
+    },
+    "51": {
+      "price": 0,
+      "variants": {
+        "200 x 45 cm": {
+          "price": 60000,
+          "cost_price": 60000
+        },
+        "190 x 45 cm": {
+          "price": 60000,
+          "cost_price": 60000
+        },
+        "140 x 45 cm": {
+          "price": 40000,
+          "cost_price": 40000
+        },
+        "110 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        },
+        "100 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        },
+        "90 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        },
+        "80 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        },
+        "70 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        },
+        "60 x 45 cm": {
+          "price": 45000,
+          "cost_price": 40000
+        }
+      }
+    },
     "53": {
       "price": 0,
       "variants": {
@@ -24,6 +92,137 @@
         "70 x 60 cm": {
           "price": 55000,
           "cost_price": 10000
+        }
+      }
+    },
+    "54": {
+      "price": 0,
+      "variants": {
+        "200 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000
+        },
+        "190 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000
+        },
+        "140 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000
+        },
+        "130 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000
+        },
+        "110 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000
+        },
+        "100 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000
+        },
+        "90 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000
+        },
+        "80 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000
+        },
+        "70 x 45 cm": {
+          "price": 40000,
+          "cost_price": 35000
+        }
+      }
+    },
+    "56": {
+      "price": 0,
+      "variants": {
+        "170 x 55 cm": {
+          "price": 0,
+          "cost_price": 10000
+        }
+      }
+    },
+    "1792123134173": {
+      "price": 0,
+      "variants": {
+        "Estándar": {
+          "price": 30500,
+          "cost_price": 15500
+        }
+      }
+    },
+    "1792154576619": {
+      "price": 0,
+      "variants": {
+        "Estándar": {
+          "price": 26000,
+          "cost_price": 11500
+        }
+      }
+    },
+    "S3": {
+      "price": 0,
+      "variants": {
+        "Estándar": {
+          "price": 22000,
+          "cost_price": 10000
+        }
+      }
+    },
+    "1792887338334": {
+      "price": 0,
+      "variants": {
+        "Pizzaron x3": {
+          "price": 20500,
+          "cost_price": 20500
+        }
+      }
+    },
+    "1794021715927": {
+      "price": 0,
+      "variants": {
+        "Estándar": {
+          "price": 33000,
+          "cost_price": 14000
+        }
+      }
+    },
+    "9K": {
+      "price": 0,
+      "variants": {
+        "Natural": {
+          "price": 33000,
+          "cost_price": 23000
+        }
+      }
+    },
+    "7C": {
+      "price": 0,
+      "variants": {
+        "Unico": {
+          "price": 25000,
+          "cost_price": 20000
+        }
+      }
+    },
+    "JC": {
+      "price": 0,
+      "variants": {
+        "Porta Rollo": {
+          "price": 8000,
+          "cost_price": 8000
+        }
+      }
+    },
+    "1792887338354": {
+      "price": 0,
+      "variants": {
+        "4 Unidades": {
+          "price": 88000,
+          "cost_price": 88000
         }
       }
     }
