@@ -2913,14 +2913,11 @@
   },
   {
     "id": "H3",
-    "shortId": null,
+    "shortId": "3K",
     "title": "Podios individuales",
     "rubro": "carpinteria",
     "primaryCatId": "Podios",
-    "categories": [
-      "carpinteria-todos",
-      "Podios"
-    ],
+    "categories": [],
     "subcategoria": "",
     "price": 120000,
     "image": "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",

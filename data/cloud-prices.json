@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795985162449,
+  "updatedAt": 1796063325662,
   "updatedBy": "admin",
   "products": {
     "45": {
@@ -250,6 +250,23 @@
         "30 x 30": {
           "price": 25000,
           "cost_price": 33000
+        }
+      }
+    },
+    "H3": {
+      "price": 0,
+      "variants": {
+        "80 x 40 x 40": {
+          "price": 120000,
+          "cost_price": 25000
+        },
+        "80 x 40 x 30": {
+          "price": 100000,
+          "cost_price": 25000
+        },
+        "80 x 40 x 20": {
+          "price": 80000,
+          "cost_price": 25000
         }
       }
     }
