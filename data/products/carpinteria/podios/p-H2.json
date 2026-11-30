@@ -24,7 +24,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 350000,
+          "price": 300000,
           "cost_price": 35000,
           "legend": "",
           "showPrice": true,
@@ -73,7 +73,7 @@
   ],
   "last_modified": 1795719905445,
   "primaryCatId": "Podios",
-  "views": 2,
+  "views": 5,
   "stock": 0,
   "history": [
     {
@@ -102,5 +102,5 @@
     "Podios"
   ],
   "rubro": "carpinteria",
-  "price": 350000
+  "price": 300000
 }

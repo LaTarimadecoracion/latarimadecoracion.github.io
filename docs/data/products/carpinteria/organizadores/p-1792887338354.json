@@ -88,5 +88,10 @@
       "details": "Importado como borrador desde Mercado Libre (MLA4087248102)"
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 6,
+  "categories": [
+    "Organizadores"
+  ]
 }

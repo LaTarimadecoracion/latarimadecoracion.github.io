@@ -72,5 +72,10 @@
       "details": "Importado como borrador desde Mercado Libre (MLA3946726502)"
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 4,
+  "categories": [
+    "cat-28-mvay9cq6"
+  ]
 }

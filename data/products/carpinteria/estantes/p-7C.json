@@ -75,5 +75,10 @@
   "primaryCatId": "Estantes",
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 3,
+  "categories": [
+    "Estantes"
+  ]
 }

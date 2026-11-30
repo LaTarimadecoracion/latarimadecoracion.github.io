@@ -60,5 +60,10 @@
   "primaryCatId": "Organizadores",
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 0,
+  "categories": [
+    "Organizadores"
+  ]
 }

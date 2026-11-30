@@ -61,5 +61,10 @@
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 3,
+  "categories": [
+    "cat-28-mvay9cq6"
+  ]
 }

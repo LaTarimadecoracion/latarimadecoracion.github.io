@@ -62,5 +62,10 @@
   "last_modified": 1795905577974,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 2,
+  "categories": [
+    "cat-28-mvay9cq6"
+  ]
 }

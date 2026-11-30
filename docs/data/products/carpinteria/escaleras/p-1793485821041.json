@@ -59,5 +59,10 @@
   "primaryCatId": "muebles",
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 5,
+  "categories": [
+    "muebles"
+  ]
 }

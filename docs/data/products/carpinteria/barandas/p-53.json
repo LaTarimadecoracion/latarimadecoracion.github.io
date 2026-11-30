@@ -72,7 +72,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 40000,
+          "price": 60000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -89,7 +89,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 35000,
+          "price": 55000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -239,5 +239,10 @@
   },
   "primaryCatId": "Barandas",
   "history": [],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 5,
+  "categories": [
+    "Barandas"
+  ]
 }

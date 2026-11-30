@@ -70,5 +70,10 @@
   "last_modified": 1795905645918,
   "primaryCatId": "Organizadores",
   "history": [],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "price": 0,
+  "views": 26,
+  "categories": [
+    "Organizadores"
+  ]
 }

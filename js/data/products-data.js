@@ -6348,7 +6348,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 350000,
+                                "price": 300000,
                                 "cost_price": 35000,
                                 "legend": "",
                                 "showPrice": true,
@@ -6397,7 +6397,7 @@ const productsData = [
                 ],
                 "last_modified": 1795719905445,
                 "primaryCatId": "Podios",
-                "views": 2,
+                "views": 5,
                 "stock": 0,
                 "history": [
                     {
@@ -6426,7 +6426,7 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 350000
+                "price": 300000
             },
             {
                 "id": "H3",
@@ -7571,7 +7571,7 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 149
+                "views": 150
             },
             {
                 "id": "22",
@@ -7706,7 +7706,7 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 27
+                "views": 28
             },
             {
                 "id": "23",
@@ -9315,7 +9315,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2083657243)"
                     }
                 ],
-                "views": 2
+                "views": 3
             }
         ]
     },
@@ -9430,7 +9430,7 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 149
+                "views": 150
             },
             {
                 "id": "22",
@@ -9565,7 +9565,7 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 27
+                "views": 28
             },
             {
                 "id": "23",
@@ -9835,7 +9835,7 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 22
+                "views": 23
             },
             {
                 "id": "25",
@@ -11598,8 +11598,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": true,
-                                "price": 30000,
-                                "cost_price": 27000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11616,8 +11616,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
-                                "cost_price": 27000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11634,8 +11634,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
-                                "cost_price": 26000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11652,8 +11652,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
-                                "cost_price": 25000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11670,8 +11670,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
-                                "cost_price": 24000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11688,8 +11688,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
-                                "cost_price": 23000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11723,8 +11723,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 55000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11741,8 +11741,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 45000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11759,8 +11759,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 45000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11777,8 +11777,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 45000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11795,8 +11795,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 45000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -11813,8 +11813,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
-                                "cost_price": 45000,
+                                "price": 45000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -12050,7 +12050,9 @@ const productsData = [
                 },
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 95
             },
             {
                 "id": "52",
@@ -12663,7 +12665,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
+                                "price": 60000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12681,7 +12683,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
+                                "price": 55000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12834,7 +12836,9 @@ const productsData = [
                 },
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 5
             },
             {
                 "id": "54",
@@ -12933,8 +12937,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
-                                "cost_price": 35000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -12951,8 +12955,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
-                                "cost_price": 35000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -12969,8 +12973,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
-                                "cost_price": 35000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -12987,8 +12991,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
-                                "cost_price": 35000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -13037,8 +13041,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 50000,
-                                "cost_price": 50000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -13055,8 +13059,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 50000,
-                                "cost_price": 50000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -13073,8 +13077,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 50000,
-                                "cost_price": 50000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -13091,8 +13095,8 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 50000,
-                                "cost_price": 50000,
+                                "price": 55000,
+                                "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -13255,7 +13259,9 @@ const productsData = [
                 "last_modified": 1795883495922,
                 "primaryCatId": "Barandas",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             },
             {
                 "id": "55",
@@ -13545,7 +13551,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": "",
+                                "price": 0,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": false,
@@ -13609,7 +13615,9 @@ const productsData = [
                 "primaryCatId": "Barandas",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             },
             {
                 "id": "57",
@@ -13959,7 +13967,9 @@ const productsData = [
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 6
             },
             {
                 "id": "1792154576619",
@@ -14024,7 +14034,9 @@ const productsData = [
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             },
             {
                 "id": "S3",
@@ -14090,7 +14102,9 @@ const productsData = [
                 "last_modified": 1795905577974,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 2
             },
             {
                 "id": "1792887338334",
@@ -14167,7 +14181,9 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3946726502)"
                     }
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 4
             }
         ]
     },
@@ -15385,7 +15401,9 @@ const productsData = [
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 0
             },
             {
                 "id": "45",
@@ -15498,7 +15516,9 @@ const productsData = [
                 "last_modified": 1795905637206,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 5
             },
             {
                 "id": "9K",
@@ -15573,7 +15593,9 @@ const productsData = [
                 "last_modified": 1795905645918,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 26
             },
             {
                 "id": "49",
@@ -15686,7 +15708,9 @@ const productsData = [
                 "last_modified": 1795905665814,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 1
             },
             {
                 "id": "1792887338354",
@@ -15779,7 +15803,9 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA4087248102)"
                     }
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 6
             },
             {
                 "id": "41",
@@ -16309,7 +16335,9 @@ const productsData = [
                 "last_modified": 1795905741222,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             }
         ]
     },
@@ -17057,7 +17085,9 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             },
             {
                 "id": "4E",
@@ -19367,7 +19397,9 @@ const productsData = [
                 "last_modified": 1795984982901,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 21
             },
             {
                 "id": "1793239693996",
@@ -20360,7 +20392,9 @@ const productsData = [
                 "last_modified": 1795985161420,
                 "primaryCatId": "muebles",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 5
             },
             {
                 "id": "1793485821041",
@@ -20424,7 +20458,9 @@ const productsData = [
                 "primaryCatId": "muebles",
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 5
             }
         ]
     },
@@ -22538,7 +22574,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2083657243)"
                     }
                 ],
-                "views": 2
+                "views": 3
             },
             {
                 "id": "1792887338350",
@@ -24871,7 +24907,9 @@ const productsData = [
                 "last_modified": 1795905678950,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "price": 0,
+                "views": 3
             },
             {
                 "id": "G8",
@@ -25948,7 +25986,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 350000,
+                                "price": 300000,
                                 "cost_price": 35000,
                                 "legend": "",
                                 "showPrice": true,
@@ -25997,7 +26035,7 @@ const productsData = [
                 ],
                 "last_modified": 1795719905445,
                 "primaryCatId": "Podios",
-                "views": 2,
+                "views": 4,
                 "stock": 0,
                 "history": [
                     {
@@ -26026,7 +26064,7 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 350000
+                "price": 300000
             },
             {
                 "id": "H3",
