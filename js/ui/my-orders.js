@@ -183,15 +183,19 @@
         }
 
         // 3. Consultar Cloudflare KV en tiempo real si el usuario está logueado con email
+        let cloudDeletedIds = {};
         if (userEmail) {
             let loadedFromDedicated = false;
             try {
-                const res = await fetch(`${WORKER_URL}/mis-pedidos?email=${encodeURIComponent(userEmail)}`);
+                const res = await fetch(`${WORKER_URL}/mis-pedidos?email=${encodeURIComponent(userEmail)}&t=${Date.now()}`, { cache: 'no-store' });
                 if (res.ok) {
                     const data = await res.json();
                     if (data && Array.isArray(data.orders)) {
                         data.orders.forEach(addOrder);
                         loadedFromDedicated = true;
+                    }
+                    if (data && data.deletedIds && typeof data.deletedIds === 'object') {
+                        cloudDeletedIds = { ...cloudDeletedIds, ...data.deletedIds };
                     }
                 }
             } catch (e) {}
@@ -199,7 +203,7 @@
             // Fallback si el worker en línea aún no tiene /mis-pedidos desplegado
             if (!loadedFromDedicated) {
                 try {
-                    const resAll = await fetch(`${WORKER_URL}/admin/pedidos`);
+                    const resAll = await fetch(`${WORKER_URL}/admin/pedidos?t=${Date.now()}`, { cache: 'no-store' });
                     if (resAll.ok) {
                         const dataAll = await resAll.json();
                         if (dataAll && Array.isArray(dataAll.orders)) {
@@ -208,12 +212,23 @@
                                 if (ordEmail === userEmail) addOrder(ord);
                             });
                         }
+                        if (dataAll && dataAll.deletedIds && typeof dataAll.deletedIds === 'object') {
+                            cloudDeletedIds = { ...cloudDeletedIds, ...dataAll.deletedIds };
+                        }
                     }
                 } catch (e) {}
             }
         }
 
-        // 4. Refrescar estado puntual y purgar pedidos eliminados desde Admin/Cloudflare
+        // 4. Purgar pedidos eliminados desde Admin/Cloudflare (incluso si aún existen en ordersData estático)
+        for (const id of Array.from(ordersMap.keys())) {
+            const delTs = Number(cloudDeletedIds[id] || cloudDeletedIds[String(id).toUpperCase()] || 0);
+            if (delTs > 0) {
+                ordersMap.delete(String(id));
+                removeLocalOrder(id);
+            }
+        }
+
         const staticIds = new Set(
             (typeof ordersData !== 'undefined' && Array.isArray(ordersData))
                 ? ordersData.map(o => String(o && o.id || '').trim().toUpperCase()).filter(Boolean)
@@ -222,18 +237,28 @@
         const idsToRefresh = Array.from(ordersMap.keys()).slice(0, 20);
         await Promise.all(idsToRefresh.map(async (id) => {
             try {
-                const res = await fetch(`${WORKER_URL}/pedidos?id=${encodeURIComponent(id)}`);
+                const res = await fetch(`${WORKER_URL}/pedidos?id=${encodeURIComponent(id)}&t=${Date.now()}`, { cache: 'no-store' });
                 if (res.ok) {
                     const data = await res.json();
                     if (data && data.success && data.order) {
                         addOrder(data.order);
+                    } else if (data && data.deleted === true) {
+                        ordersMap.delete(String(id));
+                        removeLocalOrder(id);
                     } else if (data && data.success === false && !staticIds.has(String(id).toUpperCase())) {
                         ordersMap.delete(String(id));
                         removeLocalOrder(id);
                     }
-                } else if (res.status === 404 && !staticIds.has(String(id).toUpperCase())) {
-                    ordersMap.delete(String(id));
-                    removeLocalOrder(id);
+                } else if (res.status === 404) {
+                    let isExplicitDelete = false;
+                    try {
+                        const errJson = await res.json();
+                        if (errJson && errJson.deleted === true) isExplicitDelete = true;
+                    } catch (_) {}
+                    if (isExplicitDelete || !staticIds.has(String(id).toUpperCase())) {
+                        ordersMap.delete(String(id));
+                        removeLocalOrder(id);
+                    }
                 }
             } catch (e) {}
         }));

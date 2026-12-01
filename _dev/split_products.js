@@ -164,13 +164,17 @@ uniqueProductsMap.forEach((product, pid) => {
     // Determinar miniatura y precio representativo para el índice liviano
     const firstAcabado = (product.acabados_groups && product.acabados_groups.find(g => !g.hidden)) ||
                          (product.acabados_groups && product.acabados_groups[0]) || {};
-    const firstMedida = (firstAcabado.medidas_variants && firstAcabado.medidas_variants.find(m => !m.hidden && m.price > 0)) ||
+    const firstMedida = (firstAcabado.medidas_variants && firstAcabado.medidas_variants.find(m => !m.hidden && m.showPrice !== false && Number(m.price) > 0)) ||
                         (firstAcabado.medidas_variants && firstAcabado.medidas_variants[0]) || {};
 
     let coverImg = firstAcabado.cover_image || '';
     if (!coverImg && product.image) {
         coverImg = Array.isArray(product.image) ? product.image[0] : product.image;
     }
+
+    const repPrice = (firstMedida && firstMedida.showPrice !== false && Number(firstMedida.price) > 0)
+        ? Number(firstMedida.price)
+        : ((!product.acabados_groups || product.acabados_groups.length === 0) && product.showPrice !== false && Number(product.price) > 0 ? Number(product.price) : 0);
 
     catalogIndex.push({
         id: product.id,
@@ -180,10 +184,11 @@ uniqueProductsMap.forEach((product, pid) => {
         primaryCatId: product.primaryCatId,
         categories: product.categories || [],
         subcategoria: product.subcategoria || '',
-        price: firstMedida.price || product.price || 0,
+        price: repPrice,
         image: coverImg,
         tags: product.tags || [],
         visible: product.visible !== false,
+        last_modified: product.last_modified || 0,
         file: relFilePath
     });
 });

@@ -412,6 +412,70 @@ function generateSeoStubs(productsArray) {
     console.log('✅ SEO Stubs estáticos generados en la carpeta /p');
 }
 
+// Helper: eliminar fichas p-{id}.json duplicadas/huérfanas en data/products y docs/data/products
+function removeProductJsonFiles(pid, keepRelPath = null) {
+    const cleanId = String(pid || '').trim();
+    if (!cleanId) return 0;
+    const targetName = `p-${cleanId}.json`;
+    let removed = 0;
+
+    const scanAndRemove = (baseDir) => {
+        if (!fs.existsSync(baseDir)) return;
+        const walk = (dir) => {
+            let entries = [];
+            try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch (_) { return; }
+            for (const entry of entries) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) {
+                    walk(full);
+                } else if (entry.name === targetName) {
+                    const relFromRoot = path.relative(ROOT_DIR, full).replace(/\\/g, '/');
+                    const normalizedKeep = keepRelPath ? keepRelPath.replace(/\\/g, '/') : null;
+                    if (normalizedKeep && (relFromRoot === normalizedKeep || relFromRoot === 'docs/' + normalizedKeep)) {
+                        continue;
+                    }
+                    try {
+                        fs.unlinkSync(full);
+                        removed++;
+                        console.log(`🧹 Ficha JSON antigua/eliminada removida: ${relFromRoot}`);
+                    } catch (_) {}
+                }
+            }
+        };
+        walk(baseDir);
+    };
+
+    scanAndRemove(path.join(ROOT_DIR, 'data', 'products'));
+    scanAndRemove(path.join(ROOT_DIR, 'docs', 'data', 'products'));
+    return removed;
+}
+
+// Helper: auto-build serializado y con debounce para evitar colisiones en Windows
+let _autoBuildTimer = null;
+let _autoBuildRunning = false;
+let _autoBuildQueued = false;
+function scheduleAutoBuild(reason = 'change') {
+    if (_autoBuildTimer) clearTimeout(_autoBuildTimer);
+    _autoBuildTimer = setTimeout(() => {
+        _autoBuildTimer = null;
+        if (_autoBuildRunning) {
+            _autoBuildQueued = true;
+            return;
+        }
+        _autoBuildRunning = true;
+        const { exec } = require('child_process');
+        exec('node _dev/build.js', { cwd: ROOT_DIR }, (err) => {
+            _autoBuildRunning = false;
+            if (err) console.error(`⚠️ [AutoBuild:${reason}] Error ejecutando build automático:`, err);
+            else console.log(`⚡ [AutoBuild:${reason}] Carpeta /docs/ sincronizada automáticamente.`);
+            if (_autoBuildQueued) {
+                _autoBuildQueued = false;
+                scheduleAutoBuild('queued');
+            }
+        });
+    }, 800);
+}
+
 // API Endpoint para guardar un producto individual de forma desacoplada
 app.post('/api/save-product-single', (req, res) => {
     try {
@@ -452,8 +516,9 @@ app.post('/api/save-product-single', (req, res) => {
             if (!fs.existsSync(d)) fs.mkdirSync(d, { recursive: true });
         });
 
-        // 1. Guardar ficha individual
+        // 1. Guardar ficha individual y purgar posibles copias viejas si cambió de categoría/rubro
         const relFilePath = `data/products/${rubro}/${catSlug}/p-${pid}.json`;
+        removeProductJsonFiles(pid, relFilePath);
         const singleJson = JSON.stringify(product, null, 2);
         fs.writeFileSync(path.join(dataProductsDir, `p-${pid}.json`), singleJson, 'utf8');
         fs.writeFileSync(path.join(docsProductsDir, `p-${pid}.json`), singleJson, 'utf8');
@@ -469,13 +534,17 @@ app.post('/api/save-product-single', (req, res) => {
 
         const firstAcabado = (product.acabados_groups && product.acabados_groups.find(g => !g.hidden)) ||
                              (product.acabados_groups && product.acabados_groups[0]) || {};
-        const firstMedida = (firstAcabado.medidas_variants && firstAcabado.medidas_variants.find(m => !m.hidden && m.price > 0)) ||
+        const firstMedida = (firstAcabado.medidas_variants && firstAcabado.medidas_variants.find(m => !m.hidden && m.showPrice !== false && Number(m.price) > 0)) ||
                             (firstAcabado.medidas_variants && firstAcabado.medidas_variants[0]) || {};
 
         let coverImg = firstAcabado.cover_image || '';
         if (!coverImg && product.image) {
             coverImg = Array.isArray(product.image) ? product.image[0] : product.image;
         }
+
+        const repPrice = (firstMedida && firstMedida.showPrice !== false && Number(firstMedida.price) > 0)
+            ? Number(firstMedida.price)
+            : ((!product.acabados_groups || product.acabados_groups.length === 0) && product.showPrice !== false && Number(product.price) > 0 ? Number(product.price) : 0);
 
         const indexEntry = {
             id: product.id,
@@ -485,10 +554,11 @@ app.post('/api/save-product-single', (req, res) => {
             primaryCatId: product.primaryCatId,
             categories: product.categories || [],
             subcategoria: product.subcategoria || '',
-            price: firstMedida.price || product.price || 0,
+            price: repPrice,
             image: coverImg,
             tags: product.tags || [],
             visible: product.visible !== false,
+            last_modified: product.last_modified || Date.now(),
             file: relFilePath
         };
 
@@ -549,6 +619,7 @@ app.post('/api/save-product-single', (req, res) => {
             console.warn('⚠️ Error ejecutando update_seo.js:', seoErr);
         }
 
+        scheduleAutoBuild('save-product-single');
         return res.json({ success: true, message: `Producto ${pid} guardado exitosamente.` });
     } catch (err) {
         console.error('❌ Error en /api/save-product-single:', err);
@@ -556,36 +627,281 @@ app.post('/api/save-product-single', (req, res) => {
     }
 });
 
-// Mock / Fallback local para sincronización de precios en la nube
+// Espejo local + sincronización bidireccional con Cloudflare KV
 const CLOUD_PRICES_FILE = path.join(ROOT_DIR, 'data', 'cloud-prices.json');
 app.get('/api/precios-nube', (req, res) => {
+    res.set('Cache-Control', 'no-store, no-cache, must-revalidate');
     try {
         if (fs.existsSync(CLOUD_PRICES_FILE)) {
             const data = JSON.parse(fs.readFileSync(CLOUD_PRICES_FILE, 'utf8'));
-            return res.json({ success: true, ...data });
+            return res.json({
+                success: true,
+                updatedAt: data.updatedAt || 0,
+                updatedBy: data.updatedBy || 'admin',
+                products: data.products || {},
+                deletedProducts: data.deletedProducts || {},
+                workshop: data.workshop || null
+            });
         }
-        return res.json({ success: true, updatedAt: 0, products: {}, workshop: null });
+        return res.json({ success: true, updatedAt: 0, products: {}, deletedProducts: {}, workshop: null });
     } catch (e) {
-        return res.json({ success: true, updatedAt: 0, products: {} });
+        return res.json({ success: true, updatedAt: 0, products: {}, deletedProducts: {}, workshop: null });
     }
 });
 
 app.post('/api/admin/precios-nube', (req, res) => {
     try {
         const body = req.body || {};
-        let existing = { products: {}, workshop: null };
+        let existing = { updatedAt: 0, products: {}, deletedProducts: {}, workshop: null };
         if (fs.existsSync(CLOUD_PRICES_FILE)) {
             try { existing = JSON.parse(fs.readFileSync(CLOUD_PRICES_FILE, 'utf8')); } catch (_) {}
         }
+        const prevTopTs = Number(existing.updatedAt) || 0;
+        const now = Date.now();
+        const mergedProducts = {};
+        for (const [k, v] of Object.entries(existing.products || {})) {
+            if (v && typeof v === 'object') {
+                mergedProducts[k] = v.updatedAt ? v : { ...v, updatedAt: prevTopTs };
+            }
+        }
+        const mergedDeleted = { ...(existing.deletedProducts || {}) };
+
+        if (body.products && typeof body.products === 'object') {
+            for (const [rawPid, pDelta] of Object.entries(body.products)) {
+                const pid = String(rawPid).trim();
+                if (!pid || !pDelta) continue;
+                const prev = mergedProducts[pid] || {};
+                const nextVariants = pDelta.replaceVariants
+                    ? (pDelta.variants || {})
+                    : { ...(prev.variants || {}), ...(pDelta.variants || {}) };
+                mergedProducts[pid] = {
+                    ...prev,
+                    ...pDelta,
+                    variants: nextVariants,
+                    updatedAt: Number(pDelta.updatedAt) || now
+                };
+                delete mergedProducts[pid].replaceVariants;
+                delete mergedDeleted[pid];
+            }
+        }
+
+        if (Array.isArray(body.deletedProducts)) {
+            body.deletedProducts.forEach(id => {
+                const pid = String(id || '').trim();
+                if (pid) {
+                    mergedDeleted[pid] = now;
+                    delete mergedProducts[pid];
+                }
+            });
+        } else if (body.deletedProducts && typeof body.deletedProducts === 'object') {
+            for (const [rawPid, ts] of Object.entries(body.deletedProducts)) {
+                const pid = String(rawPid).trim();
+                if (pid && ts) {
+                    mergedDeleted[pid] = Number(ts) || now;
+                    delete mergedProducts[pid];
+                }
+            }
+        }
+
+        if (Array.isArray(body.restoreProductIds)) {
+            body.restoreProductIds.forEach(id => {
+                const pid = String(id || '').trim();
+                if (pid) delete mergedDeleted[pid];
+            });
+        }
+
+        if (Array.isArray(body.clearProductIds)) {
+            body.clearProductIds.forEach(id => {
+                const pid = String(id || '').trim();
+                if (pid) delete mergedProducts[pid];
+            });
+        }
+
         const merged = {
-            updatedAt: Date.now(),
+            updatedAt: now,
             updatedBy: body.updatedBy || 'admin',
-            products: { ...(existing.products || {}), ...(body.products || {}) },
+            products: mergedProducts,
+            deletedProducts: mergedDeleted,
             workshop: body.workshop || existing.workshop || null
         };
         fs.writeFileSync(CLOUD_PRICES_FILE, JSON.stringify(merged, null, 2), 'utf8');
-        return res.json({ success: true, count: Object.keys(merged.products).length, updatedAt: merged.updatedAt });
+        return res.json({
+            success: true,
+            count: Object.keys(merged.products).length,
+            deletedCount: Object.keys(merged.deletedProducts).length,
+            updatedAt: merged.updatedAt
+        });
     } catch (err) {
+        return res.status(500).json({ success: false, message: err.message });
+    }
+});
+
+// Sincronizar cambios/borrados recibidos desde Cloudflare KV hacia los archivos físicos de la PC
+app.post('/api/sync-from-cloud', (req, res) => {
+    try {
+        const body = req.body || {};
+        const cloudUpdatedAt = Number(body.updatedAt) || 0;
+        const cloudProducts = (body.products && typeof body.products === 'object') ? body.products : {};
+        const cloudDeleted = (body.deletedProducts && typeof body.deletedProducts === 'object') ? body.deletedProducts : {};
+
+        // 1. Guardar espejo local en data/cloud-prices.json
+        try {
+            const mirrorPayload = {
+                updatedAt: cloudUpdatedAt || Date.now(),
+                updatedBy: body.updatedBy || 'cloud',
+                products: cloudProducts,
+                deletedProducts: cloudDeleted,
+                workshop: body.workshop || null
+            };
+            fs.writeFileSync(CLOUD_PRICES_FILE, JSON.stringify(mirrorPayload, null, 2), 'utf8');
+        } catch (_) {}
+
+        // 2. Aplicar cambios y borrados más nuevos sobre js/data/products-data.js
+        const productsFilePath = path.join(ROOT_DIR, 'js', 'data', 'products-data.js');
+        if (!fs.existsSync(productsFilePath)) {
+            return res.json({ success: true, changed: false, updatedCount: 0, deletedCount: 0 });
+        }
+
+        const vm = require('vm');
+        const rawCode = fs.readFileSync(productsFilePath, 'utf8');
+        const sandbox = {};
+        vm.runInNewContext(rawCode.replace(/^\s*const\s+productsData\s*=/, 'productsData ='), sandbox);
+        const categories = sandbox.productsData;
+        if (!Array.isArray(categories)) {
+            return res.status(500).json({ success: false, message: 'products-data.js inválido.' });
+        }
+
+        let changed = false;
+        const updatedIds = new Set();
+        const deletedIds = new Set();
+
+        categories.forEach(cat => {
+            if (!cat || !Array.isArray(cat.products)) return;
+            const beforeLen = cat.products.length;
+            cat.products = cat.products.filter(p => {
+                if (!p || !p.id) return false;
+                const pid = String(p.id).trim();
+                const delTs = Number(cloudDeleted[pid] || 0);
+                const prodTs = Number(p.last_modified || 0);
+                if (delTs > 0 && delTs >= prodTs) {
+                    deletedIds.add(pid);
+                    return false;
+                }
+                return true;
+            });
+            if (cat.products.length !== beforeLen) changed = true;
+
+            cat.products.forEach(p => {
+                if (!p || !p.id) return;
+                const pid = String(p.id).trim();
+                const live = cloudProducts[pid];
+                if (!live || typeof live !== 'object') return;
+
+                const liveTs = Number(live.updatedAt || cloudUpdatedAt || 0);
+                const prodTs = Number(p.last_modified || 0);
+                // Respetar timestamps: nunca pisar un producto local más nuevo con un delta viejo
+                if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) return;
+
+                const beforeSnap = JSON.stringify({
+                    visible: p.visible,
+                    price: p.price,
+                    showPrice: p.showPrice,
+                    cost_price: p.cost_price,
+                    acabados_groups: p.acabados_groups
+                });
+
+                if (live.visible !== undefined) p.visible = Boolean(live.visible);
+                const hasGroups = Array.isArray(p.acabados_groups) && p.acabados_groups.length > 0;
+
+                if (!hasGroups || live.hasRootPrice === true) {
+                    if (live.price !== undefined && live.price !== null) {
+                        const pNum = Number(live.price);
+                        p.price = (!isNaN(pNum) && pNum > 0) ? pNum : '';
+                    }
+                    if (live.showPrice !== undefined) {
+                        p.showPrice = Boolean(live.showPrice);
+                    } else if (live.price !== undefined && Number(live.price) <= 0) {
+                        p.showPrice = false;
+                    }
+                    if (live.cost_price !== undefined) {
+                        p.cost_price = Number(live.cost_price);
+                    }
+                }
+
+                if (live.variants && typeof live.variants === 'object' && hasGroups) {
+                    p.acabados_groups.forEach(g => {
+                        if (!g || !Array.isArray(g.medidas_variants)) return;
+                        const acabName = String(g.acabado_name || 'Único').trim();
+                        g.medidas_variants.forEach((v, vIdx) => {
+                            if (!v) return;
+                            const vMedida = String(v.medida || '').trim() || `var_${vIdx}`;
+                            const vLive = live.variants[`${acabName}::${vMedida}`] || live.variants[vMedida];
+                            if (vLive) {
+                                if (vLive.price !== undefined && vLive.price !== null) {
+                                    const pNum = Number(vLive.price);
+                                    v.price = (!isNaN(pNum) && pNum > 0) ? pNum : '';
+                                }
+                                if (vLive.showPrice !== undefined) {
+                                    v.showPrice = Boolean(vLive.showPrice);
+                                } else if (vLive.price !== undefined && Number(vLive.price) <= 0) {
+                                    v.showPrice = false;
+                                }
+                                if (vLive.cost_price !== undefined) {
+                                    v.cost_price = Number(vLive.cost_price);
+                                }
+                                if (vLive.hidden !== undefined) {
+                                    v.hidden = Boolean(vLive.hidden);
+                                }
+                            }
+                        });
+                    });
+                }
+
+                const afterSnap = JSON.stringify({
+                    visible: p.visible,
+                    price: p.price,
+                    showPrice: p.showPrice,
+                    cost_price: p.cost_price,
+                    acabados_groups: p.acabados_groups
+                });
+
+                if (beforeSnap !== afterSnap) {
+                    if (liveTs > prodTs) p.last_modified = liveTs;
+                    else p.last_modified = Date.now();
+                    updatedIds.add(pid);
+                    changed = true;
+                }
+            });
+        });
+
+        if (changed) {
+            fs.writeFileSync(productsFilePath, 'const productsData = ' + JSON.stringify(categories, null, 4) + ';\n', 'utf8');
+            deletedIds.forEach(pid => removeProductJsonFiles(pid));
+            console.log(`☁️➡️💻 [SyncFromCloud] Aplicados ${updatedIds.size} precios/visibilidad y ${deletedIds.size} borrados en products-data.js`);
+
+            try {
+                const { execSync } = require('child_process');
+                execSync('node _dev/split_products.js', { cwd: ROOT_DIR, stdio: 'inherit' });
+            } catch (splitErr) {
+                console.warn('⚠️ [SyncFromCloud] Error ejecutando split_products.js:', splitErr);
+            }
+            try {
+                const { execSync } = require('child_process');
+                execSync('node _dev/update_seo.js', { cwd: ROOT_DIR, stdio: 'inherit' });
+            } catch (seoErr) {
+                console.warn('⚠️ [SyncFromCloud] Error ejecutando update_seo.js:', seoErr);
+            }
+            scheduleAutoBuild('sync-from-cloud');
+        }
+
+        return res.json({
+            success: true,
+            changed,
+            updatedCount: updatedIds.size,
+            deletedCount: deletedIds.size
+        });
+    } catch (err) {
+        console.error('❌ Error en /api/sync-from-cloud:', err);
         return res.status(500).json({ success: false, message: err.message });
     }
 });
@@ -731,16 +1047,8 @@ app.post('/api/save-products', (req, res) => {
             console.warn('⚠️ Error limpiando fotos huérfanas:', cleanErr);
         }
 
-        // Auto-ejecutar build local para actualizar /docs/ de inmediato
-        try {
-            const { exec } = require('child_process');
-            exec('node _dev/build.js', { cwd: ROOT_DIR }, (err, stdout, stderr) => {
-                if (err) console.error('⚠️ Error ejecutando build automático:', err);
-                else console.log('⚡ [AutoBuild] Carpeta /docs/ sincronizada automáticamente.');
-            });
-        } catch (bErr) {
-            console.warn('⚠️ No se pudo disparar auto-build:', bErr);
-        }
+        // Auto-ejecutar build local serializado para actualizar /docs/ sin colisiones
+        scheduleAutoBuild('save-products');
 
         res.json({ success: true, message: 'Productos guardados exitosamente.' });
     } catch (error) {
@@ -1560,7 +1868,7 @@ app.post('/api/categories/edit', upload.single('image'), async (req, res) => {
 
 app.post('/api/products/delete', (req, res) => {
     try {
-        const { title, category, rubro } = req.body;
+        const { id, title, category, rubro } = req.body;
         
         const rubroFolder = rubro && rubro !== 'carpinteria' ? sanitizeFolderName(rubro) : '';
         const catFolder = sanitizeFolderName(category);
@@ -1576,6 +1884,11 @@ app.post('/api/products/delete', (req, res) => {
                 fs.rmSync(productDirPath, { recursive: true, force: true });
                 console.log(`🧹 Éxito: Carpeta física de producto eliminada: ${productDirPath}`);
             }
+        }
+
+        // Eliminar también cualquier ficha individual p-{id}.json en data/products y docs/data/products
+        if (id) {
+            removeProductJsonFiles(String(id).trim());
         }
 
         res.json({ success: true, message: "Producto y archivos físicos eliminados con éxito." });
@@ -3014,6 +3327,7 @@ app.post('/api/save-orders', (req, res) => {
             });
         }
         
+        scheduleAutoBuild('save-orders');
         res.json({ success: true, message: 'Pedidos y páginas de seguimiento sincronizados con éxito.', orders: activeOrders });
     } catch (error) {
         console.error('❌ Error guardando pedidos:', error);

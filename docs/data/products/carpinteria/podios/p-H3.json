@@ -144,5 +144,8 @@
       "detail": "[Natural - 60 x 40 x 20] Costo: $0 ➔ $25.000"
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "categories": [
+    "Podios"
+  ]
 }

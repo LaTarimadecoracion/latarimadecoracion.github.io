@@ -1,14 +1,15 @@
 /**
  * =============================================================================
  * js/modules/price-overlay.js
- * Motor Híbrido de Precios en Vivo y Respaldo Offline (Price Delta Overlay)
+ * Motor Híbrido de Precios y Catálogo en Vivo (Cloudflare KV <-> PC Local)
  * La Tarima 2.0
- * 
- * Soporta dos modos bidireccionales inteligentes:
- * 1. Online: Sincronización instantánea con Cloudflare Worker KV.
- * 2. Offline / Local-First: Si modificás precios en tu PC sin internet, se
- *    guardan localmente y en una cola de salida (Outbox). Al volver la
- *    conexión, tu PC actualiza a la nube (y no al revés).
+ *
+ * Fuente de verdad en vivo: Cloudflare Worker KV (`WORKER_URL`).
+ * - Online (GitHub Pages / celular): Lee y escribe directo en Cloudflare KV.
+ * - PC Local (localhost:7000): TAMBIÉN lee y escribe directo en Cloudflare KV
+ *   y sincroniza automáticamente los cambios de la nube hacia los archivos
+ *   físicos locales (/api/sync-from-cloud) y viceversa.
+ * - Offline: Si no hay internet, encola en Outbox y sube al reconectar.
  * =============================================================================
  */
 
@@ -16,19 +17,53 @@
     'use strict';
 
     const WORKER_URL = 'https://super-shadow-4ad9.latarimadecoracion.workers.dev';
-    const isLocal = (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'));
-    const API_BASE = isLocal ? '/api' : WORKER_URL;
+    const isLocal = (typeof window !== 'undefined' && (
+        window.location.hostname === 'localhost' ||
+        window.location.hostname === '127.0.0.1' ||
+        window.location.hostname.startsWith('192.168.')
+    ));
     const STORAGE_KEY = 'latarima_prices_cache';
     const OUTBOX_KEY = 'latarima_pending_cloud_sync';
-    const CACHE_TTL_MS = 45 * 1000; // 45 segundos para re-validar con el Edge
+    const CACHE_TTL_MS = 15 * 1000; // 15s para re-validar con Edge
 
     let state = {
         updatedAt: 0,
         products: {},
+        deletedProducts: {},
         workshop: null,
         isLoaded: false,
         lastFetch: 0
     };
+
+    function isAdminContext() {
+        try {
+            const url = new URL(window.location.href);
+            if ((url.searchParams.get('view') || '').toLowerCase() === 'admin') return true;
+            if (window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated()) {
+                return true;
+            }
+        } catch (_) {}
+        return false;
+    }
+
+    function getAdminEmail(explicitEmail) {
+        if (explicitEmail && typeof explicitEmail === 'string' && explicitEmail.trim()) {
+            return explicitEmail.trim();
+        }
+        try {
+            if (window.AdminAuth) {
+                if (typeof window.AdminAuth.getUser === 'function') {
+                    const u = window.AdminAuth.getUser();
+                    if (u && u.email) return u.email;
+                }
+                if (typeof window.AdminAuth.getAdminSession === 'function') {
+                    const s = window.AdminAuth.getAdminSession();
+                    if (s && (s.email || s.user?.email)) return s.email || s.user.email;
+                }
+            }
+        } catch (_) {}
+        return 'admin';
+    }
 
     /**
      * Carga inicial desde caché local (0ms de latencia)
@@ -38,12 +73,14 @@
             const raw = localStorage.getItem(STORAGE_KEY);
             if (raw) {
                 const parsed = JSON.parse(raw);
-                if (parsed && typeof parsed.products === 'object') {
-                    state.updatedAt = parsed.updatedAt || 0;
-                    state.products = parsed.products || {};
+                if (parsed && typeof parsed === 'object') {
+                    state.updatedAt = Number(parsed.updatedAt) || 0;
+                    state.products = (parsed.products && typeof parsed.products === 'object') ? parsed.products : {};
+                    state.deletedProducts = (parsed.deletedProducts && typeof parsed.deletedProducts === 'object') ? parsed.deletedProducts : {};
                     state.workshop = parsed.workshop || null;
                     state.isLoaded = true;
                     applyWorkshopCosts(state.workshop);
+                    applyAllToSessionProducts();
                 }
             }
         } catch (e) {
@@ -59,6 +96,7 @@
             localStorage.setItem(STORAGE_KEY, JSON.stringify({
                 updatedAt: state.updatedAt,
                 products: state.products,
+                deletedProducts: state.deletedProducts,
                 workshop: state.workshop,
                 cachedAt: Date.now()
             }));
@@ -82,27 +120,45 @@
     /**
      * Guarda cambios en la cola de salida para subir cuando haya internet
      */
-    function savePendingOutbox(productsDelta, workshopDelta, adminEmail) {
+    function savePendingOutbox(productsDelta, workshopDelta, adminEmail, deletedProductsMap, restoreIds) {
         try {
-            const current = getPendingOutbox() || { products: {}, workshop: null, adminEmail: 'admin', localModifiedAt: 0 };
+            const current = getPendingOutbox() || {
+                products: {},
+                deletedProducts: {},
+                restoreProductIds: [],
+                workshop: null,
+                adminEmail: 'admin',
+                localModifiedAt: 0
+            };
             const mergedProducts = { ...(current.products || {}), ...(productsDelta || {}) };
+            const mergedDeleted = { ...(current.deletedProducts || {}), ...(deletedProductsMap || {}) };
+            const restoreSet = new Set([...(current.restoreProductIds || []), ...(restoreIds || [])]);
+
+            // Mantener coherencia entre productos actualizados y eliminados en cola
+            Object.keys(productsDelta || {}).forEach(pid => {
+                delete mergedDeleted[pid];
+            });
+            Object.keys(deletedProductsMap || {}).forEach(pid => {
+                delete mergedProducts[pid];
+                restoreSet.delete(pid);
+            });
+
             const mergedWorkshop = workshopDelta ? { ...(current.workshop || {}), ...workshopDelta } : current.workshop;
 
             localStorage.setItem(OUTBOX_KEY, JSON.stringify({
                 products: mergedProducts,
+                deletedProducts: mergedDeleted,
+                restoreProductIds: Array.from(restoreSet),
                 workshop: mergedWorkshop,
                 adminEmail: adminEmail || current.adminEmail || 'admin',
                 localModifiedAt: Date.now()
             }));
-            console.log('[PriceOverlay] 📦 Cambios guardados en cola offline. Se sincronizarán al conectarse a internet.');
+            console.log('[PriceOverlay] 📦 Cambios guardados en cola offline. Se sincronizarán al volver la conexión.');
         } catch (e) {
             console.warn('[PriceOverlay] Error guardando cola offline:', e);
         }
     }
 
-    /**
-     * Limpia la cola offline tras sincronización exitosa
-     */
     function clearPendingOutbox() {
         try {
             localStorage.removeItem(OUTBOX_KEY);
@@ -115,7 +171,6 @@
     function applyWorkshopCosts(workshopData) {
         if (!workshopData || typeof workshopData !== 'object') return;
 
-        // 1. Cortes
         if (window.cortesConfig && workshopData.cortes) {
             if (workshopData.cortes.precio_m2_venta) {
                 window.cortesConfig.precios = window.cortesConfig.precios || {};
@@ -127,7 +182,6 @@
             }
         }
 
-        // 2. Cajones
         if (window.cajonesConfig && workshopData.cajones) {
             if (workshopData.cajones.minimo_cajon) {
                 window.cajonesConfig.taller = window.cajonesConfig.taller || {};
@@ -137,68 +191,286 @@
     }
 
     /**
-     * Aplica la delta de precios a un objeto de producto individual
+     * Determina si un producto fue eliminado en la nube (tombstone más nuevo o igual al producto)
      */
-    function applyToProduct(product) {
-        if (!product || !product.id) return product;
-        const live = state.products[String(product.id)];
-        if (!live) return product;
+    function isProductDeleted(productOrId, lastModifiedOverride) {
+        const pid = (typeof productOrId === 'object' && productOrId !== null)
+            ? String(productOrId.id || '').trim()
+            : String(productOrId || '').trim();
+        if (!pid || !state.deletedProducts) return false;
+        const delTs = Number(state.deletedProducts[pid] || 0);
+        if (!delTs) return false;
+        const prodTs = lastModifiedOverride !== undefined
+            ? Number(lastModifiedOverride || 0)
+            : Number((typeof productOrId === 'object' && productOrId !== null) ? (productOrId.last_modified || 0) : 0);
+        return delTs >= prodTs;
+    }
 
-        // Actualizar precio base
-        if (live.price !== undefined && live.price !== null) {
-            product.price = Number(live.price);
-        }
-        if (live.cost_price !== undefined) {
-            product.cost_price = Number(live.cost_price);
-        }
+    /**
+     * Construye un objeto delta estandarizado para sincronizar un producto completo a la nube
+     * (Soporta múltiples acabados, precios borrados/en 0, visibilidad showPrice y estado visible)
+     */
+    function buildProductDelta(product) {
+        if (!product || !product.id) return null;
+        const now = Number(product.last_modified) || Date.now();
+        const hasGroups = Array.isArray(product.acabados_groups) && product.acabados_groups.length > 0;
+        const rootPriceNum = (product.price !== undefined && product.price !== null && product.price !== '') ? Number(product.price) : 0;
+        const rootCostNum = (product.cost_price !== undefined && product.cost_price !== null && product.cost_price !== '') ? Number(product.cost_price) : 0;
 
-        // Actualizar variantes de acabados y medidas
-        if (live.variants && Array.isArray(product.acabados_groups)) {
-            product.acabados_groups.forEach(g => {
-                (g.medidas_variants || []).forEach(v => {
-                    const vMedida = (v.medida || '').trim();
-                    const vLive = live.variants[vMedida];
-                    if (vLive) {
-                        if (vLive.price !== undefined) v.price = Number(vLive.price);
-                        if (vLive.cost_price !== undefined) v.cost_price = Number(vLive.cost_price);
+        const delta = {
+            updatedAt: now,
+            visible: product.visible !== false,
+            hasRootPrice: !hasGroups,
+            price: isNaN(rootPriceNum) ? 0 : rootPriceNum,
+            cost_price: isNaN(rootCostNum) ? 0 : rootCostNum,
+            showPrice: !hasGroups ? (product.showPrice !== false && rootPriceNum > 0) : true,
+            replaceVariants: true,
+            variants: {}
+        };
+
+        if (hasGroups) {
+            const singleGroup = product.acabados_groups.length === 1;
+            product.acabados_groups.forEach((g, gIdx) => {
+                if (!g) return;
+                const acabName = String(g.acabado_name || 'Único').trim();
+                (g.medidas_variants || []).forEach((v, vIdx) => {
+                    if (!v) return;
+                    const medName = String(v.medida || '').trim() || `var_${vIdx}`;
+                    const pNum = (v.price !== undefined && v.price !== null && v.price !== '') ? Number(v.price) : 0;
+                    const cNum = (v.cost_price !== undefined && v.cost_price !== null && v.cost_price !== '') ? Number(v.cost_price) : 0;
+                    const vEntry = {
+                        price: isNaN(pNum) ? 0 : pNum,
+                        cost_price: isNaN(cNum) ? 0 : cNum,
+                        showPrice: v.showPrice !== false && !isNaN(pNum) && pNum > 0,
+                        hidden: Boolean(v.hidden)
+                    };
+                    delta.variants[`${acabName}::${medName}`] = vEntry;
+                    // Retrocompatibilidad para productos de un solo acabado
+                    if (singleGroup || gIdx === 0) {
+                        if (!delta.variants[medName]) {
+                            delta.variants[medName] = vEntry;
+                        }
                     }
                 });
             });
+        }
+
+        return delta;
+    }
+
+    /**
+     * Aplica la delta de precios y visibilidad a un objeto de producto individual
+     */
+    function applyToProduct(product) {
+        if (!product || !product.id) return product;
+        const pid = String(product.id).trim();
+
+        if (isProductDeleted(product)) {
+            product._deleted = true;
+            product.visible = false;
+            return product;
+        }
+
+        const live = state.products[pid];
+        if (!live) return product;
+
+        // Respetar timestamp: no pisar un producto más nuevo con un delta viejo de la nube
+        const liveTs = Number(live.updatedAt || state.updatedAt || 0);
+        const prodTs = Number(product.last_modified || 0);
+        if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) {
+            return product;
+        }
+
+        if (live.visible !== undefined) {
+            product.visible = Boolean(live.visible);
+        }
+
+        const hasGroups = Array.isArray(product.acabados_groups) && product.acabados_groups.length > 0;
+
+        // Actualizar precio raíz únicamente si corresponde (evita contaminar con price: 0 productos con variantes)
+        if (!hasGroups || live.hasRootPrice === true) {
+            if (live.price !== undefined && live.price !== null) {
+                const pNum = Number(live.price);
+                product.price = (!isNaN(pNum) && pNum > 0) ? pNum : '';
+            }
+            if (live.showPrice !== undefined) {
+                product.showPrice = Boolean(live.showPrice);
+            } else if (live.price !== undefined && Number(live.price) <= 0) {
+                product.showPrice = false;
+            }
+            if (live.cost_price !== undefined) {
+                product.cost_price = Number(live.cost_price);
+            }
+        }
+
+        // Actualizar variantes de acabados y medidas
+        if (live.variants && typeof live.variants === 'object' && hasGroups) {
+            product.acabados_groups.forEach((g) => {
+                if (!g || !Array.isArray(g.medidas_variants)) return;
+                const acabName = String(g.acabado_name || 'Único').trim();
+                g.medidas_variants.forEach((v, vIdx) => {
+                    if (!v) return;
+                    const vMedida = String(v.medida || '').trim() || `var_${vIdx}`;
+                    const vLive = live.variants[`${acabName}::${vMedida}`] || live.variants[vMedida];
+                    if (vLive) {
+                        if (vLive.price !== undefined && vLive.price !== null) {
+                            const pNum = Number(vLive.price);
+                            v.price = (!isNaN(pNum) && pNum > 0) ? pNum : '';
+                        }
+                        if (vLive.showPrice !== undefined) {
+                            v.showPrice = Boolean(vLive.showPrice);
+                        } else if (vLive.price !== undefined && Number(vLive.price) <= 0) {
+                            v.showPrice = false;
+                        }
+                        if (vLive.cost_price !== undefined) {
+                            v.cost_price = Number(vLive.cost_price);
+                        }
+                        if (vLive.hidden !== undefined) {
+                            v.hidden = Boolean(vLive.hidden);
+                        }
+                    }
+                });
+            });
+        }
+
+        if (liveTs > prodTs) {
+            product.last_modified = liveTs;
         }
 
         return product;
     }
 
     /**
-     * Aplica la delta en masa sobre el array del catálogo
+     * Aplica deltas y purga productos eliminados en un array plano del catálogo (catalogIndex)
      */
     function applyToCatalogList(catalogArray) {
-        if (!Array.isArray(catalogArray) || !state.products) return catalogArray;
-        catalogArray.forEach(p => {
-            if (!p || !p.id) return;
-            const live = state.products[String(p.id)];
-            if (live && live.price !== undefined) {
-                p.price = Number(live.price);
+        if (!Array.isArray(catalogArray)) return catalogArray;
+        for (let i = catalogArray.length - 1; i >= 0; i--) {
+            const p = catalogArray[i];
+            if (!p || !p.id) continue;
+            if (isProductDeleted(p)) {
+                catalogArray.splice(i, 1);
+                continue;
             }
-        });
+            const live = state.products[String(p.id).trim()];
+            if (!live) continue;
+            const liveTs = Number(live.updatedAt || state.updatedAt || 0);
+            const prodTs = Number(p.last_modified || 0);
+            if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) continue;
+            if (live.visible !== undefined) p.visible = Boolean(live.visible);
+            if (live.variants && typeof live.variants === 'object') {
+                const validPrices = Object.values(live.variants)
+                    .filter(v => v && v.showPrice !== false && !v.hidden && Number(v.price) > 0)
+                    .map(v => Number(v.price));
+                if (validPrices.length > 0) {
+                    p.price = Math.min(...validPrices);
+                } else {
+                    p.price = 0;
+                }
+            } else if (live.price !== undefined) {
+                p.price = (live.showPrice !== false && Number(live.price) > 0) ? Number(live.price) : 0;
+            }
+        }
         return catalogArray;
     }
 
     /**
-     * Vacía la cola de cambios pendientes hacia la nube en cuanto hay conexión
+     * Purga productos eliminados y aplica precios/visibilidad en vivo sobre sessionProducts y caches en memoria
+     */
+    function applyAllToSessionProducts() {
+        const applyToCategoryArray = (arr) => {
+            if (!Array.isArray(arr)) return false;
+            let changed = false;
+            arr.forEach(cat => {
+                if (!cat || !Array.isArray(cat.products)) return;
+                const beforeLen = cat.products.length;
+                cat.products = cat.products.filter(p => {
+                    if (!p || !p.id) return false;
+                    if (isProductDeleted(p)) return false;
+                    applyToProduct(p);
+                    return true;
+                });
+                if (cat.products.length !== beforeLen) changed = true;
+            });
+            return changed;
+        };
+
+        if (typeof window !== 'undefined') {
+            if (Array.isArray(window.sessionProducts)) {
+                applyToCategoryArray(window.sessionProducts);
+            }
+            if (typeof productsData !== 'undefined' && Array.isArray(productsData) && productsData !== window.sessionProducts) {
+                applyToCategoryArray(productsData);
+            }
+            if (Array.isArray(window.catalogIndex)) {
+                applyToCatalogList(window.catalogIndex);
+            }
+            if (window.productDetailCache instanceof Map) {
+                for (const [k, v] of window.productDetailCache.entries()) {
+                    if (isProductDeleted(v || k)) {
+                        window.productDetailCache.delete(k);
+                    } else if (v) {
+                        applyToProduct(v);
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Sincroniza cambios recibidos de la nube hacia el servidor local Node (solo si estamos en localhost)
+     */
+    async function mirrorCloudToLocalServer(data) {
+        if (!isLocal || !data) return;
+        const hasProds = data.products && Object.keys(data.products).length > 0;
+        const hasDeleted = data.deletedProducts && Object.keys(data.deletedProducts).length > 0;
+        if (!hasProds && !hasDeleted && !data.workshop) return;
+
+        try {
+            await fetch('/api/sync-from-cloud', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    updatedAt: data.updatedAt || Date.now(),
+                    updatedBy: data.updatedBy || 'cloud',
+                    products: data.products || {},
+                    deletedProducts: data.deletedProducts || {},
+                    workshop: data.workshop || null
+                })
+            });
+        } catch (_) {}
+    }
+
+    /**
+     * Vacía la cola de cambios pendientes hacia Cloudflare KV en cuanto hay conexión
      */
     async function flushPendingOutbox() {
         const pending = getPendingOutbox();
-        if (!pending || (!pending.products && !pending.workshop)) return false;
+        if (!pending) return false;
+        const hasWork = (pending.products && Object.keys(pending.products).length > 0)
+            || (pending.deletedProducts && Object.keys(pending.deletedProducts).length > 0)
+            || (pending.restoreProductIds && pending.restoreProductIds.length > 0)
+            || Boolean(pending.workshop);
+        if (!hasWork) {
+            clearPendingOutbox();
+            return false;
+        }
 
-        console.log('[PriceOverlay] 🔄 Vaciando cola de salida offline hacia la nube...');
-        const res = await pushPricesToCloud(pending.products, pending.workshop, pending.adminEmail, true);
+        console.log('[PriceOverlay] 🔄 Vaciando cola de salida offline hacia Cloudflare KV...');
+        const res = await pushToCloudRaw({
+            products: pending.products || {},
+            deletedProducts: pending.deletedProducts || {},
+            restoreProductIds: pending.restoreProductIds || [],
+            workshop: pending.workshop || null,
+            updatedBy: pending.adminEmail || 'admin'
+        }, true);
+
         if (res && res.ok && !res.offlineQueued) {
             clearPendingOutbox();
             console.log('[PriceOverlay] ✅ Sincronización offline completada con éxito.');
             try {
                 if (window.showAdminToast) {
-                    window.showAdminToast('⚡ Conexión recuperada: Precios offline sincronizados con la nube');
+                    window.showAdminToast('⚡ Conexión recuperada: Cambios offline sincronizados con la nube');
                 }
             } catch (_) {}
             return true;
@@ -207,15 +479,13 @@
     }
 
     /**
-     * Consulta al Edge Worker de Cloudflare por actualizaciones
+     * Consulta DIRECTAMENTE al Worker de Cloudflare por actualizaciones en vivo (tanto en PC como online)
      */
     async function syncFromCloud(force = false) {
-        // Si tenemos cambios locales pendientes que hicimos sin conexión,
-        // primero enviamos nuestros cambios a la nube para que NO se sobreescriban al revés
         const pending = getPendingOutbox();
         if (pending) {
             const flushed = await flushPendingOutbox();
-            if (flushed) return state;
+            if (flushed && !force) return state;
         }
 
         const now = Date.now();
@@ -225,80 +495,154 @@
 
         try {
             state.lastFetch = now;
-            const url = `${API_BASE}/precios-nube?v=${state.updatedAt || 0}`;
-            const res = await fetch(url, { method: 'GET', mode: 'cors' });
+            const adminFlag = isAdminContext() ? '&admin=true' : '';
+            const cacheBust = (force || isAdminContext() || isLocal) ? `&t=${now}` : '';
+            const url = `${WORKER_URL}/precios-nube?v=${state.updatedAt || 0}${adminFlag}${cacheBust}`;
+
+            const res = await fetch(url, {
+                method: 'GET',
+                mode: 'cors',
+                cache: (force || isAdminContext() || isLocal) ? 'no-store' : 'default'
+            });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
             const data = await res.json();
             if (data && data.success) {
-                const isNewer = Number(data.updatedAt) > Number(state.updatedAt);
-                if (isNewer || force) {
-                    state.updatedAt = data.updatedAt || Date.now();
-                    state.products = data.products || {};
+                const cloudTs = Number(data.updatedAt) || 0;
+                const isNewer = cloudTs > Number(state.updatedAt);
+                const cloudDeletedCount = Object.keys(data.deletedProducts || {}).length;
+                const localDeletedCount = Object.keys(state.deletedProducts || {}).length;
+
+                if (isNewer || force || !state.isLoaded || cloudDeletedCount !== localDeletedCount) {
+                    state.updatedAt = cloudTs || state.updatedAt;
+                    state.products = (data.products && typeof data.products === 'object') ? data.products : {};
+                    state.deletedProducts = (data.deletedProducts && typeof data.deletedProducts === 'object') ? data.deletedProducts : {};
                     state.workshop = data.workshop || null;
                     state.isLoaded = true;
 
                     saveToLocalCache();
                     applyWorkshopCosts(state.workshop);
+                    applyAllToSessionProducts();
 
-                    // Notificar reactivamente a toda la aplicación
+                    // Si estamos en PC local, reflejar cambios/borrados hechos online en los archivos locales
+                    if (isLocal && (isNewer || cloudDeletedCount > 0)) {
+                        mirrorCloudToLocalServer(data).catch(() => {});
+                    }
+
                     try {
                         window.dispatchEvent(new CustomEvent('latarima:prices-updated', {
                             detail: {
                                 updatedAt: state.updatedAt,
                                 products: state.products,
+                                deletedProducts: state.deletedProducts,
                                 workshop: state.workshop
                             }
                         }));
                     } catch (_) {}
 
-                    console.log(`[PriceOverlay] ⚡ Precios sincronizados desde la nube (${Object.keys(state.products).length} productos actualizados)`);
+                    console.log(`[PriceOverlay] ⚡ Sincronizado desde Cloudflare KV (${Object.keys(state.products).length} precios, ${Object.keys(state.deletedProducts).length} borrados)`);
                 }
             }
         } catch (err) {
-            console.warn('[PriceOverlay] Sincronización en segundo plano diferida:', err.message);
+            console.warn('[PriceOverlay] Sincronización con Cloudflare diferida:', err.message);
+            // Respaldo: si estamos en localhost sin internet, leer el espejo local
+            if (isLocal) {
+                try {
+                    const localRes = await fetch('/api/precios-nube');
+                    if (localRes.ok) {
+                        const localData = await localRes.json();
+                        if (localData && localData.success && Number(localData.updatedAt) > Number(state.updatedAt)) {
+                            state.updatedAt = localData.updatedAt;
+                            state.products = localData.products || {};
+                            state.deletedProducts = localData.deletedProducts || {};
+                            state.workshop = localData.workshop || null;
+                            state.isLoaded = true;
+                            saveToLocalCache();
+                            applyAllToSessionProducts();
+                        }
+                    }
+                } catch (_) {}
+            }
         }
 
         return state;
     }
 
     /**
-     * Envía nuevos precios a la nube desde el panel de administración
-     * Si no hay conexión, los almacena en el Outbox y los enviará al reconectar
+     * Envío interno unificado hacia Cloudflare KV (+ espejo local si estamos en PC)
      */
-    async function pushPricesToCloud(productsDelta, workshopDelta, adminEmail, isFlushing = false) {
-        // 1. Siempre actualizar el estado local en la PC inmediatamente (0ms)
+    async function pushToCloudRaw(bodyPayload, isFlushing = false) {
         const now = Date.now();
+        const productsDelta = bodyPayload.products || {};
+        const deletedProductsMap = bodyPayload.deletedProducts || {};
+        const restoreProductIds = Array.isArray(bodyPayload.restoreProductIds) ? bodyPayload.restoreProductIds : [];
+        const workshopDelta = bodyPayload.workshop || null;
+        const adminEmail = getAdminEmail(bodyPayload.updatedBy);
+
+        // 1. Actualizar estado en memoria y caché local de inmediato (0ms)
         state.updatedAt = now;
-        state.products = { ...state.products, ...(productsDelta || {}) };
-        if (workshopDelta) state.workshop = { ...(state.workshop || {}), ...workshopDelta };
+        for (const [pid, pVal] of Object.entries(productsDelta)) {
+            const cleanId = String(pid).trim();
+            if (!cleanId || !pVal) continue;
+            state.products[cleanId] = { ...pVal, updatedAt: Number(pVal.updatedAt) || now };
+            delete state.deletedProducts[cleanId];
+        }
+        for (const [pid, ts] of Object.entries(deletedProductsMap)) {
+            const cleanId = String(pid).trim();
+            if (!cleanId) continue;
+            state.deletedProducts[cleanId] = Number(ts) || now;
+            delete state.products[cleanId];
+        }
+        restoreProductIds.forEach(id => {
+            const cleanId = String(id || '').trim();
+            if (cleanId) delete state.deletedProducts[cleanId];
+        });
+        if (workshopDelta) {
+            state.workshop = { ...(state.workshop || {}), ...workshopDelta };
+        }
+
         saveToLocalCache();
+        applyWorkshopCosts(state.workshop);
+        applyAllToSessionProducts();
 
-        window.dispatchEvent(new CustomEvent('latarima:prices-updated', {
-            detail: {
-                updatedAt: state.updatedAt,
-                products: state.products,
-                workshop: state.workshop
-            }
-        }));
-
-        // 2. Intentar enviar a la nube
         try {
-            const payload = {
-                updatedBy: adminEmail || 'admin',
-                products: productsDelta || {},
-                workshop: workshopDelta || null,
-                timestamp: now
-            };
+            window.dispatchEvent(new CustomEvent('latarima:prices-updated', {
+                detail: {
+                    updatedAt: state.updatedAt,
+                    products: state.products,
+                    deletedProducts: state.deletedProducts,
+                    workshop: state.workshop
+                }
+            }));
+        } catch (_) {}
 
-            const url = `${API_BASE}/admin/precios-nube`;
-            const controller = new AbortController();
-            const timeoutId = setTimeout(() => controller.abort(), 6000);
+        const wirePayload = {
+            updatedBy: adminEmail,
+            products: productsDelta,
+            deletedProducts: deletedProductsMap,
+            restoreProductIds: restoreProductIds,
+            workshop: workshopDelta,
+            timestamp: now
+        };
 
-            const res = await fetch(url, {
+        // Espejo en servidor local (no bloqueante)
+        if (isLocal) {
+            fetch('/api/admin/precios-nube', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload),
+                body: JSON.stringify(wirePayload)
+            }).catch(() => {});
+        }
+
+        // 2. Enviar SIEMPRE directo a Cloudflare Worker KV
+        try {
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+            const res = await fetch(`${WORKER_URL}/admin/precios-nube`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(wirePayload),
                 signal: controller.signal
             });
             clearTimeout(timeoutId);
@@ -307,32 +651,85 @@
             const data = await res.json();
 
             if (data && data.success) {
+                if (data.updatedAt) {
+                    state.updatedAt = Number(data.updatedAt);
+                    saveToLocalCache();
+                }
                 if (!isFlushing) clearPendingOutbox();
-                return { ok: true, count: data.count, updatedAt: state.updatedAt };
-            } else {
-                throw new Error(data.message || 'Error en respuesta del Worker');
+                return { ok: true, count: data.count, deletedCount: data.deletedCount, updatedAt: state.updatedAt };
             }
+            throw new Error((data && data.message) || 'Error en respuesta del Worker');
         } catch (err) {
-            console.warn('[PriceOverlay] ⚠️ No se pudo conectar a la nube en este momento:', err.message);
-            // Si falló el envío (offline o error de red), encolar en el Outbox local
+            console.warn('[PriceOverlay] ⚠️ No se pudo conectar a Cloudflare KV en este momento:', err.message);
             if (!isFlushing) {
-                savePendingOutbox(productsDelta, workshopDelta, adminEmail);
+                savePendingOutbox(productsDelta, workshopDelta, adminEmail, deletedProductsMap, restoreProductIds);
             }
             return {
                 ok: true,
                 offlineQueued: true,
-                message: 'Precios guardados localmente en tu PC. Se sincronizarán a la nube automáticamente al detectar conexión.'
+                message: 'Cambios guardados localmente. Se sincronizarán a la nube automáticamente al detectar conexión.'
             };
         }
     }
 
     /**
-     * Inicialización inmediata
+     * Envía nuevos precios a Cloudflare KV (PC y Online)
      */
+    async function pushPricesToCloud(productsDelta, workshopDelta, adminEmail, isFlushing = false, extraOpts = {}) {
+        return pushToCloudRaw({
+            products: productsDelta || {},
+            workshop: workshopDelta || null,
+            updatedBy: adminEmail,
+            deletedProducts: extraOpts.deletedProducts || {},
+            restoreProductIds: extraOpts.restoreProductIds || []
+        }, isFlushing);
+    }
+
+    /**
+     * Helper directo para subir un producto (buscando su objeto vivo en sessionProducts o pasándolo)
+     */
+    async function pushProductToCloud(productOrId, adminEmail) {
+        let product = (typeof productOrId === 'object' && productOrId !== null) ? productOrId : null;
+        if (!product && productOrId && Array.isArray(window.sessionProducts)) {
+            const cleanId = String(productOrId).trim();
+            for (const cat of window.sessionProducts) {
+                if (cat && Array.isArray(cat.products)) {
+                    const found = cat.products.find(p => p && String(p.id).trim() === cleanId);
+                    if (found) { product = found; break; }
+                }
+            }
+        }
+        if (!product || !product.id) return { ok: false };
+        const pid = String(product.id).trim();
+        const delta = { [pid]: buildProductDelta(product) };
+        return pushPricesToCloud(delta, null, adminEmail, false, { restoreProductIds: [pid] });
+    }
+
+    /**
+     * Registra la eliminación de uno o más productos en Cloudflare KV + memoria local (cero fantasmas)
+     */
+    async function deleteProductInCloud(productIds, adminEmail) {
+        const ids = Array.isArray(productIds) ? productIds : [productIds];
+        const now = Date.now();
+        const deletedMap = {};
+        ids.forEach(id => {
+            const cleanId = String(id || '').trim();
+            if (cleanId) deletedMap[cleanId] = now;
+        });
+        if (Object.keys(deletedMap).length === 0) return { ok: false };
+
+        return pushToCloudRaw({
+            products: {},
+            deletedProducts: deletedMap,
+            restoreProductIds: [],
+            workshop: null,
+            updatedBy: adminEmail
+        }, false);
+    }
+
     function init() {
         loadFromLocalCache();
 
-        // Si hay conexión o vuelve la conexión a internet, procesar cola de cambios
         if (typeof window !== 'undefined' && window.addEventListener) {
             window.addEventListener('online', () => {
                 console.log('[PriceOverlay] 🌐 Conexión detectada: Sincronizando cambios locales con la nube...');
@@ -340,21 +737,26 @@
             });
         }
 
-        // Sincronizar en segundo plano sin bloquear el renderizado
+        // Sincronizar de inmediato en segundo plano sin bloquear el primer pintado
         setTimeout(() => {
-            syncFromCloud().catch(() => {});
-        }, 150);
+            syncFromCloud(isAdminContext()).catch(() => {});
+        }, 80);
     }
 
-    // Auto-arranque
     init();
 
     window.PriceOverlay = {
+        WORKER_URL,
         getState: () => state,
+        isProductDeleted,
+        buildProductDelta,
         applyToProduct,
         applyToCatalogList,
+        applyAllToSessionProducts,
         syncFromCloud,
         pushPricesToCloud,
+        pushProductToCloud,
+        deleteProductInCloud,
         flushPendingOutbox,
         hasPendingOutbox: () => Boolean(getPendingOutbox())
     };

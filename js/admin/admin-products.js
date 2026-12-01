@@ -141,38 +141,96 @@ window.initProductsAdmin = function() {
 
     // Helper para actualizar precio o visibilidad en TODAS las copias de sessionProducts por ID
     function updateProductPriceAndVisibility(productId, newPrice, newShowPrice) {
-        if (!Array.isArray(sessionProducts)) return;
-        sessionProducts.forEach(cat => {
-            if (cat && Array.isArray(cat.products)) {
-                cat.products.forEach(p => {
-                    if (p && p.id === productId) {
-                        if (newPrice !== null && newPrice !== undefined) {
-                            p.price = newPrice !== '' ? parseFloat(newPrice) : '';
-                        }
-                        const vInfo = getProductMainVariantInfo(p);
-                        if (vInfo && vInfo.variant) {
-                            if (newPrice !== null && newPrice !== undefined) {
-                                vInfo.variant.price = newPrice !== '' ? parseFloat(newPrice) : '';
+        if (!Array.isArray(sessionProducts)) return { showPrice: undefined, parsedPrice: undefined };
+        const targetId = String(productId).trim();
+        const now = Date.now();
+        let resolvedShowPrice = (newShowPrice !== null && newShowPrice !== undefined) ? Boolean(newShowPrice) : undefined;
+        let parsedPrice = undefined;
+
+        if (newPrice !== null && newPrice !== undefined) {
+            const trimmed = String(newPrice).trim();
+            const num = trimmed !== '' ? parseFloat(trimmed) : NaN;
+            parsedPrice = (!isNaN(num) && num > 0) ? num : '';
+        }
+
+        const applyUpdate = (arr) => {
+            if (!Array.isArray(arr)) return;
+            arr.forEach(cat => {
+                if (cat && Array.isArray(cat.products)) {
+                    cat.products.forEach(p => {
+                        if (p && String(p.id).trim() === targetId) {
+                            p.last_modified = now;
+                            const vInfo = getProductMainVariantInfo(p);
+                            if (vInfo && vInfo.variant) {
+                                const prevPriceNum = Number(vInfo.variant.price) || 0;
+                                if (parsedPrice !== undefined) {
+                                    vInfo.variant.price = parsedPrice;
+                                    p.price = parsedPrice;
+                                    if (parsedPrice === '') {
+                                        vInfo.variant.showPrice = false;
+                                        resolvedShowPrice = false;
+                                    } else if (newShowPrice === null || newShowPrice === undefined) {
+                                        if (prevPriceNum <= 0) {
+                                            vInfo.variant.showPrice = true;
+                                            resolvedShowPrice = true;
+                                        } else {
+                                            resolvedShowPrice = vInfo.variant.showPrice !== false;
+                                        }
+                                    }
+                                }
+                                if (newShowPrice !== null && newShowPrice !== undefined) {
+                                    vInfo.variant.showPrice = Boolean(newShowPrice);
+                                    resolvedShowPrice = Boolean(newShowPrice);
+                                }
+                            } else if (vInfo && vInfo.groupIndex !== undefined) {
+                                const g = p.acabados_groups[vInfo.groupIndex];
+                                if (!g.medidas_variants) g.medidas_variants = [];
+                                const effShow = (newShowPrice !== null && newShowPrice !== undefined)
+                                    ? Boolean(newShowPrice)
+                                    : (parsedPrice !== undefined ? parsedPrice !== '' : true);
+                                const newVar = {
+                                    medida: 'Estándar',
+                                    price: (parsedPrice !== undefined) ? parsedPrice : '',
+                                    showPrice: effShow,
+                                    default: true,
+                                    hidden: false
+                                };
+                                g.medidas_variants.push(newVar);
+                                if (parsedPrice !== undefined) p.price = parsedPrice;
+                                resolvedShowPrice = effShow;
+                            } else {
+                                // Producto sin acabados_groups (precio raíz)
+                                const prevRootNum = Number(p.price) || 0;
+                                if (parsedPrice !== undefined) {
+                                    p.price = parsedPrice;
+                                    if (parsedPrice === '') {
+                                        p.showPrice = false;
+                                        resolvedShowPrice = false;
+                                    } else if (newShowPrice === null || newShowPrice === undefined) {
+                                        if (prevRootNum <= 0) {
+                                            p.showPrice = true;
+                                            resolvedShowPrice = true;
+                                        } else {
+                                            resolvedShowPrice = p.showPrice !== false;
+                                        }
+                                    }
+                                }
+                                if (newShowPrice !== null && newShowPrice !== undefined) {
+                                    p.showPrice = Boolean(newShowPrice);
+                                    resolvedShowPrice = Boolean(newShowPrice);
+                                }
                             }
-                            if (newShowPrice !== null && newShowPrice !== undefined) {
-                                vInfo.variant.showPrice = newShowPrice;
-                            }
-                        } else if (vInfo && vInfo.groupIndex !== undefined) {
-                            const g = p.acabados_groups[vInfo.groupIndex];
-                            if (!g.medidas_variants) g.medidas_variants = [];
-                            const newVar = {
-                                medida: 'Estándar',
-                                price: (newPrice !== null && newPrice !== undefined && newPrice !== '') ? parseFloat(newPrice) : '',
-                                showPrice: (newShowPrice !== null && newShowPrice !== undefined) ? newShowPrice : true,
-                                default: true,
-                                hidden: false
-                            };
-                            g.medidas_variants.push(newVar);
                         }
-                    }
-                });
-            }
-        });
+                    });
+                }
+            });
+        };
+
+        applyUpdate(sessionProducts);
+        if (typeof productsData !== 'undefined' && Array.isArray(productsData) && productsData !== sessionProducts) {
+            applyUpdate(productsData);
+        }
+        return { showPrice: resolvedShowPrice, parsedPrice };
     }
 
     function renderAdminProducts() {
@@ -401,7 +459,10 @@ window.initProductsAdmin = function() {
                     btnPriceVis.style.color = nextVis ? 'var(--admin-accent)' : 'var(--admin-text-muted)';
                     btnPriceVis.title = nextVis ? 'Precio visible al cliente (Clic para ocultar)' : 'Precio oculto al cliente (Clic para mostrar)';
                     
-                    showAdminToast(nextVis ? '👁️ Precio visible en la tienda' : '👁️‍🗨️ Precio oculto en la tienda');
+                    if (window.PriceOverlay && typeof window.PriceOverlay.pushProductToCloud === 'function') {
+                        await window.PriceOverlay.pushProductToCloud(prodId);
+                    }
+                    showAdminToast(nextVis ? '👁️ Precio visible en la tienda (sincronizado)' : '👁️‍🗨️ Precio oculto en la tienda (sincronizado)');
                     await saveProductsToServer();
                 });
             }
@@ -416,7 +477,22 @@ window.initProductsAdmin = function() {
                     initialVal = newVal;
                     
                     const prodId = priceInput.getAttribute('data-prod-id');
-                    updateProductPriceAndVisibility(prodId, newVal, null);
+                    const resUpdate = updateProductPriceAndVisibility(prodId, newVal, null);
+                    const isCleared = !resUpdate || resUpdate.parsedPrice === '' || !(Number(resUpdate.parsedPrice) > 0);
+                    if (isCleared) {
+                        priceInput.value = '';
+                        initialVal = '';
+                    }
+
+                    // Actualizar estado visual del ojito hermano si cambió showPrice
+                    if (btnPriceVis && resUpdate && resUpdate.showPrice !== undefined) {
+                        const vis = Boolean(resUpdate.showPrice);
+                        btnPriceVis.setAttribute('data-visible', vis ? 'true' : 'false');
+                        const icon = btnPriceVis.querySelector('.material-symbols-outlined');
+                        if (icon) icon.textContent = vis ? 'visibility' : 'visibility_off';
+                        btnPriceVis.style.color = vis ? 'var(--admin-accent)' : 'var(--admin-text-muted)';
+                        btnPriceVis.title = vis ? 'Precio visible al cliente (Clic para ocultar)' : 'Precio oculto al cliente (Clic para mostrar)';
+                    }
                     
                     priceInput.style.borderColor = '#10b981';
                     priceInput.style.background = '#ecfdf5';
@@ -425,7 +501,10 @@ window.initProductsAdmin = function() {
                         priceInput.style.background = 'transparent';
                     }, 1200);
                     
-                    showAdminToast('⚡ Precio actualizado: $' + (newVal || '0'));
+                    if (window.PriceOverlay && typeof window.PriceOverlay.pushProductToCloud === 'function') {
+                        await window.PriceOverlay.pushProductToCloud(prodId);
+                    }
+                    showAdminToast(isCleared ? '🧹 Precio borrado (Consultar) y sincronizado' : '⚡ Precio actualizado en vivo: $' + Number(resUpdate.parsedPrice).toLocaleString('es-AR'));
                     await saveProductsToServer();
                 };
 
@@ -444,20 +523,26 @@ window.initProductsAdmin = function() {
                 const cIdx = parseInt(btn.getAttribute('data-cat'));
                 const pIdx = parseInt(btn.getAttribute('data-prod'));
                 const targetProd = sessionProducts[cIdx].products[pIdx];
+                const targetIdStr = String(targetProd.id).trim();
                 const newVisibleState = (targetProd.visible !== false) ? false : true;
+                const now = Date.now();
                 
                 // Cambiar la visibilidad globalmente en todas las categorías para mantener consistencia
                 sessionProducts.forEach(cat => {
                     if (cat.products) {
                         cat.products.forEach(p => {
-                            if (p.id === targetProd.id) {
+                            if (p && String(p.id).trim() === targetIdStr) {
                                 p.visible = newVisibleState;
+                                p.last_modified = now;
                             }
                         });
                     }
                 });
                 
-                showAdminToast(newVisibleState ? '👁️ Producto visible' : '👁️ Producto oculto');
+                if (window.PriceOverlay && typeof window.PriceOverlay.pushProductToCloud === 'function') {
+                    await window.PriceOverlay.pushProductToCloud(targetIdStr);
+                }
+                showAdminToast(newVisibleState ? '👁️ Producto visible (sincronizado)' : '👁️ Producto oculto (sincronizado)');
                 await saveProductsToServer();
                 renderAdminProducts();
             });
@@ -502,29 +587,32 @@ window.initProductsAdmin = function() {
 
                 const targetProd = catObj.products[pIdx];
                 const prodTitle = targetProd.title;
-                const prodId = targetProd.id;
+                const prodId = String(targetProd.id).trim();
                 const catName = catObj.name;
                 const catRubro = catObj.rubro || 'carpinteria';
 
-                if (confirm(`¿Eliminar "${prodTitle}"?`)) {
-                    try {
-                        await fetch('/api/products/delete', {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json' },
-                            body: JSON.stringify({ title: prodTitle, category: catName, rubro: catRubro })
+                if (confirm(`¿Eliminar "${prodTitle}"?\nSe eliminará de la tienda online y del catálogo local.`)) {
+                    // 1. Purgar el producto de TODAS las categorías y cachés en memoria (evita fantasmas)
+                    const purgeFromList = (arr) => {
+                        if (!Array.isArray(arr)) return;
+                        arr.forEach(cat => {
+                            if (cat && Array.isArray(cat.products)) {
+                                cat.products = cat.products.filter(p => p && String(p.id).trim() !== prodId);
+                            }
                         });
-                    } catch (error) {
-                        console.error('Error al limpiar archivos de producto', error);
+                    };
+                    purgeFromList(sessionProducts);
+                    if (typeof productsData !== 'undefined' && Array.isArray(productsData) && productsData !== sessionProducts) {
+                        purgeFromList(productsData);
+                    }
+                    if (window.productDetailCache instanceof Map) {
+                        window.productDetailCache.delete(prodId);
+                    }
+                    if (Array.isArray(window.catalogIndex)) {
+                        window.catalogIndex = window.catalogIndex.filter(item => item && String(item.id).trim() !== prodId);
                     }
 
-                    // Eliminar el producto de TODAS las categorías donde esté presente (por ID)
-                    sessionProducts.forEach(cat => {
-                        if (cat.products && Array.isArray(cat.products)) {
-                            cat.products = cat.products.filter(p => p.id !== prodId);
-                        }
-                    });
-
-                    // Eliminar avisos vinculados a este producto de sessionAvisos
+                    // 2. Eliminar avisos vinculados a este producto de sessionAvisos
                     if (window.sessionAvisos && Array.isArray(window.sessionAvisos)) {
                         const normProdTitle = (prodTitle || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
                         window.sessionAvisos = window.sessionAvisos.filter(a => {
@@ -548,8 +636,29 @@ window.initProductsAdmin = function() {
                         }
                     }
 
-                    showAdminToast('Producto eliminado');
+                    // 3. Registrar tombstone en Cloudflare KV (impacta al instante online y sincroniza en PC)
+                    if (window.PriceOverlay && typeof window.PriceOverlay.deleteProductInCloud === 'function') {
+                        await window.PriceOverlay.deleteProductInCloud(prodId);
+                    }
+
+                    // 4. Guardar primero el catálogo limpio (antes de borrar imágenes físicas)
                     await saveProductsToServer();
+
+                    // 5. En servidor local PC, borrar carpeta física de imágenes y ficha JSON individual
+                    const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname.startsWith('192.168.');
+                    if (isLocalHost) {
+                        try {
+                            await fetch('/api/products/delete', {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({ id: prodId, title: prodTitle, category: catName, rubro: catRubro })
+                            });
+                        } catch (error) {
+                            console.error('Error al limpiar archivos de producto', error);
+                        }
+                    }
+
+                    showAdminToast('🗑️ Producto eliminado y sincronizado');
                     renderAdminProducts();
                 }
             });
@@ -652,3 +761,15 @@ window.getProductMainVariantInfo = getProductMainVariantInfo;
 window.updateProductPriceAndVisibility = updateProductPriceAndVisibility;
 window.renderAdminProducts = renderAdminProducts;
 window.cloneProduct = cloneProduct;
+
+// Re-renderizar la tabla si llegan precios o borrados actualizados desde la nube
+if (!window._adminProductsPricesBound) {
+    window._adminProductsPricesBound = true;
+    window.addEventListener('latarima:prices-updated', () => {
+        const tableBody = document.getElementById('admin-products-table-body');
+        const productsView = document.getElementById('admin-products-view');
+        if (tableBody && productsView && productsView.style.display !== 'none') {
+            renderAdminProducts();
+        }
+    });
+}

@@ -339,9 +339,12 @@
         const rows = getBulkRowsData();
         const matched = rows.find(r => r.rowKey === key);
         if (matched && matched.targetObj) {
-            matched.targetObj[prop] = value;
-            if (prop === 'price' && value > 0) {
-                matched.targetObj.showPrice = true;
+            if (prop === 'price') {
+                const numVal = Number(value) || 0;
+                matched.targetObj.price = numVal > 0 ? numVal : '';
+                matched.targetObj.showPrice = numVal > 0;
+            } else {
+                matched.targetObj[prop] = value;
             }
             if (matched.parentProd) {
                 matched.parentProd.last_modified = Date.now();
@@ -530,27 +533,20 @@
             let offlineQueued = false;
             if (window.PriceOverlay && typeof window.PriceOverlay.pushPricesToCloud === 'function') {
                 const delta = {};
+                const processedIds = new Set();
                 rows.forEach(r => {
-                    const pid = String(r.prodId);
-                    if (!delta[pid]) {
-                        delta[pid] = { price: r.price, variants: {} };
-                    }
-                    if (r.medida && r.medida !== 'Única') {
-                        delta[pid].variants[r.medida] = {
-                            price: r.price,
-                            cost_price: r.cost_price
-                        };
-                    } else {
-                        delta[pid].price = r.price;
-                        delta[pid].cost_price = r.cost_price;
+                    const pid = String(r.prodId).trim();
+                    if (!pid || processedIds.has(pid)) return;
+                    processedIds.add(pid);
+                    if (r.parentProd) {
+                        r.parentProd.last_modified = Date.now();
+                        delta[pid] = typeof window.PriceOverlay.buildProductDelta === 'function'
+                            ? window.PriceOverlay.buildProductDelta(r.parentProd)
+                            : { price: r.price, showPrice: r.price > 0, variants: {} };
                     }
                 });
 
-                const adminUser = (window.adminAuth && typeof window.adminAuth.getPublicSession === 'function')
-                    ? window.adminAuth.getPublicSession()?.user?.email
-                    : 'admin';
-
-                const cloudRes = await window.PriceOverlay.pushPricesToCloud(delta, null, adminUser);
+                const cloudRes = await window.PriceOverlay.pushPricesToCloud(delta, null);
                 if (cloudRes && cloudRes.ok) {
                     if (cloudRes.offlineQueued) {
                         offlineQueued = true;
@@ -560,21 +556,25 @@
                 }
             }
 
-            // 4. Intentar guardar en backend / API local si está disponible (servidor dev)
+            // 4. Intentar guardar en backend / API local solo si estamos en el servidor de la PC
             let localServerOk = false;
-            try {
-                const resLocal = await fetch('/api/save-products', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(window.sessionProducts)
-                });
-                if (resLocal.ok) localServerOk = true;
-            } catch (e) {
-                // Servidor local no conectado (comportamiento normal en GitHub Pages)
+            const hostNow = window.location.hostname;
+            const isLocalSrv = hostNow === 'localhost' || hostNow === '127.0.0.1' || hostNow.startsWith('192.168.');
+            if (isLocalSrv) {
+                try {
+                    const resLocal = await fetch('/api/save-products', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(window.sessionProducts)
+                    });
+                    if (resLocal.ok) localServerOk = true;
+                } catch (e) {}
             }
 
-            if (cloudOk) {
-                alert('⚡ ¡Precios sincronizados al instante en la Nube!\nTodos los visitantes ya ven los nuevos precios en vivo sin demoras ni builds.');
+            if (cloudOk && localServerOk) {
+                alert('⚡ ¡Precios guardados en tu PC y sincronizados al instante en la Nube!');
+            } else if (cloudOk) {
+                alert('⚡ ¡Precios sincronizados al instante en la Nube!\nTodos los visitantes (y tu PC al abrirse) ya ven los nuevos precios en vivo sin necesidad de subir a GitHub.');
             } else if (offlineQueued) {
                 alert('📦 Guardado Offline en tu PC:\nNo se detectó conexión a internet en este momento. Los precios quedaron guardados y se subirán a la nube automáticamente al reconectar.');
             } else if (localServerOk) {
@@ -592,4 +592,15 @@
             }
         }
     };
+
+    // Refrescar tabla si llegan cambios desde la nube mientras el editor está abierto
+    if (!window._adminBulkPricesBound) {
+        window._adminBulkPricesBound = true;
+        window.addEventListener('latarima:prices-updated', () => {
+            const viewEl = document.getElementById('admin-bulk-edit-view');
+            if (viewEl && viewEl.style.display !== 'none') {
+                renderBulkEditTable();
+            }
+        });
+    }
 })();

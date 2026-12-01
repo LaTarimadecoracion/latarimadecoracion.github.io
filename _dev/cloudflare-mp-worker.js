@@ -55,37 +55,75 @@ export default {
         });
       }
 
+      // Helper interno para leer mapa de pedidos eliminados (tombstones)
+      const getDeletedOrdersMap = async () => {
+        if (!env.ORDERS_KV) return {};
+        try {
+          const rawDel = await env.ORDERS_KV.get('orders:deleted');
+          return rawDel ? (JSON.parse(rawDel) || {}) : {};
+        } catch (_) {
+          return {};
+        }
+      };
+
+      const noStoreHeaders = {
+        ...corsHeaders,
+        'Content-Type': 'application/json',
+        'Cache-Control': 'no-store, no-cache, must-revalidate'
+      };
+
       // -------------------------------------------------------------
       // 2. GET /pedidos?id=LT-... — Consulta de estado de pedido (Cliente)
       // -------------------------------------------------------------
       if (request.method === 'GET' && path.startsWith('/pedidos')) {
-        const orderId = url.searchParams.get('id');
+        const orderId = (url.searchParams.get('id') || '').trim();
         if (!orderId) {
           return new Response(JSON.stringify({ success: false, message: 'Falta parámetro ?id=' }), {
             status: 400,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
         if (!env.ORDERS_KV) {
           return new Response(JSON.stringify({ success: false, message: 'Base de datos KV no conectada' }), {
             status: 500,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
+        const deletedMap = await getDeletedOrdersMap();
         const raw = await env.ORDERS_KV.get('order:' + orderId);
         if (!raw) {
-          return new Response(JSON.stringify({ success: false, message: 'Pedido no encontrado' }), {
+          const isDeleted = Boolean(deletedMap[orderId] || deletedMap[orderId.toUpperCase()]);
+          return new Response(JSON.stringify({
+            success: false,
+            deleted: isDeleted,
+            deletedAt: deletedMap[orderId] || deletedMap[orderId.toUpperCase()] || null,
+            message: isDeleted ? 'Pedido eliminado' : 'Pedido no encontrado'
+          }), {
             status: 404,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
         const order = JSON.parse(raw);
+        const delTs = deletedMap[orderId] || deletedMap[orderId.toUpperCase()] || 0;
+        const ordTs = Number(order.updatedAt || order.createdAt || 0);
+        if (delTs && delTs >= ordTs) {
+          return new Response(JSON.stringify({
+            success: false,
+            deleted: true,
+            deletedAt: delTs,
+            message: 'Pedido eliminado'
+          }), {
+            status: 404,
+            headers: noStoreHeaders
+          });
+        }
+
         return new Response(JSON.stringify({ success: true, order }), {
           status: 200,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: noStoreHeaders
         });
       }
 
@@ -97,15 +135,16 @@ export default {
         if (!email) {
           return new Response(JSON.stringify({ success: false, message: 'Falta parámetro ?email=' }), {
             status: 400,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
         if (!env.ORDERS_KV) {
-          return new Response(JSON.stringify({ success: true, orders: [] }), {
+          return new Response(JSON.stringify({ success: true, orders: [], deletedIds: {} }), {
             status: 200,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
+        const deletedMap = await getDeletedOrdersMap();
         const list = await env.ORDERS_KV.list({ prefix: 'order:' });
         const clientOrders = [];
         for (const key of list.keys) {
@@ -113,16 +152,21 @@ export default {
           if (itemRaw) {
             try {
               const ord = JSON.parse(itemRaw);
-              if (ord && ord.clientEmail && ord.clientEmail.trim().toLowerCase() === email) {
-                clientOrders.push(ord);
+              if (ord && ord.id) {
+                const delTs = deletedMap[String(ord.id)] || deletedMap[String(ord.id).toUpperCase()] || 0;
+                const ordTs = Number(ord.updatedAt || ord.createdAt || 0);
+                if (delTs && delTs >= ordTs) continue;
+                if (ord.clientEmail && ord.clientEmail.trim().toLowerCase() === email) {
+                  clientOrders.push(ord);
+                }
               }
             } catch (e) {}
           }
         }
         clientOrders.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-        return new Response(JSON.stringify({ success: true, orders: clientOrders }), {
+        return new Response(JSON.stringify({ success: true, orders: clientOrders, deletedIds: deletedMap }), {
           status: 200,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: noStoreHeaders
         });
       }
 
@@ -259,98 +303,193 @@ export default {
       }
 
       // -------------------------------------------------------------
-      // 3. GET /admin/pedidos — Listado de pedidos para el Admin
+      // 3. GET /admin/pedidos — Listado de pedidos para el Admin (+ tombstones)
       // -------------------------------------------------------------
       if (request.method === 'GET' && path === '/admin/pedidos') {
         if (!env.ORDERS_KV) {
           return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), {
             status: 500,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
+        const deletedMap = await getDeletedOrdersMap();
         const list = await env.ORDERS_KV.list({ prefix: 'order:' });
         const orders = [];
         for (const key of list.keys) {
           const itemRaw = await env.ORDERS_KV.get(key.name);
           if (itemRaw) {
-            try { orders.push(JSON.parse(itemRaw)); } catch (_) {}
+            try {
+              const ord = JSON.parse(itemRaw);
+              if (ord && ord.id) {
+                const delTs = deletedMap[String(ord.id)] || deletedMap[String(ord.id).toUpperCase()] || 0;
+                const ordTs = Number(ord.updatedAt || ord.createdAt || 0);
+                if (delTs && delTs >= ordTs) continue;
+                orders.push(ord);
+              }
+            } catch (_) {}
           }
         }
 
         // Ordenar por fecha descendente (más nuevos primero)
         orders.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
 
-        return new Response(JSON.stringify({ success: true, count: orders.length, orders }), {
+        return new Response(JSON.stringify({
+          success: true,
+          count: orders.length,
+          orders,
+          deletedIds: deletedMap
+        }), {
           status: 200,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: noStoreHeaders
         });
       }
 
       // -------------------------------------------------------------
-      // 4. POST /admin/pedidos/status — Cambiar estado de pedido (Admin)
+      // 3b. POST /admin/pedidos/save — Crear o Actualizar pedido completo en KV (Admin)
+      // -------------------------------------------------------------
+      if (request.method === 'POST' && path === '/admin/pedidos/save') {
+        const body = await request.json();
+        const orderInput = (body && body.order && typeof body.order === 'object') ? body.order : body;
+        const orderId = orderInput && orderInput.id ? String(orderInput.id).trim() : '';
+        if (!orderId) {
+          return new Response(JSON.stringify({ success: false, message: 'Falta order.id' }), {
+            status: 400,
+            headers: noStoreHeaders
+          });
+        }
+        if (!env.ORDERS_KV) {
+          return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), {
+            status: 500,
+            headers: noStoreHeaders
+          });
+        }
+
+        const key = 'order:' + orderId;
+        let existing = {};
+        try {
+          const rawExisting = await env.ORDERS_KV.get(key);
+          if (rawExisting) existing = JSON.parse(rawExisting) || {};
+        } catch (_) {}
+
+        const now = Date.now();
+        const mergedOrder = {
+          ...existing,
+          ...orderInput,
+          id: orderId,
+          title: orderInput.title || orderInput.productName || existing.title || 'Pedido',
+          productName: orderInput.productName || orderInput.title || existing.productName || 'Pedido',
+          amount: Number(orderInput.totalAmount !== undefined ? orderInput.totalAmount : (orderInput.amount !== undefined ? orderInput.amount : (existing.amount || 0))),
+          totalAmount: Number(orderInput.totalAmount !== undefined ? orderInput.totalAmount : (orderInput.amount !== undefined ? orderInput.amount : (existing.totalAmount || existing.amount || 0))),
+          createdAt: existing.createdAt || (orderInput.creationDate ? Date.parse(orderInput.creationDate) || now : now),
+          updatedAt: now
+        };
+
+        await env.ORDERS_KV.put(key, JSON.stringify(mergedOrder));
+
+        // Si el ID estaba en la lista de eliminados, limpiarlo porque fue recreado/guardado
+        const deletedMap = await getDeletedOrdersMap();
+        if (deletedMap[orderId] || deletedMap[orderId.toUpperCase()]) {
+          delete deletedMap[orderId];
+          delete deletedMap[orderId.toUpperCase()];
+          await env.ORDERS_KV.put('orders:deleted', JSON.stringify(deletedMap));
+        }
+
+        return new Response(JSON.stringify({ success: true, order: mergedOrder }), {
+          status: 200,
+          headers: noStoreHeaders
+        });
+      }
+
+      // -------------------------------------------------------------
+      // 4. POST /admin/pedidos/status — Cambiar estado de pedido (Admin, upsert-safe)
       // -------------------------------------------------------------
       if (request.method === 'POST' && path === '/admin/pedidos/status') {
         const body = await request.json();
-        const { orderId, newStatus, note } = body;
+        const { orderId, newStatus, note, order: fallbackOrder } = body || {};
         if (!orderId || !newStatus) {
           return new Response(JSON.stringify({ success: false, message: 'Faltan campos orderId o newStatus' }), {
             status: 400,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
         if (!env.ORDERS_KV) {
           return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), {
             status: 500,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
-        const key = 'order:' + orderId;
+        const cleanId = String(orderId).trim();
+        const key = 'order:' + cleanId;
         const currentRaw = await env.ORDERS_KV.get(key);
-        if (!currentRaw) {
+        let order = null;
+        if (currentRaw) {
+          order = JSON.parse(currentRaw);
+        } else if (fallbackOrder && typeof fallbackOrder === 'object') {
+          order = {
+            ...fallbackOrder,
+            id: cleanId,
+            title: fallbackOrder.title || fallbackOrder.productName || 'Pedido',
+            amount: Number(fallbackOrder.totalAmount ?? fallbackOrder.amount ?? 0),
+            createdAt: fallbackOrder.creationDate ? (Date.parse(fallbackOrder.creationDate) || Date.now()) : Date.now()
+          };
+        } else {
           return new Response(JSON.stringify({ success: false, message: 'Pedido no existe' }), {
             status: 404,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
-        const order = JSON.parse(currentRaw);
+        const now = Date.now();
         order.status = newStatus;
-        order.updatedAt = Date.now();
+        if (newStatus === 'listo' && !order.readyDate) {
+          order.readyDate = new Date(now).toISOString();
+        }
+        if (newStatus === 'entregado' && !order.completedDate) {
+          order.completedDate = new Date(now).toISOString();
+        }
+        order.updatedAt = now;
         if (note) {
           order.notes = order.notes || [];
-          order.notes.push({ text: note, at: Date.now() });
+          order.notes.push({ text: note, at: now });
         }
 
         await env.ORDERS_KV.put(key, JSON.stringify(order));
         return new Response(JSON.stringify({ success: true, order }), {
           status: 200,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: noStoreHeaders
         });
       }
 
       // -------------------------------------------------------------
-      // 4b. POST /admin/pedidos/delete — Eliminar pedido de KV (Admin)
+      // 4b. POST /admin/pedidos/delete — Eliminar pedido de KV + registrar tombstone (Admin)
       // -------------------------------------------------------------
       if (request.method === 'POST' && path === '/admin/pedidos/delete') {
         const body = await request.json();
-        const { orderId } = body;
-        if (!orderId) {
+        const rawOrderId = body && body.orderId ? String(body.orderId).trim() : '';
+        if (!rawOrderId) {
           return new Response(JSON.stringify({ success: false, message: 'Falta orderId' }), {
             status: 400,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
+        let deletedMap = {};
         if (env.ORDERS_KV) {
-          await env.ORDERS_KV.delete('order:' + orderId);
+          await env.ORDERS_KV.delete('order:' + rawOrderId);
+          if (rawOrderId.toUpperCase() !== rawOrderId) {
+            await env.ORDERS_KV.delete('order:' + rawOrderId.toUpperCase());
+          }
+          deletedMap = await getDeletedOrdersMap();
+          deletedMap[rawOrderId] = Date.now();
+          await env.ORDERS_KV.put('orders:deleted', JSON.stringify(deletedMap));
         }
 
-        return new Response(JSON.stringify({ success: true, deleted: orderId }), {
+        return new Response(JSON.stringify({ success: true, deleted: rawOrderId, deletedIds: deletedMap }), {
           status: 200,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          headers: noStoreHeaders
         });
       }
 
@@ -360,55 +499,67 @@ export default {
       if (path === '/admin/users') {
         if (request.method === 'GET') {
           if (!env.ORDERS_KV) {
-            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
           }
           const rawUsers = await env.ORDERS_KV.get('admin:users');
           const users = rawUsers ? JSON.parse(rawUsers) : [];
-          return new Response(JSON.stringify({ success: true, users }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+          return new Response(JSON.stringify({ success: true, users }), { status: 200, headers: noStoreHeaders });
         }
         if (request.method === 'POST') {
           if (!env.ORDERS_KV) {
-            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
           }
           const body = await request.json();
           if (Array.isArray(body.users)) {
             await env.ORDERS_KV.put('admin:users', JSON.stringify(body.users));
-            return new Response(JSON.stringify({ success: true, count: body.users.length }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+            return new Response(JSON.stringify({ success: true, count: body.users.length }), { status: 200, headers: noStoreHeaders });
           }
-          return new Response(JSON.stringify({ success: false, message: 'Falta array de usuarios' }), { status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+          return new Response(JSON.stringify({ success: false, message: 'Falta array de usuarios' }), { status: 400, headers: noStoreHeaders });
         }
       }
 
       // -------------------------------------------------------------
-      // 4b3. GET & POST /precios-nube y /admin/precios-nube — Sincronización en Vivo de Precios
+      // 4b3. GET & POST /precios-nube y /admin/precios-nube — Sincronización en Vivo de Precios y Borrados
       // -------------------------------------------------------------
       if (path === '/precios-nube' || path === '/api/precios-nube') {
         if (!env.ORDERS_KV) {
-          return new Response(JSON.stringify({ success: true, updatedAt: 0, products: {}, workshop: null }), {
+          return new Response(JSON.stringify({ success: true, updatedAt: 0, products: {}, deletedProducts: {}, workshop: null }), {
             status: 200,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
 
         const rawPrices = await env.ORDERS_KV.get('prices:live_delta');
         const rawWorkshop = await env.ORDERS_KV.get('workshop:costs');
-        const priceData = rawPrices ? JSON.parse(rawPrices) : { updatedAt: 0, products: {} };
+        const priceData = rawPrices ? JSON.parse(rawPrices) : { updatedAt: 0, products: {}, deletedProducts: {} };
         const workshopData = rawWorkshop ? JSON.parse(rawWorkshop) : null;
 
-        // Sanitización de seguridad: filtrar cost_price para visitantes públicos
+        // Sanitización de seguridad: filtrar únicamente cost_price para visitantes públicos
+        // conservando price, showPrice, visible, hidden, updatedAt y deletedProducts
         const authHeader = request.headers.get('Authorization') || '';
         const isAdmin = authHeader.includes('Bearer ') || url.searchParams.get('admin') === 'true';
+        const bypassCache = isAdmin || url.searchParams.has('t') || url.searchParams.has('nocache');
 
         let cleanProducts = priceData.products || {};
         if (!isAdmin) {
           cleanProducts = {};
           for (const [pid, pVal] of Object.entries(priceData.products || {})) {
             if (!pVal) continue;
-            const pCopy = { price: pVal.price };
-            if (pVal.variants) {
+            const pCopy = {};
+            if (pVal.price !== undefined) pCopy.price = pVal.price;
+            if (pVal.showPrice !== undefined) pCopy.showPrice = pVal.showPrice;
+            if (pVal.visible !== undefined) pCopy.visible = pVal.visible;
+            if (pVal.hasRootPrice !== undefined) pCopy.hasRootPrice = pVal.hasRootPrice;
+            if (pVal.updatedAt !== undefined) pCopy.updatedAt = pVal.updatedAt;
+            if (pVal.variants && typeof pVal.variants === 'object') {
               pCopy.variants = {};
               for (const [vName, vVal] of Object.entries(pVal.variants)) {
-                pCopy.variants[vName] = { price: vVal.price };
+                if (!vVal) continue;
+                const vClean = {};
+                if (vVal.price !== undefined) vClean.price = vVal.price;
+                if (vVal.showPrice !== undefined) vClean.showPrice = vVal.showPrice;
+                if (vVal.hidden !== undefined) vClean.hidden = vVal.hidden;
+                pCopy.variants[vName] = vClean;
               }
             }
             cleanProducts[pid] = pCopy;
@@ -420,13 +571,14 @@ export default {
           updatedAt: priceData.updatedAt || 0,
           updatedBy: isAdmin ? priceData.updatedBy : undefined,
           products: cleanProducts,
+          deletedProducts: priceData.deletedProducts || {},
           workshop: workshopData
         }), {
           status: 200,
           headers: {
             ...corsHeaders,
             'Content-Type': 'application/json',
-            'Cache-Control': 'public, max-age=60, s-maxage=120'
+            'Cache-Control': bypassCache ? 'no-store, no-cache, must-revalidate' : 'public, max-age=5, s-maxage=10'
           }
         });
       }
@@ -434,29 +586,96 @@ export default {
       if (path === '/admin/precios-nube' || path === '/api/admin/precios-nube') {
         if (request.method === 'POST') {
           if (!env.ORDERS_KV) {
-            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+            return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
           }
           const body = await request.json();
           if (!body || typeof body !== 'object') {
-            return new Response(JSON.stringify({ success: false, message: 'Payload inválido' }), { status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+            return new Response(JSON.stringify({ success: false, message: 'Payload inválido' }), { status: 400, headers: noStoreHeaders });
           }
 
           const existingRaw = await env.ORDERS_KV.get('prices:live_delta');
-          const existing = existingRaw ? JSON.parse(existingRaw) : { products: {} };
+          const existing = existingRaw ? JSON.parse(existingRaw) : { updatedAt: 0, products: {}, deletedProducts: {} };
+          const prevTopTs = Number(existing.updatedAt) || 0;
+          const now = Date.now();
 
-          // Mergear deltas nuevos manteniendo los anteriores
-          const mergedProducts = { ...(existing.products || {}), ...(body.products || {}) };
+          // Preservar timestamp anterior en entradas legacy sin updatedAt propio
+          const mergedProducts = {};
+          for (const [k, v] of Object.entries(existing.products || {})) {
+            if (v && typeof v === 'object') {
+              mergedProducts[k] = v.updatedAt ? v : { ...v, updatedAt: prevTopTs };
+            }
+          }
+          const mergedDeleted = { ...(existing.deletedProducts || {}) };
+
+          // 1. Mergear productos actualizados (con timestamp individual)
+          if (body.products && typeof body.products === 'object') {
+            for (const [rawPid, pDelta] of Object.entries(body.products)) {
+              const pid = String(rawPid).trim();
+              if (!pid || !pDelta) continue;
+              const prev = mergedProducts[pid] || {};
+              const nextVariants = pDelta.replaceVariants
+                ? (pDelta.variants || {})
+                : { ...(prev.variants || {}), ...(pDelta.variants || {}) };
+
+              mergedProducts[pid] = {
+                ...prev,
+                ...pDelta,
+                variants: nextVariants,
+                updatedAt: Number(pDelta.updatedAt) || now
+              };
+              delete mergedProducts[pid].replaceVariants;
+              // Si se actualiza un producto, quitarlo de eliminados
+              delete mergedDeleted[pid];
+            }
+          }
+
+          // 2. Registrar productos eliminados (tombstones) y borrar sus deltas de precio
+          if (Array.isArray(body.deletedProducts)) {
+            body.deletedProducts.forEach(id => {
+              const pid = String(id || '').trim();
+              if (pid) {
+                mergedDeleted[pid] = now;
+                delete mergedProducts[pid];
+              }
+            });
+          } else if (body.deletedProducts && typeof body.deletedProducts === 'object') {
+            for (const [rawPid, ts] of Object.entries(body.deletedProducts)) {
+              const pid = String(rawPid).trim();
+              if (pid && ts) {
+                mergedDeleted[pid] = Number(ts) || now;
+                delete mergedProducts[pid];
+              }
+            }
+          }
+
+          // 3. Restaurar productos si se vuelven a crear con el mismo ID
+          if (Array.isArray(body.restoreProductIds)) {
+            body.restoreProductIds.forEach(id => {
+              const pid = String(id || '').trim();
+              if (pid) delete mergedDeleted[pid];
+            });
+          }
+
+          // 4. Limpiar deltas específicos si se solicita
+          if (Array.isArray(body.clearProductIds)) {
+            body.clearProductIds.forEach(id => {
+              const pid = String(id || '').trim();
+              if (pid) delete mergedProducts[pid];
+            });
+          }
+
           const payload = {
-            updatedAt: Date.now(),
+            updatedAt: now,
             updatedBy: String(body.updatedBy || 'admin').slice(0, 100),
-            products: mergedProducts
+            products: mergedProducts,
+            deletedProducts: mergedDeleted
           };
 
           await env.ORDERS_KV.put('prices:live_delta', JSON.stringify(payload));
 
           if (body.workshop && typeof body.workshop === 'object') {
             await env.ORDERS_KV.put('workshop:costs', JSON.stringify({
-              updatedAt: Date.now(),
+              updatedAt: now,
               ...body.workshop
             }));
           }
@@ -464,10 +683,11 @@ export default {
           return new Response(JSON.stringify({
             success: true,
             count: Object.keys(mergedProducts).length,
+            deletedCount: Object.keys(mergedDeleted).length,
             updatedAt: payload.updatedAt
           }), {
             status: 200,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            headers: noStoreHeaders
           });
         }
       }

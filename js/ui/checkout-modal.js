@@ -11,24 +11,17 @@
         let freshItem = offerInput;
 
         if (isProductItem) {
-            // Producto individual
+            // Producto individual: usar siempre sessionProducts vivo en memoria (ya sincronizado con PriceOverlay)
             const prodId = offerInput?.id || productContext?.product?.id;
-            let freshProds = window.sessionProducts;
-            try {
-                const stored = localStorage.getItem('sessionProductsAutonomo') || localStorage.getItem('sessionProducts');
-                if (stored) {
-                    const parsedStored = JSON.parse(stored);
-                    if (Array.isArray(parsedStored) && parsedStored.length > 0) {
-                        freshProds = parsedStored;
-                        window.sessionProducts = parsedStored;
-                    }
-                }
-            } catch(e) {}
-            if (freshProds) {
+            const freshProds = window.sessionProducts;
+            if (Array.isArray(freshProds)) {
                 for (const cat of freshProds) {
                     const found = (cat.products || []).find(p => String(p.id) === String(prodId));
                     if (found) { freshItem = found; break; }
                 }
+            }
+            if (window.PriceOverlay && typeof window.PriceOverlay.applyToProduct === 'function' && freshItem) {
+                window.PriceOverlay.applyToProduct(freshItem);
             }
         } else {
             // Oferta / Combo

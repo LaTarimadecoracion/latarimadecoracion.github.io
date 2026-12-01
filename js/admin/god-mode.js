@@ -1485,6 +1485,7 @@
         const modifiedElements = [];
         let hasProductChanges = false;
         let hasSiteConfigChanges = false;
+        const cloudModifiedProdIds = new Set();
 
         try {
             // Aplicar cambios a las estructuras de datos maestras
@@ -1496,15 +1497,22 @@
                 if (type === 'product-title' || type === 'product-price' || type === 'product-description') {
                     hasProductChanges = true;
                     const cleanProdId = String(id).trim();
+                    if (field === 'price' || type === 'product-price') cloudModifiedProdIds.add(cleanProdId);
 
                     const updateList = (arr) => {
                         if (!Array.isArray(arr)) return;
+                        const nowTs = Date.now();
                         arr.forEach(cat => {
                             if (cat && Array.isArray(cat.products)) {
                                 cat.products.forEach(p => {
                                     if (p && String(p.id).trim() === cleanProdId) {
+                                        p.last_modified = nowTs;
                                         if (field === 'title') p.title = newValue;
-                                        else if (field === 'price') p.price = parseFloat(newValue) || 0;
+                                        else if (field === 'price') {
+                                            const numP = parseFloat(newValue) || 0;
+                                            p.price = numP > 0 ? numP : '';
+                                            p.showPrice = numP > 0;
+                                        }
                                         else if (field === 'description') p.description = newValue;
                                     }
                                 });
@@ -1555,13 +1563,16 @@
                 else if (type === 'product-variants') {
                     hasProductChanges = true;
                     const cleanProdId = String(id).trim();
+                    cloudModifiedProdIds.add(cleanProdId);
 
                     const updateList = (arr) => {
                         if (!Array.isArray(arr)) return;
+                        const nowTs = Date.now();
                         arr.forEach(cat => {
                             if (cat && Array.isArray(cat.products)) {
                                 cat.products.forEach(p => {
                                     if (p && String(p.id).trim() === cleanProdId) {
+                                        p.last_modified = nowTs;
                                         const gIdx = typeof groupIndex !== 'undefined' ? groupIndex : 0;
                                         if (p.acabados_groups && p.acabados_groups[gIdx]) {
                                             p.acabados_groups[gIdx].medidas_variants = JSON.parse(JSON.stringify(newValue));
@@ -1681,10 +1692,33 @@
                 } catch (e) {}
             }
 
-            // Persistencia en Servidor Node (/api/save-products)
+            // Persistencia en Servidor Node (/api/save-products) y Nube (Cloudflare KV)
             const networkPromises = [];
 
-            if (hasProductChanges && window.sessionProducts) {
+            if (cloudModifiedProdIds.size > 0 && window.PriceOverlay && typeof window.PriceOverlay.pushPricesToCloud === 'function') {
+                const cloudDelta = {};
+                cloudModifiedProdIds.forEach(pid => {
+                    if (Array.isArray(window.sessionProducts)) {
+                        for (const cat of window.sessionProducts) {
+                            const found = (cat.products || []).find(p => p && String(p.id).trim() === pid);
+                            if (found) {
+                                cloudDelta[pid] = window.PriceOverlay.buildProductDelta(found);
+                                break;
+                            }
+                        }
+                    }
+                });
+                if (Object.keys(cloudDelta).length > 0) {
+                    networkPromises.push(
+                        window.PriceOverlay.pushPricesToCloud(cloudDelta, null).catch(() => {})
+                    );
+                }
+            }
+
+            const godHost = window.location.hostname;
+            const isLocalGod = godHost === 'localhost' || godHost === '127.0.0.1' || godHost.startsWith('192.168.');
+
+            if (isLocalGod && hasProductChanges && window.sessionProducts) {
                 networkPromises.push(
                     fetch('/api/save-products', {
                         method: 'POST',
@@ -1696,7 +1730,7 @@
                 );
             }
 
-            if (hasSiteConfigChanges && (window.siteConfig || window.homeConfig)) {
+            if (isLocalGod && hasSiteConfigChanges && (window.siteConfig || window.homeConfig)) {
                 const configPayload = window.siteConfig || { homeConfig: window.homeConfig };
                 networkPromises.push(
                     fetch('/api/save-site-config', {

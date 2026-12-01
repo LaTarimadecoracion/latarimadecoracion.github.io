@@ -2180,117 +2180,220 @@
         }
         
         const CLOUDFLARE_WORKER_URL = 'https://super-shadow-4ad9.latarimadecoracion.workers.dev';
-        const isLocalEnvironment = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+        const isLocalEnvironment = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname.startsWith('192.168.');
+
+        function mapCloudOrderToAdmin(co) {
+            let resolvedImg = co.image || (co.cartItems && co.cartItems[0] ? co.cartItems[0].image : '') || '';
+            let resolvedFinish = co.selectedFinish || (co.cartItems && co.cartItems[0] ? co.cartItems[0].finish : '') || '';
+            let resolvedMeasure = co.selectedMeasure || (co.cartItems && co.cartItems[0] ? co.cartItems[0].measure : '') || '';
+
+            const prodsList = (typeof catalogProducts !== 'undefined' && catalogProducts.length > 0)
+                ? catalogProducts
+                : ((typeof productsData !== 'undefined') ? productsData.flatMap(c => c.products || []) : []);
+
+            if (prodsList.length > 0) {
+                let foundProd = null;
+                if (co.productId) {
+                    foundProd = prodsList.find(p => String(p.id) === String(co.productId));
+                }
+                if (!foundProd && co.shortCode && window.TarimaShortener && typeof window.TarimaShortener.decodeShortCode === 'function') {
+                    try {
+                        const decoded = window.TarimaShortener.decodeShortCode(co.shortCode);
+                        if (decoded && decoded.product) {
+                            foundProd = decoded.product;
+                            if (!resolvedFinish && decoded.preselectedAcabado) resolvedFinish = decoded.preselectedAcabado;
+                            if (!resolvedMeasure && decoded.preselectedMedida) resolvedMeasure = decoded.preselectedMedida;
+                        }
+                    } catch(e) {}
+                }
+                const titleToSearch = co.productName || co.title || '';
+                if (!foundProd && titleToSearch) {
+                    foundProd = prodsList.find(p => titleToSearch.toLowerCase().includes((p.title || '').toLowerCase()));
+                }
+                if (foundProd && (!resolvedImg || resolvedImg.includes('logo'))) {
+                    if (resolvedFinish && foundProd.acabados_groups && Array.isArray(foundProd.acabados_groups)) {
+                        const grp = foundProd.acabados_groups.find(g => (g.acabado_name || '').toLowerCase() === resolvedFinish.toLowerCase());
+                        if (grp && grp.cover_image) resolvedImg = grp.cover_image;
+                        else if (grp && grp.images_list && grp.images_list[0]) resolvedImg = grp.images_list[0];
+                    }
+                    if (!resolvedImg) {
+                        if (foundProd.acabados_groups && foundProd.acabados_groups[0]?.cover_image) {
+                            resolvedImg = foundProd.acabados_groups[0].cover_image;
+                        } else if (foundProd.image) {
+                            resolvedImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
+                        }
+                    }
+                }
+            }
+
+            const totalAmt = Number(co.totalAmount !== undefined ? co.totalAmount : (co.amount || 0));
+            const paidAmt = co.paidAmount !== undefined
+                ? Number(co.paidAmount)
+                : (co.paymentStatus === 'approved' ? totalAmt : 0);
+            const paidSt = co.paidStatus || (co.paymentStatus === 'approved' ? 'total' : 'pendiente');
+            const normStatus = (co.status === 'pago_confirmado' || co.paymentStatus === 'approved')
+                ? 'pendiente'
+                : (co.status || 'pendiente');
+
+            return {
+                ...co,
+                id: String(co.id),
+                productType: co.productType || (co.productId ? 'catalog' : 'custom'),
+                productId: co.productId || '',
+                shortCode: co.shortCode || '',
+                clientName: co.clientName || 'Cliente Online',
+                clientPhone: co.clientPhone || '',
+                clientEmail: co.clientEmail || '',
+                productName: co.productName || co.title || (co.cartItems && co.cartItems[0] ? co.cartItems[0].title : 'Pedido Web'),
+                totalAmount: totalAmt,
+                paidAmount: paidAmt,
+                paidStatus: paidSt,
+                status: normStatus,
+                deliveryMethod: co.deliveryMethod || co.shippingMethod || (co.shippingAddress || co.address ? 'envio' : 'retira'),
+                address: co.address || co.shippingAddress || '',
+                locality: co.locality || '',
+                zipCode: co.zipCode || '',
+                description: co.description !== undefined ? co.description : (co.userNotes ? ('Notas: ' + co.userNotes) : ''),
+                observations: co.observations || '',
+                transferAccount: co.transferAccount || '',
+                image: resolvedImg,
+                selectedFinish: resolvedFinish,
+                selectedMeasure: resolvedMeasure,
+                creationDate: co.creationDate || (co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString()),
+                startDate: co.startDate || (co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString()),
+                prepDaysMin: Number(co.prepDaysMin || 10),
+                prepDaysMax: Number(co.prepDaysMax || 15),
+                prepDays: Number(co.prepDays || co.prepDaysMax || 15),
+                extraDays: Number(co.extraDays || 0),
+                updatedAt: Number(co.updatedAt || co.createdAt || 0),
+                isCloudOrder: true,
+                paymentMethod: co.paymentMethod || 'mercadopago',
+                cartItems: co.cartItems || []
+            };
+        }
+
+        function getOrderTimestamp(o) {
+            if (!o) return 0;
+            return Number(o.updatedAt || o.createdAt || (o.creationDate ? Date.parse(o.creationDate) : 0) || 0);
+        }
 
         async function loadOrders() {
+            let localOrders = [];
             if (isLocalEnvironment) {
                 try {
                     const res = await fetch('/api/orders');
                     if (res.ok) {
-                        allOrders = await res.json();
+                        localOrders = await res.json();
                     } else if (typeof ordersData !== 'undefined') {
-                        allOrders = [...ordersData];
+                        localOrders = [...ordersData];
                     }
                 } catch (e) {
                     if (typeof ordersData !== 'undefined') {
-                        allOrders = [...ordersData];
+                        localOrders = [...ordersData];
                     }
                 }
             } else {
-                // En hosting estático (GitHub Pages), cargar desde ordersData
+                // En hosting estático (GitHub Pages), base inicial desde ordersData
                 if (typeof ordersData !== 'undefined') {
-                    allOrders = [...ordersData];
+                    localOrders = [...ordersData];
                 }
             }
 
-            // Consultar pedidos en Cloudflare KV en vivo (para ver pedidos online hechos sin la PC prendida)
+            // Consultar Cloudflare KV como fuente de verdad en vivo (sin caché)
+            let cloudReachable = false;
+            let cloudOrders = [];
+            let deletedIdsMap = {};
             try {
-                const cloudRes = await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos');
+                const cloudRes = await fetch(`${CLOUDFLARE_WORKER_URL}/admin/pedidos?t=${Date.now()}`, {
+                    cache: 'no-store'
+                });
                 if (cloudRes.ok) {
                     const cloudData = await cloudRes.json();
-                    if (cloudData && Array.isArray(cloudData.orders)) {
-                        cloudData.orders.forEach(co => {
-                            // Mapear pedido KV al formato estándar del panel con autodescubrimiento por ID / ShortCode
-                            const exists = allOrders.some(o => String(o.id) === String(co.id));
-                            if (!exists) {
-                                let resolvedImg = co.image || (co.cartItems && co.cartItems[0] ? co.cartItems[0].image : '') || '';
-                                let resolvedFinish = co.selectedFinish || (co.cartItems && co.cartItems[0] ? co.cartItems[0].finish : '') || '';
-                                let resolvedMeasure = co.selectedMeasure || (co.cartItems && co.cartItems[0] ? co.cartItems[0].measure : '') || '';
-
-                                const prodsList = (typeof catalogProducts !== 'undefined' && catalogProducts.length > 0)
-                                    ? catalogProducts
-                                    : ((typeof productsData !== 'undefined') ? productsData.flatMap(c => c.products || []) : []);
-
-                                if (prodsList.length > 0) {
-                                    let foundProd = null;
-                                    if (co.productId) {
-                                        foundProd = prodsList.find(p => String(p.id) === String(co.productId));
-                                    }
-                                    if (!foundProd && co.shortCode && window.TarimaShortener && typeof window.TarimaShortener.decodeShortCode === 'function') {
-                                        try {
-                                            const decoded = window.TarimaShortener.decodeShortCode(co.shortCode);
-                                            if (decoded && decoded.product) {
-                                                foundProd = decoded.product;
-                                                if (!resolvedFinish && decoded.preselectedAcabado) resolvedFinish = decoded.preselectedAcabado;
-                                                if (!resolvedMeasure && decoded.preselectedMedida) resolvedMeasure = decoded.preselectedMedida;
-                                            }
-                                        } catch(e) {}
-                                    }
-                                    if (!foundProd && co.title) {
-                                        foundProd = prodsList.find(p => co.title.toLowerCase().includes((p.title || '').toLowerCase()));
-                                    }
-                                    if (foundProd && (!resolvedImg || resolvedImg.includes('logo'))) {
-                                        if (resolvedFinish && foundProd.acabados_groups && Array.isArray(foundProd.acabados_groups)) {
-                                            const grp = foundProd.acabados_groups.find(g => (g.acabado_name || '').toLowerCase() === resolvedFinish.toLowerCase());
-                                            if (grp && grp.cover_image) resolvedImg = grp.cover_image;
-                                            else if (grp && grp.images_list && grp.images_list[0]) resolvedImg = grp.images_list[0];
-                                        }
-                                        if (!resolvedImg) {
-                                            if (foundProd.acabados_groups && foundProd.acabados_groups[0]?.cover_image) {
-                                                resolvedImg = foundProd.acabados_groups[0].cover_image;
-                                            } else if (foundProd.image) {
-                                                resolvedImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
-                                            }
-                                        }
-                                    }
-                                }
-
-                                const mapped = {
-                                    id: String(co.id),
-                                    productId: co.productId || '',
-                                    shortCode: co.shortCode || '',
-                                    clientName: co.clientName || 'Cliente Online',
-                                    clientPhone: co.clientPhone || '',
-                                    clientEmail: co.clientEmail || '',
-                                    productName: co.title || (co.cartItems && co.cartItems[0] ? co.cartItems[0].title : 'Pedido Web'),
-                                    totalAmount: Number(co.amount) || 0,
-                                    paidAmount: co.paymentStatus === 'approved' ? (Number(co.amount) || 0) : 0,
-                                    paidStatus: co.paymentStatus === 'approved' ? 'total' : 'pendiente',
-                                    status: (co.status === 'pago_confirmado' || co.paymentStatus === 'approved') ? 'pendiente' : (co.status || 'pendiente'),
-                                    deliveryMethod: co.shippingMethod || (co.shippingAddress ? 'envio' : 'retira'),
-                                    address: co.shippingAddress || '',
-                                    description: co.userNotes ? ('Notas: ' + co.userNotes) : '',
-                                    transferAccount: co.transferAccount || '',
-                                    image: resolvedImg,
-                                    selectedFinish: resolvedFinish,
-                                    selectedMeasure: resolvedMeasure,
-                                    creationDate: co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString(),
-                                    startDate: co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString(),
-                                    prepDaysMin: 10,
-                                    prepDaysMax: 15,
-                                    extraDays: 0,
-                                    isCloudOrder: true,
-                                    paymentMethod: co.paymentMethod || 'mercadopago',
-                                    cartItems: co.cartItems || []
-                                };
-                                allOrders.unshift(mapped);
-                            }
-                        });
+                    if (cloudData && cloudData.success) {
+                        cloudReachable = true;
+                        cloudOrders = Array.isArray(cloudData.orders) ? cloudData.orders : [];
+                        deletedIdsMap = (cloudData.deletedIds && typeof cloudData.deletedIds === 'object') ? cloudData.deletedIds : {};
                     }
                 }
             } catch (cloudErr) {
                 console.warn('No se pudo sincronizar pedidos con Cloudflare Workers:', cloudErr);
             }
+
+            const isOrderDeletedInCloud = (ord) => {
+                if (!ord || !ord.id) return false;
+                const oid = String(ord.id).trim();
+                const delTs = Number(deletedIdsMap[oid] || deletedIdsMap[oid.toUpperCase()] || 0);
+                if (!delTs) return false;
+                const ordTs = getOrderTimestamp(ord);
+                return delTs >= ordTs;
+            };
+
+            const mergedMap = new Map();
+            let needsLocalMirrorSync = false;
+
+            // 1. Cargar pedidos locales/estáticos filtrando los que ya fueron borrados en Cloudflare KV
+            localOrders.forEach(lo => {
+                if (!lo || !lo.id) return;
+                if (isOrderDeletedInCloud(lo)) {
+                    needsLocalMirrorSync = true; // Hay un pedido borrado online que aún estaba en el disco de la PC
+                    return;
+                }
+                mergedMap.set(String(lo.id).trim(), lo);
+            });
+
+            // 2. Mergear pedidos de la nube (la nube actualiza/sobreescribe si es más nueva o si no existía local)
+            if (cloudReachable) {
+                cloudOrders.forEach(co => {
+                    if (!co || !co.id) return;
+                    const oid = String(co.id).trim();
+                    const mappedCloud = mapCloudOrderToAdmin(co);
+                    if (isOrderDeletedInCloud(mappedCloud)) return;
+
+                    const existingLocal = mergedMap.get(oid);
+                    if (!existingLocal) {
+                        mergedMap.set(oid, mappedCloud);
+                        needsLocalMirrorSync = true; // Nuevo pedido online -> espejar al disco de la PC
+                    } else {
+                        const cloudTs = getOrderTimestamp(mappedCloud);
+                        const localTs = getOrderTimestamp(existingLocal);
+                        if (cloudTs >= localTs) {
+                            // Nube más nueva o igual: preservar campos locales faltantes y aplicar cambios de la nube
+                            const combined = {
+                                ...existingLocal,
+                                ...mappedCloud,
+                                clientPhone: mappedCloud.clientPhone || existingLocal.clientPhone || '',
+                                address: mappedCloud.address || existingLocal.address || '',
+                                image: mappedCloud.image || existingLocal.image || ''
+                            };
+                            if (existingLocal.status !== combined.status || existingLocal.paidStatus !== combined.paidStatus || existingLocal.totalAmount !== combined.totalAmount) {
+                                needsLocalMirrorSync = true;
+                            }
+                            mergedMap.set(oid, combined);
+                        }
+                    }
+                });
+            }
+
+            allOrders = Array.from(mergedMap.values());
+            allOrders.sort((a, b) => getOrderTimestamp(b) - getOrderTimestamp(a));
+            window.allOrders = allOrders;
+
+            // 3. Si estamos en PC local y hubo diferencias respecto a la nube (ej. borrado o pedido nuevo online),
+            // actualizar automáticamente js/data/orders-data.js y archivos locales en disco sin requerir git push
+            if (isLocalEnvironment && cloudReachable && needsLocalMirrorSync) {
+                try {
+                    await fetch('/api/save-orders', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ orders: allOrders })
+                    });
+                    console.log('⚡ [Pedidos Sync] Disco local sincronizado automáticamente con Cloudflare KV.');
+                } catch (_) {}
+            }
+
+            try {
+                localStorage.setItem('la_tarima_orders_v1', JSON.stringify(allOrders));
+            } catch (_) {}
 
             filterAndRenderTable();
         }
@@ -2962,31 +3065,53 @@
                 completedDate,
                 image: uploadedImg || defaultImage,
                 startDate: document.getElementById('order-form-start').value || null,
-                estimatedReadyDate: document.getElementById('order-form-ready').value || null
+                estimatedReadyDate: document.getElementById('order-form-ready').value || null,
+                clientEmail: (!isNew && allOrders[existingIdx]?.clientEmail) ? allOrders[existingIdx].clientEmail : '',
+                updatedAt: Date.now()
             };
             
             let updatedOrders = [...allOrders];
             if (isNew) {
-                updatedOrders.push(orderObj);
+                updatedOrders.unshift(orderObj);
             } else {
-                updatedOrders[existingIdx] = orderObj;
+                updatedOrders[existingIdx] = { ...updatedOrders[existingIdx], ...orderObj };
             }
-            
+
+            // 1. SIEMPRE guardar en Cloudflare KV (funciona tanto Online como desde la PC)
+            let cloudSaved = false;
             try {
-                const res = await fetch('/api/save-orders', {
+                const cloudSaveRes = await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/save', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ orders: updatedOrders, modifiedOrder: orderObj })
+                    body: JSON.stringify({ order: isNew ? orderObj : updatedOrders[existingIdx] })
                 });
-                
-                if (res.ok) {
-                    const data = await res.json();
-                    allOrders = data.orders || updatedOrders;
-                } else {
+                if (cloudSaveRes.ok) {
+                    const cloudSaveData = await cloudSaveRes.json();
+                    if (cloudSaveData && cloudSaveData.success) cloudSaved = true;
+                }
+            } catch (cfErr) {
+                console.warn('Error guardando pedido en Cloudflare KV:', cfErr);
+            }
+
+            // 2. Guardar en servidor local Node solo si estamos en localhost
+            if (isLocalEnvironment) {
+                try {
+                    const res = await fetch('/api/save-orders', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ orders: updatedOrders, modifiedOrder: isNew ? orderObj : updatedOrders[existingIdx] })
+                    });
+                    if (res.ok) {
+                        const data = await res.json();
+                        allOrders = data.orders || updatedOrders;
+                    } else {
+                        allOrders = updatedOrders;
+                    }
+                } catch (err) {
+                    console.warn('Servidor local no respondió:', err);
                     allOrders = updatedOrders;
                 }
-            } catch (err) {
-                console.warn('Servidor API no disponible o estático local. Guardando en memoria y almacenamiento local.');
+            } else {
                 allOrders = updatedOrders;
             }
 
@@ -2997,7 +3122,9 @@
 
             filterAndRenderTable();
             closeModal(true);
-            showToast(isNew ? 'Pedido creado con éxito.' : 'Pedido actualizado con éxito.');
+            showToast(cloudSaved
+                ? (isNew ? '☁️ Pedido creado y sincronizado en la nube.' : '☁️ Pedido actualizado y sincronizado en la nube.')
+                : (isNew ? 'Pedido creado localmente.' : 'Pedido actualizado localmente.'));
         }
 
         // ── Cambio Rápido de Estado desde la Tarjeta ──
@@ -3007,18 +3134,22 @@
                 event.preventDefault();
             }
 
-            const existingIdx = allOrders.findIndex(o => o.id === id);
+            const existingIdx = allOrders.findIndex(o => String(o.id) === String(id));
             if (existingIdx === -1) return;
 
             const currentOrder = allOrders[existingIdx];
             if (currentOrder.status === newStatus) return; // Ya tiene este estado
 
-            // Clonar pedido y actualizar estado
-            const updatedOrder = { ...currentOrder, status: newStatus };
+            // Clonar pedido y actualizar estado + timestamp
+            const nowTs = Date.now();
+            const updatedOrder = { ...currentOrder, status: newStatus, updatedAt: nowTs };
             
             // Si pasa a listo y no tenía fecha de listo, asignarle la actual
             if (newStatus === 'listo' && !updatedOrder.readyDate) {
-                updatedOrder.readyDate = new Date().toISOString();
+                updatedOrder.readyDate = new Date(nowTs).toISOString();
+            }
+            if (newStatus === 'entregado' && !updatedOrder.completedDate) {
+                updatedOrder.completedDate = new Date(nowTs).toISOString();
             }
 
             const updatedOrders = [...allOrders];
@@ -3036,34 +3167,37 @@
             };
             showToast(`Pedido #${id} marcado como ${statusNames[newStatus] || newStatus}`);
 
-            try {
-                const res = await fetch('/api/save-orders', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ orders: updatedOrders, modifiedOrder: updatedOrder })
-                });
-
-                if (res.ok) {
-                    const data = await res.json();
-                    if (data && data.orders) {
-                        allOrders = data.orders;
-                        window.allOrders = allOrders;
-                        filterAndRenderTable();
-                    }
-                }
-            } catch (err) {
-                console.warn('Guardado en servidor falló o estamos en modo estático. Guardando en localStorage.', err);
-            }
-
-            // Sincronizar cambio de estado en Cloudflare KV en vivo
+            // 1. SIEMPRE sincronizar estado en Cloudflare KV en vivo (pasando order completo para upsert seguro)
             try {
                 await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/status', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ orderId: id, newStatus: newStatus })
+                    body: JSON.stringify({ orderId: String(id), newStatus: newStatus, order: updatedOrder })
                 });
             } catch (cfErr) {
                 console.warn('No se pudo sincronizar status en Cloudflare:', cfErr);
+            }
+
+            // 2. Guardar en disco local si estamos en PC
+            if (isLocalEnvironment) {
+                try {
+                    const res = await fetch('/api/save-orders', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ orders: updatedOrders, modifiedOrder: updatedOrder })
+                    });
+
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (data && data.orders) {
+                            allOrders = data.orders;
+                            window.allOrders = allOrders;
+                            filterAndRenderTable();
+                        }
+                    }
+                } catch (err) {
+                    console.warn('Guardado local falló:', err);
+                }
             }
 
             try {
@@ -3072,46 +3206,56 @@
         }
         
         async function deleteOrder(id) {
-            if (!confirm(`¿Está seguro de eliminar el pedido #${id} de manera permanente? Se eliminará su página de seguimiento.`)) {
+            if (!confirm(`¿Está seguro de eliminar el pedido #${id} de manera permanente? Se eliminará de la nube y de tu PC.`)) {
                 return;
             }
             
-            const updatedOrders = allOrders.filter(o => o.id !== id);
-            
-            try {
-                const res = await fetch('/api/save-orders', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ orders: updatedOrders })
-                });
-                
-                if (res.ok) {
-                    const data = await res.json();
-                    allOrders = data.orders;
-                    filterAndRenderTable();
-                    showToast('Pedido eliminado correctamente.');
-                } else {
-                    allOrders = updatedOrders;
-                    filterAndRenderTable();
-                    showToast('Pedido eliminado.');
-                }
-            } catch (err) {
-                console.error(err);
-                allOrders = updatedOrders;
-                filterAndRenderTable();
-                showToast('Pedido eliminado localmente.');
-            }
+            const cleanId = String(id).trim();
+            const updatedOrders = allOrders.filter(o => String(o.id).trim() !== cleanId);
+            allOrders = updatedOrders;
+            window.allOrders = allOrders;
+            filterAndRenderTable();
 
-            // Sincronizar eliminación en Cloudflare KV en la nube
+            // 1. SIEMPRE eliminar primero en Cloudflare KV (registra tombstone en orders:deleted para que no resucite en PC ni en GitHub Pages)
+            let cloudDeleted = false;
             try {
-                await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/delete', {
+                const cfRes = await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/delete', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ orderId: id })
+                    body: JSON.stringify({ orderId: cleanId })
                 });
+                if (cfRes.ok) {
+                    const cfData = await cfRes.json();
+                    if (cfData && cfData.success) cloudDeleted = true;
+                }
             } catch (cfErr) {
                 console.warn('Error eliminando de Cloudflare KV:', cfErr);
             }
+
+            // 2. Si estamos en PC local, también actualizar js/data/orders-data.js y eliminar pedidos/<id>.html
+            if (isLocalEnvironment) {
+                try {
+                    const res = await fetch('/api/save-orders', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ orders: updatedOrders })
+                    });
+                    if (res.ok) {
+                        const data = await res.json();
+                        if (data && Array.isArray(data.orders)) {
+                            allOrders = data.orders;
+                            window.allOrders = allOrders;
+                            filterAndRenderTable();
+                        }
+                    }
+                } catch (err) {
+                    console.warn('Error actualizando archivo local de pedidos:', err);
+                }
+            }
+
+            showToast(cloudDeleted
+                ? '🗑️ Pedido eliminado definitivamente en la nube y sincronizado.'
+                : '⚠️ Eliminado localmente (sin conexión a Cloudflare KV).');
 
             try {
                 localStorage.setItem('la_tarima_orders_v1', JSON.stringify(allOrders));

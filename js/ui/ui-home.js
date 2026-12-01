@@ -773,3 +773,19 @@
 window.setupInfiniteCarousel = setupInfiniteCarousel;
 window.renderHome = safeRender(renderHome, 'renderHome');
 window.renderSectionContent = safeRender(renderSectionContent, 'renderSectionContent');
+
+// Refrescar la vista de Inicio si llegan precios o borrados actualizados desde la nube
+if (!window._homePricesSyncBound) {
+    window._homePricesSyncBound = true;
+    let homeRefreshTimer = null;
+    window.addEventListener('latarima:prices-updated', () => {
+        const homeView = document.getElementById('view-home');
+        if (!homeView || !homeView.classList.contains('active')) return;
+        clearTimeout(homeRefreshTimer);
+        homeRefreshTimer = setTimeout(() => {
+            if (typeof window.renderHome === 'function') {
+                window.renderHome();
+            }
+        }, 150);
+    });
+}

@@ -34,40 +34,28 @@ function getMaxRentalTimestamp(arr) {
 }
 
 // Estado global de Productos
+// Siempre parte de productsData fresco del servidor/GitHub para evitar que localStorage viejo resucite
+// productos borrados ("fantasmas"). Los deltas de precios y borrados en vivo se aplican vía PriceOverlay (Cloudflare KV).
 window.sessionProducts = (() => {
-    let localList = null;
+    const hasServerData = typeof productsData !== 'undefined' && Array.isArray(productsData) && productsData.length > 0;
+    if (hasServerData) {
+        // Clonar estructura de categorías/arrays para que mutaciones en memoria sean limpias
+        const freshCopy = productsData.map(cat => ({
+            ...cat,
+            products: Array.isArray(cat.products) ? [...cat.products] : []
+        }));
+        return freshCopy;
+    }
+
     try {
         const stored = localStorage.getItem('sessionProducts');
-        if (stored) localList = JSON.parse(stored);
+        if (stored) {
+            const localList = JSON.parse(stored);
+            if (Array.isArray(localList) && localList.length > 0) return localList;
+        }
     } catch (e) {}
 
-    const hasServerData = typeof productsData !== 'undefined' && Array.isArray(productsData) && productsData.length > 0;
-    if (!localList || !Array.isArray(localList) || localList.length === 0) {
-        return hasServerData ? [...productsData] : [];
-    }
-
-    if (!hasServerData) return localList;
-
-    const serverMaxTime = getMaxProductTimestamp(productsData);
-    const localMaxTime = getMaxProductTimestamp(localList);
-
-    // Si los datos del servidor son iguales o más nuevos, o si localStorage no tiene la última versión
-    if (serverMaxTime >= localMaxTime) {
-        return [...productsData];
-    }
-
-    // Si localStorage tiene cambios locales más recientes, aún así sincronizar categorías o productos faltantes
-    productsData.forEach(serverCat => {
-        const exists = localList.find(c => c.id === serverCat.id);
-        if (!exists) {
-            localList.push(serverCat);
-        } else if (serverCat.id === 'cortes-madera' || serverCat.id === 'cajones-madera' || serverCat.id === 'cajones-crossfit') {
-            exists.products = serverCat.products;
-            exists.name = serverCat.name;
-            exists.visible = serverCat.visible;
-        }
-    });
-    return localList;
+    return [];
 })();
 
 window.sessionRentals = [];
@@ -524,9 +512,17 @@ window.fetchProductDetailAsync = async function(productId) {
     if (!productId) return null;
     const cleanId = String(productId).trim();
 
+    if (window.PriceOverlay && typeof window.PriceOverlay.isProductDeleted === 'function' && window.PriceOverlay.isProductDeleted(cleanId)) {
+        return null;
+    }
+
     // 1. Revisar caché en memoria
     if (window.productDetailCache.has(cleanId)) {
-        return window.productDetailCache.get(cleanId);
+        const cached = window.productDetailCache.get(cleanId);
+        if (window.PriceOverlay && typeof window.PriceOverlay.applyToProduct === 'function') {
+            window.PriceOverlay.applyToProduct(cached);
+        }
+        return cached;
     }
 
     // 2. Buscar si ya existe en window.sessionProducts en memoria completa

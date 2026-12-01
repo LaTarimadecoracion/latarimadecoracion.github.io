@@ -333,6 +333,7 @@ function run() {
         const targetId = LEGACY_ALIASES[legacyCode];
         const found = flatProdsMap.get(targetId);
         if (found) {
+            addedShortCodes.add(legacyCode);
             const htmlLegacy = generateSeoHtml(found.product, legacyCode, found.catName);
             safeWriteFileSync(path.join(rootPDir, `${legacyCode}.html`), htmlLegacy, 'utf8');
             if (fs.existsSync(DOCS_DIR)) {
@@ -341,6 +342,27 @@ function run() {
             count++;
         }
     });
+
+    // 1b. Limpiar archivos HTML huérfanos en /p y /docs/p de productos eliminados (evita fantasmas SEO)
+    const validFileNames = new Set(Array.from(addedShortCodes).map(c => `${c}.html`));
+    let removedOrphans = 0;
+    [rootPDir, docsPDir].forEach(dir => {
+        if (!fs.existsSync(dir)) return;
+        try {
+            const existingFiles = fs.readdirSync(dir);
+            existingFiles.forEach(file => {
+                if (file.endsWith('.html') && !validFileNames.has(file)) {
+                    try {
+                        fs.unlinkSync(path.join(dir, file));
+                        removedOrphans++;
+                    } catch (_) {}
+                }
+            });
+        } catch (_) {}
+    });
+    if (removedOrphans > 0) {
+        console.log(`🧹 Se eliminaron ${removedOrphans} páginas SEO huérfanas de productos borrados.`);
+    }
 
     // 2. Generar sitemap.xml enriquecido
     const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>

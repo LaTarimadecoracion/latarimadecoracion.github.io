@@ -567,38 +567,85 @@
             }
         } catch (e) {}
 
+        let deletedIdsMap = {};
+
         // 2. Si el usuario logueado es Administrador / Dueño, traer todas las ventas del Worker central
         if (isAdmin) {
             try {
-                const resAdmin = await fetch(`${WORKER_URL}/admin/pedidos`);
+                const resAdmin = await fetch(`${WORKER_URL}/admin/pedidos?t=${Date.now()}`, { cache: 'no-store' });
                 if (resAdmin.ok) {
                     const dataAdmin = await resAdmin.json();
                     if (dataAdmin && Array.isArray(dataAdmin.orders)) {
                         dataAdmin.orders.forEach(mergeOrder);
+                    }
+                    if (dataAdmin && dataAdmin.deletedIds && typeof dataAdmin.deletedIds === 'object') {
+                        deletedIdsMap = dataAdmin.deletedIds;
                     }
                 }
             } catch (e) {}
         } else if (userEmail) {
             // 3. Worker remoto en vivo si hay cliente regular autenticado
             try {
-                const res = await fetch(`${WORKER_URL}/mis-pedidos?email=${encodeURIComponent(userEmail)}`);
+                const res = await fetch(`${WORKER_URL}/mis-pedidos?email=${encodeURIComponent(userEmail)}&t=${Date.now()}`, { cache: 'no-store' });
                 if (res.ok) {
                     const data = await res.json();
                     if (data && Array.isArray(data.orders)) {
                         data.orders.forEach(mergeOrder);
                     }
+                    if (data && data.deletedIds && typeof data.deletedIds === 'object') {
+                        deletedIdsMap = data.deletedIds;
+                    }
                 }
             } catch (e) {}
         }
 
-        return Array.from(ordersMap.values());
+        // Purgar pedidos eliminados desde la nube (también del localStorage local)
+        const deletedKeys = Object.keys(deletedIdsMap);
+        if (deletedKeys.length > 0) {
+            for (const oid of Array.from(ordersMap.keys())) {
+                if (deletedIdsMap[oid] || deletedIdsMap[oid.toUpperCase()]) {
+                    ordersMap.delete(oid);
+                }
+            }
+            try {
+                const rawLocal = localStorage.getItem(LOCAL_ORDERS_KEY);
+                if (rawLocal) {
+                    const parsed = JSON.parse(rawLocal);
+                    if (Array.isArray(parsed)) {
+                        const filtered = parsed.filter(o => {
+                            const oid = String(o && o.id || '').trim();
+                            return !(deletedIdsMap[oid] || deletedIdsMap[oid.toUpperCase()]);
+                        });
+                        if (filtered.length !== parsed.length) {
+                            localStorage.setItem(LOCAL_ORDERS_KEY, JSON.stringify(filtered));
+                        }
+                    }
+                }
+            } catch (_) {}
+        }
+
+        return { orders: Array.from(ordersMap.values()), deletedIds: deletedIdsMap };
     }
 
     async function scanOrders(state, cfg) {
         const user = getCurrentUser();
         const isAdmin = !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
-        const orders = await fetchOrdersForNotifications();
+        const fetchResult = await fetchOrdersForNotifications();
+        const orders = Array.isArray(fetchResult) ? fetchResult : (fetchResult.orders || []);
+        const deletedIds = (fetchResult && fetchResult.deletedIds) ? fetchResult.deletedIds : {};
         let changed = false;
+
+        // Limpiar notificaciones de pedidos eliminados en la nube
+        if (Array.isArray(state.notifications) && Object.keys(deletedIds).length > 0) {
+            const beforeLen = state.notifications.length;
+            state.notifications = state.notifications.filter(n => {
+                if (!n || n.type !== 'order') return true;
+                const oid = String(n.actionPayload && n.actionPayload.orderId || '').trim();
+                if (oid && (deletedIds[oid] || deletedIds[oid.toUpperCase()])) return false;
+                return true;
+            });
+            if (state.notifications.length !== beforeLen) changed = true;
+        }
 
         // Auto-migración en caliente: si ya existían notificaciones guardadas en el navegador
         // que tenían el texto de comprador ("¡Pedido confirmado!" o "tu pedido") y pertenecen

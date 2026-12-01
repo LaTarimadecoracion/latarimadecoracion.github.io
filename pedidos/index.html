@@ -875,109 +875,120 @@
             }
             
             const orders = (typeof ordersData !== 'undefined') ? ordersData : [];
-            let order = orders.find(o => String(o.id) === String(orderId));
+            const staticOrder = orders.find(o => String(o.id) === String(orderId));
+            let order = null;
+            let deletedInCloud = false;
 
-            // Si no está en el archivo estático local, consultamos en Cloudflare KV en vivo
-            if (!order) {
-                try {
-                    const cfRes = await fetch(`${CLOUDFLARE_WORKER_URL}/pedidos?id=${encodeURIComponent(orderId)}`);
-                    if (cfRes.ok) {
-                        const cfData = await cfRes.json();
-                        if (cfData && cfData.success && cfData.order) {
-                            const co = cfData.order;
+            // Consultar PRIMERO en Cloudflare KV en vivo (fuente de verdad para estados actualizados y borrados)
+            try {
+                const cfRes = await fetch(`${CLOUDFLARE_WORKER_URL}/pedidos?id=${encodeURIComponent(orderId)}&t=${Date.now()}`, { cache: 'no-store' });
+                if (cfRes.ok) {
+                    const cfData = await cfRes.json();
+                    if (cfData && cfData.success && cfData.order) {
+                        const co = cfData.order;
 
-                            // Búsqueda inteligente del producto en el catálogo por ID, Código Corto o Título
-                            let resolvedImg = co.image || (co.cartItems && co.cartItems[0] ? co.cartItems[0].image : '') || '';
-                            let resolvedFinish = co.selectedFinish || (co.cartItems && co.cartItems[0] ? co.cartItems[0].finish : '') || '';
-                            let resolvedMeasure = co.selectedMeasure || (co.cartItems && co.cartItems[0] ? co.cartItems[0].measure : '') || '';
+                        // Búsqueda inteligente del producto en el catálogo por ID, Código Corto o Título
+                        let resolvedImg = co.image || (co.cartItems && co.cartItems[0] ? co.cartItems[0].image : '') || (staticOrder && staticOrder.image) || '';
+                        let resolvedFinish = co.selectedFinish || (co.cartItems && co.cartItems[0] ? co.cartItems[0].finish : '') || (staticOrder && staticOrder.selectedFinish) || '';
+                        let resolvedMeasure = co.selectedMeasure || (co.cartItems && co.cartItems[0] ? co.cartItems[0].measure : '') || (staticOrder && staticOrder.selectedMeasure) || '';
 
-                            let catalogData = (typeof window.productsData !== 'undefined' && Array.isArray(window.productsData)) ? window.productsData : null;
-                            let shortenerApi = window.TarimaShortener || null;
-                            try {
-                                if (!catalogData && window.parent && window.parent !== window) {
-                                    catalogData = window.parent.sessionProducts || window.parent.productsData || null;
-                                    if (catalogData) window.productsData = catalogData;
+                        let catalogData = (typeof window.productsData !== 'undefined' && Array.isArray(window.productsData)) ? window.productsData : null;
+                        let shortenerApi = window.TarimaShortener || null;
+                        try {
+                            if (!catalogData && window.parent && window.parent !== window) {
+                                catalogData = window.parent.sessionProducts || window.parent.productsData || null;
+                                if (catalogData) window.productsData = catalogData;
+                            }
+                            if (!shortenerApi && window.parent && window.parent !== window && window.parent.TarimaShortener) {
+                                shortenerApi = window.parent.TarimaShortener;
+                                window.TarimaShortener = shortenerApi;
+                            }
+                        } catch (e) {}
+
+                        if (Array.isArray(catalogData)) {
+                            let foundProd = null;
+                            if (co.productId) {
+                                for (const cat of catalogData) {
+                                    const p = (cat.products || []).find(item => String(item.id) === String(co.productId));
+                                    if (p) { foundProd = p; break; }
                                 }
-                                if (!shortenerApi && window.parent && window.parent !== window && window.parent.TarimaShortener) {
-                                    shortenerApi = window.parent.TarimaShortener;
-                                    window.TarimaShortener = shortenerApi;
-                                }
-                            } catch (e) {}
-
-                            if (Array.isArray(catalogData)) {
-                                let foundProd = null;
-                                // 1. Buscar por productId directo
-                                if (co.productId) {
-                                    for (const cat of catalogData) {
-                                        const p = (cat.products || []).find(item => String(item.id) === String(co.productId));
-                                        if (p) { foundProd = p; break; }
+                            }
+                            if (!foundProd && co.shortCode && shortenerApi && typeof shortenerApi.decodeShortCode === 'function') {
+                                try {
+                                    const decoded = shortenerApi.decodeShortCode(co.shortCode);
+                                    if (decoded && decoded.product) {
+                                        foundProd = decoded.product;
+                                        if (!resolvedFinish && decoded.preselectedAcabado) resolvedFinish = decoded.preselectedAcabado;
+                                        if (!resolvedMeasure && decoded.preselectedMedida) resolvedMeasure = decoded.preselectedMedida;
                                     }
+                                } catch(e) {}
+                            }
+                            const titleLookup = co.productName || co.title || '';
+                            if (!foundProd && titleLookup) {
+                                for (const cat of catalogData) {
+                                    const p = (cat.products || []).find(item => titleLookup.toLowerCase().includes((item.title || '').toLowerCase()));
+                                    if (p) { foundProd = p; break; }
                                 }
-                                // 2. Buscar por shortCode
-                                if (!foundProd && co.shortCode && shortenerApi && typeof shortenerApi.decodeShortCode === 'function') {
-                                    try {
-                                        const decoded = shortenerApi.decodeShortCode(co.shortCode);
-                                        if (decoded && decoded.product) {
-                                            foundProd = decoded.product;
-                                            if (!resolvedFinish && decoded.preselectedAcabado) resolvedFinish = decoded.preselectedAcabado;
-                                            if (!resolvedMeasure && decoded.preselectedMedida) resolvedMeasure = decoded.preselectedMedida;
-                                        }
-                                    } catch(e) {}
+                            }
+                            if (foundProd && (!resolvedImg || resolvedImg.includes('logo'))) {
+                                if (resolvedFinish && foundProd.acabados_groups && Array.isArray(foundProd.acabados_groups)) {
+                                    const grp = foundProd.acabados_groups.find(g => (g.acabado_name || '').toLowerCase() === resolvedFinish.toLowerCase());
+                                    if (grp && grp.cover_image) resolvedImg = grp.cover_image;
+                                    else if (grp && grp.images_list && grp.images_list[0]) resolvedImg = grp.images_list[0];
                                 }
-                                // 3. Buscar por coincidencia de título si todavía no se encontró
-                                if (!foundProd && co.title) {
-                                    for (const cat of catalogData) {
-                                        const p = (cat.products || []).find(item => co.title.toLowerCase().includes((item.title || '').toLowerCase()));
-                                        if (p) { foundProd = p; break; }
-                                    }
-                                }
-                                // Si encontramos el producto en el catálogo y faltaba la imagen
-                                if (foundProd && (!resolvedImg || resolvedImg.includes('logo'))) {
-                                    if (resolvedFinish && foundProd.acabados_groups && Array.isArray(foundProd.acabados_groups)) {
-                                        const grp = foundProd.acabados_groups.find(g => (g.acabado_name || '').toLowerCase() === resolvedFinish.toLowerCase());
-                                        if (grp && grp.cover_image) resolvedImg = grp.cover_image;
-                                        else if (grp && grp.images_list && grp.images_list[0]) resolvedImg = grp.images_list[0];
-                                    }
-                                    if (!resolvedImg) {
-                                        if (foundProd.acabados_groups && foundProd.acabados_groups[0]?.cover_image) {
-                                            resolvedImg = foundProd.acabados_groups[0].cover_image;
-                                        } else if (foundProd.image) {
-                                            resolvedImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
-                                        }
+                                if (!resolvedImg) {
+                                    if (foundProd.acabados_groups && foundProd.acabados_groups[0]?.cover_image) {
+                                        resolvedImg = foundProd.acabados_groups[0].cover_image;
+                                    } else if (foundProd.image) {
+                                        resolvedImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
                                     }
                                 }
                             }
-
-                            order = {
-                                id: String(co.id),
-                                productId: co.productId || '',
-                                shortCode: co.shortCode || '',
-                                clientName: co.clientName || 'Cliente',
-                                clientPhone: co.clientPhone || '',
-                                clientEmail: co.clientEmail || '',
-                                productName: co.title || (co.cartItems && co.cartItems[0] ? co.cartItems[0].title : 'Pedido Web'),
-                                totalAmount: Number(co.amount) || 0,
-                                paidAmount: co.paymentStatus === 'approved' ? (Number(co.amount) || 0) : 0,
-                                paidStatus: co.paymentStatus === 'approved' ? 'total' : 'pendiente',
-                                status: (co.status === 'pago_confirmado' || co.paymentStatus === 'approved') ? 'pendiente' : (co.status || 'pendiente'),
-                                image: resolvedImg,
-                                selectedFinish: resolvedFinish,
-                                selectedMeasure: resolvedMeasure,
-                                creationDate: co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString(),
-                                startDate: co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString(),
-                                prepDaysMin: 10,
-                                prepDaysMax: 15,
-                                extraDays: 0,
-                                deliveryMethod: 'envio',
-                                isCloudOrder: true,
-                                paymentMethod: co.paymentMethod || 'mercadopago',
-                                cartItems: co.cartItems || []
-                            };
                         }
+
+                        order = {
+                            ...(staticOrder || {}),
+                            ...co,
+                            id: String(co.id),
+                            productId: co.productId || (staticOrder && staticOrder.productId) || '',
+                            shortCode: co.shortCode || '',
+                            clientName: co.clientName || (staticOrder && staticOrder.clientName) || 'Cliente',
+                            clientPhone: co.clientPhone || (staticOrder && staticOrder.clientPhone) || '',
+                            clientEmail: co.clientEmail || (staticOrder && staticOrder.clientEmail) || '',
+                            productName: co.productName || co.title || (co.cartItems && co.cartItems[0] ? co.cartItems[0].title : 'Pedido Web'),
+                            totalAmount: Number(co.totalAmount !== undefined ? co.totalAmount : (co.amount || 0)),
+                            paidAmount: co.paidAmount !== undefined ? Number(co.paidAmount) : (co.paymentStatus === 'approved' ? (Number(co.amount) || 0) : 0),
+                            paidStatus: co.paidStatus || (co.paymentStatus === 'approved' ? 'total' : 'pendiente'),
+                            status: (co.status === 'pago_confirmado' || co.paymentStatus === 'approved') ? 'pendiente' : (co.status || 'pendiente'),
+                            image: resolvedImg,
+                            selectedFinish: resolvedFinish,
+                            selectedMeasure: resolvedMeasure,
+                            creationDate: co.creationDate || (co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString()),
+                            startDate: co.startDate || (co.createdAt ? new Date(co.createdAt).toISOString() : new Date().toISOString()),
+                            prepDaysMin: Number(co.prepDaysMin || 10),
+                            prepDaysMax: Number(co.prepDaysMax || 15),
+                            extraDays: Number(co.extraDays || 0),
+                            deliveryMethod: co.deliveryMethod || co.shippingMethod || 'envio',
+                            isCloudOrder: true,
+                            paymentMethod: co.paymentMethod || 'mercadopago',
+                            cartItems: co.cartItems || []
+                        };
                     }
-                } catch (e) {
-                    console.warn('Error consultando pedido en Cloudflare KV:', e);
+                } else if (cfRes.status === 404) {
+                    try {
+                        const errData = await cfRes.json();
+                        if (errData && errData.deleted === true) {
+                            deletedInCloud = true;
+                        }
+                    } catch (_) {}
                 }
+            } catch (e) {
+                console.warn('Error consultando pedido en Cloudflare KV:', e);
+            }
+
+            // Solo usar el respaldo estático si el pedido NO fue borrado en la nube
+            if (!order && !deletedInCloud && staticOrder) {
+                order = staticOrder;
             }
 
             if (!order) {

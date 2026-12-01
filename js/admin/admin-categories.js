@@ -163,6 +163,14 @@
                             }
                         }
 
+                        // Recolectar IDs de productos de este rubro para purgar también en la nube (cero fantasmas)
+                        const deletedProdIds = [];
+                        toDelete.forEach(cat => {
+                            (cat.products || []).forEach(p => {
+                                if (p && p.id) deletedProdIds.push(String(p.id).trim());
+                            });
+                        });
+
                         // Actualizar array en memoria
                         sessionProducts = sessionProducts.filter(cat => (cat.rubro || 'carpinteria') !== rubro.id);
                         window.sessionProducts = sessionProducts;
@@ -170,8 +178,13 @@
                         // 2. Eliminar el rubro de window.rubros
                         window.rubros = window.rubros.filter(r => r.id !== rubro.id);
 
-                        // 3. Sincronizar cambios en el servidor
-                        await window.syncSiteConfigWithServer();
+                        // 3. Sincronizar eliminación de productos en la nube (Cloudflare KV)
+                        if (deletedProdIds.length > 0 && window.PriceOverlay && typeof window.PriceOverlay.deleteProductInCloud === 'function') {
+                            await window.PriceOverlay.deleteProductInCloud(deletedProdIds);
+                        }
+
+                        // 4. Sincronizar cambios en el servidor
+                        await window.syncSiteConfigWithServer().catch(() => {});
                         await saveProductsToServer();
 
                         showAdminToast(`Rubro "${rubro.name}" eliminado correctamente`);

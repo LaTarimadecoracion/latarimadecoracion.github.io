@@ -162,7 +162,7 @@ window.ensureCheckoutModalLoaded = function() {
         if (typeof window.ensurePostalLookupLoaded === 'function') {
             await window.ensurePostalLookupLoaded();
         }
-        await loadScriptOnDemand('js/ui/checkout-modal.js?v=8');
+        await loadScriptOnDemand('js/ui/checkout-modal.js?v=9');
     })();
     return _checkoutModalPromise;
 };
@@ -175,7 +175,7 @@ window.ensureMyOrdersLoaded = function() {
         if (typeof window.ensurePostalLookupLoaded === 'function') {
             await window.ensurePostalLookupLoaded();
         }
-        await loadScriptOnDemand('js/ui/my-orders.js?v=7');
+        await loadScriptOnDemand('js/ui/my-orders.js?v=8');
     })();
     return _myOrdersModulePromise;
 };
@@ -189,9 +189,9 @@ window.ensureTrackingLoaded = function() {
     _trackingModulePromise = (async () => {
         await Promise.all([
             loadScriptOnDemand('js/data/orders-config.js?v=26'),
-            loadScriptOnDemand('js/data/orders-data.js?v=26')
+            loadScriptOnDemand('js/data/orders-data.js?v=27')
         ]);
-        await loadScriptOnDemand('js/modules/tracking-sheet.js?v=2');
+        await loadScriptOnDemand('js/modules/tracking-sheet.js?v=3');
     })();
     return _trackingModulePromise;
 };
@@ -202,7 +202,7 @@ window.ensureCatalogModuleLoaded = function() {
     if (_catalogModulePromise) return _catalogModulePromise;
     _catalogModulePromise = Promise.all([
         loadStyleOnDemand('css/catalogo.css?v=16'),
-        loadScriptOnDemand('js/modules/catalog-view.js?v=8')
+        loadScriptOnDemand('js/modules/catalog-view.js?v=9')
     ]);
     return _catalogModulePromise;
 };
@@ -275,13 +275,13 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 loadPartial('partials/admin/modals-forms.html', 'body', 'beforeend')
             ]);
             await loadScriptsSequential([
-                'js/admin/admin-categories.js?v=2',
+                'js/admin/admin-categories.js?v=3',
                 'js/admin/admin-categories-form.js?v=2',
-                'js/admin/admin-products.js?v=7',
-                'js/admin/admin-products-form.js?v=7',
+                'js/admin/admin-products.js?v=8',
+                'js/admin/admin-products-form.js?v=8',
                 'js/admin/importer/admin-ml-importer.js?v=3',
                 'js/admin/admin-tnube.js?v=2',
-                'js/admin/admin-bulk-edit.js?v=2',
+                'js/admin/admin-bulk-edit.js?v=3',
                 'js/admin/admin-offers.js?v=2'
             ]);
             if (typeof window.initCategoriesFormAdmin === 'function') window.initCategoriesFormAdmin();

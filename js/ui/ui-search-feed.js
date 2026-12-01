@@ -221,9 +221,11 @@
         const collectPrices = (m) => {
             if (m && m.hidden !== true && m.showPrice !== false && m.price !== undefined && m.price !== '' && !isNaN(parseFloat(m.price))) {
                 const p = parseFloat(m.price);
-                allPrices.push(p);
-                const cp = parseFloat(m.comparePrice || m.originalPrice || m.precioAnterior || 0);
-                if (!isNaN(cp) && cp > p) allComparePrices.push(cp);
+                if (p > 0) {
+                    allPrices.push(p);
+                    const cp = parseFloat(m.comparePrice || m.originalPrice || m.precioAnterior || 0);
+                    if (!isNaN(cp) && cp > p) allComparePrices.push(cp);
+                }
             }
         };
 
@@ -250,8 +252,9 @@
         }
 
         // Si es un ítem del índice liviano que solo tiene product.price
-        if (allPrices.length === 0 && product.price !== undefined && product.price !== '' && !isNaN(parseFloat(product.price))) {
-            allPrices.push(parseFloat(product.price));
+        if (allPrices.length === 0 && product.showPrice !== false && product.price !== undefined && product.price !== '' && !isNaN(parseFloat(product.price))) {
+            const pRoot = parseFloat(product.price);
+            if (pRoot > 0) allPrices.push(pRoot);
         }
 
         if (allPrices.length === 0) {
@@ -1380,4 +1383,18 @@
 
         return filteredScored;
     };
+
+    // Refrescar feed/búsqueda activa si llegan precios o borrados desde Cloudflare KV
+    window.addEventListener('latarima:prices-updated', () => {
+        try {
+            const searchView = document.getElementById('view-search');
+            if (searchView && searchView.classList.contains('active') && typeof window.runSearch === 'function') {
+                window.runSearch();
+            }
+            const catFeedView = document.getElementById('view-category-feed');
+            if (catFeedView && catFeedView.classList.contains('active') && window.currentCategoryFeedId && typeof window.renderCategoryFeed === 'function') {
+                window.renderCategoryFeed(window.currentCategoryFeedId);
+            }
+        } catch (_) {}
+    });
 })();

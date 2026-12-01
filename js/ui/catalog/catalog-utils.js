@@ -508,6 +508,26 @@
     }
 
     async function saveProductsToServer() {
+        // 1. Mantener caché en memoria y localStorage sincronizados (evita resurrección de fantasmas)
+        try {
+            if (Array.isArray(window.sessionProducts)) {
+                localStorage.setItem('sessionProducts', JSON.stringify(window.sessionProducts));
+            }
+            localStorage.removeItem('sessionProductsAutonomo');
+            if (window.productDetailCache instanceof Map) {
+                window.productDetailCache.clear();
+            }
+        } catch (lsError) {
+            console.warn('No se pudo actualizar sessionProducts en localStorage:', lsError);
+        }
+
+        // 2. Solo llamar al servidor local Node si estamos en entorno local (evita 404 en GitHub Pages)
+        const host = (typeof window !== 'undefined' && window.location) ? window.location.hostname : '';
+        const isLocalServer = host === 'localhost' || host === '127.0.0.1' || host.startsWith('192.168.');
+        if (!isLocalServer) {
+            return { success: false, isStatic: true };
+        }
+
         try {
             const response = await fetch('/api/save-products', {
                 method: 'POST',
@@ -518,14 +538,10 @@
             if (!data.success) {
                 console.error('Hubo un error al guardar en el servidor: ' + data.message);
             }
+            return data;
         } catch (error) {
             console.error('Error de conexión con el servidor local:', error);
-            try {
-                localStorage.setItem('sessionProductsAutonomo', JSON.stringify(window.sessionProducts));
-                console.log('Productos guardados en localStorage como respaldo.');
-            } catch (lsError) {
-                console.error('No se pudo guardar el respaldo en localStorage', lsError);
-            }
+            return { success: false, error: error.message };
         }
     }
 

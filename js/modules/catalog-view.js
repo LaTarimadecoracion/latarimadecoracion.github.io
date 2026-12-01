@@ -361,6 +361,9 @@
 
     // --- EXTRACCIÓN DE VARIANTES, PRECIOS Y CARRITO ---
     function getShippingVariants(product) {
+        if (window.PriceOverlay && typeof window.PriceOverlay.applyToProduct === 'function') {
+            window.PriceOverlay.applyToProduct(product);
+        }
         const variants = [];
         if (product.acabados_groups && product.acabados_groups.length > 0) {
             product.acabados_groups.filter(g => g && !g.hidden).forEach(group => {
@@ -371,10 +374,11 @@
                             const label = acabadoName && acabadoName.toLowerCase() !== 'único'
                                 ? `${acabadoName} - ${v.medida}`
                                 : v.medida;
+                            const numP = Number(v.price);
                             variants.push({
                                 label,
                                 link: (v.link || '').trim(),
-                                price: (v.showPrice !== false && v.price) ? v.price : null,
+                                price: (v.showPrice !== false && !isNaN(numP) && numP > 0) ? numP : null,
                                 acabado: acabadoName || 'Único',
                                 medida: v.medida,
                                 isDefault: v.default === true
@@ -1487,4 +1491,11 @@
     } else {
         autoInit();
     }
+
+    // Re-renderizar catálogo en vivo si llegan precios o borrados desde Cloudflare KV
+    window.addEventListener('latarima:prices-updated', () => {
+        if (isMounted && document.getElementById('catalog-view-root')) {
+            refresh({ skipSearchSync: true });
+        }
+    });
 })();

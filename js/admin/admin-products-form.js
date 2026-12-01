@@ -1648,6 +1648,7 @@ window.addEventListener('message', (event) => {
             }
 
             product.primaryCatId = primaryCatId;
+            product.categories = [...selectedCatIds];
 
             // Validar duplicado de ID si es producto nuevo
             if (!editingProductId) {
@@ -1774,59 +1775,51 @@ window.addEventListener('message', (event) => {
 
             showAdminToast(editingProductId ? '✅ Producto actualizado en todas las categorías' : '✅ Producto agregado a las categorías');
 
-            // Guardar producto individual desacoplado (rápido y granular)
+            // Guardar producto individual desacoplado (solo si estamos en servidor local)
+            const hostNow = window.location.hostname;
+            const isLocalSrv = hostNow === 'localhost' || hostNow === '127.0.0.1' || hostNow.startsWith('192.168.');
             let savedSingle = false;
-            try {
-                const singleRes = await fetch('/api/save-product-single', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(product)
-                });
-                if (singleRes.ok) {
-                    const singleData = await singleRes.json();
-                    if (singleData.success) {
-                        savedSingle = true;
-                        console.log('✅ Producto guardado individualmente en el servidor.');
+            if (isLocalSrv) {
+                try {
+                    const singleRes = await fetch('/api/save-product-single', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(product)
+                    });
+                    if (singleRes.ok) {
+                        const singleData = await singleRes.json();
+                        if (singleData.success) {
+                            savedSingle = true;
+                            console.log('✅ Producto guardado individualmente en el servidor.');
+                        }
+                    }
+                } catch (singleErr) {
+                    console.warn('⚠️ No se pudo guardar individualmente, ejecutando guardado completo:', singleErr);
+                }
+
+                // Fallback / sincronización global de la sesión
+                if (!savedSingle) {
+                    if (typeof window.saveProductsToServer === 'function') {
+                        await window.saveProductsToServer();
+                    } else if (typeof saveProductsToServer === 'function') {
+                        await saveProductsToServer();
                     }
                 }
-            } catch (singleErr) {
-                console.warn('⚠️ No se pudo guardar individualmente, ejecutando guardado completo:', singleErr);
             }
 
-            // Fallback / sincronización global de la sesión
-            if (!savedSingle) {
-                if (typeof window.saveProductsToServer === 'function') {
-                    await window.saveProductsToServer();
-                } else if (typeof saveProductsToServer === 'function') {
-                    await saveProductsToServer();
-                } else {
-                    console.warn('saveProductsToServer no encontrada en window');
-                }
+            // Sincronizar precios, visibilidad y variantes en la nube (Cloudflare Worker KV) en tiempo real
+            if (window.productDetailCache instanceof Map) {
+                window.productDetailCache.delete(String(product.id).trim());
             }
-
-            // Sincronizar precio en la nube en tiempo real (Cloudflare Worker KV) sin requerir git push
+            try { localStorage.setItem('sessionProducts', JSON.stringify(sessionProducts)); } catch (_) {}
             if (window.PriceOverlay && typeof window.PriceOverlay.pushPricesToCloud === 'function') {
                 try {
-                    const delta = {};
-                    const pid = String(product.id);
-                    delta[pid] = { price: Number(product.price) || 0, variants: {} };
-                    if (Array.isArray(product.acabados_groups)) {
-                        product.acabados_groups.forEach(g => {
-                            (g.medidas_variants || []).forEach(v => {
-                                const m = (v.medida || '').trim();
-                                if (m && m !== 'Única') {
-                                    delta[pid].variants[m] = {
-                                        price: Number(v.price) || 0,
-                                        cost_price: Number(v.cost_price) || 0
-                                    };
-                                }
-                            });
-                        });
-                    }
-                    const adminUser = (window.adminAuth && typeof window.adminAuth.getPublicSession === 'function')
-                        ? window.adminAuth.getPublicSession()?.user?.email
-                        : 'admin';
-                    window.PriceOverlay.pushPricesToCloud(delta, null, adminUser).catch(() => {});
+                    const pid = String(product.id).trim();
+                    const pDelta = typeof window.PriceOverlay.buildProductDelta === 'function'
+                        ? window.PriceOverlay.buildProductDelta(product)
+                        : { price: Number(product.price) || 0, visible: product.visible !== false, variants: {} };
+                    const delta = { [pid]: pDelta };
+                    await window.PriceOverlay.pushPricesToCloud(delta, null, undefined, false, { restoreProductIds: [pid] });
                 } catch (e) {
                     console.warn('[PriceOverlay] Error preparando delta para la ficha individual:', e);
                 }

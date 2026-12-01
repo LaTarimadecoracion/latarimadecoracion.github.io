@@ -98,39 +98,47 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         const uniqueCandidates = Array.from(new Set(candidates));
 
-        // 1. Verificar si existe en ordersData local
-        const orders = (typeof ordersData !== 'undefined' && Array.isArray(ordersData)) ? ordersData : [];
-        const localMatch = uniqueCandidates.find(cand =>
-            orders.some(o => String(o.id).toUpperCase() === cand.toUpperCase())
-        );
-
-        if (localMatch) {
-            window.showOrderInIframe(localMatch);
-            return;
-        }
-
-        // 2. Consultar en Cloudflare KV
+        // 1. Consultar PRIMERO en Cloudflare KV (fuente de verdad en vivo: respeta borrados y estados reales)
+        let deletedInCloud = false;
         for (const cand of uniqueCandidates) {
             try {
-                const kvRes = await fetch(`${WORKER_URL}/pedidos?id=${encodeURIComponent(cand)}`);
+                const kvRes = await fetch(`${WORKER_URL}/pedidos?id=${encodeURIComponent(cand)}&t=${Date.now()}`, { cache: 'no-store' });
                 if (kvRes.ok) {
                     const kvData = await kvRes.json();
                     if (kvData && kvData.success && kvData.order) {
                         window.showOrderInIframe(kvData.order.id || cand);
                         return;
                     }
+                } else if (kvRes.status === 404) {
+                    try {
+                        const errData = await kvRes.json();
+                        if (errData && errData.deleted === true) deletedInCloud = true;
+                    } catch (_) {}
                 }
             } catch (err) {}
         }
 
-        // 3. Fallback a archivo estático pedidos/${cleanId}.html
-        try {
-            const res = await fetch(`pedidos/${encodeURIComponent(cleanId)}.html`, { method: 'HEAD' });
-            if (res.ok) {
-                window.showOrderInIframe(cleanId);
+        if (!deletedInCloud) {
+            // 2. Fallback a ordersData local solo si no fue borrado en la nube
+            const orders = (typeof ordersData !== 'undefined' && Array.isArray(ordersData)) ? ordersData : [];
+            const localMatch = uniqueCandidates.find(cand =>
+                orders.some(o => String(o.id).toUpperCase() === cand.toUpperCase())
+            );
+
+            if (localMatch) {
+                window.showOrderInIframe(localMatch);
                 return;
             }
-        } catch (err) {}
+
+            // 3. Fallback a archivo estático pedidos/${cleanId}.html
+            try {
+                const res = await fetch(`pedidos/${encodeURIComponent(cleanId)}.html`, { method: 'HEAD' });
+                if (res.ok) {
+                    window.showOrderInIframe(cleanId);
+                    return;
+                }
+            } catch (err) {}
+        }
 
         searchView.style.display = 'none';
         trackingIframe.style.display = 'none';
