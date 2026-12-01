@@ -150,6 +150,25 @@ window.switchAdminTab = async function(targetTab) {
         }
     }
 
+    // Control RBAC: si el rol actual no tiene permiso para esa pestaña, redirigir a la primera pestaña permitida
+    if (window.AdminAuth && typeof window.AdminAuth.canAccessAdminTab === 'function') {
+        if (!window.AdminAuth.canAccessAdminTab(tabKey)) {
+            const areaTabs = (ADMIN_MASTER_AREAS[masterKey] && ADMIN_MASTER_AREAS[masterKey].tabs) || [];
+            const firstInArea = areaTabs.find(t => window.AdminAuth.canAccessAdminTab(t.key));
+            const fallbackTab = firstInArea
+                ? firstInArea.key
+                : (typeof window.AdminAuth.getFirstAllowedAdminTab === 'function' ? window.AdminAuth.getFirstAllowedAdminTab() : null);
+
+            if (!fallbackTab) {
+                if (typeof window.showToast === 'function') window.showToast('No tenés permisos activos para el Panel Admin.');
+                if (typeof window.navigateToView === 'function') window.navigateToView('view-home');
+                return;
+            }
+            tabKey = fallbackTab;
+            masterKey = ADMIN_TAB_TO_MASTER[tabKey] || 'sales';
+        }
+    }
+
     if (typeof window.ensureAdminAreaLoaded === 'function') {
         await window.ensureAdminAreaLoaded(masterKey);
     }
@@ -574,6 +593,12 @@ function initAdminUX20() {
 function renderAdminUX() {
     initAdminUX20();
 
+    // Verificación RBAC en vivo al renderizar el Panel Admin
+    if (window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && !window.AdminAuth.isAuthenticated()) {
+        if (typeof window.navigateToView === 'function') window.navigateToView('view-home');
+        return;
+    }
+
     // Asegurar lectura de URL en cada renderizado
     const urlParams = new URLSearchParams(window.location.search);
     const tabFromUrl = urlParams.get('tab') || window.location.hash.replace('#', '');
@@ -581,13 +606,32 @@ function renderAdminUX() {
         currentAdminTab = tabFromUrl;
     }
 
+    const canTab = (key) => {
+        if (!window.AdminAuth || typeof window.AdminAuth.canAccessAdminTab !== 'function') return true;
+        return window.AdminAuth.canAccessAdminTab(key);
+    };
+
+    if (!canTab(currentAdminTab)) {
+        const fallback = (window.AdminAuth && typeof window.AdminAuth.getFirstAllowedAdminTab === 'function')
+            ? window.AdminAuth.getFirstAllowedAdminTab()
+            : null;
+        if (!fallback) {
+            if (typeof window.navigateToView === 'function') window.navigateToView('view-home');
+            return;
+        }
+        currentAdminTab = fallback;
+        updateAdminUrlTab(currentAdminTab);
+    }
+
     const currentMasterKey = ADMIN_TAB_TO_MASTER[currentAdminTab] || 'sales';
     const masterArea = ADMIN_MASTER_AREAS[currentMasterKey] || ADMIN_MASTER_AREAS.sales;
 
-    // 1. Control visual de los 5 botones maestros en el Sidebar
+    // 1. Control visual y RBAC de los 5 botones maestros en el Sidebar
     Object.values(ADMIN_MASTER_AREAS).forEach(area => {
         const btn = document.getElementById(area.btnId);
         if (btn) {
+            const hasAnyAllowedTab = area.tabs.some(t => canTab(t.key));
+            btn.style.display = hasAnyAllowedTab ? '' : 'none';
             if (area.id === currentMasterKey) {
                 btn.classList.add('active');
             } else {
@@ -596,12 +640,19 @@ function renderAdminUX() {
         }
     });
 
-    // 2. Renderizar barra superior de subpestañas (#admin-subtabs-bar)
+    // Ocultar botones de Publicar Web si el rol no tiene permiso de 'settings'
+    const canPublish = !window.AdminAuth || typeof window.AdminAuth.hasPermission !== 'function' || window.AdminAuth.hasPermission('settings');
+    document.querySelectorAll('.btn-publish-trigger, #admin-github-publish-btn, #dashboard-github-publish-btn, #maintenance-publish-btn').forEach(btn => {
+        btn.style.display = canPublish ? '' : 'none';
+    });
+
+    // 2. Renderizar barra superior de subpestañas (#admin-subtabs-bar) filtrada por permisos RBAC
     const subtabsBar = document.getElementById('admin-subtabs-bar');
     const pillsContainer = document.getElementById('admin-subtab-pills');
     if (subtabsBar && pillsContainer) {
-        subtabsBar.style.display = 'block';
-        pillsContainer.innerHTML = masterArea.tabs.map(tab => {
+        const allowedTabs = masterArea.tabs.filter(tab => canTab(tab.key));
+        subtabsBar.style.display = allowedTabs.length > 0 ? 'block' : 'none';
+        pillsContainer.innerHTML = allowedTabs.map(tab => {
             const isActive = (tab.key === currentAdminTab);
             return `<button type="button" class="admin-subtab-pill ${isActive ? 'active' : ''}" data-admin-subtab="${tab.key}">
                 <span class="material-symbols-outlined">${tab.icon}</span>
@@ -774,6 +825,15 @@ function renderAdminUX() {
     };
 
     window.addEventListener('message', (e) => {
+        if (e.data && e.data.action === 'adminAccessRevoked') {
+            if (window.AdminAuth && typeof window.AdminAuth.syncUsersFromCloud === 'function') {
+                window.AdminAuth.syncUsersFromCloud(true).catch(() => {});
+            }
+            if (typeof window.navigateToView === 'function') {
+                window.navigateToView('view-home');
+            }
+            return;
+        }
         if (e.data && e.data.action === 'scrollOrdersToTop') {
             const adminMain = document.querySelector('.admin-main');
             const ordersSection = document.getElementById('admin-orders-view');

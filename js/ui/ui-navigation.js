@@ -120,6 +120,10 @@
                     );
                     return;
                 }
+                // Revalidar roles en vivo contra Cloudflare KV al entrar al Panel Admin (expulsa si fueron revocados)
+                if (typeof window.AdminAuth.syncUsersFromCloud === 'function') {
+                    window.AdminAuth.syncUsersFromCloud(true).catch(() => {});
+                }
             }
             if (typeof window.loadAdminPartialsOnDemand === 'function') {
                 window.loadAdminPartialsOnDemand();

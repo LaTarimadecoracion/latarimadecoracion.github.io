@@ -55,7 +55,7 @@ async function loadScriptsSequential(srcList) {
 
 async function loadPartial(url, targetSelector, position = 'beforeend') {
     try {
-        const finalUrl = url.includes('?') ? url : `${url}?v=19`;
+        const finalUrl = url.includes('?') ? url : `${url}?v=20`;
         const response = await fetch(finalUrl, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status} cargando ${url}`);
         const html = await response.text();
@@ -236,7 +236,7 @@ function ensureAdminCore() {
         await loadScriptsSequential([
             'js/admin/admin-utils.js?v=2',
             'js/admin/admin-settings.js?v=2',
-            'js/admin/admin-core.js?v=5'
+            'js/admin/admin-core.js?v=6'
         ]);
 
         // Cargar librerías CDN en segundo plano sin bloquear el renderizado visual
@@ -348,7 +348,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
             await loadScriptsSequential([
                 'js/admin/admin-payments.js?v=6',
                 'js/admin/admin-shipping.js?v=3',
-                'js/admin/admin-users.js?v=2'
+                'js/admin/admin-users.js?v=3'
             ]);
             if (typeof window.initSettingsAdmin === 'function') window.initSettingsAdmin();
         }

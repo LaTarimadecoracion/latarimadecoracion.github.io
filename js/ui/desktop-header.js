@@ -412,9 +412,15 @@
     function syncGodModeTrigger() {
         const btn = document.getElementById('btn-god-mode-trigger');
         if (!btn) return;
-        const isAuth = Boolean(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
-        btn.style.display = isAuth ? 'inline-flex' : 'none';
-        if (!isAuth && window.GodMode && typeof window.GodMode.isEnabled === 'function' && window.GodMode.isEnabled()) {
+        const canGodMode = Boolean(
+            window.AdminAuth && (
+                typeof window.AdminAuth.hasPermission === 'function'
+                    ? window.AdminAuth.hasPermission('godmode')
+                    : (typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated())
+            )
+        );
+        btn.style.display = canGodMode ? 'inline-flex' : 'none';
+        if (!canGodMode && window.GodMode && typeof window.GodMode.isEnabled === 'function' && window.GodMode.isEnabled()) {
             window.GodMode.disable();
         }
     }

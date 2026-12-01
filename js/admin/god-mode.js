@@ -28,10 +28,14 @@
     // 1. Verificación de Permisos RBAC
     // =============================================================================
     function checkIsAdmin() {
-        if (!window.AdminAuth || typeof window.AdminAuth.isAuthenticated !== 'function') {
-            return false;
+        if (!window.AdminAuth) return false;
+        if (typeof window.AdminAuth.hasPermission === 'function') {
+            return Boolean(window.AdminAuth.hasPermission('godmode'));
         }
-        return Boolean(window.AdminAuth.isAuthenticated());
+        if (typeof window.AdminAuth.isAuthenticated === 'function') {
+            return Boolean(window.AdminAuth.isAuthenticated());
+        }
+        return false;
     }
 
     function showToast(message, type = 'info') {
@@ -1823,8 +1827,8 @@
 
     // Auth listeners
     window.addEventListener('latarima:auth-changed', (e) => {
-        const isAuth = Boolean(e?.detail?.isAuthenticated);
-        if (!isAuth && isEnabled) {
+        const canGodMode = (e?.detail?.canGodMode !== undefined) ? Boolean(e.detail.canGodMode) : checkIsAdmin();
+        if (!canGodMode && isEnabled) {
             disable(true);
         }
     });

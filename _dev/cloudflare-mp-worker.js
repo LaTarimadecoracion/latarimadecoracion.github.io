@@ -494,7 +494,7 @@ export default {
       }
 
       // -------------------------------------------------------------
-      // 4b2. GET & POST /admin/users — Gestión de Usuarios del Admin en KV
+      // 4b2. GET & POST /admin/users y POST /admin/users/register — Gestión Segura de Usuarios y Permisos RBAC en KV
       // -------------------------------------------------------------
       if (path === '/admin/users') {
         if (request.method === 'GET') {
@@ -502,20 +502,99 @@ export default {
             return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
           }
           const rawUsers = await env.ORDERS_KV.get('admin:users');
+          const rawPerms = await env.ORDERS_KV.get('admin:role_permissions');
           const users = rawUsers ? JSON.parse(rawUsers) : [];
-          return new Response(JSON.stringify({ success: true, users }), { status: 200, headers: noStoreHeaders });
+          const rolePermissions = rawPerms ? JSON.parse(rawPerms) : null;
+          return new Response(JSON.stringify({ success: true, users, rolePermissions }), { status: 200, headers: noStoreHeaders });
         }
         if (request.method === 'POST') {
           if (!env.ORDERS_KV) {
             return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
           }
           const body = await request.json();
+          let savedUsersCount = null;
+          let savedPerms = false;
+
           if (Array.isArray(body.users)) {
-            await env.ORDERS_KV.put('admin:users', JSON.stringify(body.users));
-            return new Response(JSON.stringify({ success: true, count: body.users.length }), { status: 200, headers: noStoreHeaders });
+            // Deduplicar por email (case-insensitive) y proteger al propietario principal
+            const seen = new Map();
+            body.users.forEach(u => {
+              if (!u || !u.email) return;
+              const cleanEmail = String(u.email).trim().toLowerCase();
+              const cleanUser = { ...u, email: cleanEmail };
+              if (cleanEmail === 'yonatanorellana1990@gmail.com') {
+                cleanUser.role = 'superadmin';
+                cleanUser.status = 'activo';
+              }
+              seen.set(cleanEmail, cleanUser);
+            });
+            const cleanList = Array.from(seen.values());
+            await env.ORDERS_KV.put('admin:users', JSON.stringify(cleanList));
+            savedUsersCount = cleanList.length;
           }
-          return new Response(JSON.stringify({ success: false, message: 'Falta array de usuarios' }), { status: 400, headers: noStoreHeaders });
+
+          if (body.rolePermissions && typeof body.rolePermissions === 'object') {
+            await env.ORDERS_KV.put('admin:role_permissions', JSON.stringify(body.rolePermissions));
+            savedPerms = true;
+          }
+
+          if (savedUsersCount === null && !savedPerms) {
+            return new Response(JSON.stringify({ success: false, message: 'Falta array de usuarios o rolePermissions' }), { status: 400, headers: noStoreHeaders });
+          }
+
+          return new Response(JSON.stringify({ success: true, count: savedUsersCount, savedPerms }), { status: 200, headers: noStoreHeaders });
         }
+      }
+
+      if (path === '/admin/users/register' && request.method === 'POST') {
+        if (!env.ORDERS_KV) {
+          return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
+        }
+        const body = await request.json();
+        const cleanEmail = String(body && body.email || '').trim().toLowerCase();
+        if (!cleanEmail) {
+          return new Response(JSON.stringify({ success: false, message: 'Falta email' }), { status: 400, headers: noStoreHeaders });
+        }
+
+        const rawUsers = await env.ORDERS_KV.get('admin:users');
+        const users = rawUsers ? JSON.parse(rawUsers) : [];
+        let existing = users.find(u => u && String(u.email || '').trim().toLowerCase() === cleanEmail);
+        let changed = false;
+
+        if (!existing) {
+          existing = {
+            id: 'usr_cli_' + Date.now(),
+            nombre: String(body.nombre || 'Cliente').trim().slice(0, 120),
+            email: cleanEmail,
+            telefono: String(body.telefono || '').trim().slice(0, 40),
+            picture: String(body.picture || '').slice(0, 500),
+            role: 'cliente',
+            clientTier: 'regular',
+            status: 'activo',
+            provider: 'google',
+            totalOrders: 0,
+            totalSpent: 0,
+            createdAt: new Date().toISOString()
+          };
+          users.push(existing);
+          changed = true;
+        } else {
+          // NUNCA tocar role, status ni clientTier en auto-registro/login de cliente
+          if (body.nombre && (!existing.nombre || existing.nombre === 'Cliente')) {
+            existing.nombre = String(body.nombre).trim().slice(0, 120);
+            changed = true;
+          }
+          if (body.picture && existing.picture !== body.picture) {
+            existing.picture = String(body.picture).slice(0, 500);
+            changed = true;
+          }
+        }
+
+        if (changed) {
+          await env.ORDERS_KV.put('admin:users', JSON.stringify(users));
+        }
+
+        return new Response(JSON.stringify({ success: true, user: existing, users }), { status: 200, headers: noStoreHeaders });
       }
 
       // -------------------------------------------------------------

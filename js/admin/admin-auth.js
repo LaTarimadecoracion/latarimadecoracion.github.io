@@ -6,9 +6,50 @@
 
 (function () {
     const STORAGE_USERS_KEY = 'latarima_admin_users';
+    const STORAGE_ROLE_PERMS_KEY = 'latarima_role_permissions';
     const STORAGE_SESSION_KEY = 'latarima_admin_session';
     const STORAGE_CLIENT_SESSION_KEY = 'latarima_client_session';
     const WORKER_URL = 'https://super-shadow-4ad9.latarimadecoracion.workers.dev';
+
+    const DEFAULT_ROLE_PERMISSIONS = {
+        colaborador: {
+            orders: true,
+            catalog: true,
+            workshop: true,
+            offers: false,
+            design: false,
+            payments: false,
+            shipping: false,
+            users: false,
+            settings: false,
+            godmode: false
+        }
+    };
+
+    const ADMIN_TAB_PERMISSION_MAP = {
+        orders: 'orders',
+        quotes: 'orders',
+        dashboard: 'orders',
+        catalog: 'catalog',
+        'bulk-edit': 'catalog',
+        'ml-importer': 'catalog',
+        tnube: 'catalog',
+        'inventory-v3': 'catalog',
+        offers: 'offers',
+        cortes: 'workshop',
+        cajones: 'workshop',
+        pages: 'design',
+        notifications: 'design',
+        payments: 'payments',
+        shipping: 'shipping',
+        users: 'users',
+        settings: 'settings',
+        maintenance: 'settings'
+    };
+
+    let lastCloudUsersSyncAt = 0;
+    let activeCloudUsersSyncPromise = null;
+    let isRevalidatingSession = false;
 
     // Configuración oficial de Firebase del proyecto "La Tarima"
     const FIREBASE_CONFIG = {
@@ -127,27 +168,139 @@
         return DEFAULT_ADMIN_USERS;
     }
 
-    async function syncUsersFromCloud() {
+    function getRolePermissions() {
         try {
-            const res = await fetch(`${WORKER_URL}/admin/users`);
-            if (res.ok) {
-                const data = await res.json();
-                if (data && Array.isArray(data.users) && data.users.length > 0) {
-                    const hasYonatan = data.users.some(u => (u.email || '').toLowerCase() === 'yonatanorellana1990@gmail.com');
-                    if (!hasYonatan) {
-                        data.users.unshift(DEFAULT_ADMIN_USERS[0]);
-                    }
-                    localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(data.users));
-                    if (window.AdminUsers && typeof window.AdminUsers.renderTable === 'function') {
-                        window.AdminUsers.renderTable();
-                    }
-                    return data.users;
+            const raw = localStorage.getItem(STORAGE_ROLE_PERMS_KEY);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object') {
+                    return {
+                        colaborador: {
+                            ...DEFAULT_ROLE_PERMISSIONS.colaborador,
+                            ...(parsed.colaborador || {})
+                        }
+                    };
                 }
             }
+        } catch (_) {}
+        return { colaborador: { ...DEFAULT_ROLE_PERMISSIONS.colaborador } };
+    }
+
+    function saveRolePermissions(permsObj) {
+        const cleanPerms = {
+            colaborador: {
+                ...DEFAULT_ROLE_PERMISSIONS.colaborador,
+                ...((permsObj && permsObj.colaborador) || {})
+            }
+        };
+        try {
+            localStorage.setItem(STORAGE_ROLE_PERMS_KEY, JSON.stringify(cleanPerms));
+            fetch(`${WORKER_URL}/admin/users`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ rolePermissions: cleanPerms }),
+                keepalive: true
+            }).catch(() => {});
         } catch (e) {
-            console.warn('[AdminAuth] Cloud KV offline o no disponible, usando usuarios locales.');
+            console.error('[AdminAuth] Error guardando matriz de permisos:', e);
         }
-        return getStoredUsers();
+        revalidateCurrentSession(getStoredUsers());
+        return cleanPerms;
+    }
+
+    function hasPermission(permKey, explicitUser = null) {
+        const user = explicitUser || getCurrentUser();
+        if (!user) return false;
+        if (user.status === 'suspendido') return false;
+        if (user.role === 'superadmin') return true;
+        if (user.role === 'colaborador') {
+            const perms = getRolePermissions();
+            return Boolean(perms.colaborador && perms.colaborador[permKey]);
+        }
+        return false;
+    }
+
+    function canAccessAdminTab(tabKey, explicitUser = null) {
+        const user = explicitUser || getCurrentUser();
+        if (!user) return false;
+        if (user.role === 'superadmin') return true;
+        if (user.role !== 'colaborador') return false;
+        const permKey = ADMIN_TAB_PERMISSION_MAP[tabKey] || 'settings';
+        return hasPermission(permKey, user);
+    }
+
+    function getFirstAllowedAdminTab(explicitUser = null) {
+        const user = explicitUser || getCurrentUser();
+        if (!user) return null;
+        if (user.role === 'superadmin') return 'orders';
+        if (user.role !== 'colaborador') return null;
+        const order = ['orders', 'catalog', 'cortes', 'offers', 'pages', 'payments', 'shipping', 'users', 'settings'];
+        for (const tab of order) {
+            if (canAccessAdminTab(tab, user)) return tab;
+        }
+        return null;
+    }
+
+    async function syncUsersFromCloud(force = true) {
+        const now = Date.now();
+        if (!force && activeCloudUsersSyncPromise) {
+            return activeCloudUsersSyncPromise;
+        }
+        if (!force && lastCloudUsersSyncAt > 0 && (now - lastCloudUsersSyncAt) < 10000) {
+            const cached = getStoredUsers();
+            revalidateCurrentSession(cached);
+            return cached;
+        }
+
+        const runSync = (async () => {
+            try {
+                const res = await fetch(`${WORKER_URL}/admin/users?t=${Date.now()}`, {
+                    method: 'GET',
+                    cache: 'no-store'
+                });
+                if (res.ok) {
+                    const data = await res.json();
+                    if (data && data.rolePermissions && typeof data.rolePermissions === 'object') {
+                        try {
+                            const mergedPerms = {
+                                colaborador: {
+                                    ...DEFAULT_ROLE_PERMISSIONS.colaborador,
+                                    ...(data.rolePermissions.colaborador || {})
+                                }
+                            };
+                            localStorage.setItem(STORAGE_ROLE_PERMS_KEY, JSON.stringify(mergedPerms));
+                        } catch (_) {}
+                    }
+                    if (data && Array.isArray(data.users) && data.users.length > 0) {
+                        const hasYonatan = data.users.some(u => (u.email || '').toLowerCase() === 'yonatanorellana1990@gmail.com');
+                        if (!hasYonatan) {
+                            data.users.unshift(DEFAULT_ADMIN_USERS[0]);
+                        }
+                        localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(data.users));
+                        lastCloudUsersSyncAt = Date.now();
+                        revalidateCurrentSession(data.users);
+                        if (window.AdminUsers && typeof window.AdminUsers.renderTable === 'function') {
+                            window.AdminUsers.renderTable();
+                        }
+                        return data.users;
+                    }
+                }
+            } catch (e) {
+                console.warn('[AdminAuth] Cloud KV offline o no disponible, usando usuarios locales.');
+            }
+            const fallback = getStoredUsers();
+            revalidateCurrentSession(fallback);
+            return fallback;
+        })();
+
+        activeCloudUsersSyncPromise = runSync;
+        try {
+            return await runSync;
+        } finally {
+            if (activeCloudUsersSyncPromise === runSync) {
+                activeCloudUsersSyncPromise = null;
+            }
+        }
     }
 
     function saveStoredUsers(users) {
@@ -159,12 +312,90 @@
                 body: JSON.stringify({ users }),
                 keepalive: true
             }).catch(() => {});
+            revalidateCurrentSession(users);
         } catch (e) {
             console.error('[AdminAuth] Error guardando usuarios locales:', e);
         }
     }
 
-    // Manejo de Sesión Local
+    // Registro seguro de cliente / actualización de foto SIN pisar roles existentes en la nube
+    async function registerClientUserInCloud(email, nombre = 'Cliente', telefono = '', picture = '') {
+        const cleanEmail = (email || '').trim().toLowerCase();
+        if (!cleanEmail) return null;
+        try {
+            const res = await fetch(`${WORKER_URL}/admin/users/register`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email: cleanEmail, nombre, telefono, picture })
+            });
+            if (res.ok) {
+                const data = await res.json();
+                if (data && data.success) {
+                    if (Array.isArray(data.users) && data.users.length > 0) {
+                        localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(data.users));
+                        lastCloudUsersSyncAt = Date.now();
+                    }
+                    return data.user || null;
+                }
+            }
+        } catch (_) {}
+
+        // Fallback retrocompatible (solo si el Worker aún no tiene /admin/users/register):
+        // sincronizar primero desde la nube y SOLO agregar si es un correo totalmente nuevo
+        const freshUsers = await syncUsersFromCloud(true);
+        const existing = freshUsers.find(u => (u.email || '').trim().toLowerCase() === cleanEmail);
+        if (existing) {
+            if (picture && existing.picture !== picture) {
+                existing.picture = picture;
+                try { localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(freshUsers)); } catch (_) {}
+            }
+            return existing;
+        }
+        const newClient = {
+            id: 'usr_cli_' + Date.now(),
+            nombre: nombre || 'Cliente',
+            email: cleanEmail,
+            telefono: telefono || '',
+            picture: picture || '',
+            role: 'cliente',
+            clientTier: 'regular',
+            status: 'activo',
+            provider: 'google',
+            totalOrders: 0,
+            totalSpent: 0,
+            createdAt: new Date().toISOString()
+        };
+        freshUsers.push(newClient);
+        saveStoredUsers(freshUsers);
+        return newClient;
+    }
+
+    function readRawAdminSession() {
+        try {
+            const raw = localStorage.getItem(STORAGE_SESSION_KEY) || sessionStorage.getItem(STORAGE_SESSION_KEY);
+            if (!raw) return null;
+            const session = JSON.parse(raw);
+            if (!session || !session.expiresAt || !session.user) return null;
+            if (Date.now() > session.expiresAt) return null;
+            return session;
+        } catch (_) {
+            return null;
+        }
+    }
+
+    function writeRawAdminSession(session) {
+        try {
+            if (localStorage.getItem(STORAGE_SESSION_KEY)) {
+                localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(session));
+            } else if (sessionStorage.getItem(STORAGE_SESSION_KEY)) {
+                sessionStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(session));
+            } else {
+                localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(session));
+            }
+        } catch (_) {}
+    }
+
+    // Manejo de Sesión Local con verificación en vivo contra la lista de usuarios autorizados
     function getSession() {
         try {
             const raw = localStorage.getItem(STORAGE_SESSION_KEY) || sessionStorage.getItem(STORAGE_SESSION_KEY);
@@ -175,6 +406,28 @@
                 clearSession();
                 return null;
             }
+
+            // Validación anti-zombi: contrastar siempre el rol y estado actual contra latarima_admin_users
+            const cleanEmail = (session.user.email || '').trim().toLowerCase();
+            if (!cleanEmail) {
+                clearSession();
+                return null;
+            }
+            const users = getStoredUsers();
+            const record = users.find(u => u && (u.email || '').trim().toLowerCase() === cleanEmail);
+            if (!record || record.status === 'suspendido' || (record.role !== 'superadmin' && record.role !== 'colaborador')) {
+                clearSession();
+                return null;
+            }
+
+            // Si el rol cambió (ej: bajado de superadmin a colaborador), actualizar la sesión al instante
+            if (session.user.role !== record.role || (record.nombre && session.user.nombre !== record.nombre)) {
+                session.user.role = record.role;
+                if (record.nombre) session.user.nombre = record.nombre;
+                if (record.picture) session.user.picture = record.picture;
+                writeRawAdminSession(session);
+            }
+
             return session;
         } catch (e) {
             clearSession();
@@ -183,6 +436,10 @@
     }
 
     function setSession(user, rememberMe = true) {
+        if (!user || user.status === 'suspendido' || (user.role !== 'superadmin' && user.role !== 'colaborador')) {
+            clearSession();
+            return null;
+        }
         const duration = rememberMe ? (30 * 24 * 3600 * 1000) : (12 * 3600 * 1000);
         const session = {
             token: 'ltk_fb_' + Math.random().toString(36).substring(2) + Date.now().toString(36),
@@ -190,7 +447,7 @@
                 id: user.id || 'usr_' + Date.now(),
                 nombre: user.nombre || 'Administrador',
                 email: (user.email || '').toLowerCase(),
-                role: user.role || 'superadmin',
+                role: user.role,
                 picture: user.picture || '',
                 provider: user.provider || 'google'
             },
@@ -198,6 +455,8 @@
             createdAt: Date.now()
         };
         try {
+            localStorage.removeItem(STORAGE_SESSION_KEY);
+            sessionStorage.removeItem(STORAGE_SESSION_KEY);
             if (rememberMe) {
                 localStorage.setItem(STORAGE_SESSION_KEY, JSON.stringify(session));
             } else {
@@ -218,18 +477,174 @@
 
     function syncGodModeTriggerVisibility() {
         const isAuth = isAuthenticated();
+        const canGodMode = hasPermission('godmode');
         if (window.DesktopHeader && typeof window.DesktopHeader.syncGodModeTrigger === 'function') {
             window.DesktopHeader.syncGodModeTrigger();
         } else {
             const btn = document.getElementById('btn-god-mode-trigger');
-            if (btn) btn.style.display = isAuth ? 'inline-flex' : 'none';
+            if (btn) btn.style.display = canGodMode ? 'inline-flex' : 'none';
         }
-        if (!isAuth && window.GodMode && typeof window.GodMode.isEnabled === 'function' && window.GodMode.isEnabled()) {
+        if (!canGodMode && window.GodMode && typeof window.GodMode.isEnabled === 'function' && window.GodMode.isEnabled()) {
             window.GodMode.disable();
         }
         try {
-            window.dispatchEvent(new CustomEvent('latarima:auth-changed', { detail: { isAuthenticated: isAuth } }));
+            window.dispatchEvent(new CustomEvent('latarima:auth-changed', {
+                detail: { isAuthenticated: isAuth, canGodMode, role: getCurrentUser()?.role || 'cliente' }
+            }));
         } catch (e) {}
+    }
+
+    function enforceAdminExitIfNeeded(reasonMsg) {
+        const adminView = document.getElementById('view-admin');
+        const isInAdminView = Boolean(adminView && adminView.classList.contains('active'));
+        const isOrdersAdminPage = window.location.pathname.includes('/pedidos/admin.html');
+
+        if (isOrdersAdminPage) {
+            if (window.self !== window.top) {
+                try { window.parent.postMessage({ action: 'adminAccessRevoked' }, '*'); } catch (_) {}
+            } else {
+                if (reasonMsg) {
+                    try { alert(reasonMsg); } catch (_) {}
+                }
+                window.location.href = '../index.html';
+            }
+            return;
+        }
+
+        if (isInAdminView) {
+            if (reasonMsg && typeof window.showToast === 'function') {
+                window.showToast(reasonMsg);
+            } else if (reasonMsg) {
+                try { alert(reasonMsg); } catch (_) {}
+            }
+            if (typeof window.navigateToView === 'function') {
+                window.navigateToView('view-home');
+            } else {
+                window.location.href = '/';
+            }
+        }
+    }
+
+    // Revalidar la sesión activa contra la última lista de usuarios de la nube (revoca o baja permisos al instante)
+    function revalidateCurrentSession(latestUsers = null) {
+        if (isRevalidatingSession) return;
+        isRevalidatingSession = true;
+        try {
+            const users = Array.isArray(latestUsers) ? latestUsers : getStoredUsers();
+            const rawAdmin = readRawAdminSession();
+            let rawClient = null;
+            try {
+                const rawC = localStorage.getItem(STORAGE_CLIENT_SESSION_KEY);
+                if (rawC) rawClient = JSON.parse(rawC);
+            } catch (_) {}
+
+            const activeEmail = (
+                (rawAdmin && rawAdmin.user && rawAdmin.user.email) ||
+                (rawClient && rawClient.user && rawClient.user.email) ||
+                ''
+            ).trim().toLowerCase();
+
+            if (!activeEmail) {
+                syncGodModeTriggerVisibility();
+                return;
+            }
+
+            const record = users.find(u => u && (u.email || '').trim().toLowerCase() === activeEmail);
+
+            // Caso 1: Cuenta suspendida -> cerrar todo
+            if (record && record.status === 'suspendido') {
+                try {
+                    localStorage.removeItem(STORAGE_SESSION_KEY);
+                    sessionStorage.removeItem(STORAGE_SESSION_KEY);
+                    localStorage.removeItem(STORAGE_CLIENT_SESSION_KEY);
+                } catch (_) {}
+                const auth = getFirebaseAuth();
+                if (auth) auth.signOut().catch(() => {});
+                syncGodModeTriggerVisibility();
+                renderHeaderUserBadge();
+                if (window.DesktopHeader && typeof window.DesktopHeader.renderAccount === 'function') {
+                    window.DesktopHeader.renderAccount();
+                }
+                enforceAdminExitIfNeeded('Tu cuenta fue suspendida por un administrador.');
+                return;
+            }
+
+            const isStaffNow = Boolean(record && (record.role === 'superadmin' || record.role === 'colaborador'));
+            const prevAdminRole = rawAdmin && rawAdmin.user ? rawAdmin.user.role : null;
+            const prevClientRole = rawClient && rawClient.user ? rawClient.user.role : null;
+
+            if (!isStaffNow) {
+                // Revocar permisos de administrador de inmediato si fue quitado o bajado a Cliente
+                const hadAdmin = Boolean(rawAdmin);
+                if (hadAdmin) {
+                    try {
+                        localStorage.removeItem(STORAGE_SESSION_KEY);
+                        sessionStorage.removeItem(STORAGE_SESSION_KEY);
+                    } catch (_) {}
+                }
+                if (rawClient && rawClient.user) {
+                    const nextRole = 'cliente';
+                    const nextTier = (record && record.clientTier) ? record.clientTier : (rawClient.user.clientTier || 'regular');
+                    if (rawClient.user.role !== nextRole || rawClient.user.clientTier !== nextTier) {
+                        rawClient.user.role = nextRole;
+                        rawClient.user.clientTier = nextTier;
+                        try { localStorage.setItem(STORAGE_CLIENT_SESSION_KEY, JSON.stringify(rawClient)); } catch (_) {}
+                    }
+                }
+                syncGodModeTriggerVisibility();
+                renderHeaderUserBadge();
+                if (window.DesktopHeader && typeof window.DesktopHeader.renderAccount === 'function') {
+                    window.DesktopHeader.renderAccount();
+                }
+                if (hadAdmin || prevClientRole === 'superadmin' || prevClientRole === 'colaborador') {
+                    enforceAdminExitIfNeeded('Tus permisos de administrador fueron revocados.');
+                }
+                return;
+            }
+
+            // Caso 2: Sigue siendo staff (superadmin o colaborador) -> sincronizar rol exacto (ej: bajado de superadmin a colaborador)
+            const newRole = record.role;
+            let roleChanged = false;
+
+            if (rawAdmin && rawAdmin.user) {
+                if (rawAdmin.user.role !== newRole || (record.nombre && rawAdmin.user.nombre !== record.nombre)) {
+                    rawAdmin.user.role = newRole;
+                    if (record.nombre) rawAdmin.user.nombre = record.nombre;
+                    if (record.picture) rawAdmin.user.picture = record.picture;
+                    writeRawAdminSession(rawAdmin);
+                    roleChanged = (prevAdminRole !== newRole);
+                }
+            } else {
+                // Si tenía sesión pública y fue promovido recientemente a staff, activar su sesión admin
+                setSession(record, true);
+                roleChanged = true;
+            }
+
+            if (rawClient && rawClient.user) {
+                if (rawClient.user.role !== newRole || (record.clientTier && rawClient.user.clientTier !== record.clientTier)) {
+                    rawClient.user.role = newRole;
+                    if (record.clientTier) rawClient.user.clientTier = record.clientTier;
+                    try { localStorage.setItem(STORAGE_CLIENT_SESSION_KEY, JSON.stringify(rawClient)); } catch (_) {}
+                    roleChanged = true;
+                }
+            }
+
+            syncGodModeTriggerVisibility();
+            renderHeaderUserBadge();
+            if (window.DesktopHeader && typeof window.DesktopHeader.renderAccount === 'function') {
+                window.DesktopHeader.renderAccount();
+            }
+
+            // Si está dentro del Panel Admin y cambió su rol o la matriz de permisos, re-aplicar restricciones al instante
+            const adminView = document.getElementById('view-admin');
+            if (adminView && adminView.classList.contains('active') && typeof window.renderAdminUX === 'function') {
+                if (roleChanged || newRole === 'colaborador') {
+                    window.renderAdminUX();
+                }
+            }
+        } finally {
+            isRevalidatingSession = false;
+        }
     }
 
     function isAuthenticated() {
@@ -255,6 +670,7 @@
         let user = users.find(u => (u.email || '').trim().toLowerCase() === cleanEmail);
 
         if (!user) {
+            clearSession();
             return {
                 success: false,
                 message: `La cuenta de Google "${cleanEmail}" no está en el equipo administrativo. Si sos cliente, podés iniciar sesión desde la tienda.`
@@ -262,26 +678,37 @@
         }
 
         if (user.status === 'suspendido') {
+            clearSession();
             return { success: false, message: 'Esta cuenta se encuentra suspendida. Contactá al SuperAdmin.' };
         }
 
         if (user.role !== 'superadmin' && user.role !== 'colaborador') {
+            clearSession();
             return {
                 success: false,
                 message: `La cuenta "${cleanEmail}" está registrada como Cliente. No posee permisos de acceso al Panel de Control.`
             };
         }
 
-        // Actualizar foto y nombre verificados
+        // Actualizar foto y nombre verificados sin sobrescribir roles en la nube
+        let infoChanged = false;
         if (displayName && (!user.nombre || user.nombre === 'Yonatan Orellana')) {
             user.nombre = displayName;
+            infoChanged = true;
         }
-        if (photoURL) {
+        if (photoURL && user.picture !== photoURL) {
             user.picture = photoURL;
+            infoChanged = true;
+        }
+        if (infoChanged) {
+            try { localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(users)); } catch (_) {}
+            registerClientUserInCloud(cleanEmail, user.nombre, user.telefono || '', user.picture || '').catch(() => {});
         }
 
-        saveStoredUsers(users);
         const session = setSession(user, rememberMe);
+        if (!session) {
+            return { success: false, message: 'No se pudo iniciar la sesión administrativa.' };
+        }
         return { success: true, user: session.user };
     }
 
@@ -306,6 +733,9 @@
         if (!fbUser || !fbUser.email) {
             throw new Error('Google no devolvió un correo electrónico verificado.');
         }
+
+        // SIEMPRE traer la lista fresca de roles desde Cloudflare KV antes de autorizar
+        await syncUsersFromCloud(true);
 
         const check = verifyAuthorizedUser(fbUser.email, fbUser.displayName, fbUser.photoURL, rememberMe);
         if (!check.success) {
@@ -604,22 +1034,23 @@
         // Procesar resultado si volvió de un redirect
         auth.getRedirectResult().catch(() => {});
 
-        auth.onAuthStateChanged((fbUser) => {
+        auth.onAuthStateChanged(async (fbUser) => {
             if (fbUser && fbUser.email) {
                 const cleanEmail = fbUser.email.trim().toLowerCase();
-                const users = getStoredUsers();
-                let userRecord = users.find(u => (u.email || '').trim().toLowerCase() === cleanEmail);
+                // SIEMPRE esperar los roles frescos desde Cloudflare KV antes de conceder o mantener permisos
+                const users = await syncUsersFromCloud(false);
+                let userRecord = users.find(u => u && (u.email || '').trim().toLowerCase() === cleanEmail);
 
-                // Si es usuario nuevo en la tienda pública, se registra como cliente por defecto
+                // Si es usuario nuevo en la tienda pública, se registra como cliente de forma segura en la nube
                 if (!userRecord && !window.location.pathname.includes('/pedidos/admin.html')) {
-                    userRecord = registerClientUser(cleanEmail, fbUser.displayName || 'Cliente', '', fbUser.photoURL || '');
+                    userRecord = await registerClientUserInCloud(cleanEmail, fbUser.displayName || 'Cliente', '', fbUser.photoURL || '');
                 }
 
                 if (userRecord && userRecord.status !== 'suspendido') {
-                    // Sincronizar siempre la foto actualizada de Google
+                    // Sincronizar foto actualizada de Google sin sobrescribir roles en la nube
                     if (fbUser.photoURL && userRecord.picture !== fbUser.photoURL) {
                         userRecord.picture = fbUser.photoURL;
-                        saveStoredUsers(users);
+                        registerClientUserInCloud(cleanEmail, userRecord.nombre || fbUser.displayName || 'Cliente', userRecord.telefono || '', fbUser.photoURL).catch(() => {});
                     }
 
                     const resolvedPicture = fbUser.photoURL || userRecord.picture || '';
@@ -627,13 +1058,20 @@
 
                     if (isStaff) {
                         const existingSession = getSession();
-                        if (!existingSession || (resolvedPicture && existingSession.user.picture !== resolvedPicture)) {
+                        if (!existingSession
+                            || existingSession.user.role !== userRecord.role
+                            || (resolvedPicture && existingSession.user.picture !== resolvedPicture)) {
                             verifyAuthorizedUser(fbUser.email, fbUser.displayName, resolvedPicture, true);
                             renderHeaderUserBadge();
                         }
+                    } else {
+                        // CRÍTICO: Si el usuario ya NO es SuperAdmin ni Colaborador, revocar su sesión admin al instante
+                        clearSession();
+                        renderHeaderUserBadge();
+                        enforceAdminExitIfNeeded('Tus permisos de administrador fueron revocados.');
                     }
 
-                    // Mantener sesión pública de tienda sincronizada
+                    // Mantener sesión pública de tienda sincronizada con el rol REAL de la nube
                     const publicSession = {
                         user: {
                             id: userRecord.id,
@@ -650,6 +1088,7 @@
                         localStorage.setItem(STORAGE_CLIENT_SESSION_KEY, JSON.stringify(publicSession));
                     } catch (e) {}
 
+                    syncGodModeTriggerVisibility();
                     syncClientProfileFromCloud(publicSession.user);
                     if (window.CarritoModule && typeof window.CarritoModule.syncFromCloud === 'function') {
                         window.CarritoModule.syncFromCloud(publicSession.user);
@@ -662,8 +1101,13 @@
                     if (myOrdersEl && myOrdersEl.classList.contains('active') && window.MyOrders) {
                         window.MyOrders.render();
                     }
-                } else if (window.location.pathname.includes('/pedidos/admin.html')) {
-                    auth.signOut().catch(() => {});
+                } else {
+                    clearSession();
+                    try { localStorage.removeItem(STORAGE_CLIENT_SESSION_KEY); } catch (_) {}
+                    if (window.location.pathname.includes('/pedidos/admin.html')) {
+                        auth.signOut().catch(() => {});
+                        enforceAdminExitIfNeeded('No tenés permisos para acceder al panel de pedidos.');
+                    }
                 }
             }
         });
@@ -690,13 +1134,14 @@
                 createdAt: new Date().toISOString()
             };
             users.push(existing);
-            saveStoredUsers(users);
+            try { localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(users)); } catch (_) {}
         } else {
-            let changed = false;
-            if (nombre && (!existing.nombre || existing.nombre === 'Cliente')) { existing.nombre = nombre; changed = true; }
-            if (picture && existing.picture !== picture) { existing.picture = picture; changed = true; }
-            if (changed) saveStoredUsers(users);
+            if (nombre && (!existing.nombre || existing.nombre === 'Cliente')) existing.nombre = nombre;
+            if (picture && existing.picture !== picture) existing.picture = picture;
+            try { localStorage.setItem(STORAGE_USERS_KEY, JSON.stringify(users)); } catch (_) {}
         }
+        // Sincronizar de forma segura en Cloudflare sin pisar roles ajenos
+        registerClientUserInCloud(cleanEmail, nombre, telefono, picture).catch(() => {});
         return existing;
     }
 
@@ -706,6 +1151,24 @@
             if (raw) {
                 const parsed = JSON.parse(raw);
                 if (parsed && parsed.expiresAt && Date.now() < parsed.expiresAt && parsed.user) {
+                    // Contrastar siempre el rol y estado actual contra latarima_admin_users (anti-permisos fantasma)
+                    const cleanEmail = (parsed.user.email || '').trim().toLowerCase();
+                    if (cleanEmail) {
+                        const users = getStoredUsers();
+                        const record = users.find(u => u && (u.email || '').trim().toLowerCase() === cleanEmail);
+                        if (record && record.status === 'suspendido') {
+                            localStorage.removeItem(STORAGE_CLIENT_SESSION_KEY);
+                            clearSession();
+                            return null;
+                        }
+                        const liveRole = record ? (record.role || 'cliente') : 'cliente';
+                        const liveTier = record ? (record.clientTier || 'regular') : (parsed.user.clientTier || 'regular');
+                        if (parsed.user.role !== liveRole || parsed.user.clientTier !== liveTier) {
+                            parsed.user.role = liveRole;
+                            parsed.user.clientTier = liveTier;
+                            try { localStorage.setItem(STORAGE_CLIENT_SESSION_KEY, JSON.stringify(parsed)); } catch (_) {}
+                        }
+                    }
                     return parsed.user;
                 } else {
                     localStorage.removeItem(STORAGE_CLIENT_SESSION_KEY);
@@ -751,24 +1214,30 @@
             throw new Error('No se recibió un correo electrónico válido.');
         }
 
+        // Traer SIEMPRE roles actualizados desde Cloudflare KV antes de evaluar permisos
         const cleanEmail = fbUser.email.trim().toLowerCase();
-        const users = getStoredUsers();
-        let userRecord = users.find(u => (u.email || '').trim().toLowerCase() === cleanEmail);
+        const users = await syncUsersFromCloud(true);
+        let userRecord = users.find(u => u && (u.email || '').trim().toLowerCase() === cleanEmail);
 
         if (!userRecord) {
-            userRecord = registerClientUser(cleanEmail, fbUser.displayName || 'Cliente', '', fbUser.photoURL || '');
+            userRecord = await registerClientUserInCloud(cleanEmail, fbUser.displayName || 'Cliente', '', fbUser.photoURL || '');
         } else {
             if (userRecord.status === 'suspendido') {
+                clearSession();
                 await auth.signOut().catch(() => {});
                 throw new Error('Esta cuenta se encuentra suspendida.');
             }
             if (fbUser.photoURL && userRecord.picture !== fbUser.photoURL) {
                 userRecord.picture = fbUser.photoURL;
-                saveStoredUsers(users);
+                registerClientUserInCloud(cleanEmail, userRecord.nombre || fbUser.displayName || 'Cliente', userRecord.telefono || '', fbUser.photoURL).catch(() => {});
             }
         }
 
-        // Si es SuperAdmin o Colaborador, también creamos la sesión admin automática
+        if (!userRecord) {
+            userRecord = { id: 'usr_cli_' + Date.now(), nombre: fbUser.displayName || 'Usuario', email: cleanEmail, role: 'cliente', clientTier: 'regular', picture: fbUser.photoURL || '' };
+        }
+
+        // Si es SuperAdmin o Colaborador, creamos sesión admin; de lo contrario la limpiamos SIEMPRE
         if (userRecord.role === 'superadmin' || userRecord.role === 'colaborador') {
             setSession(userRecord, true);
         } else {
@@ -978,9 +1447,17 @@
     window.AdminAuth = {
         isAuthenticated,
         getCurrentUser,
+        getUser: getCurrentUser,
         getPublicUser,
         getClientUser,
         getSession,
+        getAdminSession: getSession,
+        hasPermission,
+        canAccessAdminTab,
+        getFirstAllowedAdminTab,
+        getRolePermissions,
+        saveRolePermissions,
+        revalidateCurrentSession,
         loginWithGooglePopup,
         loginPublicStoreWithGoogle,
         logout,
@@ -998,7 +1475,7 @@
     };
 
     document.addEventListener('DOMContentLoaded', () => {
-        syncUsersFromCloud();
+        syncUsersFromCloud(true);
         initAuthListener();
         syncGodModeTriggerVisibility();
         if (isAuthenticated()) {
@@ -1010,6 +1487,16 @@
             if (window.CarritoModule && typeof window.CarritoModule.syncFromCloud === 'function') {
                 window.CarritoModule.syncFromCloud(bootPublicUser);
             }
+        }
+    });
+
+    // Revalidar roles en vivo al volver a la pestaña (revoca permisos al instante sin necesitar F5)
+    window.addEventListener('focus', () => {
+        syncUsersFromCloud(false).catch(() => {});
+    });
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+            syncUsersFromCloud(false).catch(() => {});
         }
     });
 })();

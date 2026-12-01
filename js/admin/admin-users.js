@@ -388,6 +388,23 @@
             <!-- SUBTAB 3: MATRIZ DE PERMISOS POR ROL (RBAC) -->
             <!-- ======================================================== -->
             <div id="users-subtab-matrix" style="display: ${activeSubtab === 'matrix' ? 'block' : 'none'};">
+                ${(() => {
+                    const perms = (window.AdminAuth && typeof window.AdminAuth.getRolePermissions === 'function')
+                        ? window.AdminAuth.getRolePermissions().colaborador
+                        : { orders: true, catalog: true, workshop: true, offers: false, design: false, payments: false, shipping: false, users: false, settings: false, godmode: false };
+                    const rows = [
+                        { key: 'orders', label: '📝 Gestión de Pedidos & Presupuestos' },
+                        { key: 'catalog', label: '📦 Catálogo (Productos, Categorías, Editor Masivo)' },
+                        { key: 'workshop', label: '🏭 Taller (Cortes de Madera & Cajones)' },
+                        { key: 'offers', label: '🏷️ Ofertas, Combos & Descuentos' },
+                        { key: 'design', label: '🎨 Diseño de Páginas & Notificaciones' },
+                        { key: 'payments', label: '💳 Métodos de Pago & Finanzas' },
+                        { key: 'shipping', label: '🚚 Tarifas de Envío & Zonas' },
+                        { key: 'users', label: '👥 Usuarios & Permisos' },
+                        { key: 'settings', label: '⚙️ Ajustes del Negocio & Publicación' },
+                        { key: 'godmode', label: '⚡ Modo Dios (Edición Visual en Vivo)' }
+                    ];
+                    return `
                 <div class="admin-card" style="background: var(--admin-surface); border: 1px solid var(--admin-border-color); border-radius: var(--admin-radius-md); padding: 1.25rem; margin-bottom: 1.25rem;">
                     <header class="admin-page-header" style="margin-bottom: 1rem;">
                         <h3 class="admin-header-title">
@@ -396,7 +413,7 @@
                         </h3>
                     </header>
                     <p style="font-size: 0.82rem; color: var(--admin-text-muted); margin-bottom: 1rem;">
-                        Configurá a qué secciones del Panel Admin tiene acceso cada rol. Los <strong>SuperAdmin</strong> poseen acceso 100% incondicional.
+                        Configurá a qué secciones del Panel Admin tiene acceso cada rol. Los <strong>SuperAdmin</strong> poseen acceso 100% incondicional y los cambios se sincronizan en vivo en la nube.
                     </p>
 
                     <div class="admin-table-wrapper">
@@ -410,69 +427,23 @@
                                 </tr>
                             </thead>
                             <tbody>
+                                ${rows.map(r => `
                                 <tr>
-                                    <td><strong>📊 Dashboard & Métricas</strong></td>
+                                    <td><strong>${r.label}</strong></td>
                                     <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked style="accent-color: #2563eb;"></td>
+                                    <td style="text-align: center;"><input type="checkbox" class="rbac-colab-perm-chk" data-perm="${r.key}" ${perms[r.key] ? 'checked' : ''} style="accent-color: #2563eb; cursor: pointer;"></td>
                                     <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>📦 Catálogo (Productos & Categorías)</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>📝 Gestión de Pedidos & Logística</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>🏭 Control de Stock & Escáner PC</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>🏷️ Ofertas, Combos & Descuentos</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>💳 Métodos de Pago & Finanzas</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>🚚 Tarifas de Envío & Zonas</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>👥 Usuarios & Permisos</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>⚙️ Ajustes del Negocio & Publicación</strong></td>
-                                    <td style="text-align: center;"><input type="checkbox" checked disabled style="accent-color: #dc2626;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" style="accent-color: #2563eb;"></td>
-                                    <td style="text-align: center;"><input type="checkbox" disabled style="accent-color: #94a3b8;"></td>
-                                </tr>
+                                </tr>`).join('')}
                             </tbody>
                         </table>
                     </div>
                     <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
-                        <button type="button" onclick="alert('¡Matriz de permisos por rol guardada!')" class="btn-primary">
+                        <button type="button" id="btn-save-rbac-matrix" class="btn-primary">
                             <span class="material-symbols-outlined">save</span> Guardar Matriz de Permisos
                         </button>
                     </div>
-                </div>
+                </div>`;
+                })()}
             </div>
 
             <!-- Modal Editor de Usuario / Miembro -->
@@ -534,6 +505,23 @@
                 </div>
             </div>
         `;
+
+        // Bind events: Guardar Matriz de Permisos por Rol (RBAC en vivo)
+        document.getElementById("btn-save-rbac-matrix")?.addEventListener("click", () => {
+            const colabPerms = {};
+            container.querySelectorAll(".rbac-colab-perm-chk").forEach(chk => {
+                const key = chk.getAttribute("data-perm");
+                if (key) colabPerms[key] = Boolean(chk.checked);
+            });
+            if (window.AdminAuth && typeof window.AdminAuth.saveRolePermissions === "function") {
+                window.AdminAuth.saveRolePermissions({ colaborador: colabPerms });
+            }
+            if (typeof window.showAdminToast === "function") {
+                window.showAdminToast("☁️ Matriz de permisos guardada y sincronizada en vivo");
+            } else {
+                alert("¡Matriz de permisos guardada y sincronizada en la nube!");
+            }
+        });
 
         // Bind events: Nuevo Miembro del Equipo
         document.getElementById("btn-admin-add-team")?.addEventListener("click", () => {
