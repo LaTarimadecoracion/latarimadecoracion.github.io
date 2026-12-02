@@ -1,20 +1,20 @@
 {
-    "name": "La Tarima",
+    "name": "La Tarima Decoración",
     "short_name": "La Tarima",
-    "description": "Carpintería Online - Diseño en madera para tu hogar",
+    "description": "Carpintería y fábrica de muebles de madera directo de fábrica en Hurlingham, Buenos Aires.",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#FAF9F6",
     "theme_color": "#FAF9F6",
     "icons": [
         {
-            "src": "img/logo_provisional.png",
+            "src": "favicon-192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any maskable"
         },
         {
-            "src": "img/logo_provisional.png",
+            "src": "favicon-512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"

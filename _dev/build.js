@@ -150,7 +150,7 @@ async function build() {
 
     // 2. Copiar archivos raíz sueltos (incluyendo verificación de Google Search Console google*.html)
     const googleVerifyFiles = fs.readdirSync(srcDir).filter(f => /^google[a-z0-9]+\.html$/i.test(f));
-    const rootFiles = ['favicon.ico', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js', ...googleVerifyFiles];
+    const rootFiles = ['favicon.ico', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js', ...googleVerifyFiles];
     for (const file of rootFiles) {
         const fileSrc = path.join(srcDir, file);
         if (fs.existsSync(fileSrc)) {
