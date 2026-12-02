@@ -1721,9 +1721,10 @@
                             if (window.TarimaShortener && typeof window.TarimaShortener.encodeShortCode === 'function') {
                                 const shortCode = window.TarimaShortener.encodeShortCode(item.id, item.acabado, item.medida, item.opcion, true);
                                 if (shortCode) {
-                                    const origin = window.location.origin;
-                                    const path = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '');
-                                    itemUrlStr = `\n   Foto / Ficha: ${origin}${path}/p/${shortCode}.html`;
+                                    const publicOrigin = (/^https:\/\//i.test(window.location.origin) && !/localhost|127\.0\.0\.1|192\.168\./i.test(window.location.origin))
+                                        ? (window.location.origin + window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, ''))
+                                        : 'https://latarimadecoracion.github.io';
+                                    itemUrlStr = `\n   Link: ${publicOrigin}/p/${shortCode}.html`;
                                 }
                             }
                         } catch(e) {}
@@ -1892,9 +1893,10 @@
                         ].join(':');
                     }).join(';');
 
-                    const origin = window.location.origin;
-                    const path = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '');
-                    const shareUrl = `${origin}${path}/?cart=${encodedCart}`;
+                    const publicOrigin = (/^https:\/\//i.test(window.location.origin) && !/localhost|127\.0\.0\.1|192\.168\./i.test(window.location.origin))
+                        ? (window.location.origin + window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, ''))
+                        : 'https://latarimadecoracion.github.io';
+                    const shareUrl = `${publicOrigin}/?cart=${encodedCart}`;
 
                     // Armar texto de presupuesto completo
                     let lines = [];
@@ -1931,7 +1933,7 @@
                             if (window.TarimaShortener && typeof window.TarimaShortener.encodeShortCode === 'function') {
                                 const shortCode = window.TarimaShortener.encodeShortCode(item.id, item.acabado, item.medida, item.opcion, false);
                                 if (shortCode) {
-                                    itemUrlStr = `\n   Ver foto/ficha: ${origin}${path}/p/${shortCode}.html`;
+                                    itemUrlStr = `\n   Link: ${publicOrigin}/p/${shortCode}.html`;
                                 }
                             }
                         } catch(e) {}

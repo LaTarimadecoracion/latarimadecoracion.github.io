@@ -2310,134 +2310,185 @@
                     }
                 } catch(e) {}
 
+                // Dominio público garantizado (nunca enviar links con localhost:7000 por WhatsApp)
+                const publicBaseUrl = (/^https:\/\//i.test(window.location.origin) && !/localhost|127\.0\.0\.1|192\.168\./i.test(window.location.origin))
+                    ? (window.location.origin + window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, ''))
+                    : 'https://latarimadecoracion.github.io';
+
                 // Generar URL pública de seguimiento del pedido
-                let trackingPageUrl = '';
-                try {
-                    const origin = (/^https:\/\//i.test(window.location.origin) && !/localhost|127\.0\.0\.1|192\.168\./i.test(window.location.origin))
-                        ? (window.location.origin + window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, ''))
-                        : 'https://latarimadecoracion.github.io';
-                    trackingPageUrl = `${origin}/pedidos/index.html?id=${encodeURIComponent(trackingOrderId)}`;
-                } catch(e) {}
+                const trackingPageUrl = `${publicBaseUrl}/pedidos/index.html?id=${encodeURIComponent(trackingOrderId)}`;
+
+                // Helper para capitalizar nombres de provincia (ej: "BUENOS AIRES" -> "Buenos Aires", preservando "CABA")
+                const formatRegionLabel = (str) => {
+                    const clean = String(str || '').trim();
+                    if (!clean) return '';
+                    if (/^(caba|c\.a\.b\.a\.)$/i.test(clean)) return 'CABA';
+                    if (clean === clean.toUpperCase() && clean.length > 3) {
+                        const lowerWords = new Set(['de', 'del', 'la', 'las', 'los', 'y']);
+                        return clean.toLowerCase().split(/\s+/).map((w, idx) =>
+                            (idx > 0 && lowerWords.has(w)) ? w : (w.charAt(0).toUpperCase() + w.slice(1))
+                        ).join(' ');
+                    }
+                    return clean;
+                };
 
                 let msgLines = [];
-                msgLines.push(`Hola La Tarima. Adjunto el comprobante de pago de mi pedido #${trackingOrderId}.`);
+                msgLines.push(`Hola La Tarima. Adjunto el comprobante de pago de mi pedido *#${trackingOrderId}*.`);
+
+                // =========================================================
+                // 1. DATOS DEL PRODUCTO + LINK DE LA WEB
+                // =========================================================
                 msgLines.push('');
-                msgLines.push('Detalle de compra:');
-                if (productContext && productContext.medida && productContext.medida.includes('\n')) {
-                    msgLines.push('- Productos del Carrito:');
+                msgLines.push('*📦 Datos del producto:*');
+                const cartItemsList = productContext?.cartShippingContext?.cartItems;
+                if (Array.isArray(cartItemsList) && cartItemsList.length > 0) {
+                    cartItemsList.forEach(cItem => {
+                        const cQty = cItem.qty || 1;
+                        const cTitle = cItem.title || 'Producto';
+                        const cAcabado = (cItem.acabado && cItem.acabado !== 'Único') ? ` - ${cItem.acabado}` : '';
+                        const cSubParts = [];
+                        if (cItem.medida) cSubParts.push(cItem.medida);
+                        if (cItem.opcion) cSubParts.push(cItem.opcion);
+                        const cDetailStr = cSubParts.length > 0 ? ` (${cSubParts.join(' - ')})` : '';
+                        msgLines.push(`• ${cQty}x ${cTitle}${cAcabado}${cDetailStr}`);
+
+                        try {
+                            if (window.TarimaShortener && typeof window.TarimaShortener.encodeShortCode === 'function' && cItem.id) {
+                                const cCode = window.TarimaShortener.encodeShortCode(cItem.id, cItem.acabado || '', cItem.medida || '', cItem.opcion || '', true);
+                                if (cCode) {
+                                    msgLines.push(`  Link: ${publicBaseUrl}/p/${cCode}.html`);
+                                }
+                            }
+                        } catch(_) {}
+                    });
+                } else if (productContext && productContext.medida && productContext.medida.includes('\n')) {
                     const cartParts = productContext.medida.split('\n');
                     cartParts.forEach(part => {
                         if (part.startsWith('   ')) {
-                            msgLines.push(part);
+                            msgLines.push(`  ${part.trim()}`);
                         } else if (part.trim()) {
-                            msgLines.push(`  • ${part.trim()}`);
+                            msgLines.push(`• ${part.trim()}`);
                         }
                     });
                 } else if (isProductItem) {
                     const grupoName = productContext?.grupo?.acabado_name || '';
                     const medidaName = productContext?.medida || '';
                     const opcionName = productContext?.opcion || '';
-                    
-                    msgLines.push(`  • ${packQty > 1 ? `${packQty}x ` : '1x '}${offer.title}${grupoName && grupoName !== 'Único' ? ` - ${grupoName}` : ''}`);
-                    let singleDetails = [];
+                    const singleDetails = [];
                     if (medidaName) singleDetails.push(medidaName);
                     if (opcionName) singleDetails.push(opcionName);
-                    if (singleDetails.length > 0) {
-                        msgLines.push(`   ${singleDetails.join(' - ')}`);
-                    }
+                    const detailSuffix = singleDetails.length > 0 ? ` (${singleDetails.join(' - ')})` : '';
 
-                    // Enlace directo con foto / ficha del producto en WhatsApp
+                    msgLines.push(`• ${packQty > 1 ? `${packQty}x ` : '1x '}${offer.title}${grupoName && grupoName !== 'Único' ? ` - ${grupoName}` : ''}${detailSuffix}`);
+
+                    // Enlace público directo con foto / ficha del producto
                     try {
                         let itemProdUrl = '';
-                        if (window.TarimaShortener && typeof window.TarimaShortener.encodeShortCode === 'function') {
-                            const shortCode = window.TarimaShortener.encodeShortCode(offer.id, grupoName, medidaName, opcionName, true);
-                            if (shortCode) {
-                                const origin = window.location.origin;
-                                const path = window.location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '');
-                                itemProdUrl = `${origin}${path}/p/${shortCode}.html`;
-                            }
+                        if (productShortCode) {
+                            itemProdUrl = `${publicBaseUrl}/p/${productShortCode}.html`;
+                        } else if (window.TarimaShortener && typeof window.TarimaShortener.encodeShortCode === 'function' && offer?.id) {
+                            const sc = window.TarimaShortener.encodeShortCode(offer.id, grupoName, medidaName, opcionName, true);
+                            if (sc) itemProdUrl = `${publicBaseUrl}/p/${sc}.html`;
                         }
-                        if (!itemProdUrl && window.location.origin) {
-                            itemProdUrl = window.location.href;
+                        if (!itemProdUrl && offer?.id) {
+                            itemProdUrl = `${publicBaseUrl}/?prod=${encodeURIComponent(offer.id)}`;
                         }
                         if (itemProdUrl) {
-                            msgLines.push(`   Foto / Ficha: ${itemProdUrl}`);
+                            msgLines.push(`  Link: ${itemProdUrl}`);
                         }
                     } catch(e) {}
                 } else {
-                    msgLines.push(`  • Combo: ${itemDisplayName} ${packQty > 1 ? `(Pack x${packQty})` : ''}`);
-                }
-                if (info.transferDiscountVal > 0) {
-                    msgLines.push(`- Descuento Transferencia Directa (${info.transferDiscountPct}% OFF): -${formatCurr(info.transferDiscountVal)}`);
-                }
-                msgLines.push(`- Medio de pago: ${payMethodLabel}`);
-                msgLines.push(`- Monto total: ${finalPriceFormatted}`);
-                const isFacturaC = document.getElementById('chk-factura-c')?.checked || false;
-                if (isFacturaA) {
-                    msgLines.push('- Comprobante solicitado: Factura A (Responsable Inscripto)');
-                } else if (isFacturaC) {
-                    msgLines.push('- Comprobante solicitado: Factura C');
+                    msgLines.push(`• Combo: ${itemDisplayName}${packQty > 1 ? ` (Pack x${packQty})` : ''}`);
+                    if (offer?.id) {
+                        msgLines.push(`  Link: ${publicBaseUrl}/?offer=${encodeURIComponent(offer.id)}`);
+                    }
                 }
 
+                // =========================================================
+                // 2. DATOS DEL CLIENTE (COMPLETO PARA ENTREGA / ENVÍO)
+                // =========================================================
+                const shipDir = document.getElementById('pay-ship-dir')?.value.trim() || '';
+                const shipCp = document.getElementById('pay-ship-cp')?.value.trim() || '';
+                const shipCiudad = document.getElementById('pay-ship-ciudad')?.value.trim() || '';
+                const shipProv = formatRegionLabel(document.getElementById('pay-ship-provincia')?.value.trim() || '');
+                const shipEmail = document.getElementById('pay-ship-email')?.value.trim() || clientEmail || '';
+
+                msgLines.push('');
+                msgLines.push('*👤 Datos del cliente:*');
+                if (clientName) msgLines.push(`• Nombre: ${clientName}`);
+                if (clientPhone) msgLines.push(`• Teléfono: ${clientPhone}`);
+                if (shipEmail) msgLines.push(`• Correo: ${shipEmail}`);
+
+                if (isShipping) {
+                    msgLines.push(`• Entrega: Envío a domicilio (${window._checkoutSelectedShipLabel || 'A confirmar'})`);
+                    msgLines.push(`• Dirección: ${shipDir || 'No especificada'}`);
+                    if (shipCiudad || shipCp) {
+                        msgLines.push(`• Localidad: ${shipCiudad || 'No especificada'}${shipCp ? ` (CP ${shipCp})` : ''}`);
+                    }
+                    if (shipProv) msgLines.push(`• Provincia: ${shipProv}`);
+                } else {
+                    msgLines.push('• Entrega: Retiro por taller / local (Hurlingham)');
+                    // Si el cliente tiene domicilio cargado en su ficha, lo incluimos igual como referencia por si coordina envío
+                    if (shipDir) msgLines.push(`• Dirección registrada: ${shipDir}${shipCiudad ? `, ${shipCiudad}` : ''}${shipCp ? ` (CP ${shipCp})` : ''}${shipProv ? `, ${shipProv}` : ''}`);
+                }
+                if (userNotes) {
+                    msgLines.push(`• Aclaraciones: ${userNotes}`);
+                }
+
+                // =========================================================
+                // 3. DATOS DE FACTURACIÓN (SI ESTÁ DISPONIBLE)
+                // =========================================================
+                const isFacturaC = document.getElementById('chk-factura-c')?.checked || false;
                 if (isFacturaA || isFacturaC) {
                     const razon = document.getElementById('factura-razon-social')?.value.trim() || 'No especificado';
                     const dirFiscal = document.getElementById('factura-direccion-fiscal')?.value.trim() || 'No especificado';
-                    const provFiscal = document.getElementById('factura-provincia')?.value.trim() || 'No especificada';
+                    const provFiscal = formatRegionLabel(document.getElementById('factura-provincia')?.value.trim() || '');
                     const cuitEmp = document.getElementById('factura-cuit')?.value.trim() || 'No especificado';
                     const condIva = document.getElementById('factura-condicion-iva')?.value || 'Consumidor Final';
-                    
-                    msgLines.push('');
-                    const emailFiscal = document.getElementById('factura-email')?.value.trim() || 'No especificado';
+                    const emailFiscal = document.getElementById('factura-email')?.value.trim() || shipEmail || 'No especificado';
 
-                    msgLines.push(`Datos de facturación (${isFacturaA ? 'Factura A' : 'Factura C'}):`);
-                    msgLines.push(`- Entidad / Razón Social: ${razon}`);
-                    msgLines.push(`- Domicilio: ${dirFiscal}`);
-                    msgLines.push(`- Provincia: ${provFiscal}`);
-                    msgLines.push(`- CUIT: ${cuitEmp}`);
-                    msgLines.push(`- Condición frente al IVA: ${condIva}`);
-                    msgLines.push(`- Correo Facturación: ${emailFiscal}`);
+                    msgLines.push('');
+                    msgLines.push('*🧾 Datos de facturación:*');
+                    msgLines.push(`• Comprobante: ${isFacturaA ? 'Factura A (Responsable Inscripto)' : 'Factura C'}`);
+                    msgLines.push(`• Entidad / Razón Social: ${razon}`);
+                    msgLines.push(`• CUIT: ${cuitEmp}`);
+                    msgLines.push(`• Condición frente al IVA: ${condIva}`);
+                    msgLines.push(`• Domicilio fiscal: ${dirFiscal}${provFiscal ? `, ${provFiscal}` : ''}`);
+                    msgLines.push(`• Correo de facturación: ${emailFiscal}`);
                 }
+
+                // =========================================================
+                // 4. DESGLOSE DE PRECIOS, ENVÍO, DESCUENTOS Y PRECIO FINAL
+                // =========================================================
+                const isFreeShipSelected = isShipping && (window._checkoutSelectedShipCost === 0) && (window._checkoutSelectedShipLabel || '').toLowerCase().includes('gratis');
+                const shipCostStr = !isShipping
+                    ? '$ 0 (Retiro en taller)'
+                    : (window._checkoutSelectedShipCost > 0
+                        ? formatCurr(window._checkoutSelectedShipCost)
+                        : (isFreeShipSelected ? '¡ENVÍO GRATIS! ($ 0)' : 'A cotizar'));
 
                 msgLines.push('');
-                msgLines.push('Datos de entrega:');
-                if (isShipping) {
-                    const dir = document.getElementById('pay-ship-dir')?.value.trim() || 'No especificada';
-                    const cp = document.getElementById('pay-ship-cp')?.value.trim() || 'No especificado';
-                    const ciudad = document.getElementById('pay-ship-ciudad')?.value.trim() || 'No especificada';
-                    const prov = document.getElementById('pay-ship-provincia')?.value.trim() || 'No especificada';
-                    const email = document.getElementById('pay-ship-email')?.value.trim() || '';
-                    
-                    const isFreeShipSelected = (window._checkoutSelectedShipCost === 0) && (window._checkoutSelectedShipLabel || '').toLowerCase().includes('gratis');
-                    const shipCostStr = window._checkoutSelectedShipCost > 0
-                        ? formatCurr(window._checkoutSelectedShipCost)
-                        : (isFreeShipSelected ? '¡ENVÍO GRATIS! ($ 0)' : 'A cotizar');
-                    msgLines.push('- Método: Envío a domicilio / flete');
-                    msgLines.push(`- Envío: ${window._checkoutSelectedShipLabel || 'A confirmar'} — ${shipCostStr}`);
-                    msgLines.push(`- Dirección: ${dir}`);
-                    msgLines.push(`- CP: ${cp}`);
-                    msgLines.push(`- Localidad: ${ciudad}`);
-                    msgLines.push(`- Provincia: ${prov}`);
-                    if (email) msgLines.push(`- Correo: ${email}`);
-                } else {
-                    msgLines.push('- Método: Retiro por taller / local (Hurlingham)');
+                msgLines.push('*💰 Desglose de precios:*');
+                if (totalOfferVal > 0) {
+                    msgLines.push(`• Subtotal productos: ${formatCurr(totalOfferVal)}`);
                 }
-
-                if (clientName || clientPhone) {
-                    msgLines.push('');
-                    msgLines.push('Datos de contacto:');
-                    if (clientName) msgLines.push(`- Nombre: ${clientName}`);
-                    if (clientPhone) msgLines.push(`- Teléfono: ${clientPhone}`);
+                msgLines.push(`• Costo de envío${isShipping && window._checkoutSelectedShipLabel ? ` (${window._checkoutSelectedShipLabel})` : ''}: ${shipCostStr}`);
+                if (info.transferDiscountVal > 0) {
+                    msgLines.push(`• Descuento Transferencia Directa (${info.transferDiscountPct}% OFF): -${formatCurr(info.transferDiscountVal)}`);
                 }
-
-                if (userNotes) {
-                    msgLines.push('');
-                    msgLines.push('Aclaraciones:');
-                    msgLines.push(`- ${userNotes}`);
+                if (isFacturaA) {
+                    if (info.ivaVal > 0) msgLines.push(`• IVA (21%): +${formatCurr(Math.round(info.ivaVal))}`);
+                    if (info.iibbVal > 0) msgLines.push(`• Percepción IIBB (3.5%): +${formatCurr(Math.round(info.iibbVal))}`);
                 }
+                msgLines.push(`• Medio de pago: ${payMethodLabel}`);
+                msgLines.push(`• *Precio final: ${finalPriceFormatted}*`);
 
+                // =========================================================
+                // 5. LINK DEL PEDIDO
+                // =========================================================
                 if (trackingPageUrl) {
                     msgLines.push('');
-                    msgLines.push('Link de seguimiento de mi pedido:');
+                    msgLines.push('*🔗 Link del pedido:*');
                     msgLines.push(trackingPageUrl);
                 }
 
