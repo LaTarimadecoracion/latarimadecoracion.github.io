@@ -7,6 +7,195 @@
 
     let currentImportData = null;
     let isProcessing = false;
+    let activePreviewToken = 0;
+
+    // Umbral mínimo para considerar una foto "grande" (descarta miniaturas, íconos y muestras)
+    const MIN_LARGE_MAX_SIDE = 500;
+    const MIN_LARGE_MIN_SIDE = 250;
+
+    // Sufijos de miniatura / baja resolución conocidos en Mercado Libre
+    const ML_THUMB_SUFFIX_RE = /-(?:I|S|T|R|Q|N|V|W|E|G|C|Y|AB|AC|AD|B|M|P)\.(?:webp|jpe?g|png)(?:\?.*)?$/i;
+    const ML_LARGE_SUFFIX_RE = /-(?:O|F|L|Z)\.(?:webp|jpe?g|png)(?:\?.*)?$/i;
+
+    function extractMlAssetId(url) {
+        const m = String(url || '').match(/(\d{5,}-[A-Z]{2,4}\d+_\d{4,8})/i);
+        return m ? m[1].toUpperCase() : null;
+    }
+
+    function normalizeMlImageUrl(rawUrl) {
+        let u = String(rawUrl || '').trim()
+            .replace(/\\u002F/gi, '/')
+            .replace(/\\\//g, '/')
+            .replace(/&amp;/gi, '&')
+            .replace(/["'<>)\]]+$/, '');
+        if (!/^https?:\/\//i.test(u)) return '';
+        if (u.includes('frontend-assets') || u.includes('ui-navigation') || u.includes('/org-img/') || u.includes('/resources/')) {
+            return '';
+        }
+        return u;
+    }
+
+    function upgradeMlUrlToHighRes(url) {
+        const clean = normalizeMlImageUrl(url);
+        if (!clean) return '';
+        if (!clean.includes('mlstatic.com')) return clean;
+        const assetId = extractMlAssetId(clean);
+        if (assetId) {
+            // Formato oficial de máxima resolución de galería ML
+            const extMatch = clean.match(/\.(webp|jpe?g|png)(?:\?.*)?$/i);
+            const ext = extMatch ? extMatch[1].toLowerCase() : 'webp';
+            return `https://http2.mlstatic.com/D_NQ_NP_2X_${assetId}-F.${ext}`;
+        }
+        return clean.replace(/-[A-Z]{1,2}\.(webp|jpe?g|png)(\?.*)?$/i, '-O.$1');
+    }
+
+    function dedupeMlUrls(urlList, upgradeToHighRes = true) {
+        const seenKeys = new Set();
+        const result = [];
+        for (const raw of (urlList || [])) {
+            const clean = normalizeMlImageUrl(raw);
+            if (!clean) continue;
+            const finalUrl = upgradeToHighRes ? upgradeMlUrlToHighRes(clean) : clean;
+            const assetId = extractMlAssetId(finalUrl);
+            const key = assetId ? `ml:${assetId}` : finalUrl.split('?')[0];
+            if (!seenKeys.has(key)) {
+                seenKeys.add(key);
+                result.push(finalUrl);
+            }
+        }
+        return result;
+    }
+
+    /**
+     * Extrae SOLO las imágenes grandes de la galería principal del producto en el HTML de Mercado Libre.
+     * Ignora miniaturas (-R, -I, -S, -T, -Q, -V, -AB, D_Q_NP_), carruseles de otros productos y badges.
+     */
+    function extractLargeMlPicturesFromHtml(rawHtml) {
+        const html = String(rawHtml || '').replace(/\\u002F/gi, '/').replace(/\\\//g, '/');
+        const mainGalleryUrls = [];
+
+        // 1. PRIORIDAD MÁXIMA: atributo data-zoom (Mercado Libre SOLO lo pone en las fotos grandes de la galería principal)
+        const zoomRe = /data-zoom=["'](https:\/\/http2\.mlstatic\.com\/[^"']+)["']/gi;
+        let m;
+        while ((m = zoomRe.exec(html)) !== null) {
+            mainGalleryUrls.push(m[1]);
+        }
+
+        // 2. PRIORIDAD 2: bloque JSON "gallery":{"pictures":[...]} o "pictures":[{"id":"..."}] del producto principal
+        if (mainGalleryUrls.length === 0) {
+            const galleryBlockMatch = html.match(/"gallery"\s*:\s*\{[\s\S]{0,12000}?"pictures"\s*:\s*\[([\s\S]{0,15000}?)\]/i);
+            if (galleryBlockMatch && galleryBlockMatch[1]) {
+                const block = galleryBlockMatch[1];
+                const idRe = /"id"\s*:\s*"(\d{5,}-[A-Z]{2,4}\d+_\d{4,8})"/gi;
+                while ((m = idRe.exec(block)) !== null) {
+                    mainGalleryUrls.push(`https://http2.mlstatic.com/D_NQ_NP_2X_${m[1]}-F.webp`);
+                }
+                if (mainGalleryUrls.length === 0) {
+                    const urlRe = /https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^\s"'<>\)]+/gi;
+                    while ((m = urlRe.exec(block)) !== null) {
+                        if (!ML_THUMB_SUFFIX_RE.test(m[0])) mainGalleryUrls.push(m[0]);
+                    }
+                }
+            }
+        }
+
+        // 3. PRIORIDAD 3: etiquetas <img> exclusivas de la figura principal (ui-pdp-gallery__figure__image)
+        if (mainGalleryUrls.length === 0) {
+            const figRe = /<img[^>]+ui-pdp-gallery__figure__image[^>]+>/gi;
+            while ((m = figRe.exec(html)) !== null) {
+                const tag = m[0];
+                const srcM = tag.match(/(?:data-zoom|src)=["'](https:\/\/http2\.mlstatic\.com\/[^"']+)["']/i);
+                if (srcM && srcM[1] && !ML_THUMB_SUFFIX_RE.test(srcM[1])) {
+                    mainGalleryUrls.push(srcM[1]);
+                }
+            }
+        }
+
+        // 4. PRIORIDAD 4: JSON-LD "@type":"Product" -> "image"
+        if (mainGalleryUrls.length === 0) {
+            const ldRe = /<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi;
+            while ((m = ldRe.exec(html)) !== null) {
+                try {
+                    const obj = JSON.parse(m[1]);
+                    const items = Array.isArray(obj) ? obj : (Array.isArray(obj['@graph']) ? obj['@graph'] : [obj]);
+                    items.forEach(it => {
+                        if (it && it['@type'] === 'Product' && it.image) {
+                            const imgs = Array.isArray(it.image) ? it.image : [it.image];
+                            imgs.forEach(u => { if (typeof u === 'string') mainGalleryUrls.push(u); });
+                        }
+                    });
+                } catch (_) {}
+            }
+        }
+
+        if (mainGalleryUrls.length > 0) {
+            return dedupeMlUrls(mainGalleryUrls, true);
+        }
+
+        // 5. FALLBACK (si pegó un fragmento sin estructura de galería):
+        // Tomar únicamente URLs grandes (-O, -F, -L, 2X_) y descartar TODA miniatura conocida
+        const rawMatches = html.match(/https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^\s"'<>\)]+/gi) || [];
+        const largeOnly = rawMatches.filter(u => {
+            if (/D_Q_NP_/i.test(u)) return false;
+            if (ML_THUMB_SUFFIX_RE.test(u)) return false;
+            return ML_LARGE_SUFFIX_RE.test(u) || /D_NQ_NP_2X_/i.test(u);
+        });
+        return dedupeMlUrls(largeOnly, true);
+    }
+
+    // Mide las dimensiones reales (en píxeles) de cada imagen remota en el navegador
+    function probeImageDimensions(url) {
+        return new Promise((resolve) => {
+            const img = new Image();
+            let done = false;
+            const finish = (res) => {
+                if (done) return;
+                done = true;
+                resolve(res);
+            };
+            const timer = setTimeout(() => finish({ url, width: 0, height: 0, ok: false }), 7000);
+            img.onload = () => {
+                clearTimeout(timer);
+                finish({ url, width: img.naturalWidth || 0, height: img.naturalHeight || 0, ok: true });
+            };
+            img.onerror = () => {
+                clearTimeout(timer);
+                finish({ url, width: 0, height: 0, ok: false });
+            };
+            img.referrerPolicy = 'no-referrer';
+            img.src = url;
+        });
+    }
+
+    async function filterLargeImagesByRealSize(urls) {
+        const deduped = dedupeMlUrls(urls, false);
+        if (deduped.length === 0) return { large: [], discardedSmall: 0 };
+
+        const probed = await Promise.all(deduped.map(probeImageDimensions));
+        const large = [];
+        let discardedSmall = 0;
+
+        probed.forEach(item => {
+            if (!item.ok) {
+                // Si el navegador no pudo medirla (ej. bloqueo temporal), descartar si tiene sufijo de miniatura
+                if (!ML_THUMB_SUFFIX_RE.test(item.url) && !/D_Q_NP_/i.test(item.url)) {
+                    large.push({ url: item.url, width: 0, height: 0 });
+                } else {
+                    discardedSmall++;
+                }
+                return;
+            }
+            const maxSide = Math.max(item.width, item.height);
+            const minSide = Math.min(item.width, item.height);
+            if (maxSide >= MIN_LARGE_MAX_SIDE && minSide >= MIN_LARGE_MIN_SIDE) {
+                large.push({ url: item.url, width: item.width, height: item.height });
+            } else {
+                discardedSmall++;
+            }
+        });
+
+        return { large, discardedSmall };
+    }
 
     // Inicializar selector de categorías al cargar o abrir la pestaña
     window.populateMlTargetCategories = function() {
@@ -102,10 +291,8 @@
             price = parseFloat(priceMatch[1].replace(/\./g, '')) || 0;
         }
 
-        // 3. Extraer Imágenes de alta resolución
-        const imgMatches = rawHtml.match(/https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^\s"'<>\)]+/gi) || [];
-        const cleanPictures = [...new Set(imgMatches.map(u => u.replace(/-[A-Z]\.webp$/i, '-O.webp')))]
-            .filter(u => !u.includes('frontend-assets') && !u.includes('ui-navigation'));
+        // 3. Extraer ÚNICAMENTE las imágenes grandes de la galería principal (sin miniaturas ni relacionados)
+        const cleanPictures = extractLargeMlPicturesFromHtml(rawHtml);
 
         // 4. Extraer Descripción
         let description = '';
@@ -133,7 +320,7 @@
         };
 
         updatePreviewUI(currentImportData);
-        setStatus(`🎉 <b>¡Extracción 100% Completa!</b> Título: "${currentImportData.title}", Precio: $${price.toLocaleString('es-AR')}, ${cleanPictures.length} fotos detectadas en alta resolución.`, 'success');
+        setStatus(`🔍 <b>Verificando dimensiones reales...</b> Título: "${currentImportData.title}", Precio: $${price.toLocaleString('es-AR')}. Filtrando miniaturas automáticamente...`, 'info');
     };
 
     // Mensajes de estado
@@ -238,15 +425,12 @@
             extractedPrice = parseFloat(priceMatch[1].replace(/\./g, '')) || 0;
         }
 
-        // Extraer fotos desde el textarea de imágenes o del mismo texto
-        let foundPictures = [];
+        // Extraer fotos grandes desde el textarea de imágenes o del mismo texto (ignorando miniaturas)
         const combinedText = `${rawImages}\n${rawText}`;
         const imgUrls = combinedText.match(/https?:\/\/[^\s"'<>]+\.(webp|jpg|jpeg|png)(\?[^\s"'<>]*)?/gi) || [];
         const mlStaticUrls = combinedText.match(/https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^\s"'<>)]+/gi) || [];
-        
-        foundPictures = [...new Set([...imgUrls, ...mlStaticUrls])]
-            .map(u => u.replace(/-[A-Z]\.webp$/i, '-O.webp'))
-            .filter(Boolean);
+        const nonThumbUrls = [...imgUrls, ...mlStaticUrls].filter(u => !ML_THUMB_SUFFIX_RE.test(u) && !/D_Q_NP_/i.test(u));
+        const foundPictures = dedupeMlUrls(nonThumbUrls, true);
 
         currentImportData = {
             title: titleCandidate,
@@ -257,19 +441,89 @@
         };
 
         updatePreviewUI(currentImportData);
-        setStatus(`✅ Datos analizados: Título reconocido, precio $${extractedPrice.toLocaleString('es-AR')} y ${foundPictures.length} foto(s) listas.`, 'success');
+        setStatus(`🔍 Verificando tamaño real de ${foundPictures.length} foto(s)...`, 'info');
     };
 
-    // Actualizar tarjeta de previsualización
-    function updatePreviewUI(prod) {
+    // Renderizar la tira de miniaturas grandes con tamaño en px y botón quitar (×)
+    function renderFilteredPreviewGallery(photoItems, discardedSmall = 0) {
+        const imgEl = document.getElementById('ml-view-prev-img');
+        const countEl = document.getElementById('ml-view-prev-photos-count');
+        const thumbsEl = document.getElementById('ml-view-prev-thumbnails');
+
+        if (currentImportData) {
+            currentImportData.pictures = photoItems.map(p => p.url);
+            currentImportData._photoMeta = photoItems;
+        }
+
+        if (countEl) {
+            if (photoItems.length > 0) {
+                const discNote = discardedSmall > 0 ? ` · ${discardedSmall} miniatura(s) descartada(s)` : '';
+                countEl.textContent = `✅ ${photoItems.length} foto(s) grande(s) lista(s)${discNote}`;
+            } else {
+                countEl.textContent = discardedSmall > 0
+                    ? `⚠️ 0 fotos grandes (se descartaron ${discardedSmall} miniaturas pequeñas)`
+                    : `0 fotos remotas (podés agregarlas en el editor)`;
+            }
+        }
+
+        if (imgEl) {
+            imgEl.src = photoItems[0]?.url || 'img/logo_provisional.png';
+        }
+
+        if (thumbsEl) {
+            thumbsEl.innerHTML = '';
+            photoItems.forEach((item, idx) => {
+                const wrap = document.createElement('div');
+                wrap.style.cssText = 'position: relative; flex-shrink: 0; width: 64px; height: 64px; border-radius: 8px; overflow: hidden; border: 2px solid ' + (idx === 0 ? '#2563EB' : '#CBD5E1') + '; background: #FFF; cursor: pointer;';
+                wrap.title = idx === 0 ? 'Portada principal' : 'Clic para elegir como portada';
+
+                const thumb = document.createElement('img');
+                thumb.src = item.url;
+                thumb.referrerPolicy = 'no-referrer';
+                thumb.style.cssText = 'width: 100%; height: 100%; object-fit: cover; display: block;';
+                thumb.addEventListener('click', () => {
+                    if (idx === 0) return;
+                    const reordered = [...photoItems];
+                    const [picked] = reordered.splice(idx, 1);
+                    reordered.unshift(picked);
+                    renderFilteredPreviewGallery(reordered, discardedSmall);
+                });
+                wrap.appendChild(thumb);
+
+                if (item.width && item.height) {
+                    const dimBadge = document.createElement('span');
+                    dimBadge.textContent = `${item.width}×${item.height}`;
+                    dimBadge.style.cssText = 'position: absolute; left: 2px; bottom: 2px; background: rgba(15,23,42,0.78); color: #fff; font-size: 9px; font-weight: 700; padding: 1px 4px; border-radius: 4px; line-height: 1.2; pointer-events: none;';
+                    wrap.appendChild(dimBadge);
+                }
+
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.textContent = '×';
+                delBtn.title = 'Quitar esta foto';
+                delBtn.style.cssText = 'position: absolute; top: 2px; right: 2px; width: 18px; height: 18px; border-radius: 50%; border: none; background: rgba(220,38,38,0.92); color: #fff; font-size: 13px; font-weight: 900; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0;';
+                delBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const remaining = photoItems.filter((_, i) => i !== idx);
+                    renderFilteredPreviewGallery(remaining, discardedSmall);
+                });
+                wrap.appendChild(delBtn);
+
+                thumbsEl.appendChild(wrap);
+            });
+        }
+    }
+
+    // Actualizar tarjeta de previsualización (con filtrado real por dimensiones en píxeles)
+    async function updatePreviewUI(prod) {
         if (!prod) return;
+        const myToken = ++activePreviewToken;
 
         const card = document.getElementById('ml-view-preview-card');
         const badge = document.getElementById('ml-view-badge-status');
         const btnSave = document.getElementById('btn-ml-save-direct');
         const btnEditor = document.getElementById('btn-ml-open-in-editor');
 
-        const imgEl = document.getElementById('ml-view-prev-img');
         const titleIn = document.getElementById('ml-view-prev-title-input');
         const priceIn = document.getElementById('ml-view-prev-price-input');
         const descIn = document.getElementById('ml-view-prev-desc');
@@ -300,30 +554,26 @@
         if (priceIn) priceIn.value = prod.price || 0;
         if (descIn) descIn.value = prod.description || '';
 
-        const photos = Array.isArray(prod.pictures) ? prod.pictures : [];
-        if (countEl) {
-            countEl.textContent = photos.length > 0 
-                ? `${photos.length} fotos detectadas en alta resolución`
-                : `0 fotos remotas (podés agregarlas en el editor)`;
+        const rawPhotos = Array.isArray(prod.pictures) ? prod.pictures : [];
+        if (rawPhotos.length === 0) {
+            renderFilteredPreviewGallery([], 0);
+            return;
         }
 
-        if (imgEl) {
-            imgEl.src = photos[0] || 'img/logo_provisional.png';
-        }
+        if (countEl) countEl.textContent = `⏳ Filtrando miniaturas y verificando ${rawPhotos.length} foto(s)...`;
+        if (thumbsEl) thumbsEl.innerHTML = '';
 
-        if (thumbsEl) {
-            thumbsEl.innerHTML = '';
-            photos.slice(0, 8).forEach(url => {
-                const thumb = document.createElement('img');
-                thumb.src = url;
-                thumb.style.width = '42px';
-                thumb.style.height = '42px';
-                thumb.style.objectFit = 'cover';
-                thumb.style.borderRadius = '6px';
-                thumb.style.border = '1px solid #CBD5E1';
-                thumbsEl.appendChild(thumb);
-            });
-        }
+        const { large, discardedSmall } = await filterLargeImagesByRealSize(rawPhotos);
+        if (myToken !== activePreviewToken) return; // Llegó otro escaneo más reciente
+
+        renderFilteredPreviewGallery(large, discardedSmall);
+
+        const priceNum = Number(prod.price) || 0;
+        const discText = discardedSmall > 0 ? ` (se descartaron automáticamente ${discardedSmall} miniaturas pequeñas)` : '';
+        setStatus(
+            `🎉 <b>¡Extracción Lista!</b> "${prod.title || 'Producto'}", Precio: $${priceNum.toLocaleString('es-AR')} — <b>${large.length} foto(s) grande(s)</b>${discText}.`,
+            'success'
+        );
     }
 
     // Resetear formulario
@@ -394,15 +644,24 @@
 
             const coverImage = localImages[0] || photos[0] || 'img/logo_provisional.png';
 
-            // 2. Construir objeto de producto estándar
+            // 2. Construir objeto de producto estándar (incluyendo categories y last_modified para evitar fantasmas)
+            const catObj = (window.sessionProducts || []).find(c => c.id === targetCatId);
+            const rubro = catObj?.rubro || 'carpinteria';
+            const todosCatId = `${rubro}-todos`;
+            const productCategories = targetCatId === 'Borrador'
+                ? ['Borrador']
+                : Array.from(new Set([targetCatId, todosCatId]));
+
             const newProd = {
                 id: String(Date.now()),
                 title: titleVal,
                 description: descVal,
                 image: coverImage,
                 order: 0,
-                visible: true,
+                visible: targetCatId !== 'Borrador',
                 primaryCatId: targetCatId,
+                categories: productCategories,
+                last_modified: Date.now(),
                 acabados_groups: [
                     {
                         acabado_name: 'Estándar',
@@ -428,18 +687,18 @@
             };
 
             // 3. Insertar en sessionProducts
-            const catObj = (window.sessionProducts || []).find(c => c.id === targetCatId);
             if (catObj) {
                 if (!catObj.products) catObj.products = [];
                 catObj.products.unshift(newProd);
             }
 
-            // También agregar a la categoría "todos" del rubro
-            const rubro = catObj?.rubro || 'carpinteria';
-            const todosCat = (window.sessionProducts || []).find(c => c.id === `${rubro}-todos`);
-            if (todosCat) {
-                if (!todosCat.products) todosCat.products = [];
-                todosCat.products.unshift(newProd);
+            // También agregar a la categoría "todos" del rubro (excepto Borrador)
+            if (targetCatId !== 'Borrador') {
+                const todosCat = (window.sessionProducts || []).find(c => c.id === todosCatId);
+                if (todosCat) {
+                    if (!todosCat.products) todosCat.products = [];
+                    todosCat.products.unshift(newProd);
+                }
             }
 
             // 4. Guardar producto individual en el servidor

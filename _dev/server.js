@@ -1092,7 +1092,19 @@ app.post('/api/scrape-ml-product', async (req, res) => {
                     productData.permalink = item.permalink || url;
 
                     if (Array.isArray(item.pictures)) {
-                        productData.pictures = item.pictures.map(p => p.secure_url || p.url).filter(Boolean);
+                        productData.pictures = item.pictures
+                            .filter(p => {
+                                const sizeStr = String(p.max_size || p.size || '');
+                                const sm = sizeStr.match(/(\d+)\s*x\s*(\d+)/i);
+                                if (sm) {
+                                    const w = Number(sm[1]) || 0;
+                                    const h = Number(sm[2]) || 0;
+                                    if (Math.max(w, h) < 500 || Math.min(w, h) < 250) return false;
+                                }
+                                return true;
+                            })
+                            .map(p => p.secure_url || p.url)
+                            .filter(Boolean);
                     }
 
                     // Obtener descripción si está disponible
@@ -1137,10 +1149,43 @@ app.post('/api/scrape-ml-product', async (req, res) => {
                                 productData.price = parseFloat(priceMatch[1]) || 0;
                             }
 
-                            const imgMatches = html.match(/https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^"'\s)]+/gi) || [];
-                            if (imgMatches.length > 0) {
-                                productData.pictures = [...new Set(imgMatches.map(u => u.replace(/-[A-Z]\.webp$/i, '-O.webp')))].slice(0, 10);
+                            const normHtml = html.replace(/\\u002F/gi, '/').replace(/\\\//g, '/');
+                            const mlThumbRe = /-(?:I|S|T|R|Q|N|V|W|E|G|C|Y|AB|AC|AD|B|M|P)\.(?:webp|jpe?g|png)(?:\?.*)?$/i;
+                            const mlLargeRe = /-(?:O|F|L|Z)\.(?:webp|jpe?g|png)(?:\?.*)?$/i;
+                            const picked = [];
+                            let zm;
+                            const zoomRe = /data-zoom=["'](https:\/\/http2\.mlstatic\.com\/[^"']+)["']/gi;
+                            while ((zm = zoomRe.exec(normHtml)) !== null) picked.push(zm[1]);
+                            if (picked.length === 0) {
+                                const gb = normHtml.match(/"gallery"\s*:\s*\{[\s\S]{0,12000}?"pictures"\s*:\s*\[([\s\S]{0,15000}?)\]/i);
+                                if (gb && gb[1]) {
+                                    const idRe = /"id"\s*:\s*"(\d{5,}-[A-Z]{2,4}\d+_\d{4,8})"/gi;
+                                    while ((zm = idRe.exec(gb[1])) !== null) {
+                                        picked.push(`https://http2.mlstatic.com/D_NQ_NP_2X_${zm[1]}-F.webp`);
+                                    }
+                                }
                             }
+                            if (picked.length === 0) {
+                                const rawMatches = normHtml.match(/https:\/\/http2\.mlstatic\.com\/D_NQ_NP_[^"'\s)]+/gi) || [];
+                                rawMatches.forEach(u => {
+                                    if (!/D_Q_NP_/i.test(u) && !mlThumbRe.test(u) && (mlLargeRe.test(u) || /D_NQ_NP_2X_/i.test(u))) {
+                                        picked.push(u);
+                                    }
+                                });
+                            }
+                            const seenMlIds = new Set();
+                            productData.pictures = picked.map(u => {
+                                const idM = u.match(/(\d{5,}-[A-Z]{2,4}\d+_\d{4,8})/i);
+                                const extM = u.match(/\.(webp|jpe?g|png)(?:\?.*)?$/i);
+                                const ext = extM ? extM[1].toLowerCase() : 'webp';
+                                return idM ? `https://http2.mlstatic.com/D_NQ_NP_2X_${idM[1]}-F.${ext}` : u;
+                            }).filter(u => {
+                                const idM = u.match(/(\d{5,}-[A-Z]{2,4}\d+_\d{4,8})/i);
+                                const key = idM ? idM[1].toUpperCase() : u.split('?')[0];
+                                if (seenMlIds.has(key)) return false;
+                                seenMlIds.add(key);
+                                return true;
+                            }).slice(0, 15);
 
                             if (productData.title) fetchSuccess = true;
                         }
@@ -1217,6 +1262,9 @@ app.post('/api/download-remote-images', async (req, res) => {
         });
 
         const savedRelativePaths = [];
+        let skippedSmallCount = 0;
+        const MIN_MAX_SIDE = 500;
+        const MIN_SHORT_SIDE = 250;
 
         for (let i = 0; i < images.length; i++) {
             const imgUrl = images[i];
@@ -1227,6 +1275,17 @@ app.post('/api/download-remote-images', async (req, res) => {
                 if (!imgRes.ok) continue;
 
                 const buffer = Buffer.from(await imgRes.arrayBuffer());
+
+                // Guardia real de dimensiones: descartar miniaturas / íconos pequeños antes de guardar
+                const meta = await sharp(buffer).metadata();
+                const w = Number(meta && meta.width) || 0;
+                const h = Number(meta && meta.height) || 0;
+                if (Math.max(w, h) < MIN_MAX_SIDE || Math.min(w, h) < MIN_SHORT_SIDE) {
+                    skippedSmallCount++;
+                    console.log(`🚫 Miniatura descartada automáticamente (${w}x${h}px): ${imgUrl}`);
+                    continue;
+                }
+
                 const fileName = `${Date.now()}-${i + 1}-imagen.webp`;
                 const finalPath = path.join(targetDir, fileName);
                 const docsFinalPath = path.join(docsTargetDir, fileName);
@@ -1253,8 +1312,8 @@ app.post('/api/download-remote-images', async (req, res) => {
             }
         }
 
-        console.log(`✅ ${savedRelativePaths.length} fotos descargadas y convertidas a WebP en img/${safeTitle}/`);
-        return res.json({ success: true, savedImages: savedRelativePaths });
+        console.log(`✅ ${savedRelativePaths.length} fotos grandes descargadas en img/${safeTitle}/ (${skippedSmallCount} miniaturas descartadas)`);
+        return res.json({ success: true, savedImages: savedRelativePaths, skippedSmallCount });
     } catch (err) {
         console.error('❌ Error en /api/download-remote-images:', err);
         return res.status(500).json({ success: false, message: err.message });
