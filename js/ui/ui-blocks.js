@@ -385,6 +385,9 @@
                 container.appendChild(clone);
             });
         }
+        if (typeof window.renderGlobalFooter === 'function') {
+            window.renderGlobalFooter();
+        }
     };
 
 

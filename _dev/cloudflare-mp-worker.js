@@ -598,6 +598,44 @@ export default {
       }
 
       // -------------------------------------------------------------
+      // 4b2b. GET /site-footer & POST /admin/site-footer — Pie de Página y Redes en Vivo (KV)
+      // -------------------------------------------------------------
+      if (path === '/site-footer' && request.method === 'GET') {
+        if (!env.ORDERS_KV) {
+          return new Response(JSON.stringify({ success: true, footerConfig: null, socialLinks: null, updatedAt: 0 }), { status: 200, headers: noStoreHeaders });
+        }
+        const raw = await env.ORDERS_KV.get('site:footer');
+        const parsed = raw ? JSON.parse(raw) : { footerConfig: null, socialLinks: null, updatedAt: 0 };
+        return new Response(JSON.stringify({
+          success: true,
+          footerConfig: parsed.footerConfig || null,
+          socialLinks: parsed.socialLinks || null,
+          updatedAt: parsed.updatedAt || 0
+        }), { status: 200, headers: noStoreHeaders });
+      }
+
+      if (path === '/admin/site-footer' && request.method === 'POST') {
+        if (!env.ORDERS_KV) {
+          return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), { status: 500, headers: noStoreHeaders });
+        }
+        const body = await request.json();
+        const existingRaw = await env.ORDERS_KV.get('site:footer');
+        const existing = existingRaw ? JSON.parse(existingRaw) : {};
+        const now = Date.now();
+        const nextPayload = {
+          footerConfig: (body && body.footerConfig && typeof body.footerConfig === 'object')
+            ? { ...body.footerConfig, updatedAt: now }
+            : (existing.footerConfig || null),
+          socialLinks: (body && body.socialLinks && typeof body.socialLinks === 'object')
+            ? body.socialLinks
+            : (existing.socialLinks || null),
+          updatedAt: now
+        };
+        await env.ORDERS_KV.put('site:footer', JSON.stringify(nextPayload));
+        return new Response(JSON.stringify({ success: true, ...nextPayload }), { status: 200, headers: noStoreHeaders });
+      }
+
+      // -------------------------------------------------------------
       // 4b3. GET & POST /precios-nube y /admin/precios-nube — Sincronización en Vivo de Precios y Borrados
       // -------------------------------------------------------------
       if (path === '/precios-nube' || path === '/api/precios-nube') {

@@ -791,5 +791,19 @@ window.siteConfig = {
             "visible": true
         }
     ],
-    "notificationsConfig": null
+    "notificationsConfig": null,
+    "footerConfig": {
+        "enabled": true,
+        "brandName": "LA TARIMA",
+        "tagline": "Carpintería & Decoración · Fabricantes directos",
+        "description": "Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.",
+        "phoneDisplay": "+54 9 11 6700-7723",
+        "email": "latarimadecoracion@gmail.com",
+        "hours": "Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs",
+        "locationText": "Hurlingham, Buenos Aires, Argentina",
+        "addressDetail": "Retiro por taller con coordinación previa",
+        "mapsUrl": "",
+        "showSocialLinks": true,
+        "copyrightText": "© 2026 La Tarima Decoración · Todos los derechos reservados."
+    }
 };

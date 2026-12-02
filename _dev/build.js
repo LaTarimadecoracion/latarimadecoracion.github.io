@@ -148,8 +148,9 @@ async function build() {
     };
     sanitizePublicCosts(path.join(distDir, 'data', 'products'));
 
-    // 2. Copiar archivos raíz sueltos
-    const rootFiles = ['favicon.ico', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js'];
+    // 2. Copiar archivos raíz sueltos (incluyendo verificación de Google Search Console google*.html)
+    const googleVerifyFiles = fs.readdirSync(srcDir).filter(f => /^google[a-z0-9]+\.html$/i.test(f));
+    const rootFiles = ['favicon.ico', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js', ...googleVerifyFiles];
     for (const file of rootFiles) {
         const fileSrc = path.join(srcDir, file);
         if (fs.existsSync(fileSrc)) {

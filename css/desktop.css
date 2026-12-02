@@ -28,7 +28,7 @@
 }
 
 #app-container {
-    padding-bottom: 2rem !important;
+    padding-bottom: 0 !important;
 }
 
 /* Quitar tope de 300px heredado en botones de escritorio para que llenen su columna */

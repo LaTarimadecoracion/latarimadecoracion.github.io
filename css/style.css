@@ -7619,3 +7619,310 @@ a .material-symbols-outlined {
         padding: 0 !important;
     }
 }
+
+/* =============================================================================
+   PIE DE PÁGINA GLOBAL EDITABLE (.global-site-footer) — EXCLUSIVO ESCRITORIO
+   ============================================================================= */
+@media (max-width: 899.98px) {
+    #global-site-footer,
+    .global-site-footer {
+        display: none !important;
+    }
+}
+
+.global-site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 2.5rem;
+    background: linear-gradient(180deg, #241f1a 0%, #171310 100%);
+    color: #f3ede4;
+    border-top: 3px solid var(--primary-color, #c0510a);
+    font-family: var(--font-main, 'Outfit', sans-serif);
+    padding: 2.25rem 1.25rem calc(var(--nav-height, 64px) + var(--safe-area-bottom, 0px) + 28px);
+}
+
+.global-site-footer.footer-detail-clearance {
+    padding-bottom: calc(var(--nav-height, 64px) + var(--safe-area-bottom, 0px) + 86px);
+}
+
+.global-footer-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.global-footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-brand-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.16);
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.footer-brand-name {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    line-height: 1.15;
+}
+
+.footer-brand-tagline {
+    margin: 3px 0 0 0;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #d6c5b3;
+}
+
+.footer-brand-desc {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: #b8aea3;
+    max-width: 360px;
+}
+
+.footer-social-block {
+    margin-top: 0.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.footer-social-heading {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: #a89f94;
+}
+
+.footer-social-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.footer-social-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #f8f5f0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.footer-social-btn:hover {
+    transform: translateY(-2px);
+    background: var(--primary-color, #c0510a);
+    border-color: var(--primary-color, #c0510a);
+    color: #ffffff;
+}
+
+.footer-social-whatsapp:hover {
+    background: #16a34a;
+    border-color: #16a34a;
+}
+
+.footer-social-instagram:hover {
+    background: #e1306c;
+    border-color: #e1306c;
+}
+
+.footer-social-mercadolibre:hover {
+    background: #ffe600;
+    border-color: #ffe600;
+    color: #1e293b;
+}
+
+.footer-col-title {
+    margin: 0;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.85px;
+    color: #f8f5f0;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-info-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.footer-info-link,
+.footer-info-static {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #e7dfd6;
+    text-decoration: none;
+    transition: color 0.16s ease;
+}
+
+.footer-info-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-info-muted {
+    color: #b8aea3;
+}
+
+.footer-info-icon {
+    font-size: 18px !important;
+    color: #eab308;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.footer-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 0.25rem;
+}
+
+.footer-quick-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #e7dfd6;
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.footer-quick-chip:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+}
+
+.footer-maps-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    align-self: flex-start;
+    margin-top: 0.25rem;
+    padding: 7px 14px;
+    border-radius: 10px;
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #7dd3fc;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.footer-maps-btn:hover {
+    background: rgba(56, 189, 248, 0.24);
+    color: #ffffff;
+}
+
+.global-footer-bottom {
+    margin-top: 1.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    text-align: center;
+}
+
+.footer-copyright {
+    font-size: 0.76rem;
+    color: #9e9489;
+}
+
+.footer-platinum-pill {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #7dd3fc;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.24);
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+/* Vista previa del pie de página dentro del Admin Panel */
+.admin-footer-preview-box .global-site-footer,
+.admin-footer-preview-box {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.admin-footer-preview-wrapper {
+    background: linear-gradient(180deg, #241f1a 0%, #171310 100%);
+    color: #f3ede4;
+    border-top: 3px solid var(--primary-color, #c0510a);
+    border-radius: 12px;
+    padding: 1.5rem 1.25rem;
+    font-family: var(--font-main, 'Outfit', sans-serif);
+}
+
+@media (min-width: 900px) {
+    /* En escritorio, ocultar bloques heredados de redes dentro de vistas para evitar duplicados con el pie global */
+    #app-container > .view .social-links-container {
+        display: none !important;
+    }
+
+    .global-site-footer,
+    .global-site-footer.footer-detail-clearance {
+        padding: 2.75rem 2rem 1.75rem;
+        margin-top: 3rem;
+    }
+
+    .global-footer-grid {
+        grid-template-columns: 1.35fr 1fr 1fr;
+        gap: 2.5rem;
+    }
+
+    .global-footer-bottom {
+        flex-direction: row;
+        text-align: left;
+    }
+}

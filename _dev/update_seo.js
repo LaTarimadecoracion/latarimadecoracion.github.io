@@ -52,7 +52,7 @@ function safeWriteFileSync(filePath, content) {
     }
 }
 
-function generateSeoHtml(product, shortCode, categoryName = '') {
+function generateSeoHtml(product, shortCode, categoryName = '', canonicalCode = null) {
     let imageUrl = '';
     if (Array.isArray(product.image) && product.image.length > 0) {
         imageUrl = product.image[0];
@@ -75,18 +75,21 @@ function generateSeoHtml(product, shortCode, categoryName = '') {
     let bestPrice = 0;
     const firstGroup = (product.acabados_groups || []).find(g => !g.hidden);
     if (firstGroup && firstGroup.medidas_variants && firstGroup.medidas_variants.length > 0) {
-        const firstVariant = firstGroup.medidas_variants.find(v => !v.hidden && v.price > 0);
-        if (firstVariant) bestPrice = firstVariant.price;
+        const firstVariant = firstGroup.medidas_variants.find(v => !v.hidden && v.showPrice !== false && Number(v.price) > 0);
+        if (firstVariant) bestPrice = Number(firstVariant.price);
     }
-    if (!bestPrice && product.price) bestPrice = product.price;
+    if (!bestPrice && product.showPrice !== false && Number(product.price) > 0) bestPrice = Number(product.price);
 
-    const rawDesc = (product.description || 'Muebles infantiles y de diseño a medida en madera de pino y eucalipto.').replace(/<[^>]*>?/gm, '');
+    const rawDesc = (product.description || 'Muebles infantiles y de diseño a medida en madera de pino y eucalipto. Directo de fábrica en Hurlingham, Buenos Aires.').replace(/<[^>]*>?/gm, '');
     const metaDesc = rawDesc.substring(0, 160).trim();
     const safeTitle = escapeHtml(product.title || 'Producto La Tarima');
     const safeDesc = escapeHtml(rawDesc);
     const safeCategory = escapeHtml(categoryName);
     
     const pageUrl = `${BASE_URL}/p/${shortCode}.html`;
+    const isPrimaryCanonical = !canonicalCode || String(canonicalCode) === String(shortCode);
+    const canonicalUrl = isPrimaryCanonical ? pageUrl : `${BASE_URL}/p/${canonicalCode}.html`;
+    const robotsDirective = (isPrimaryCanonical && product.visible !== false) ? 'index, follow' : 'noindex, follow';
     const redirectTarget = `${BASE_URL}/?s=${shortCode}`;
 
     // Schema.org JSON-LD para indexación directa por Googlebot
@@ -98,12 +101,12 @@ function generateSeoHtml(product, shortCode, categoryName = '') {
         "description": metaDesc,
         "brand": {
             "@type": "Brand",
-            "name": "LA TARIMA"
+            "name": "La Tarima Decoración"
         },
         "category": categoryName || "Muebles y Decoración",
         "offers": {
             "@type": "Offer",
-            "url": pageUrl,
+            "url": canonicalUrl,
             "priceCurrency": "ARS",
             "price": bestPrice || 0,
             "availability": "https://schema.org/InStock",
@@ -116,11 +119,11 @@ function generateSeoHtml(product, shortCode, categoryName = '') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${safeTitle} | LA TARIMA</title>
+    <title>${safeTitle} | La Tarima Decoración</title>
     
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="${robotsDirective}">
     <meta name="description" content="${escapeHtml(metaDesc)}">
-    <link rel="canonical" href="${pageUrl}">
+    <link rel="canonical" href="${canonicalUrl}">
 
     <!-- Open Graph / Redes Sociales (WhatsApp, Facebook, Twitter, Instagram) -->
     <meta property="og:type" content="product">
@@ -197,18 +200,19 @@ function run() {
         }
     });
 
+    // Sitemap limpio: solo URLs reales sin 404 y 1 URL canónica por producto visible (sin duplicados de variantes)
     const sitemapUrls = [
         { loc: `${BASE_URL}/`, priority: '1.0', changefreq: 'daily' },
-        { loc: `${BASE_URL}/catalogo.html`, priority: '0.9', changefreq: 'daily' },
-        { loc: `${BASE_URL}/calcular.html`, priority: '0.8', changefreq: 'monthly' },
-        { loc: `${BASE_URL}/visualizador.html`, priority: '0.7', changefreq: 'monthly' }
+        { loc: `${BASE_URL}/apps/calcular.html`, priority: '0.7', changefreq: 'monthly' }
     ];
 
     let count = 0;
     const addedShortCodes = new Set();
+    const sitemapCanonicalSet = new Set();
 
     productsArray.forEach((category, cIdx) => {
         if (!category.products || !Array.isArray(category.products)) return;
+        const isDraftCat = String(category.id || '').toLowerCase() === 'borrador';
         
         const catCode = toBase36(cIdx + 1);
         const catName = category.name || '';
@@ -220,16 +224,17 @@ function run() {
             const shortCodeWithDot = `${catCode}.${prodCode}`;
             const shortCodeClean = product.id || `${catCode}${prodCode}`;
             
-            // Generar HTML para el ID corto limpio
-            const htmlClean = generateSeoHtml(product, shortCodeClean, catName);
+            // Generar HTML canónico para el ID principal del producto
+            const htmlClean = generateSeoHtml(product, shortCodeClean, catName, shortCodeClean);
             safeWriteFileSync(path.join(rootPDir, `${shortCodeClean}.html`), htmlClean, 'utf8');
             if (fs.existsSync(DOCS_DIR)) {
                 safeWriteFileSync(path.join(docsPDir, `${shortCodeClean}.html`), htmlClean, 'utf8');
             }
+            addedShortCodes.add(shortCodeClean);
             count++;
 
-            if (!addedShortCodes.has(shortCodeClean)) {
-                addedShortCodes.add(shortCodeClean);
+            if (!isDraftCat && product.visible !== false && !sitemapCanonicalSet.has(shortCodeClean)) {
+                sitemapCanonicalSet.add(shortCodeClean);
                 sitemapUrls.push({
                     loc: `${BASE_URL}/p/${shortCodeClean}.html`,
                     priority: '0.8',
@@ -237,28 +242,20 @@ function run() {
                 });
             }
 
-            // Si el ID del producto difiere del formato con punto (ej: 5.2 vs 52), generar ambos
+            // Si el ID del producto difiere del formato con punto (ej: 5.2 vs 52), generar alias apuntando canonical al ID principal
             if (shortCodeWithDot !== shortCodeClean) {
-                const htmlWithDot = generateSeoHtml(product, shortCodeWithDot, catName);
+                const htmlWithDot = generateSeoHtml(product, shortCodeWithDot, catName, shortCodeClean);
                 safeWriteFileSync(path.join(rootPDir, `${shortCodeWithDot}.html`), htmlWithDot, 'utf8');
                 if (fs.existsSync(DOCS_DIR)) {
                     safeWriteFileSync(path.join(docsPDir, `${shortCodeWithDot}.html`), htmlWithDot, 'utf8');
                 }
+                addedShortCodes.add(shortCodeWithDot);
                 count++;
-
-                if (!addedShortCodes.has(shortCodeWithDot)) {
-                    addedShortCodes.add(shortCodeWithDot);
-                    sitemapUrls.push({
-                        loc: `${BASE_URL}/p/${shortCodeWithDot}.html`,
-                        priority: '0.8',
-                        changefreq: 'weekly'
-                    });
-                }
             }
         });
     });
 
-    // Páginas para códigos cortos de carrito y variantes (ej: B3D11, 121, etc.)
+    // Páginas para códigos cortos de carrito y variantes (ej: B3D11, 121, etc.) — con canonical al producto principal
     if (TarimaShortener && typeof TarimaShortener.encodeShortCode === 'function') {
         productsArray.forEach(cat => {
             (cat.products || []).forEach(prod => {
@@ -296,17 +293,12 @@ function run() {
                 variantCodes.forEach(vCode => {
                     if (vCode && !addedShortCodes.has(vCode)) {
                         addedShortCodes.add(vCode);
-                        const htmlVar = generateSeoHtml(prod, vCode, catName);
+                        const htmlVar = generateSeoHtml(prod, vCode, catName, prod.id);
                         safeWriteFileSync(path.join(rootPDir, `${vCode}.html`), htmlVar, 'utf8');
                         if (fs.existsSync(DOCS_DIR)) {
                             safeWriteFileSync(path.join(docsPDir, `${vCode}.html`), htmlVar, 'utf8');
                         }
                         count++;
-                        sitemapUrls.push({
-                            loc: `${BASE_URL}/p/${vCode}.html`,
-                            priority: '0.7',
-                            changefreq: 'weekly'
-                        });
                     }
                 });
             });
@@ -334,7 +326,7 @@ function run() {
         const found = flatProdsMap.get(targetId);
         if (found) {
             addedShortCodes.add(legacyCode);
-            const htmlLegacy = generateSeoHtml(found.product, legacyCode, found.catName);
+            const htmlLegacy = generateSeoHtml(found.product, legacyCode, found.catName, found.product.id);
             safeWriteFileSync(path.join(rootPDir, `${legacyCode}.html`), htmlLegacy, 'utf8');
             if (fs.existsSync(DOCS_DIR)) {
                 safeWriteFileSync(path.join(docsPDir, `${legacyCode}.html`), htmlLegacy, 'utf8');

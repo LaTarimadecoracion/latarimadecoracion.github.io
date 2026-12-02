@@ -36,6 +36,10 @@
             <span class="material-symbols-outlined" style="font-size: 20px;">palette</span>
             <span>Skin &amp; Apariencia</span>
         </button>
+        <button type="button" class="settings-nav-tab" data-settings-tab="tab-footer" onclick="window.switchSettingsTab('tab-footer')" style="background: none; border: none; border-bottom: 3px solid transparent; padding: 8px 16px; font-weight: 700; font-size: 0.88rem; color: var(--admin-text-muted); cursor: pointer; display: flex; align-items: center; gap: 6px; transition: all 0.2s;">
+            <span class="material-symbols-outlined" style="font-size: 20px;">dock_to_bottom</span>
+            <span>Pie de Página</span>
+        </button>
     </div>
 
     <!-- CONTENIDO PESTAÑA 1: IDENTIDAD & LOGO -->
@@ -171,6 +175,101 @@
                 </select>
                 <p style="font-size: 0.75rem; color: var(--admin-text-muted); margin: 6px 0 0 0;">El tema cambia los acentos, colores de botones y badges de toda la tienda automáticamente.</p>
             </div>
+        </div>
+    </div>
+
+    <!-- CONTENIDO PESTAÑA 5: PIE DE PÁGINA GLOBAL -->
+    <div id="settings-tab-footer" class="settings-tab-panel" style="display: none;">
+        <div class="admin-card" style="padding: 1.5rem; margin-bottom: 1.25rem;">
+            <header class="admin-page-header" style="margin-bottom: 1rem; border-bottom: 1px solid var(--admin-border-color); padding-bottom: 0.75rem;">
+                <div>
+                    <h4 style="margin: 0; font-size: 1rem; font-weight: 800; color: var(--admin-text-main); display: flex; align-items: center; gap: 8px;">
+                        <span class="material-symbols-outlined" style="color: var(--admin-accent);">dock_to_bottom</span>
+                        <span>Pie de Página Global (Visible en todos los apartados)</span>
+                    </h4>
+                    <p style="margin: 4px 0 0 0; font-size: 0.8rem; color: var(--admin-text-muted);">
+                        Se muestra al final de cada vista pública junto con los íconos de tus redes sociales. Recordá tocar <strong>Guardar Cambios</strong> arriba para aplicar.
+                    </p>
+                </div>
+            </header>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
+                <label style="display: inline-flex; align-items: center; gap: 8px; background: rgba(22,163,74,0.08); border: 1px solid rgba(22,163,74,0.25); padding: 0.65rem 1rem; border-radius: 10px; cursor: pointer; font-weight: 700; font-size: 0.85rem; color: #166534;">
+                    <input type="checkbox" id="admin-footer-enabled" checked style="width: 17px; height: 17px; accent-color: #16a34a;">
+                    <span>Mostrar Pie de Página global en toda la web</span>
+                </label>
+                <label style="display: inline-flex; align-items: center; gap: 8px; background: var(--admin-surface-hover); border: 1px solid var(--admin-border-color); padding: 0.65rem 1rem; border-radius: 10px; cursor: pointer; font-weight: 700; font-size: 0.85rem; color: var(--admin-text-main);">
+                    <input type="checkbox" id="admin-footer-show-social" checked style="width: 17px; height: 17px; accent-color: var(--admin-accent);">
+                    <span>Incluir íconos de Redes Sociales</span>
+                </label>
+                <button type="button" class="btn-outline" onclick="window.switchSettingsTab('tab-redes')" style="font-size: 0.8rem; padding: 0.5rem 0.9rem; border-radius: 10px;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">share</span>
+                    <span>Editar links de redes</span>
+                </button>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                <div class="form-group">
+                    <label for="admin-footer-brand" style="font-size: 0.78rem; font-weight: 800;">Nombre de la Marca:</label>
+                    <input type="text" id="admin-footer-brand" class="premium-input" placeholder="LA TARIMA" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+                <div class="form-group">
+                    <label for="admin-footer-tagline" style="font-size: 0.78rem; font-weight: 800;">Subtítulo / Rubro:</label>
+                    <input type="text" id="admin-footer-tagline" class="premium-input" placeholder="Carpintería &amp; Decoración · Fabricantes directos" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1rem;">
+                <label for="admin-footer-description" style="font-size: 0.78rem; font-weight: 800;">Descripción breve:</label>
+                <textarea id="admin-footer-description" class="premium-input" rows="2" placeholder="Muebles infantiles y de diseño en madera hechos a medida en nuestro taller." style="padding: 0.55rem 0.8rem; font-size: 0.86rem; resize: vertical;"></textarea>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                <div class="form-group">
+                    <label for="admin-footer-phone" style="font-size: 0.78rem; font-weight: 800;">Teléfono / WhatsApp visible:</label>
+                    <input type="text" id="admin-footer-phone" class="premium-input" placeholder="+54 9 11 6700-7723" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+                <div class="form-group">
+                    <label for="admin-footer-email" style="font-size: 0.78rem; font-weight: 800;">Correo de contacto:</label>
+                    <input type="email" id="admin-footer-email" class="premium-input" placeholder="latarimadecoracion@gmail.com" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+                <div class="form-group">
+                    <label for="admin-footer-hours" style="font-size: 0.78rem; font-weight: 800;">Horarios de atención:</label>
+                    <input type="text" id="admin-footer-hours" class="premium-input" placeholder="Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                <div class="form-group">
+                    <label for="admin-footer-location" style="font-size: 0.78rem; font-weight: 800;">Ubicación (Localidad / Provincia):</label>
+                    <input type="text" id="admin-footer-location" class="premium-input" placeholder="Hurlingham, Buenos Aires, Argentina" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+                <div class="form-group">
+                    <label for="admin-footer-address-detail" style="font-size: 0.78rem; font-weight: 800;">Detalle de taller / retiro:</label>
+                    <input type="text" id="admin-footer-address-detail" class="premium-input" placeholder="Retiro por taller con coordinación previa" style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+                <div class="form-group">
+                    <label for="admin-footer-maps-url" style="font-size: 0.78rem; font-weight: 800;">Link de Google Maps (opcional):</label>
+                    <input type="url" id="admin-footer-maps-url" class="premium-input" placeholder="https://maps.google.com/..." style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="admin-footer-copyright" style="font-size: 0.78rem; font-weight: 800;">Texto inferior / Copyright:</label>
+                <input type="text" id="admin-footer-copyright" class="premium-input" placeholder="© 2026 La Tarima Decoración · Todos los derechos reservados." style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+            </div>
+        </div>
+
+        <!-- VISTA PREVIA EN VIVO DEL PIE DE PÁGINA -->
+        <div class="admin-card" style="padding: 1.25rem;">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.85rem;">
+                <strong style="font-size: 0.85rem; color: var(--admin-text-main); display: inline-flex; align-items: center; gap: 6px;">
+                    <span class="material-symbols-outlined" style="font-size: 18px; color: var(--admin-accent);">visibility</span>
+                    <span>Vista previa en vivo</span>
+                </strong>
+                <span style="font-size: 0.74rem; color: var(--admin-text-muted);">Así se verá al final de cada sección</span>
+            </div>
+            <div id="admin-footer-live-preview" class="admin-footer-preview-wrapper"></div>
         </div>
     </div>
 </div>

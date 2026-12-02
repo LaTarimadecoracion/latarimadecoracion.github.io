@@ -268,22 +268,28 @@
             }
 
             const appContainer = document.getElementById('app-container');
+            const isFullscreenToolView = (viewId === 'view-admin' || viewId === 'view-calculator' || viewId === 'view-mayorista' || viewId === 'view-stock' || viewId === 'view-musica' || viewId === 'view-ayudin' || viewId === 'view-pedidos' || viewId === 'view-pedidos-admin' || viewId === 'view-editor');
             if (appContainer) {
                 appContainer.scrollTop = 0;
-                // Desactivar scroll y padding inferior del parent si estamos en el iframe
-                if (viewId === 'view-calculator' || viewId === 'view-mayorista' || viewId === 'view-stock' || viewId === 'view-musica' || viewId === 'view-ayudin' || viewId === 'view-pedidos' || viewId === 'view-pedidos-admin' || viewId === 'view-editor') {
-                    appContainer.style.setProperty('overflow-y', 'hidden', 'important');
+                // Desactivar scroll y padding inferior del parent si estamos en el iframe o admin
+                if (isFullscreenToolView) {
+                    appContainer.style.setProperty('overflow-y', viewId === 'view-admin' ? 'auto' : 'hidden', 'important');
                     appContainer.style.setProperty('padding-bottom', '0px', 'important');
                 } else {
                     appContainer.style.setProperty('overflow-y', 'auto', 'important');
-                    const bottomPad = (window.innerWidth >= 900) ? '2rem' : '95px';
+                    const isDesktop = window.innerWidth >= 900;
+                    const hasDesktopGlobalFooter = isDesktop && Boolean(document.getElementById('global-site-footer') && (!window.footerConfig || window.footerConfig.enabled !== false));
+                    const bottomPad = hasDesktopGlobalFooter ? '0px' : (isDesktop ? '2rem' : '95px');
                     appContainer.style.setProperty('padding-bottom', bottomPad, 'important');
                 }
             }
             
-            // Renderizar links de redes sociales globales en la vista activa
+            // Renderizar links de redes sociales y Pie de Página global en la vista activa
             if (window.renderGlobalSocialLinks) {
                 window.renderGlobalSocialLinks();
+            }
+            if (window.updateGlobalFooterVisibility) {
+                window.updateGlobalFooterVisibility(viewId);
             }
             
             // Renderizado dinámico condicional al navegar

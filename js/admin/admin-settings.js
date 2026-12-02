@@ -26,17 +26,74 @@
 
     window.initSettingsAdmin = function() {
         populateSettingsForm();
+        bindFooterLivePreview();
 
         const btnSave = document.getElementById('admin-settings-save-btn');
-        if (btnSave) {
+        if (btnSave && !btnSave.dataset.settingsBound) {
+            btnSave.dataset.settingsBound = 'true';
             btnSave.addEventListener('click', saveSettings);
         }
 
         const logoInput = document.getElementById('admin-settings-logo-input');
-        if (logoInput) {
+        if (logoInput && !logoInput.dataset.settingsBound) {
+            logoInput.dataset.settingsBound = 'true';
             logoInput.addEventListener('change', uploadStoreLogo);
         }
     };
+
+    function readFooterFormValues() {
+        const defaults = window.DEFAULT_FOOTER_CONFIG || {};
+        return {
+            enabled: document.getElementById('admin-footer-enabled') ? document.getElementById('admin-footer-enabled').checked : true,
+            showSocialLinks: document.getElementById('admin-footer-show-social') ? document.getElementById('admin-footer-show-social').checked : true,
+            brandName: (document.getElementById('admin-footer-brand')?.value || '').trim() || defaults.brandName || 'LA TARIMA',
+            tagline: (document.getElementById('admin-footer-tagline')?.value || '').trim(),
+            description: (document.getElementById('admin-footer-description')?.value || '').trim(),
+            phoneDisplay: (document.getElementById('admin-footer-phone')?.value || '').trim(),
+            email: (document.getElementById('admin-footer-email')?.value || '').trim(),
+            hours: (document.getElementById('admin-footer-hours')?.value || '').trim(),
+            locationText: (document.getElementById('admin-footer-location')?.value || '').trim(),
+            addressDetail: (document.getElementById('admin-footer-address-detail')?.value || '').trim(),
+            mapsUrl: (document.getElementById('admin-footer-maps-url')?.value || '').trim(),
+            copyrightText: (document.getElementById('admin-footer-copyright')?.value || '').trim(),
+            updatedAt: Date.now()
+        };
+    }
+
+    function updateFooterLivePreview() {
+        const previewEl = document.getElementById('admin-footer-live-preview');
+        if (!previewEl || typeof window.buildGlobalFooterHtml !== 'function') return;
+        const draftFooter = readFooterFormValues();
+        const draftSocial = {
+            instagram: (document.getElementById('admin-settings-instagram')?.value || '').trim(),
+            whatsapp: (document.getElementById('admin-settings-whatsapp')?.value || '').trim(),
+            facebook: (document.getElementById('admin-settings-facebook')?.value || '').trim(),
+            youtube: (document.getElementById('admin-settings-youtube')?.value || '').trim(),
+            tiktok: (document.getElementById('admin-settings-tiktok')?.value || '').trim(),
+            mercadolibre: (document.getElementById('admin-settings-mercadolibre')?.value || '').trim()
+        };
+        previewEl.style.opacity = draftFooter.enabled ? '1' : '0.45';
+        previewEl.innerHTML = window.buildGlobalFooterHtml(draftFooter, draftSocial, true);
+    }
+
+    function bindFooterLivePreview() {
+        const ids = [
+            'admin-footer-enabled', 'admin-footer-show-social', 'admin-footer-brand',
+            'admin-footer-tagline', 'admin-footer-description', 'admin-footer-phone',
+            'admin-footer-email', 'admin-footer-hours', 'admin-footer-location',
+            'admin-footer-address-detail', 'admin-footer-maps-url', 'admin-footer-copyright',
+            'admin-settings-instagram', 'admin-settings-whatsapp', 'admin-settings-facebook',
+            'admin-settings-youtube', 'admin-settings-tiktok', 'admin-settings-mercadolibre'
+        ];
+        ids.forEach(id => {
+            const el = document.getElementById(id);
+            if (!el || el.dataset.footerPreviewBound) return;
+            el.dataset.footerPreviewBound = 'true';
+            el.addEventListener('input', updateFooterLivePreview);
+            el.addEventListener('change', updateFooterLivePreview);
+        });
+        updateFooterLivePreview();
+    }
 
     function populateSettingsForm() {
         // Cargar Título e Identidad
@@ -80,6 +137,27 @@
         if (vacStartEnd) vacStartEnd.value = vacation.startDate || '';
         if (vacDeliveries) vacDeliveries.value = vacation.deliveriesDate || '';
         if (vacMessage) vacMessage.value = vacation.message || '';
+
+        // Pie de Página Global
+        const footerCfg = {
+            ...(window.DEFAULT_FOOTER_CONFIG || {}),
+            ...(window.footerConfig || (window.siteConfig && window.siteConfig.footerConfig) || {})
+        };
+        const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+        const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = v !== false; };
+        setChk('admin-footer-enabled', footerCfg.enabled);
+        setChk('admin-footer-show-social', footerCfg.showSocialLinks);
+        setVal('admin-footer-brand', footerCfg.brandName);
+        setVal('admin-footer-tagline', footerCfg.tagline);
+        setVal('admin-footer-description', footerCfg.description);
+        setVal('admin-footer-phone', footerCfg.phoneDisplay);
+        setVal('admin-footer-email', footerCfg.email);
+        setVal('admin-footer-hours', footerCfg.hours);
+        setVal('admin-footer-location', footerCfg.locationText);
+        setVal('admin-footer-address-detail', footerCfg.addressDetail);
+        setVal('admin-footer-maps-url', footerCfg.mapsUrl);
+        setVal('admin-footer-copyright', footerCfg.copyrightText);
+        updateFooterLivePreview();
     }
 
     async function saveSettings() {
@@ -117,14 +195,38 @@
             window.vacationConfig.deliveriesDate = document.getElementById('admin-settings-vacation-deliveries').value.trim();
             window.vacationConfig.message = document.getElementById('admin-settings-vacation-message').value.trim();
 
-            // Sincronizar con el servidor y guardar en disco
-            await window.syncSiteConfigWithServer();
+            // Pie de Página Global
+            if (document.getElementById('admin-footer-brand')) {
+                window.footerConfig = readFooterFormValues();
+                if (window.siteConfig) window.siteConfig.footerConfig = window.footerConfig;
+                try { localStorage.setItem('latarima_footer_config_v1', JSON.stringify(window.footerConfig)); } catch (_) {}
+            }
 
-            // Actualizar vista del cliente en tiempo real
+            // Sincronizar pie de página y redes con Cloudflare KV (funciona también online fuera de la PC)
+            let cloudFooterOk = false;
+            if (typeof window.pushFooterToCloud === 'function') {
+                cloudFooterOk = await window.pushFooterToCloud(window.footerConfig, window.socialLinks);
+            }
+
+            // Sincronizar con el servidor local (si estamos en localhost) y guardar en disco
+            const hostNow = window.location.hostname;
+            const isLocalSrv = hostNow === 'localhost' || hostNow === '127.0.0.1' || hostNow.startsWith('192.168.');
+            if (isLocalSrv && typeof window.syncSiteConfigWithServer === 'function') {
+                await window.syncSiteConfigWithServer();
+            }
+
+            // Actualizar vista del cliente, redes y pie de página en tiempo real
             applyThemeInRealTime();
+            if (typeof window.renderGlobalSocialLinks === 'function') window.renderGlobalSocialLinks();
+            if (typeof window.renderGlobalFooter === 'function') window.renderGlobalFooter();
+            updateFooterLivePreview();
 
             // Mostrar notificación exitosa
-            alert('¡Ajustes guardados correctamente!');
+            if (typeof window.showAdminToast === 'function') {
+                window.showAdminToast(cloudFooterOk ? '☁️ ¡Ajustes y Pie de Página guardados y sincronizados!' : '✅ ¡Ajustes y Pie de Página guardados!');
+            } else {
+                alert('¡Ajustes guardados correctamente!');
+            }
         } catch (error) {
             console.error('Error al guardar ajustes:', error);
             alert('Error al conectar con el servidor para guardar ajustes.');

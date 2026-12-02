@@ -55,7 +55,7 @@ async function loadScriptsSequential(srcList) {
 
 async function loadPartial(url, targetSelector, position = 'beforeend') {
     try {
-        const finalUrl = url.includes('?') ? url : `${url}?v=20`;
+        const finalUrl = url.includes('?') ? url : `${url}?v=21`;
         const response = await fetch(finalUrl, { cache: 'no-store' });
         if (!response.ok) throw new Error(`HTTP ${response.status} cargando ${url}`);
         const html = await response.text();
@@ -235,7 +235,7 @@ function ensureAdminCore() {
         // 4. Scripts del Núcleo del Admin
         await loadScriptsSequential([
             'js/admin/admin-utils.js?v=2',
-            'js/admin/admin-settings.js?v=2',
+            'js/admin/admin-settings.js?v=3',
             'js/admin/admin-core.js?v=6'
         ]);
 

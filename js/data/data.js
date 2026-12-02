@@ -445,6 +445,38 @@ window.vacationConfig = window.siteConfig.vacationConfig || {
 // 4e. Configuración de Notificaciones
 window.notificationsConfig = window.siteConfig.notificationsConfig || null;
 
+// 4f. Configuración Global del Pie de Página (Editable desde Admin Panel)
+const DEFAULT_FOOTER_CONFIG = {
+    enabled: true,
+    brandName: 'LA TARIMA',
+    tagline: 'Carpintería & Decoración · Fabricantes directos',
+    description: 'Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.',
+    phoneDisplay: '+54 9 11 6700-7723',
+    email: 'latarimadecoracion@gmail.com',
+    hours: 'Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs',
+    locationText: 'Hurlingham, Buenos Aires, Argentina',
+    addressDetail: 'Retiro por taller con coordinación previa',
+    mapsUrl: '',
+    showSocialLinks: true,
+    copyrightText: '© 2026 La Tarima Decoración · Todos los derechos reservados.'
+};
+window.DEFAULT_FOOTER_CONFIG = DEFAULT_FOOTER_CONFIG;
+window.footerConfig = {
+    ...DEFAULT_FOOTER_CONFIG,
+    ...(window.siteConfig.footerConfig || {})
+};
+try {
+    const cachedFooterRaw = localStorage.getItem('latarima_footer_config_v1');
+    if (cachedFooterRaw) {
+        const cachedFooter = JSON.parse(cachedFooterRaw);
+        const siteTs = Number(window.siteConfig.footerConfig?.updatedAt || 0);
+        const cacheTs = Number(cachedFooter?.updatedAt || 0);
+        if (cachedFooter && typeof cachedFooter === 'object' && cacheTs > siteTs) {
+            window.footerConfig = { ...window.footerConfig, ...cachedFooter };
+        }
+    }
+} catch (_) {}
+
 // 5. Motor de Sincronización en Red con Servidor Local (Físico en Disco)
 window.syncSiteConfigWithServer = async function() {
     try {
@@ -459,11 +491,15 @@ window.syncSiteConfigWithServer = async function() {
             mayoristaConfig: window.mayoristaConfig,
             vacationConfig: window.vacationConfig,
             rubros: window.rubros,
-            notificationsConfig: window.notificationsConfig
+            notificationsConfig: window.notificationsConfig,
+            footerConfig: window.footerConfig
         };
 
         // Guardar en localStorage como respaldo local
         localStorage.setItem('mayoristaConfig', JSON.stringify(window.mayoristaConfig));
+        if (window.footerConfig) {
+            localStorage.setItem('latarima_footer_config_v1', JSON.stringify(window.footerConfig));
+        }
 
         const res = await fetch('/api/save-site-config', {
             method: 'POST',
