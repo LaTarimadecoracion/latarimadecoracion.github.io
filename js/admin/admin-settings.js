@@ -41,21 +41,298 @@
         }
     };
 
+    const FOOTER_STYLE_PRESETS = {
+        madera: {
+            bgStart: '#241f1a',
+            bgEnd: '#171310',
+            borderColor: '#c0510a',
+            titleColor: '#ffffff',
+            textColor: '#e7dfd6',
+            mutedColor: '#b8aea3',
+            accentColor: '#eab308',
+            badgeBg: '#0c2738',
+            badgeTextColor: '#7dd3fc'
+        },
+        carbon: {
+            bgStart: '#18181b',
+            bgEnd: '#09090b',
+            borderColor: '#f59e0b',
+            titleColor: '#fafafa',
+            textColor: '#e4e4e7',
+            mutedColor: '#a1a1aa',
+            accentColor: '#f59e0b',
+            badgeBg: '#27272a',
+            badgeTextColor: '#fde68a'
+        },
+        azul: {
+            bgStart: '#0f172a',
+            bgEnd: '#020617',
+            borderColor: '#38bdf8',
+            titleColor: '#f8fafc',
+            textColor: '#cbd5e1',
+            mutedColor: '#94a3b8',
+            accentColor: '#38bdf8',
+            badgeBg: '#1e293b',
+            badgeTextColor: '#7dd3fc'
+        },
+        claro: {
+            bgStart: '#f8fafc',
+            bgEnd: '#eef2f6',
+            borderColor: '#c0510a',
+            titleColor: '#0f172a',
+            textColor: '#334155',
+            mutedColor: '#64748b',
+            accentColor: '#c0510a',
+            badgeBg: '#e0f2fe',
+            badgeTextColor: '#0369a1'
+        }
+    };
+
+    const QUICK_LINK_ACTIONS = [
+        { value: 'view-catalogo', label: 'Ir a Catálogo' },
+        { value: 'tracking', label: 'Abrir Seguir Pedido' },
+        { value: 'view-about', label: 'Ir a Nosotros' },
+        { value: 'view-home', label: 'Ir a Inicio' },
+        { value: 'view-categories', label: 'Ir a Categorías' },
+        { value: 'view-offers', label: 'Ir a Ofertas' },
+        { value: 'view-videos', label: 'Ir a Videos' },
+        { value: 'view-profile', label: 'Ir a Carrito' },
+        { value: 'view-my-orders', label: 'Ir a Mis Compras' },
+        { value: 'external', label: 'Enlace externo (URL)' }
+    ];
+
+    let footerQuickLinksDraft = [];
+
+    function escAttr(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function renderQuickLinksEditor() {
+        const listEl = document.getElementById('admin-footer-quicklinks-list');
+        if (!listEl) return;
+
+        if (!Array.isArray(footerQuickLinksDraft) || footerQuickLinksDraft.length === 0) {
+            listEl.innerHTML = `<div style="font-size: 0.78rem; color: var(--admin-text-muted); font-style: italic; padding: 6px 2px;">Sin botones rápidos. Tocá "Agregar botón" para crear accesos directos.</div>`;
+            return;
+        }
+
+        listEl.innerHTML = footerQuickLinksDraft.map((item, idx) => {
+            const isExt = item.action === 'external';
+            const optsHtml = QUICK_LINK_ACTIONS.map(o =>
+                `<option value="${o.value}" ${item.action === o.value ? 'selected' : ''}>${o.label}</option>`
+            ).join('');
+            return `
+                <div class="footer-ql-row" data-ql-idx="${idx}" style="display: grid; grid-template-columns: minmax(120px, 1fr) minmax(150px, 1fr) ${isExt ? 'minmax(160px, 1.3fr)' : ''} auto; gap: 6px; align-items: center; background: var(--admin-surface, #fff); border: 1px solid var(--admin-border-color); border-radius: 8px; padding: 6px 8px;">
+                    <input type="text" class="premium-input footer-ql-label" data-ql-idx="${idx}" value="${escAttr(item.label || '')}" placeholder="Texto (ej: Catálogo)" style="padding: 0.4rem 0.6rem; font-size: 0.82rem;">
+                    <select class="premium-select footer-ql-action" data-ql-idx="${idx}" style="padding: 0.4rem 0.55rem; font-size: 0.8rem;">${optsHtml}</select>
+                    ${isExt ? `<input type="url" class="premium-input footer-ql-url" data-ql-idx="${idx}" value="${escAttr(item.url || '')}" placeholder="https://..." style="padding: 0.4rem 0.6rem; font-size: 0.8rem;">` : ''}
+                    <div style="display: inline-flex; align-items: center; gap: 3px;">
+                        <button type="button" class="btn-outline footer-ql-up" data-ql-idx="${idx}" title="Subir" ${idx === 0 ? 'disabled style="opacity:0.35; padding:4px 6px;"' : 'style="padding:4px 6px;"'}>↑</button>
+                        <button type="button" class="btn-outline footer-ql-down" data-ql-idx="${idx}" title="Bajar" ${idx === footerQuickLinksDraft.length - 1 ? 'disabled style="opacity:0.35; padding:4px 6px;"' : 'style="padding:4px 6px;"'}>↓</button>
+                        <button type="button" class="btn-outline footer-ql-del" data-ql-idx="${idx}" title="Quitar" style="padding:4px 6px; color:#dc2626; border-color:rgba(220,38,38,0.3);">✕</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        listEl.querySelectorAll('.footer-ql-label').forEach(inp => {
+            inp.addEventListener('input', (e) => {
+                const i = Number(e.target.dataset.qlIdx);
+                if (footerQuickLinksDraft[i]) {
+                    footerQuickLinksDraft[i].label = e.target.value;
+                    updateFooterLivePreview();
+                }
+            });
+        });
+        listEl.querySelectorAll('.footer-ql-action').forEach(sel => {
+            sel.addEventListener('change', (e) => {
+                const i = Number(e.target.dataset.qlIdx);
+                if (footerQuickLinksDraft[i]) {
+                    footerQuickLinksDraft[i].action = e.target.value;
+                    renderQuickLinksEditor();
+                    updateFooterLivePreview();
+                }
+            });
+        });
+        listEl.querySelectorAll('.footer-ql-url').forEach(inp => {
+            inp.addEventListener('input', (e) => {
+                const i = Number(e.target.dataset.qlIdx);
+                if (footerQuickLinksDraft[i]) {
+                    footerQuickLinksDraft[i].url = e.target.value;
+                    updateFooterLivePreview();
+                }
+            });
+        });
+        listEl.querySelectorAll('.footer-ql-up').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const i = Number(btn.dataset.qlIdx);
+                if (i > 0) {
+                    const tmp = footerQuickLinksDraft[i - 1];
+                    footerQuickLinksDraft[i - 1] = footerQuickLinksDraft[i];
+                    footerQuickLinksDraft[i] = tmp;
+                    renderQuickLinksEditor();
+                    updateFooterLivePreview();
+                }
+            });
+        });
+        listEl.querySelectorAll('.footer-ql-down').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const i = Number(btn.dataset.qlIdx);
+                if (i < footerQuickLinksDraft.length - 1) {
+                    const tmp = footerQuickLinksDraft[i + 1];
+                    footerQuickLinksDraft[i + 1] = footerQuickLinksDraft[i];
+                    footerQuickLinksDraft[i] = tmp;
+                    renderQuickLinksEditor();
+                    updateFooterLivePreview();
+                }
+            });
+        });
+        listEl.querySelectorAll('.footer-ql-del').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const i = Number(btn.dataset.qlIdx);
+                footerQuickLinksDraft.splice(i, 1);
+                renderQuickLinksEditor();
+                updateFooterLivePreview();
+            });
+        });
+    }
+
+    function applyColorInputsFromStyle(st) {
+        if (!st) return;
+        const map = {
+            'admin-footer-color-bg-start': st.bgStart,
+            'admin-footer-color-bg-end': st.bgEnd,
+            'admin-footer-color-border': st.borderColor,
+            'admin-footer-color-title': st.titleColor,
+            'admin-footer-color-text': st.textColor,
+            'admin-footer-color-muted': st.mutedColor,
+            'admin-footer-color-accent': st.accentColor,
+            'admin-footer-color-badge-bg': st.badgeBg,
+            'admin-footer-color-badge-text': st.badgeTextColor
+        };
+        Object.entries(map).forEach(([id, val]) => {
+            const el = document.getElementById(id);
+            if (el && val) el.value = val;
+        });
+    }
+
+    function populateFooterFormFromConfig(footerCfg) {
+        const cfg = (typeof window.getEffectiveFooterConfig === 'function')
+            ? window.getEffectiveFooterConfig(footerCfg)
+            : { ...(window.DEFAULT_FOOTER_CONFIG || {}), ...(footerCfg || {}) };
+
+        const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v ?? ''; };
+        const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = v !== false; };
+
+        setChk('admin-footer-enabled', cfg.enabled);
+        setChk('admin-footer-show-logo', cfg.showLogo);
+        setVal('admin-footer-logo-url', cfg.logoUrl || 'img/logo_provisional.png');
+        setVal('admin-footer-brand', cfg.brandName);
+        setVal('admin-footer-tagline', cfg.tagline);
+        setVal('admin-footer-description', cfg.description);
+        setChk('admin-footer-show-social', cfg.showSocialLinks);
+        setVal('admin-footer-social-heading', cfg.socialHeading);
+
+        const visSoc = cfg.visibleSocials || {};
+        ['instagram', 'tiktok', 'facebook', 'youtube', 'whatsapp', 'mercadolibre'].forEach(k => {
+            setChk('admin-footer-soc-' + k, visSoc[k] !== false);
+        });
+
+        setChk('admin-footer-show-contact-col', cfg.showContactCol);
+        setVal('admin-footer-contact-title', cfg.contactTitle);
+        setVal('admin-footer-phone', cfg.phoneDisplay);
+        setVal('admin-footer-email', cfg.email);
+        setVal('admin-footer-hours', cfg.hours);
+
+        footerQuickLinksDraft = Array.isArray(cfg.quickLinks)
+            ? cfg.quickLinks.map(q => ({ label: q.label || '', action: q.action || 'view-catalogo', url: q.url || '' }))
+            : [];
+        renderQuickLinksEditor();
+
+        setChk('admin-footer-show-location-col', cfg.showLocationCol);
+        setVal('admin-footer-location-title', cfg.locationTitle);
+        setVal('admin-footer-location', cfg.locationText);
+        setVal('admin-footer-address-detail', cfg.addressDetail);
+        setVal('admin-footer-shipping-note', cfg.shippingNote);
+        setVal('admin-footer-maps-url', cfg.mapsUrl);
+        setVal('admin-footer-maps-btn-text', cfg.mapsButtonText);
+
+        setVal('admin-footer-copyright', cfg.copyrightText);
+        setChk('admin-footer-show-badge', cfg.showBadge);
+        setVal('admin-footer-badge-text', cfg.badgeText);
+        setVal('admin-footer-badge-url', cfg.badgeUrl);
+
+        applyColorInputsFromStyle(cfg.style || FOOTER_STYLE_PRESETS.madera);
+        updateFooterLivePreview();
+    }
+
     function readFooterFormValues() {
-        const defaults = window.DEFAULT_FOOTER_CONFIG || {};
+        const getVal = (id) => (document.getElementById(id)?.value || '').trim();
+        const getChk = (id, def = true) => {
+            const el = document.getElementById(id);
+            return el ? el.checked : def;
+        };
+        const getCol = (id, fallback) => {
+            const v = (document.getElementById(id)?.value || '').trim();
+            return /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i.test(v) ? v : fallback;
+        };
+
         return {
-            enabled: document.getElementById('admin-footer-enabled') ? document.getElementById('admin-footer-enabled').checked : true,
-            showSocialLinks: document.getElementById('admin-footer-show-social') ? document.getElementById('admin-footer-show-social').checked : true,
-            brandName: (document.getElementById('admin-footer-brand')?.value || '').trim() || defaults.brandName || 'LA TARIMA',
-            tagline: (document.getElementById('admin-footer-tagline')?.value || '').trim(),
-            description: (document.getElementById('admin-footer-description')?.value || '').trim(),
-            phoneDisplay: (document.getElementById('admin-footer-phone')?.value || '').trim(),
-            email: (document.getElementById('admin-footer-email')?.value || '').trim(),
-            hours: (document.getElementById('admin-footer-hours')?.value || '').trim(),
-            locationText: (document.getElementById('admin-footer-location')?.value || '').trim(),
-            addressDetail: (document.getElementById('admin-footer-address-detail')?.value || '').trim(),
-            mapsUrl: (document.getElementById('admin-footer-maps-url')?.value || '').trim(),
-            copyrightText: (document.getElementById('admin-footer-copyright')?.value || '').trim(),
+            enabled: getChk('admin-footer-enabled', true),
+            showLogo: getChk('admin-footer-show-logo', true),
+            logoUrl: getVal('admin-footer-logo-url') || 'img/logo_provisional.png',
+            brandName: getVal('admin-footer-brand'),
+            tagline: getVal('admin-footer-tagline'),
+            description: getVal('admin-footer-description'),
+            showSocialLinks: getChk('admin-footer-show-social', true),
+            socialHeading: getVal('admin-footer-social-heading'),
+            visibleSocials: {
+                instagram: getChk('admin-footer-soc-instagram', true),
+                tiktok: getChk('admin-footer-soc-tiktok', true),
+                facebook: getChk('admin-footer-soc-facebook', true),
+                youtube: getChk('admin-footer-soc-youtube', true),
+                whatsapp: getChk('admin-footer-soc-whatsapp', true),
+                mercadolibre: getChk('admin-footer-soc-mercadolibre', true)
+            },
+            showContactCol: getChk('admin-footer-show-contact-col', true),
+            contactTitle: getVal('admin-footer-contact-title'),
+            phoneDisplay: getVal('admin-footer-phone'),
+            email: getVal('admin-footer-email'),
+            hours: getVal('admin-footer-hours'),
+            quickLinks: footerQuickLinksDraft
+                .map(q => ({
+                    label: String(q?.label || '').trim(),
+                    action: String(q?.action || 'view-catalogo').trim(),
+                    url: String(q?.url || '').trim()
+                }))
+                .filter(q => q.label.length > 0),
+            showLocationCol: getChk('admin-footer-show-location-col', true),
+            locationTitle: getVal('admin-footer-location-title'),
+            locationText: getVal('admin-footer-location'),
+            addressDetail: getVal('admin-footer-address-detail'),
+            shippingNote: getVal('admin-footer-shipping-note'),
+            mapsUrl: getVal('admin-footer-maps-url'),
+            mapsButtonText: getVal('admin-footer-maps-btn-text'),
+            copyrightText: getVal('admin-footer-copyright'),
+            showBadge: getChk('admin-footer-show-badge', true),
+            badgeText: getVal('admin-footer-badge-text'),
+            badgeUrl: getVal('admin-footer-badge-url'),
+            style: {
+                bgStart: getCol('admin-footer-color-bg-start', '#241f1a'),
+                bgEnd: getCol('admin-footer-color-bg-end', '#171310'),
+                borderColor: getCol('admin-footer-color-border', '#c0510a'),
+                titleColor: getCol('admin-footer-color-title', '#ffffff'),
+                textColor: getCol('admin-footer-color-text', '#e7dfd6'),
+                mutedColor: getCol('admin-footer-color-muted', '#b8aea3'),
+                accentColor: getCol('admin-footer-color-accent', '#eab308'),
+                badgeBg: getCol('admin-footer-color-badge-bg', '#0c2738'),
+                badgeTextColor: getCol('admin-footer-color-badge-text', '#7dd3fc')
+            },
             updatedAt: Date.now()
         };
     }
@@ -72,16 +349,30 @@
             tiktok: (document.getElementById('admin-settings-tiktok')?.value || '').trim(),
             mercadolibre: (document.getElementById('admin-settings-mercadolibre')?.value || '').trim()
         };
+        if (typeof window.applyFooterThemeVars === 'function') {
+            window.applyFooterThemeVars(previewEl, draftFooter);
+        }
         previewEl.style.opacity = draftFooter.enabled ? '1' : '0.45';
         previewEl.innerHTML = window.buildGlobalFooterHtml(draftFooter, draftSocial, true);
     }
 
     function bindFooterLivePreview() {
         const ids = [
-            'admin-footer-enabled', 'admin-footer-show-social', 'admin-footer-brand',
-            'admin-footer-tagline', 'admin-footer-description', 'admin-footer-phone',
-            'admin-footer-email', 'admin-footer-hours', 'admin-footer-location',
-            'admin-footer-address-detail', 'admin-footer-maps-url', 'admin-footer-copyright',
+            'admin-footer-enabled', 'admin-footer-show-logo', 'admin-footer-logo-url',
+            'admin-footer-brand', 'admin-footer-tagline', 'admin-footer-description',
+            'admin-footer-show-social', 'admin-footer-social-heading',
+            'admin-footer-soc-instagram', 'admin-footer-soc-tiktok', 'admin-footer-soc-facebook',
+            'admin-footer-soc-youtube', 'admin-footer-soc-whatsapp', 'admin-footer-soc-mercadolibre',
+            'admin-footer-show-contact-col', 'admin-footer-contact-title',
+            'admin-footer-phone', 'admin-footer-email', 'admin-footer-hours',
+            'admin-footer-show-location-col', 'admin-footer-location-title',
+            'admin-footer-location', 'admin-footer-address-detail', 'admin-footer-shipping-note',
+            'admin-footer-maps-url', 'admin-footer-maps-btn-text',
+            'admin-footer-copyright', 'admin-footer-show-badge',
+            'admin-footer-badge-text', 'admin-footer-badge-url',
+            'admin-footer-color-bg-start', 'admin-footer-color-bg-end', 'admin-footer-color-border',
+            'admin-footer-color-title', 'admin-footer-color-text', 'admin-footer-color-muted',
+            'admin-footer-color-accent', 'admin-footer-color-badge-bg', 'admin-footer-color-badge-text',
             'admin-settings-instagram', 'admin-settings-whatsapp', 'admin-settings-facebook',
             'admin-settings-youtube', 'admin-settings-tiktok', 'admin-settings-mercadolibre'
         ];
@@ -92,6 +383,38 @@
             el.addEventListener('input', updateFooterLivePreview);
             el.addEventListener('change', updateFooterLivePreview);
         });
+
+        const btnAddQl = document.getElementById('btn-footer-add-quicklink');
+        if (btnAddQl && !btnAddQl.dataset.footerBound) {
+            btnAddQl.dataset.footerBound = 'true';
+            btnAddQl.addEventListener('click', () => {
+                footerQuickLinksDraft.push({ label: 'Nuevo enlace', action: 'view-catalogo', url: '' });
+                renderQuickLinksEditor();
+                updateFooterLivePreview();
+            });
+        }
+
+        const btnReset = document.getElementById('btn-footer-reset-defaults');
+        if (btnReset && !btnReset.dataset.footerBound) {
+            btnReset.dataset.footerBound = 'true';
+            btnReset.addEventListener('click', () => {
+                if (!confirm('¿Restaurar todos los textos, botones y colores del pie de página a los valores originales? (Recordá tocar Guardar Cambios para confirmar)')) return;
+                populateFooterFormFromConfig(window.DEFAULT_FOOTER_CONFIG || {});
+            });
+        }
+
+        document.querySelectorAll('.btn-footer-preset').forEach(btn => {
+            if (btn.dataset.footerBound) return;
+            btn.dataset.footerBound = 'true';
+            btn.addEventListener('click', () => {
+                const key = btn.dataset.preset;
+                const preset = FOOTER_STYLE_PRESETS[key];
+                if (!preset) return;
+                applyColorInputsFromStyle(preset);
+                updateFooterLivePreview();
+            });
+        });
+
         updateFooterLivePreview();
     }
 
@@ -138,26 +461,8 @@
         if (vacDeliveries) vacDeliveries.value = vacation.deliveriesDate || '';
         if (vacMessage) vacMessage.value = vacation.message || '';
 
-        // Pie de Página Global
-        const footerCfg = {
-            ...(window.DEFAULT_FOOTER_CONFIG || {}),
-            ...(window.footerConfig || (window.siteConfig && window.siteConfig.footerConfig) || {})
-        };
-        const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
-        const setChk = (id, v) => { const el = document.getElementById(id); if (el) el.checked = v !== false; };
-        setChk('admin-footer-enabled', footerCfg.enabled);
-        setChk('admin-footer-show-social', footerCfg.showSocialLinks);
-        setVal('admin-footer-brand', footerCfg.brandName);
-        setVal('admin-footer-tagline', footerCfg.tagline);
-        setVal('admin-footer-description', footerCfg.description);
-        setVal('admin-footer-phone', footerCfg.phoneDisplay);
-        setVal('admin-footer-email', footerCfg.email);
-        setVal('admin-footer-hours', footerCfg.hours);
-        setVal('admin-footer-location', footerCfg.locationText);
-        setVal('admin-footer-address-detail', footerCfg.addressDetail);
-        setVal('admin-footer-maps-url', footerCfg.mapsUrl);
-        setVal('admin-footer-copyright', footerCfg.copyrightText);
-        updateFooterLivePreview();
+        // Pie de Página Global (100% editable)
+        populateFooterFormFromConfig(window.footerConfig || (window.siteConfig && window.siteConfig.footerConfig) || {});
     }
 
     async function saveSettings() {

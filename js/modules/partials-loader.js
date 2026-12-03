@@ -218,7 +218,7 @@ function ensureAdminCore() {
 
     _adminCorePromise = (async () => {
         // 1. Estilos del Admin y CropperJS
-        loadStyleOnDemand('css/admin-styles.css?v=9');
+        loadStyleOnDemand('css/admin-styles.css?v=10');
         loadStyleOnDemand('https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css');
 
         // 2. Librerías externas CDN del Admin (en paralelo, sin bloquear)
@@ -235,7 +235,7 @@ function ensureAdminCore() {
         // 4. Scripts del Núcleo del Admin
         await loadScriptsSequential([
             'js/admin/admin-utils.js?v=2',
-            'js/admin/admin-settings.js?v=3',
+            'js/admin/admin-settings.js?v=4',
             'js/admin/admin-core.js?v=6'
         ]);
 
@@ -272,7 +272,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
             await Promise.all([
                 ...catalogViews.map(url => loadPartial(url, '#admin-main-container', 'beforeend')),
                 loadPartial('partials/admin/modal-offer.html', '#view-admin', 'beforeend'),
-                loadPartial('partials/admin/modals-forms.html', 'body', 'beforeend')
+                loadPartial('partials/admin/modals-forms.html?v=2', 'body', 'beforeend')
             ]);
             await loadScriptsSequential([
                 'js/admin/admin-categories.js?v=3',
@@ -342,7 +342,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
         } else if (masterKey === 'settings') {
             await window.ensurePostalLookupLoaded();
             await Promise.all([
-                loadPartial('partials/admin/view-settings.html', '#admin-main-container', 'beforeend'),
+                loadPartial('partials/admin/view-settings.html?v=2', '#admin-main-container', 'beforeend'),
                 loadPartial('partials/admin/view-shipping.html', '#admin-main-container', 'beforeend')
             ]);
             await loadScriptsSequential([

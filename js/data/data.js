@@ -445,26 +445,77 @@ window.vacationConfig = window.siteConfig.vacationConfig || {
 // 4e. Configuración de Notificaciones
 window.notificationsConfig = window.siteConfig.notificationsConfig || null;
 
-// 4f. Configuración Global del Pie de Página (Editable desde Admin Panel)
+// 4f. Configuración Global del Pie de Página (Editable 100% desde Admin Panel)
 const DEFAULT_FOOTER_CONFIG = {
     enabled: true,
+    showLogo: true,
+    logoUrl: 'img/logo_provisional.png',
     brandName: 'LA TARIMA',
     tagline: 'Carpintería & Decoración · Fabricantes directos',
     description: 'Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.',
+    showSocialLinks: true,
+    socialHeading: 'Seguinos en redes',
+    visibleSocials: {
+        instagram: true,
+        tiktok: true,
+        facebook: true,
+        youtube: true,
+        whatsapp: true,
+        mercadolibre: true
+    },
+    showContactCol: true,
+    contactTitle: 'Contacto',
     phoneDisplay: '+54 9 11 6700-7723',
     email: 'latarimadecoracion@gmail.com',
     hours: 'Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs',
+    quickLinks: [
+        { label: 'Catálogo', action: 'view-catalogo', url: '' },
+        { label: 'Seguir pedido', action: 'tracking', url: '' },
+        { label: 'Nosotros', action: 'view-about', url: '' }
+    ],
+    showLocationCol: true,
+    locationTitle: 'Dónde estamos',
     locationText: 'Hurlingham, Buenos Aires, Argentina',
     addressDetail: 'Retiro por taller con coordinación previa',
+    shippingNote: 'Envíos a todo el país',
     mapsUrl: '',
-    showSocialLinks: true,
-    copyrightText: '© 2026 La Tarima Decoración · Todos los derechos reservados.'
+    mapsButtonText: 'Ver en Google Maps',
+    copyrightText: '© 2026 La Tarima Decoración · Todos los derechos reservados.',
+    showBadge: true,
+    badgeText: '🏆 MercadoLíder Platinum · Directo de Fábrica',
+    badgeUrl: '',
+    style: {
+        bgStart: '#241f1a',
+        bgEnd: '#171310',
+        borderColor: '#c0510a',
+        titleColor: '#ffffff',
+        textColor: '#e7dfd6',
+        mutedColor: '#b8aea3',
+        accentColor: '#eab308',
+        badgeBg: '#0c2738',
+        badgeTextColor: '#7dd3fc'
+    }
 };
 window.DEFAULT_FOOTER_CONFIG = DEFAULT_FOOTER_CONFIG;
-window.footerConfig = {
-    ...DEFAULT_FOOTER_CONFIG,
-    ...(window.siteConfig.footerConfig || {})
-};
+function mergeFooterConfigDeep(base, extra) {
+    const src = (extra && typeof extra === 'object') ? extra : {};
+    return {
+        ...base,
+        ...src,
+        visibleSocials: {
+            ...base.visibleSocials,
+            ...(src.visibleSocials && typeof src.visibleSocials === 'object' ? src.visibleSocials : {})
+        },
+        style: {
+            ...base.style,
+            ...(src.style && typeof src.style === 'object' ? src.style : {})
+        },
+        quickLinks: Array.isArray(src.quickLinks)
+            ? src.quickLinks.map(q => ({ ...q }))
+            : base.quickLinks.map(q => ({ ...q }))
+    };
+}
+window.footerConfig = mergeFooterConfigDeep(DEFAULT_FOOTER_CONFIG, window.siteConfig.footerConfig);
 try {
     const cachedFooterRaw = localStorage.getItem('latarima_footer_config_v1');
     if (cachedFooterRaw) {
@@ -472,7 +523,7 @@ try {
         const siteTs = Number(window.siteConfig.footerConfig?.updatedAt || 0);
         const cacheTs = Number(cachedFooter?.updatedAt || 0);
         if (cachedFooter && typeof cachedFooter === 'object' && cacheTs > siteTs) {
-            window.footerConfig = { ...window.footerConfig, ...cachedFooter };
+            window.footerConfig = mergeFooterConfigDeep(window.footerConfig, cachedFooter);
         }
     }
 } catch (_) {}

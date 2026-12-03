@@ -79,32 +79,160 @@
         return digits ? `https://wa.me/${digits}` : 'https://wa.me/5491167007723';
     }
 
+    function sanitizeHexColor(raw, fallback) {
+        const val = String(raw || '').trim();
+        if (/^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i.test(val)) return val;
+        return fallback;
+    }
+
+    function isLightHexColor(hex) {
+        const clean = String(hex || '').replace('#', '');
+        const full = clean.length === 3
+            ? clean.split('').map(c => c + c).join('')
+            : clean;
+        if (full.length !== 6) return false;
+        const r = parseInt(full.slice(0, 2), 16);
+        const g = parseInt(full.slice(2, 4), 16);
+        const b = parseInt(full.slice(4, 6), 16);
+        const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        return luminance > 0.62;
+    }
+
+    const FALLBACK_DEFAULTS = {
+        enabled: true,
+        showLogo: true,
+        logoUrl: 'img/logo_provisional.png',
+        brandName: 'LA TARIMA',
+        tagline: 'Carpintería & Decoración · Fabricantes directos',
+        description: 'Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.',
+        showSocialLinks: true,
+        socialHeading: 'Seguinos en redes',
+        visibleSocials: {
+            instagram: true,
+            tiktok: true,
+            facebook: true,
+            youtube: true,
+            whatsapp: true,
+            mercadolibre: true
+        },
+        showContactCol: true,
+        contactTitle: 'Contacto',
+        phoneDisplay: '+54 9 11 6700-7723',
+        email: 'latarimadecoracion@gmail.com',
+        hours: 'Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs',
+        quickLinks: [
+            { label: 'Catálogo', action: 'view-catalogo', url: '' },
+            { label: 'Seguir pedido', action: 'tracking', url: '' },
+            { label: 'Nosotros', action: 'view-about', url: '' }
+        ],
+        showLocationCol: true,
+        locationTitle: 'Dónde estamos',
+        locationText: 'Hurlingham, Buenos Aires, Argentina',
+        addressDetail: 'Retiro por taller con coordinación previa',
+        shippingNote: 'Envíos a todo el país',
+        mapsUrl: '',
+        mapsButtonText: 'Ver en Google Maps',
+        copyrightText: '© 2026 La Tarima Decoración · Todos los derechos reservados.',
+        showBadge: true,
+        badgeText: '🏆 MercadoLíder Platinum · Directo de Fábrica',
+        badgeUrl: '',
+        style: {
+            bgStart: '#241f1a',
+            bgEnd: '#171310',
+            borderColor: '#c0510a',
+            titleColor: '#ffffff',
+            textColor: '#e7dfd6',
+            mutedColor: '#b8aea3',
+            accentColor: '#eab308',
+            badgeBg: '#0c2738',
+            badgeTextColor: '#7dd3fc'
+        }
+    };
+
     function getEffectiveFooterConfig(overrideCfg) {
-        const defaults = window.DEFAULT_FOOTER_CONFIG || {
-            enabled: true,
-            brandName: 'LA TARIMA',
-            tagline: 'Carpintería & Decoración · Fabricantes directos',
-            description: 'Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.',
-            phoneDisplay: '+54 9 11 6700-7723',
-            email: 'latarimadecoracion@gmail.com',
-            hours: 'Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs',
-            locationText: 'Hurlingham, Buenos Aires, Argentina',
-            addressDetail: 'Retiro por taller con coordinación previa',
-            mapsUrl: '',
-            showSocialLinks: true,
-            copyrightText: '© 2026 La Tarima Decoración · Todos los derechos reservados.'
-        };
+        const base = window.DEFAULT_FOOTER_CONFIG || FALLBACK_DEFAULTS;
         const current = window.footerConfig || (window.siteConfig && window.siteConfig.footerConfig) || {};
+        const over = (overrideCfg && typeof overrideCfg === 'object') ? overrideCfg : {};
+
+        const mergedSocials = {
+            ...(FALLBACK_DEFAULTS.visibleSocials),
+            ...(base.visibleSocials || {}),
+            ...(current.visibleSocials || {}),
+            ...(over.visibleSocials || {})
+        };
+        const mergedStyle = {
+            ...(FALLBACK_DEFAULTS.style),
+            ...(base.style || {}),
+            ...(current.style || {}),
+            ...(over.style || {})
+        };
+        let quickLinks;
+        if (Array.isArray(over.quickLinks)) {
+            quickLinks = over.quickLinks;
+        } else if (Array.isArray(current.quickLinks)) {
+            quickLinks = current.quickLinks;
+        } else if (Array.isArray(base.quickLinks)) {
+            quickLinks = base.quickLinks;
+        } else {
+            quickLinks = FALLBACK_DEFAULTS.quickLinks;
+        }
+
         return {
-            ...defaults,
+            ...FALLBACK_DEFAULTS,
+            ...base,
             ...current,
-            ...(overrideCfg || {})
+            ...over,
+            visibleSocials: mergedSocials,
+            style: mergedStyle,
+            quickLinks: quickLinks.map(q => ({
+                label: String(q?.label || '').trim(),
+                action: String(q?.action || 'view-catalogo').trim(),
+                url: String(q?.url || '').trim()
+            }))
         };
     }
 
-    function buildSocialLinksHtml(overrideSocial) {
+    function applyFooterThemeVars(targetEl, overrideCfg = null) {
+        if (!targetEl) return;
+        const cfg = getEffectiveFooterConfig(overrideCfg);
+        const st = cfg.style || FALLBACK_DEFAULTS.style;
+        const bgStart = sanitizeHexColor(st.bgStart, '#241f1a');
+        const bgEnd = sanitizeHexColor(st.bgEnd, '#171310');
+        const borderColor = sanitizeHexColor(st.borderColor, '#c0510a');
+        const titleColor = sanitizeHexColor(st.titleColor, '#ffffff');
+        const textColor = sanitizeHexColor(st.textColor, '#e7dfd6');
+        const mutedColor = sanitizeHexColor(st.mutedColor, '#b8aea3');
+        const accentColor = sanitizeHexColor(st.accentColor, '#eab308');
+        const badgeBg = sanitizeHexColor(st.badgeBg, '#0c2738');
+        const badgeTextColor = sanitizeHexColor(st.badgeTextColor, '#7dd3fc');
+        const lightMode = isLightHexColor(bgStart);
+
+        targetEl.style.setProperty('--ft-bg-start', bgStart);
+        targetEl.style.setProperty('--ft-bg-end', bgEnd);
+        targetEl.style.setProperty('--ft-border', borderColor);
+        targetEl.style.setProperty('--ft-title', titleColor);
+        targetEl.style.setProperty('--ft-text', textColor);
+        targetEl.style.setProperty('--ft-muted', mutedColor);
+        targetEl.style.setProperty('--ft-accent', accentColor);
+        targetEl.style.setProperty('--ft-badge-bg', badgeBg);
+        targetEl.style.setProperty('--ft-badge-text', badgeTextColor);
+        targetEl.style.setProperty('--ft-badge-border', lightMode ? 'rgba(15, 23, 42, 0.14)' : 'rgba(255, 255, 255, 0.18)');
+        targetEl.style.setProperty('--ft-divider', lightMode ? 'rgba(15, 23, 42, 0.12)' : 'rgba(255, 255, 255, 0.1)');
+        targetEl.style.setProperty('--ft-chip-bg', lightMode ? 'rgba(15, 23, 42, 0.06)' : 'rgba(255, 255, 255, 0.08)');
+        targetEl.style.setProperty('--ft-chip-border', lightMode ? 'rgba(15, 23, 42, 0.16)' : 'rgba(255, 255, 255, 0.14)');
+        targetEl.style.setProperty('--ft-chip-hover-bg', lightMode ? 'rgba(15, 23, 42, 0.12)' : 'rgba(255, 255, 255, 0.16)');
+        targetEl.style.setProperty('--ft-chip-hover-text', lightMode ? '#0f172a' : '#ffffff');
+
+        const visibleCols = 1 + (cfg.showContactCol !== false ? 1 : 0) + (cfg.showLocationCol !== false ? 1 : 0);
+        const colTemplate = visibleCols === 3 ? '1.35fr 1fr 1fr' : (visibleCols === 2 ? '1.25fr 1fr' : '1fr');
+        targetEl.style.setProperty('--footer-cols', colTemplate);
+    }
+
+    function buildSocialLinksHtml(overrideSocial, cfg) {
         const linksMap = overrideSocial || window.socialLinks || (window.siteConfig && window.siteConfig.socialLinks) || {};
+        const visMap = (cfg && cfg.visibleSocials) ? cfg.visibleSocials : FALLBACK_DEFAULTS.visibleSocials;
         const buttons = SOCIAL_META.map(item => {
+            if (visMap[item.key] === false) return '';
             const rawUrl = (linksMap[item.key] !== undefined && linksMap[item.key] !== null)
                 ? String(linksMap[item.key]).trim()
                 : item.defaultUrl;
@@ -114,70 +242,92 @@
         }).filter(Boolean);
 
         if (buttons.length === 0) return '';
+        const headingClean = String(cfg?.socialHeading ?? 'Seguinos en redes').trim();
         return `
             <div class="footer-social-block">
-                <span class="footer-social-heading">Seguinos en redes</span>
+                ${headingClean ? `<span class="footer-social-heading">${esc(headingClean)}</span>` : ''}
                 <div class="footer-social-row">${buttons.join('')}</div>
             </div>
         `;
+    }
+
+    function buildQuickLinkChipHtml(linkObj, isPreview) {
+        const label = String(linkObj?.label || '').trim();
+        if (!label) return '';
+        const action = String(linkObj?.action || 'view-catalogo').trim();
+        const rawUrl = String(linkObj?.url || '').trim();
+
+        if (isPreview) {
+            return `<a href="#" onclick="event.preventDefault();" class="footer-quick-chip">${esc(label)}</a>`;
+        }
+        if (action === 'external') {
+            if (!/^https?:\/\//i.test(rawUrl)) {
+                return `<a href="#" onclick="event.preventDefault();" class="footer-quick-chip">${esc(label)}</a>`;
+            }
+            return `<a href="${esc(rawUrl)}" target="_blank" rel="noopener noreferrer" class="footer-quick-chip">${esc(label)}</a>`;
+        }
+        if (action === 'tracking') {
+            return `<a href="#" onclick="event.preventDefault(); if(window.openTrackingModal){window.openTrackingModal();}else if(window.navigateToView){window.navigateToView('view-my-orders');}" class="footer-quick-chip">${esc(label)}</a>`;
+        }
+        const safeViews = new Set(['view-home', 'view-categories', 'view-catalogo', 'view-offers', 'view-videos', 'view-profile', 'view-about', 'view-my-orders']);
+        const targetView = safeViews.has(action) ? action : 'view-catalogo';
+        return `<a href="#" onclick="event.preventDefault(); if(window.navigateToView){window.navigateToView('${targetView}');}" class="footer-quick-chip">${esc(label)}</a>`;
     }
 
     function buildGlobalFooterHtml(overrideCfg = null, overrideSocial = null, isPreview = false) {
         const cfg = getEffectiveFooterConfig(overrideCfg);
         const linksMap = overrideSocial || window.socialLinks || (window.siteConfig && window.siteConfig.socialLinks) || {};
         const waHref = normalizeWhatsAppHref(linksMap.whatsapp || cfg.phoneDisplay);
-        const socialHtml = cfg.showSocialLinks !== false ? buildSocialLinksHtml(overrideSocial) : '';
+        const socialHtml = cfg.showSocialLinks !== false ? buildSocialLinksHtml(overrideSocial, cfg) : '';
         const mapsHref = (cfg.mapsUrl || '').trim();
+        const mapsBtnText = (cfg.mapsButtonText || 'Ver en Google Maps').trim();
         const emailClean = (cfg.email || '').trim();
         const phoneClean = (cfg.phoneDisplay || '').trim();
         const hoursClean = (cfg.hours || '').trim();
         const locationClean = (cfg.locationText || '').trim();
         const addressDetailClean = (cfg.addressDetail || '').trim();
-        const brandClean = (cfg.brandName || 'LA TARIMA').trim();
+        const shippingNoteClean = (cfg.shippingNote || '').trim();
+        const brandClean = (cfg.brandName || '').trim();
         const taglineClean = (cfg.tagline || '').trim();
         const descClean = (cfg.description || '').trim();
-        const copyClean = (cfg.copyrightText || `© ${new Date().getFullYear()} ${brandClean} · Todos los derechos reservados.`).trim();
+        const logoSrc = (cfg.logoUrl || 'img/logo_provisional.png').trim() || 'img/logo_provisional.png';
+        const showLogo = cfg.showLogo !== false;
+        const contactTitleClean = (cfg.contactTitle || 'Contacto').trim();
+        const locationTitleClean = (cfg.locationTitle || 'Dónde estamos').trim();
+        const copyClean = (cfg.copyrightText || '').trim();
+        const showBadge = cfg.showBadge !== false;
+        const badgeTextClean = (cfg.badgeText || '').trim();
+        const badgeUrlClean = (cfg.badgeUrl || '').trim();
 
-        const navAttrTracking = isPreview
-            ? 'href="#" onclick="event.preventDefault();"'
-            : 'href="#" onclick="event.preventDefault(); if(window.openTrackingModal){window.openTrackingModal();}else if(window.navigateToView){window.navigateToView(\'view-my-orders\');}"';
-        const navAttrAbout = isPreview
-            ? 'href="#" onclick="event.preventDefault();"'
-            : 'href="#" onclick="event.preventDefault(); if(window.navigateToView){window.navigateToView(\'view-about\');}"';
-        const navAttrCatalog = isPreview
-            ? 'href="#" onclick="event.preventDefault();"'
-            : 'href="#" onclick="event.preventDefault(); if(window.navigateToView){window.navigateToView(\'view-catalogo\');}"';
+        const quickChipsHtml = (cfg.quickLinks || [])
+            .map(q => buildQuickLinkChipHtml(q, isPreview))
+            .filter(Boolean)
+            .join('');
 
-        return `
-            <div class="global-footer-inner">
-                <div class="global-footer-grid">
-                    <!-- Columna 1: Marca & Redes -->
-                    <div class="footer-col footer-col-brand">
-                        <div class="footer-brand-header">
-                            <img src="img/logo_provisional.png" alt="${esc(brandClean)}" class="footer-brand-logo" loading="lazy" onerror="this.style.display='none'">
-                            <div>
-                                <h3 class="footer-brand-name">${esc(brandClean)}</h3>
-                                ${taglineClean ? `<p class="footer-brand-tagline">${esc(taglineClean)}</p>` : ''}
-                            </div>
-                        </div>
-                        ${descClean ? `<p class="footer-brand-desc">${esc(descClean)}</p>` : ''}
-                        ${socialHtml}
-                    </div>
+        let badgeHtml = '';
+        if (showBadge && badgeTextClean) {
+            if (badgeUrlClean && /^https?:\/\//i.test(badgeUrlClean) && !isPreview) {
+                badgeHtml = `<a href="${esc(badgeUrlClean)}" target="_blank" rel="noopener noreferrer" class="footer-platinum-pill footer-platinum-link">${esc(badgeTextClean)}</a>`;
+            } else {
+                badgeHtml = `<span class="footer-platinum-pill">${esc(badgeTextClean)}</span>`;
+            }
+        }
 
+        const contactColHtml = cfg.showContactCol !== false ? `
                     <!-- Columna 2: Contacto -->
                     <div class="footer-col footer-col-contact">
-                        <h4 class="footer-col-title">Contacto</h4>
+                        ${contactTitleClean ? `<h4 class="footer-col-title">${esc(contactTitleClean)}</h4>` : ''}
                         <ul class="footer-info-list">
                             ${phoneClean ? `
                                 <li>
-                                    <a href="${esc(waHref)}" target="_blank" rel="noopener noreferrer" class="footer-info-link">
+                                    <a href="${esc(waHref)}" target="_blank" rel="noopener noreferrer" class="footer-info-link"${isPreview ? ' onclick="event.preventDefault();"' : ''}>
                                         <span class="material-symbols-outlined footer-info-icon">chat</span>
                                         <span>${esc(phoneClean)}</span>
                                     </a>
                                 </li>` : ''}
                             ${emailClean ? `
                                 <li>
-                                    <a href="mailto:${esc(emailClean)}" class="footer-info-link">
+                                    <a href="mailto:${esc(emailClean)}" class="footer-info-link"${isPreview ? ' onclick="event.preventDefault();"' : ''}>
                                         <span class="material-symbols-outlined footer-info-icon">mail</span>
                                         <span>${esc(emailClean)}</span>
                                     </a>
@@ -188,16 +338,13 @@
                                     <span>${esc(hoursClean)}</span>
                                 </li>` : ''}
                         </ul>
-                        <div class="footer-quick-links">
-                            <a ${navAttrCatalog} class="footer-quick-chip">Catálogo</a>
-                            <a ${navAttrTracking} class="footer-quick-chip">Seguir pedido</a>
-                            <a ${navAttrAbout} class="footer-quick-chip">Nosotros</a>
-                        </div>
-                    </div>
+                        ${quickChipsHtml ? `<div class="footer-quick-links">${quickChipsHtml}</div>` : ''}
+                    </div>` : '';
 
+        const locationColHtml = cfg.showLocationCol !== false ? `
                     <!-- Columna 3: Ubicación -->
                     <div class="footer-col footer-col-location">
-                        <h4 class="footer-col-title">Dónde estamos</h4>
+                        ${locationTitleClean ? `<h4 class="footer-col-title">${esc(locationTitleClean)}</h4>` : ''}
                         <ul class="footer-info-list">
                             ${locationClean ? `
                                 <li class="footer-info-static">
@@ -209,46 +356,84 @@
                                     <span class="material-symbols-outlined footer-info-icon">carpenter</span>
                                     <span>${esc(addressDetailClean)}</span>
                                 </li>` : ''}
-                            <li class="footer-info-static footer-info-muted">
-                                <span class="material-symbols-outlined footer-info-icon">local_shipping</span>
-                                <span>Envíos a todo el país</span>
-                            </li>
+                            ${shippingNoteClean ? `
+                                <li class="footer-info-static footer-info-muted">
+                                    <span class="material-symbols-outlined footer-info-icon">local_shipping</span>
+                                    <span>${esc(shippingNoteClean)}</span>
+                                </li>` : ''}
                         </ul>
-                        ${mapsHref ? `
-                            <a href="${esc(mapsHref)}" target="_blank" rel="noopener noreferrer" class="footer-maps-btn">
+                        ${mapsHref && /^https?:\/\//i.test(mapsHref) ? `
+                            <a href="${esc(mapsHref)}" target="_blank" rel="noopener noreferrer" class="footer-maps-btn"${isPreview ? ' onclick="event.preventDefault();"' : ''}>
                                 <span class="material-symbols-outlined" style="font-size: 16px;">map</span>
-                                <span>Ver en Google Maps</span>
+                                <span>${esc(mapsBtnText || 'Ver en Google Maps')}</span>
                             </a>` : ''}
-                    </div>
-                </div>
+                    </div>` : '';
 
+        const bottomHtml = (copyClean || badgeHtml) ? `
                 <div class="global-footer-bottom">
                     <span class="footer-copyright">${esc(copyClean)}</span>
-                    <span class="footer-platinum-pill">🏆 MercadoLíder Platinum · Directo de Fábrica</span>
+                    ${badgeHtml}
+                </div>` : '';
+
+        return `
+            <div class="global-footer-inner">
+                <div class="global-footer-grid">
+                    <!-- Columna 1: Marca & Redes -->
+                    <div class="footer-col footer-col-brand">
+                        ${(showLogo || brandClean || taglineClean) ? `
+                        <div class="footer-brand-header">
+                            ${showLogo ? `<img src="${esc(logoSrc)}" alt="${esc(brandClean || 'Logo')}" class="footer-brand-logo" loading="lazy" onerror="this.style.display='none'">` : ''}
+                            <div>
+                                ${brandClean ? `<h3 class="footer-brand-name">${esc(brandClean)}</h3>` : ''}
+                                ${taglineClean ? `<p class="footer-brand-tagline">${esc(taglineClean)}</p>` : ''}
+                            </div>
+                        </div>` : ''}
+                        ${descClean ? `<p class="footer-brand-desc">${esc(descClean)}</p>` : ''}
+                        ${socialHtml}
+                    </div>
+                    ${contactColHtml}
+                    ${locationColHtml}
                 </div>
+                ${bottomHtml}
             </div>
         `;
     }
 
     function getActiveViewId() {
+        const adminView = document.getElementById('view-admin');
+        if (adminView && adminView.classList.contains('active')) return 'view-admin';
         const active = document.querySelector('#app-container > section.view.active');
-        return active ? active.id : 'view-home';
+        if (active) return active.id;
+        try {
+            const urlView = new URLSearchParams(window.location.search).get('view');
+            if (urlView === 'admin') return 'view-admin';
+        } catch (_) {}
+        return 'view-home';
     }
 
     function updateGlobalFooterVisibility(viewId) {
         const footerEl = document.getElementById('global-site-footer');
         if (!footerEl) return;
 
-        const targetId = viewId || getActiveViewId();
+        const adminView = document.getElementById('view-admin');
+        const isAdminActive = Boolean(adminView && adminView.classList.contains('active'));
+        let isAdminUrlPending = false;
+        try {
+            if (!viewId && new URLSearchParams(window.location.search).get('view') === 'admin') {
+                isAdminUrlPending = true;
+            }
+        } catch (_) {}
+
+        const targetId = isAdminActive ? 'view-admin' : (viewId || getActiveViewId());
         const cfg = getEffectiveFooterConfig();
         const isDesktop = window.innerWidth >= 900;
-        const shouldHide = !isDesktop || cfg.enabled === false || HIDDEN_VIEWS.has(targetId);
+        const shouldHide = isAdminActive || isAdminUrlPending || !isDesktop || cfg.enabled === false || HIDDEN_VIEWS.has(targetId);
 
         footerEl.style.display = shouldHide ? 'none' : 'block';
         footerEl.classList.toggle('footer-detail-clearance', targetId === 'view-product-detail');
 
         const appContainer = document.getElementById('app-container');
-        if (appContainer && !HIDDEN_VIEWS.has(targetId)) {
+        if (appContainer && !HIDDEN_VIEWS.has(targetId) && !isAdminActive) {
             if (!shouldHide) {
                 appContainer.style.setProperty('padding-bottom', '0px', 'important');
             } else if (!isDesktop) {
@@ -260,6 +445,7 @@
     function renderGlobalFooter(viewId) {
         const footerEl = document.getElementById('global-site-footer');
         if (!footerEl) return;
+        applyFooterThemeVars(footerEl);
         footerEl.innerHTML = buildGlobalFooterHtml();
         updateGlobalFooterVisibility(viewId);
     }
@@ -302,11 +488,10 @@
             const cloudTs = Number(data.updatedAt || (data.footerConfig && data.footerConfig.updatedAt) || 0);
 
             if (data.footerConfig && typeof data.footerConfig === 'object' && cloudTs >= localTs) {
-                window.footerConfig = {
-                    ...getEffectiveFooterConfig(),
+                window.footerConfig = getEffectiveFooterConfig({
                     ...data.footerConfig,
                     updatedAt: cloudTs || Date.now()
-                };
+                });
                 if (window.siteConfig) window.siteConfig.footerConfig = window.footerConfig;
                 try { localStorage.setItem(STORAGE_KEY, JSON.stringify(window.footerConfig)); } catch (_) {}
                 updated = true;
@@ -325,6 +510,8 @@
         }
     }
 
+    window.getEffectiveFooterConfig = getEffectiveFooterConfig;
+    window.applyFooterThemeVars = applyFooterThemeVars;
     window.buildGlobalFooterHtml = buildGlobalFooterHtml;
     window.renderGlobalFooter = renderGlobalFooter;
     window.updateGlobalFooterVisibility = updateGlobalFooterVisibility;

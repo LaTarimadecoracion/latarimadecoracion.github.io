@@ -1575,16 +1575,24 @@
     box-shadow: var(--admin-shadow-sm) !important;
 }
 
-/* Ocultar cualquier banner PWA, calculador flotante o popup de la tienda pública dentro del Admin */
+/* Ocultar cualquier banner PWA, cintillo público, pie público, calculador flotante o popup de la tienda pública dentro del Admin */
+body:has(#view-admin.active) #trust-top-bar,
+body:has(#view-admin.active) #global-site-footer,
 body:has(#view-admin.active) #lt-pwa-banner,
 body:has(#view-admin.active) .shipping-calculator-toggle,
 body:has(#view-admin.active) #btn-shipping-float,
 body:has(#view-admin.active) #btn-floating-tracking,
+body:has(#view-admin.active) #btn-tracking-fab,
+body:has(#view-admin.active) .tracking-fab,
 body:has(#view-admin.active) .cart-fab-container,
+body:has(#view-admin.active) .assistant-fab,
+#view-admin.active ~ #global-site-footer,
 #view-admin.active ~ #lt-pwa-banner,
 #view-admin.active ~ .shipping-calculator-toggle,
 #view-admin.active ~ #btn-shipping-float,
-#view-admin.active ~ #btn-floating-tracking {
+#view-admin.active ~ #btn-floating-tracking,
+#view-admin.active ~ #btn-tracking-fab,
+#view-admin.active ~ .tracking-fab {
     display: none !important;
     pointer-events: none !important;
     visibility: hidden !important;
