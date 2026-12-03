@@ -254,12 +254,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796258776998,
   "primaryCatId": "Barandas",
+  "categories": [
+    "carpinteria-todos",
+    "Barandas"
+  ],
   "history": [],
   "rubro": "carpinteria",
-  "views": 65,
-  "categories": [
-    "Barandas"
-  ]
+  "visible": true
 }

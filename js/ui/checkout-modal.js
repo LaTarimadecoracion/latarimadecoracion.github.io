@@ -2,6 +2,15 @@
 // --- CHECKOUT PAYMENT MODAL (LAZY-LOADED) ---
 
 (function() {
+    function escapeHtml(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
     function showOfferPaymentModal(offerInput, packQty = 1, productContext = null) {
         window._checkoutSelectedQty = packQty;
         const existing = document.getElementById('offer-payment-modal-overlay');
@@ -1200,8 +1209,8 @@
             const extContainer = document.getElementById('checkout-external-platforms-container');
             if (radioShipping && radioShipping.checked) {
                 if (shippingExpandMenu) shippingExpandMenu.style.display = 'flex';
-                renderCheckoutSavedAddresses();
-                renderExternalPlatformsCard();
+                try { renderCheckoutSavedAddresses(); } catch (e) { console.warn('[Checkout] Error en direcciones guardadas:', e); }
+                try { renderExternalPlatformsCard(); } catch (e) { console.warn('[Checkout] Error en plataformas externas:', e); }
             } else {
                 if (shippingExpandMenu) shippingExpandMenu.style.display = 'none';
                 if (extContainer) extContainer.style.display = 'none';
@@ -1250,11 +1259,69 @@
 
             const prodObj = productContext?.product || offer;
             const isCustomConfigurator = prodObj && (prodObj.isCajonProduct === true || prodObj.id === '95' || prodObj.isCustomCutting === true || prodObj.id === '69');
+            const cartShipCtx = productContext?.cartShippingContext;
 
             let externalLinks = [];
+            const seenUrls = new Set();
+            const pushUniqueLink = (entry) => {
+                if (!entry || !isValidExternalUrl(entry.link)) return;
+                const cleanUrl = entry.link.trim();
+                const normKey = cleanUrl.toLowerCase();
+                if (seenUrls.has(normKey)) return;
+                seenUrls.add(normKey);
+                externalLinks.push({
+                    link: cleanUrl,
+                    label: entry.label || '',
+                    legend: entry.legend || '',
+                    itemTitle: entry.itemTitle || ''
+                });
+            };
 
-            if (isProductItem && !isCustomConfigurator) {
-                const grupo = productContext?.grupo || (offer.acabados_groups && offer.acabados_groups[0]) || {};
+            if (cartShipCtx && cartShipCtx.isCartSummary && Array.isArray(cartShipCtx.cartItems) && cartShipCtx.cartItems.length > 0) {
+                const showItemLabel = cartShipCtx.cartItems.length > 1;
+                const allCats = Array.isArray(window.sessionProducts) ? window.sessionProducts : [];
+                cartShipCtx.cartItems.forEach(cItem => {
+                    if (!cItem) return;
+                    let matchedProd = null;
+                    for (const cat of allCats) {
+                        const found = (cat.products || []).find(p => String(p.id) === String(cItem.id));
+                        if (found) { matchedProd = found; break; }
+                    }
+                    const pRef = matchedProd || cItem;
+                    const isCustomItem = pRef && (pRef.isCajonProduct === true || String(pRef.id) === '95' || pRef.isCustomCutting === true || String(pRef.id) === '69');
+                    if (isCustomItem) return;
+
+                    const labelTitle = showItemLabel ? [cItem.title, cItem.medida].filter(Boolean).join(' · ') : '';
+                    let addedForItem = false;
+
+                    if (Array.isArray(pRef.acabados_groups) && pRef.acabados_groups.length > 0) {
+                        const targetAcab = (cItem.acabado || '').trim().toLowerCase();
+                        const grp = pRef.acabados_groups.find(g => (g.acabado_name || '').trim().toLowerCase() === targetAcab) || pRef.acabados_groups[0];
+                        const targetMed = (cItem.medida || '').trim();
+                        let relVars = (grp?.medidas_variants || []).filter(m => m.hidden !== true && isValidExternalUrl(m.link));
+                        if (targetMed) {
+                            const exact = relVars.filter(m => (m.medida || '').trim() === targetMed);
+                            if (exact.length > 0) relVars = exact;
+                        }
+                        relVars.forEach(v => {
+                            pushUniqueLink({ link: v.link, label: v.linkLabel, legend: v.legend, itemTitle: labelTitle });
+                            addedForItem = true;
+                        });
+                    }
+                    if (!addedForItem) {
+                        const fb = pRef.link || pRef.mercadolibre_link || pRef.mlLink || cItem.link;
+                        if (isValidExternalUrl(fb)) {
+                            pushUniqueLink({ link: fb, itemTitle: labelTitle });
+                        }
+                    }
+                });
+            } else if (isProductItem && !isCustomConfigurator) {
+                let grupo = productContext?.grupo;
+                if ((!grupo || !Array.isArray(grupo.medidas_variants) || grupo.medidas_variants.length === 0) && Array.isArray(offer?.acabados_groups) && offer.acabados_groups.length > 0) {
+                    const targetAcab = (productContext?.grupo?.acabado_name || '').trim().toLowerCase();
+                    grupo = offer.acabados_groups.find(g => (g.acabado_name || '').trim().toLowerCase() === targetAcab) || offer.acabados_groups[0];
+                }
+                grupo = grupo || {};
                 const medida = (productContext?.medida || '').trim();
                 let relevantVariants = (grupo.medidas_variants || []).filter(m => m.hidden !== true && isValidExternalUrl(m.link));
                 if (medida) {
@@ -1262,16 +1329,14 @@
                     if (exact.length > 0) relevantVariants = exact;
                 }
                 relevantVariants.forEach(v => {
-                    if (isValidExternalUrl(v.link)) {
-                        externalLinks.push({ link: v.link.trim(), label: v.linkLabel, legend: v.legend });
-                    }
+                    pushUniqueLink({ link: v.link, label: v.linkLabel, legend: v.legend });
                 });
             }
 
-            if (externalLinks.length === 0 && !isCustomConfigurator) {
+            if (externalLinks.length === 0 && !isCustomConfigurator && !(cartShipCtx && cartShipCtx.isCartSummary)) {
                 const fallbackLink = (offer && (offer.link || offer.mercadolibre_link || offer.mlLink)) || (productContext?.product && (productContext.product.link || productContext.product.mercadolibre_link));
                 if (isValidExternalUrl(fallbackLink)) {
-                    externalLinks.push({ link: String(fallbackLink).trim() });
+                    pushUniqueLink({ link: String(fallbackLink) });
                 }
             }
 
@@ -1314,13 +1379,17 @@
                     desc = v.legend || "Compralo a través de este enlace externo";
                 }
 
+                const titleLine = v.itemTitle
+                    ? `Comprar por ${escapeHtml(platformName)} · ${escapeHtml(v.itemTitle)}`
+                    : `Comprar por ${escapeHtml(platformName)}`;
+
                 out += `
-                    <a href="${url}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: ${platformBg}; color: ${platformColor}; border: 1.5px solid ${platformBorder}; border-radius: 12px; padding: 10px 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); transition: transform 0.15s ease;" onmouseover="this.style.transform='scale(1.01)'" onmouseout="this.style.transform='scale(1)'">
+                    <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: ${platformBg}; color: ${platformColor}; border: 1.5px solid ${platformBorder}; border-radius: 12px; padding: 10px 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); transition: transform 0.15s ease;" onmouseover="this.style.transform='scale(1.01)'" onmouseout="this.style.transform='scale(1)'">
                         <div style="display: flex; align-items: center; gap: 10px; min-width: 0;">
                             <span class="material-symbols-outlined" style="font-size: 22px; flex-shrink: 0;">${platformIcon}</span>
                             <div style="min-width: 0;">
-                                <div style="font-size: 0.82rem; font-weight: 800; line-height: 1.2;">Comprar por ${platformName}</div>
-                                <div style="font-size: 0.68rem; opacity: 0.85; margin-top: 2px; line-height: 1.2;">${desc}</div>
+                                <div style="font-size: 0.82rem; font-weight: 800; line-height: 1.2;">${titleLine}</div>
+                                <div style="font-size: 0.68rem; opacity: 0.85; margin-top: 2px; line-height: 1.2;">${escapeHtml(desc)}</div>
                             </div>
                         </div>
                         <span class="material-symbols-outlined" style="font-size: 20px; flex-shrink: 0;">arrow_forward</span>
@@ -2085,6 +2154,8 @@
                     if (isShippingSelected) {
                         const shipMenu = document.getElementById('pay-shipping-expand-menu');
                         if (shipMenu) shipMenu.style.display = 'flex';
+                        try { renderCheckoutSavedAddresses(); } catch (e) {}
+                        try { renderExternalPlatformsCard(); } catch (e) {}
                         if (cleanCp.length >= 3) {
                             const res = window.lookupPostalCode ? window.lookupPostalCode(cleanCp) : null;
                             if (res) {

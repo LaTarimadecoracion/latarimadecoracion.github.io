@@ -492,7 +492,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796258776998,
   "optional_variant": {
     "label": "Espesor del tirante (opcional)",
     "options": [
@@ -528,10 +528,11 @@
     ]
   },
   "primaryCatId": "Barandas",
+  "categories": [
+    "carpinteria-todos",
+    "Barandas"
+  ],
   "history": [],
   "rubro": "carpinteria",
-  "views": 18,
-  "categories": [
-    "Barandas"
-  ]
+  "visible": true
 }

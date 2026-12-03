@@ -162,7 +162,7 @@ window.ensureCheckoutModalLoaded = function() {
         if (typeof window.ensurePostalLookupLoaded === 'function') {
             await window.ensurePostalLookupLoaded();
         }
-        await loadScriptOnDemand('js/ui/checkout-modal.js?v=11');
+        await loadScriptOnDemand('js/ui/checkout-modal.js?v=12');
     })();
     return _checkoutModalPromise;
 };
