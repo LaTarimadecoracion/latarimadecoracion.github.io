@@ -7,7 +7,7 @@
     "ml2",
     "other"
   ],
-  "updatedAt": 1796386283019,
+  "updatedAt": 1796408686821,
   "platforms": [
     {
       "key": "ml",
@@ -35,12 +35,12 @@
     }
   ],
   "stats": {
-    "totalProducts": 130,
-    "totalVariants": 286,
-    "variantsWithMl": 173,
+    "totalProducts": 131,
+    "totalVariants": 287,
+    "variantsWithMl": 174,
     "variantsWithTn": 0,
     "variantsWithOther": 0,
-    "uniqueExternalKeys": 154
+    "uniqueExternalKeys": 155
   },
   "byWebId": {
     "21": {
@@ -1368,7 +1368,7 @@
           "vIdx": 3,
           "acabado": "Natural",
           "medida": "110 x 60 cm",
-          "price": 60000,
+          "price": 45000,
           "hidden": false,
           "link": "https://www.mercadolibre.com.ar/baranda-de-seguridad-para-cama-110x60-cm-la-tarima/up/MLAU3898036346",
           "external_ids": {
@@ -1383,7 +1383,7 @@
           "vIdx": 4,
           "acabado": "Natural",
           "medida": "70 x 60 cm",
-          "price": 55000,
+          "price": 35000,
           "hidden": false,
           "link": "https://www.mercadolibre.com.ar/baranda-para-cama--bebes-ninos-adultos-70-x-60-cm/up/MLAU236600873",
           "external_ids": {
@@ -2566,6 +2566,36 @@
           "hidden": false,
           "link": "apps/cajon.html",
           "external_ids": {}
+        }
+      ]
+    },
+    "1796408622905": {
+      "webId": "1796408622905",
+      "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+      "category": "cat-28-mvay9cq6",
+      "rubro": "carpinteria",
+      "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+      "visible": true,
+      "external_ids": {
+        "ml": [
+          "MLAU5309079417"
+        ]
+      },
+      "variants": [
+        {
+          "variantKey": "1796408622905::estandar::estandar",
+          "gIdx": 0,
+          "vIdx": 0,
+          "acabado": "Estándar",
+          "medida": "Estándar",
+          "price": 33000,
+          "hidden": false,
+          "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
+          "external_ids": {
+            "ml": [
+              "MLAU5309079417"
+            ]
+          }
         }
       ]
     },
@@ -4423,7 +4453,7 @@
           "vIdx": 0,
           "acabado": "Estándar",
           "medida": "Estándar",
-          "price": 30500,
+          "price": 31000,
           "hidden": false,
           "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-vereda/up/MLAU5156448073",
           "external_ids": {
@@ -4449,7 +4479,7 @@
           "vIdx": 0,
           "acabado": "Estándar",
           "medida": "Estándar",
-          "price": 26000,
+          "price": 28000,
           "hidden": false,
           "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja/up/MLAU5507345905",
           "external_ids": {
@@ -4475,7 +4505,7 @@
           "vIdx": 0,
           "acabado": "Estándar",
           "medida": "Estándar",
-          "price": 22000,
+          "price": 25000,
           "hidden": false,
           "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-para-colgar-95x54/up/MLAU5552344028",
           "external_ids": {
@@ -4501,7 +4531,7 @@
           "vIdx": 0,
           "acabado": "Estándar",
           "medida": "Pizzaron x3",
-          "price": 20500,
+          "price": 23000,
           "hidden": false,
           "link": "",
           "external_ids": {}
@@ -5296,6 +5326,28 @@
     }
   },
   "byExternalId": {
+    "ml:MLAU5309079417": [
+      {
+        "webId": "1796408622905",
+        "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+        "category": "cat-28-mvay9cq6",
+        "acabado": "",
+        "medida": "",
+        "variantKey": "",
+        "scope": "product"
+      },
+      {
+        "webId": "1796408622905",
+        "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+        "category": "cat-28-mvay9cq6",
+        "acabado": "Estándar",
+        "medida": "Estándar",
+        "variantKey": "1796408622905::estandar::estandar",
+        "gIdx": 0,
+        "vIdx": 0,
+        "scope": "variant"
+      }
+    ],
     "ml:MLAU5782902933": [
       {
         "webId": "1794021665338",
@@ -6832,19 +6884,6 @@
         "scope": "variant"
       }
     ],
-    "ml:MLA1561953897": [
-      {
-        "webId": "24",
-        "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
-        "category": "Vinotecas",
-        "acabado": "Wengue",
-        "medida": "17 Vinos",
-        "variantKey": "24::wengue::17-vinos",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
     "ml:MLA2639109142": [
       {
         "webId": "53",
@@ -6905,6 +6944,19 @@
         "variantKey": "53::blanco::70-x-60-cm",
         "gIdx": 1,
         "vIdx": 1,
+        "scope": "variant"
+      }
+    ],
+    "ml:MLA1561953897": [
+      {
+        "webId": "24",
+        "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
+        "category": "Vinotecas",
+        "acabado": "Wengue",
+        "medida": "17 Vinos",
+        "variantKey": "24::wengue::17-vinos",
+        "gIdx": 0,
+        "vIdx": 0,
         "scope": "variant"
       }
     ],
@@ -7509,6 +7561,30 @@
     ]
   },
   "byRawId": {
+    "MLAU5309079417": [
+      {
+        "platform": "ml",
+        "webId": "1796408622905",
+        "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+        "category": "cat-28-mvay9cq6",
+        "acabado": "",
+        "medida": "",
+        "variantKey": "",
+        "scope": "product"
+      },
+      {
+        "platform": "ml",
+        "webId": "1796408622905",
+        "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+        "category": "cat-28-mvay9cq6",
+        "acabado": "Estándar",
+        "medida": "Estándar",
+        "variantKey": "1796408622905::estandar::estandar",
+        "gIdx": 0,
+        "vIdx": 0,
+        "scope": "variant"
+      }
+    ],
     "MLAU5782902933": [
       {
         "platform": "ml",
@@ -9165,20 +9241,6 @@
         "scope": "variant"
       }
     ],
-    "MLA1561953897": [
-      {
-        "platform": "ml",
-        "webId": "24",
-        "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
-        "category": "Vinotecas",
-        "acabado": "Wengue",
-        "medida": "17 Vinos",
-        "variantKey": "24::wengue::17-vinos",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
     "MLA2639109142": [
       {
         "platform": "ml",
@@ -9244,6 +9306,20 @@
         "variantKey": "53::blanco::70-x-60-cm",
         "gIdx": 1,
         "vIdx": 1,
+        "scope": "variant"
+      }
+    ],
+    "MLA1561953897": [
+      {
+        "platform": "ml",
+        "webId": "24",
+        "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
+        "category": "Vinotecas",
+        "acabado": "Wengue",
+        "medida": "17 Vinos",
+        "variantKey": "24::wengue::17-vinos",
+        "gIdx": 0,
+        "vIdx": 0,
         "scope": "variant"
       }
     ],

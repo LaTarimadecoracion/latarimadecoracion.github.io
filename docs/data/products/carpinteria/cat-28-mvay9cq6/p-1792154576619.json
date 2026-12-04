@@ -23,7 +23,7 @@
           "linkLabel": "Ver en Mercado Libre",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 26000,
+          "price": 28000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -61,12 +61,12 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905563510,
+  "last_modified": 1796408672789,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "price": 0,
+  "price": 28000,
   "views": 3,
   "categories": [
     "cat-28-mvay9cq6"

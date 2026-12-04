@@ -1,5 +1,23 @@
 [
   {
+    "id": "1796408622905",
+    "shortId": null,
+    "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+    "rubro": "carpinteria",
+    "primaryCatId": "cat-28-mvay9cq6",
+    "categories": [
+      "carpinteria-todos",
+      "cat-28-mvay9cq6"
+    ],
+    "subcategoria": "",
+    "price": 33000,
+    "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796408664828,
+    "file": "data/products/carpinteria/cat-28-mvay9cq6/p-1796408622905.json"
+  },
+  {
     "id": "1794021665338",
     "shortId": null,
     "title": "Caja De Madera Organizadora Multiuso",
@@ -2909,7 +2927,7 @@
       "podios de madera"
     ],
     "visible": true,
-    "last_modified": 1796385774912,
+    "last_modified": 1796408685845,
     "file": "data/products/carpinteria/podios/p-H1.json"
   },
   {
@@ -2963,7 +2981,7 @@
       "podios de madera"
     ],
     "visible": true,
-    "last_modified": 1796385774912,
+    "last_modified": 1796408685845,
     "file": "data/products/carpinteria/podios/p-H2.json"
   },
   {
@@ -4366,6 +4384,68 @@
     "file": "data/products/carpinteria/rincon-infantil/p-EH.json"
   },
   {
+    "id": "53",
+    "shortId": "3K",
+    "title": "Baranda: Desmontable Clásica - Triple",
+    "rubro": "carpinteria",
+    "primaryCatId": "Barandas",
+    "categories": [
+      "carpinteria-todos",
+      "Barandas"
+    ],
+    "subcategoria": "",
+    "price": 85000,
+    "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+    "tags": [
+      "baranda",
+      "barandas",
+      "baranda desmontable",
+      "baranda triple",
+      "baranda cama",
+      "baranda madera",
+      "baranda pino",
+      "niños",
+      "bebes",
+      "proteccion",
+      "seguridad",
+      "anticaida",
+      "infantil",
+      "sommier",
+      "cuna",
+      "barrera",
+      "barandilla",
+      "barrera cama",
+      "proteccion cama",
+      "baranda anticaida",
+      "seguridad infantil",
+      "colecho",
+      "anticaidas",
+      "varanda",
+      "varandas",
+      "barada",
+      "baradas",
+      "proteccion cuna",
+      "seguridad cuna",
+      "defensa cuna",
+      "barrera cuna",
+      "baranda colecho",
+      "baranda de seguridad",
+      "reja de cama",
+      "barandilla cuna",
+      "barandilla cama",
+      "barrera anticaida",
+      "protector de cama",
+      "baranda de pino",
+      "baranda de madera",
+      "anticaidas cuna",
+      "protector cuna",
+      "barandas de pino"
+    ],
+    "visible": true,
+    "last_modified": 1796407537333,
+    "file": "data/products/carpinteria/barandas/p-53.json"
+  },
+  {
     "id": "24",
     "shortId": "2Z",
     "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
@@ -4434,67 +4514,6 @@
     "visible": true,
     "last_modified": 1795719905445,
     "file": "data/products/carpinteria/vinotecas/p-24.json"
-  },
-  {
-    "id": "53",
-    "shortId": "3K",
-    "title": "Baranda: Desmontable Clásica - Triple",
-    "rubro": "carpinteria",
-    "primaryCatId": "Barandas",
-    "categories": [
-      "Barandas"
-    ],
-    "subcategoria": "",
-    "price": 85000,
-    "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
-    "tags": [
-      "baranda",
-      "barandas",
-      "baranda desmontable",
-      "baranda triple",
-      "baranda cama",
-      "baranda madera",
-      "baranda pino",
-      "niños",
-      "bebes",
-      "proteccion",
-      "seguridad",
-      "anticaida",
-      "infantil",
-      "sommier",
-      "cuna",
-      "barrera",
-      "barandilla",
-      "barrera cama",
-      "proteccion cama",
-      "baranda anticaida",
-      "seguridad infantil",
-      "colecho",
-      "anticaidas",
-      "varanda",
-      "varandas",
-      "barada",
-      "baradas",
-      "proteccion cuna",
-      "seguridad cuna",
-      "defensa cuna",
-      "barrera cuna",
-      "baranda colecho",
-      "baranda de seguridad",
-      "reja de cama",
-      "barandilla cuna",
-      "barandilla cama",
-      "barrera anticaida",
-      "protector de cama",
-      "baranda de pino",
-      "baranda de madera",
-      "anticaidas cuna",
-      "protector cuna",
-      "barandas de pino"
-    ],
-    "visible": true,
-    "last_modified": 1795883326668,
-    "file": "data/products/carpinteria/barandas/p-53.json"
   },
   {
     "id": "54",
@@ -4612,11 +4631,11 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 30500,
+    "price": 31000,
     "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1795905548663,
+    "last_modified": 1796408669764,
     "file": "data/products/carpinteria/cat-28-mvay9cq6/p-1792123134173.json"
   },
   {
@@ -4629,11 +4648,11 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 26000,
+    "price": 28000,
     "image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1795905563510,
+    "last_modified": 1796408672789,
     "file": "data/products/carpinteria/cat-28-mvay9cq6/p-1792154576619.json"
   },
   {
@@ -4646,11 +4665,11 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 22000,
+    "price": 25000,
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_758814-MLA119483920383_102026-O.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1795905577974,
+    "last_modified": 1796408682837,
     "file": "data/products/carpinteria/cat-28-mvay9cq6/p-S3.json"
   },
   {
@@ -4663,7 +4682,7 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 20500,
+    "price": 23000,
     "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
     "tags": [
       "borrador",
@@ -4675,7 +4694,7 @@
       "colgar"
     ],
     "visible": true,
-    "last_modified": 1795905587679,
+    "last_modified": 1796408685844,
     "file": "data/products/carpinteria/cat-28-mvay9cq6/p-1792887338334.json"
   },
   {

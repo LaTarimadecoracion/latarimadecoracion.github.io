@@ -8,6 +8,58 @@ const productsData = [
         "order": 0,
         "products": [
             {
+                "id": "1796408622905",
+                "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+                "description": "PIZARRA CABALLETE DE MADERA – 120 x 54 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 120 cm\nAncho: 54 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nSin garantía",
+                "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "cat-28-mvay9cq6",
+                "categories": [
+                    "cat-28-mvay9cq6",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLAU5309079417"
+                    ]
+                },
+                "last_modified": 1796408664828,
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                        "images_list": [
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5309079417"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "price": 33000
+            },
+            {
                 "id": "1794021665338",
                 "title": "Caja De Madera Organizadora Multiuso",
                 "description": "",
@@ -191,7 +243,7 @@ const productsData = [
                 ],
                 "last_modified": 1795719905445,
                 "primaryCatId": "Barandas",
-                "views": 8,
+                "views": 10,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -2927,7 +2979,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 11,
+                "views": 12,
                 "categories": [
                     "carpinteria-todos",
                     "Estantes",
@@ -4546,7 +4598,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
-                "views": 8,
+                "views": 9,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -5279,7 +5331,7 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 20
+                "views": 21
             },
             {
                 "id": "32",
@@ -6619,7 +6671,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796385774912,
+                "last_modified": 1796408685845,
                 "primaryCatId": "Podios",
                 "views": 3,
                 "stock": 0,
@@ -6735,7 +6787,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796385774912,
+                "last_modified": 1796408685845,
                 "primaryCatId": "Podios",
                 "views": 5,
                 "stock": 0,
@@ -10554,7 +10606,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 96
+                "views": 107
             },
             {
                 "id": "52",
@@ -11198,7 +11250,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "EG",
@@ -11273,7 +11326,8 @@ const productsData = [
                 ],
                 "history": [],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "views": 0
             },
             {
                 "id": "EH",
@@ -11347,6 +11401,286 @@ const productsData = [
                 ],
                 "history": [],
                 "rubro": "carpinteria",
+                "visible": true,
+                "views": 1
+            },
+            {
+                "id": "53",
+                "shortId": "3K",
+                "title": "Baranda: Desmontable Clásica - Triple",
+                "description": "Seguridad y comodidad superior para la cama de los más chicos.",
+                "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "",
+                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                        "images_list": [
+                            "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "200 x 60 cm",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 85000,
+                                "cost_price": 85000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            },
+                            {
+                                "medida": "190 x 60 cm",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 85000,
+                                "cost_price": 85000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            },
+                            {
+                                "medida": "140 x 60 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2639109142-baranda-de-seguridad-para-cama-140-x-60-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2639109142"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "110 x 60 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-de-seguridad-para-cama-110x60-cm-la-tarima/up/MLAU3898036346",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 10000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3898036346"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "70 x 60 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama--bebes-ninos-adultos-70-x-60-cm/up/MLAU236600873",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 35000,
+                                "cost_price": 10000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU236600873"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    },
+                    {
+                        "acabado_name": "Blanco",
+                        "description": "",
+                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
+                        "images_list": [
+                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
+                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227529-imagen.webp",
+                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227646-imagen.webp",
+                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227773-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "110 x 60 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1393165069-baranda-seguridad-para-cama-blanca-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 10000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1393165069"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "70 x 60 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1393165069-baranda-seguridad-para-cama-blanca-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 55000,
+                                "cost_price": 10000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1393165069"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "baranda",
+                    "barandas",
+                    "baranda desmontable",
+                    "baranda triple",
+                    "baranda cama",
+                    "baranda madera",
+                    "baranda pino",
+                    "niños",
+                    "bebes",
+                    "proteccion",
+                    "seguridad",
+                    "anticaida",
+                    "infantil",
+                    "sommier",
+                    "cuna",
+                    "barrera",
+                    "barandilla",
+                    "barrera cama",
+                    "proteccion cama",
+                    "baranda anticaida",
+                    "seguridad infantil",
+                    "colecho",
+                    "anticaidas",
+                    "varanda",
+                    "varandas",
+                    "barada",
+                    "baradas",
+                    "proteccion cuna",
+                    "seguridad cuna",
+                    "defensa cuna",
+                    "barrera cuna",
+                    "baranda colecho",
+                    "baranda de seguridad",
+                    "reja de cama",
+                    "barandilla cuna",
+                    "barandilla cama",
+                    "barrera anticaida",
+                    "protector de cama",
+                    "baranda de pino",
+                    "baranda de madera",
+                    "anticaidas cuna",
+                    "protector cuna",
+                    "barandas de pino"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "last_modified": 1796407537333,
+                "optional_variant": {
+                    "label": "Espesor del tirante (opcional)",
+                    "options": [
+                        "1.8 cm",
+                        "1.9 cm",
+                        "2 cm",
+                        "2.1 cm",
+                        "2.2 cm",
+                        "2.3 cm",
+                        "2.4 cm",
+                        "2.5 cm",
+                        "2.6 cm",
+                        "2.7 cm",
+                        "2.8 cm",
+                        "2.9 cm",
+                        "3 cm",
+                        "3.1 cm",
+                        "3.2 cm",
+                        "3.3 cm",
+                        "3.4 cm",
+                        "3.5 cm",
+                        "Otras medidas"
+                    ]
+                },
+                "primaryCatId": "Barandas",
+                "categories": [
+                    "carpinteria-todos",
+                    "Barandas"
+                ],
+                "history": [],
                 "visible": true
             }
         ]
@@ -12288,7 +12622,7 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 20
+                "views": 21
             },
             {
                 "id": "32",
@@ -14258,7 +14592,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 96
+                "views": 106
             },
             {
                 "id": "52",
@@ -14911,7 +15245,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 60000,
+                                "price": 45000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -14934,7 +15268,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 35000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -15075,7 +15409,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795883326668,
+                "last_modified": 1796407537333,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -15101,10 +15435,12 @@ const productsData = [
                     ]
                 },
                 "primaryCatId": "Barandas",
+                "categories": [
+                    "carpinteria-todos",
+                    "Barandas"
+                ],
                 "history": [],
-                "rubro": "carpinteria",
-                "price": 0,
-                "views": 5
+                "visible": true
             },
             {
                 "id": "54",
@@ -15973,7 +16309,7 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 2
+                "views": 3
             },
             {
                 "id": "57",
@@ -16051,7 +16387,7 @@ const productsData = [
                 ],
                 "last_modified": 1795719905445,
                 "primaryCatId": "Barandas",
-                "views": 8,
+                "views": 10,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -16272,6 +16608,58 @@ const productsData = [
         "order": 5,
         "products": [
             {
+                "id": "1796408622905",
+                "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
+                "description": "PIZARRA CABALLETE DE MADERA – 120 x 54 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 120 cm\nAncho: 54 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nSin garantía",
+                "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "cat-28-mvay9cq6",
+                "categories": [
+                    "cat-28-mvay9cq6",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLAU5309079417"
+                    ]
+                },
+                "last_modified": 1796408664828,
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                        "images_list": [
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
+                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5309079417"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "price": 33000
+            },
+            {
                 "id": "1792123134173",
                 "shortId": "3K",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
@@ -16300,7 +16688,7 @@ const productsData = [
                                 "linkLabel": "Ver en Mercado Libre",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30500,
+                                "price": 31000,
                                 "cost_price": 15500,
                                 "legend": "",
                                 "showPrice": true,
@@ -16339,12 +16727,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905548663,
+                "last_modified": 1796408669764,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "price": 0,
+                "price": 31000,
                 "views": 6
             },
             {
@@ -16372,7 +16760,7 @@ const productsData = [
                                 "linkLabel": "Ver en Mercado Libre",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 26000,
+                                "price": 28000,
                                 "cost_price": 11500,
                                 "legend": "",
                                 "showPrice": true,
@@ -16411,12 +16799,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905563510,
+                "last_modified": 1796408672789,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "price": 0,
+                "price": 28000,
                 "views": 3
             },
             {
@@ -16446,7 +16834,7 @@ const productsData = [
                                 "linkLabel": "Ver en Mercado Libre",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 22000,
+                                "price": 25000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -16485,12 +16873,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905577974,
+                "last_modified": 1796408682837,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "rubro": "carpinteria",
-                "price": 0,
-                "views": 2
+                "price": 25000,
+                "views": 2,
+                "visible": true
             },
             {
                 "id": "1792887338334",
@@ -16516,7 +16905,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20500,
+                                "price": 23000,
                                 "cost_price": 20500,
                                 "legend": "",
                                 "showPrice": true,
@@ -16558,7 +16947,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905587679,
+                "last_modified": 1796408685844,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [
                     {
@@ -16568,8 +16957,9 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "price": 0,
-                "views": 4
+                "price": 23000,
+                "views": 4,
+                "visible": true
             }
         ]
     },
@@ -20480,7 +20870,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 11,
+                "views": 12,
                 "categories": [
                     "carpinteria-todos",
                     "Estantes",
@@ -24011,7 +24401,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 11,
+                "views": 12,
                 "categories": [
                     "carpinteria-todos",
                     "Estantes",
@@ -24447,7 +24837,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
-                "views": 8,
+                "views": 9,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -24703,7 +25093,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "EG",
@@ -24778,7 +25169,8 @@ const productsData = [
                 ],
                 "history": [],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "views": 0
             },
             {
                 "id": "EH",
@@ -24852,7 +25244,8 @@ const productsData = [
                 ],
                 "history": [],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "views": 1
             }
         ]
     },
@@ -25176,7 +25569,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             }
         ]
     },
@@ -25531,7 +25925,7 @@ const productsData = [
                 "last_modified": 1795719905445,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
-                "views": 8,
+                "views": 9,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -29227,7 +29621,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796385774912,
+                "last_modified": 1796408685845,
                 "primaryCatId": "Podios",
                 "views": 3,
                 "stock": 0,
@@ -29343,7 +29737,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796385774912,
+                "last_modified": 1796408685845,
                 "primaryCatId": "Podios",
                 "views": 5,
                 "stock": 0,

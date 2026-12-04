@@ -22,7 +22,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 20500,
+          "price": 23000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -63,7 +63,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905587679,
+  "last_modified": 1796408685844,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [
     {
@@ -73,8 +73,9 @@
     }
   ],
   "rubro": "carpinteria",
-  "price": 0,
+  "price": 23000,
   "views": 4,
+  "visible": true,
   "categories": [
     "cat-28-mvay9cq6"
   ]

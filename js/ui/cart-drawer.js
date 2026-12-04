@@ -331,9 +331,96 @@
             .cart-drawer-discount-row {
                 display: flex;
                 justify-content: space-between;
+                align-items: center;
+                gap: 8px;
                 font-size: 0.84rem;
                 color: #15803d;
                 font-weight: 700;
+            }
+            .cart-drawer-ship-wrap {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+            .cart-drawer-ship-row {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 8px;
+                font-size: 0.82rem;
+                color: #475569;
+            }
+            .cart-drawer-ship-pills {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                flex-wrap: wrap;
+            }
+            .cart-drawer-ship-pill {
+                width: auto !important;
+                max-width: none !important;
+                background: #ffffff;
+                border: 1px solid #cbd5e1;
+                color: #334155;
+                font-size: 0.7rem;
+                font-weight: 700;
+                padding: 2px 7px;
+                border-radius: 999px;
+                cursor: pointer;
+                line-height: 1.3;
+                white-space: nowrap;
+                transition: all 0.15s;
+            }
+            .cart-drawer-ship-pill:hover {
+                border-color: #0284c7;
+                color: #0284c7;
+            }
+            .cart-drawer-ship-pill.active {
+                background: #0f172a;
+                border-color: #0f172a;
+                color: #ffffff;
+            }
+            .cart-drawer-cp-box {
+                display: none;
+                align-items: center;
+                gap: 6px;
+                margin: 2px 0;
+            }
+            .cart-drawer-cp-box.open {
+                display: flex;
+            }
+            .cart-drawer-cp-input {
+                flex: 1;
+                min-width: 0;
+                padding: 4px 8px;
+                font-size: 0.8rem;
+                border: 1.5px solid #cbd5e1;
+                border-radius: 7px;
+                outline: none;
+                background: #ffffff;
+            }
+            .cart-drawer-cp-input:focus {
+                border-color: #0284c7;
+            }
+            .cart-drawer-cp-btn {
+                width: auto !important;
+                max-width: none !important;
+                background: #0f172a;
+                color: #ffffff;
+                border: none;
+                border-radius: 7px;
+                padding: 5px 10px;
+                font-size: 0.75rem;
+                font-weight: 800;
+                cursor: pointer;
+                white-space: nowrap;
+            }
+            .cart-drawer-list-caption {
+                display: flex;
+                justify-content: space-between;
+                font-size: 0.72rem;
+                color: #64748b;
+                font-weight: 600;
             }
             .cart-drawer-final-row {
                 display: flex;
@@ -468,16 +555,32 @@
             <div class="cart-drawer-footer" id="cart-drawer-footer">
                 <div class="cart-drawer-totals">
                     <div class="cart-drawer-total-row">
-                        <span>Subtotal de Lista:</span>
+                        <span>Subtotal productos:</span>
                         <span id="cart-drawer-subtotal" style="font-weight: 700; color: #0f172a;">$0</span>
+                    </div>
+                    <div class="cart-drawer-ship-wrap" id="cart-drawer-ship-wrap">
+                        <div class="cart-drawer-ship-row" id="cart-drawer-ship-row">
+                            <span id="cart-drawer-ship-label" style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">🚚 Entrega:</span>
+                            <span id="cart-drawer-ship-val" style="font-weight: 700; color: #0f172a; white-space: nowrap;">$0</span>
+                        </div>
+                        <div class="cart-drawer-ship-pills" id="cart-drawer-ship-pills"></div>
+                    </div>
+                    <div class="cart-drawer-cp-box" id="cart-drawer-cp-box">
+                        <input type="text" id="cart-drawer-cp-input" class="cart-drawer-cp-input" maxlength="8" placeholder="Tu código postal (ej: 1686)">
+                        <button type="button" id="cart-drawer-cp-apply" class="cart-drawer-cp-btn">Calcular</button>
+                        <button type="button" id="cart-drawer-cp-cancel" class="cart-drawer-ship-pill" title="Cancelar">×</button>
                     </div>
                     <div class="cart-drawer-discount-row" id="cart-drawer-discount-row">
                         <span id="cart-drawer-discount-label">🎉 Descuento Transferencia:</span>
-                        <span id="cart-drawer-discount">-$0</span>
+                        <span id="cart-drawer-discount" style="white-space: nowrap;">-$0</span>
                     </div>
                     <div class="cart-drawer-final-row">
-                        <span>Total estimado:</span>
+                        <span id="cart-drawer-total-label">Total con Transferencia:</span>
                         <span id="cart-drawer-total" style="color: #15803d;">$0</span>
+                    </div>
+                    <div class="cart-drawer-list-caption" id="cart-drawer-list-caption" style="display: none;">
+                        <span id="cart-drawer-list-price-text">Precio de lista: $0</span>
+                        <span id="cart-drawer-savings-text" style="color: #15803d; font-weight: 700;"></span>
                     </div>
                 </div>
 
@@ -503,6 +606,46 @@
         // Bind events
         document.getElementById('cart-drawer-close-btn')?.addEventListener('click', closeDrawer);
         document.getElementById('btn-cart-drawer-continue')?.addEventListener('click', closeDrawer);
+
+        const applyDrawerCp = () => {
+            const cpIn = document.getElementById('cart-drawer-cp-input');
+            const cpBox = document.getElementById('cart-drawer-cp-box');
+            const val = (cpIn?.value || '').trim();
+            if (!val) return;
+            if (window.CarritoModule && typeof window.CarritoModule.setShippingZip === 'function') {
+                window.CarritoModule.setShippingZip(val);
+            }
+            if (cpBox) cpBox.classList.remove('open');
+        };
+        document.getElementById('cart-drawer-cp-apply')?.addEventListener('click', applyDrawerCp);
+        document.getElementById('cart-drawer-cp-input')?.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                applyDrawerCp();
+            }
+        });
+        document.getElementById('cart-drawer-cp-cancel')?.addEventListener('click', () => {
+            document.getElementById('cart-drawer-cp-box')?.classList.remove('open');
+        });
+        document.getElementById('cart-drawer-ship-pills')?.addEventListener('click', (e) => {
+            const modeBtn = e.target.closest('[data-drawer-ship-mode]');
+            if (modeBtn) {
+                const mode = modeBtn.getAttribute('data-drawer-ship-mode');
+                if (window.CarritoModule && typeof window.CarritoModule.setShippingMode === 'function') {
+                    window.CarritoModule.setShippingMode(mode);
+                }
+                return;
+            }
+            const cpBtn = e.target.closest('#btn-drawer-edit-cp');
+            if (cpBtn) {
+                const cpBox = document.getElementById('cart-drawer-cp-box');
+                const cpIn = document.getElementById('cart-drawer-cp-input');
+                if (cpBox) cpBox.classList.toggle('open');
+                if (cpBox?.classList.contains('open') && cpIn) {
+                    setTimeout(() => cpIn.focus(), 30);
+                }
+            }
+        });
 
         document.getElementById('btn-cart-drawer-checkout')?.addEventListener('click', () => {
             closeDrawer(true);
@@ -623,19 +766,94 @@
 
         container.innerHTML = html;
 
-        // Obtener porcentaje dinámico de descuento por transferencia
+        // Calcular subtotal, envío condicional y descuento unificado (idéntico al Checkout: descuento sobre productos + envío)
         let transferDiscountPct = 5;
-        try {
-            const stored = localStorage.getItem('sessionPaymentConfig');
-            if (stored) {
-                const parsed = JSON.parse(stored);
-                if (parsed.transfer && parsed.transfer.discountPercent !== undefined) {
-                    transferDiscountPct = parseFloat(parsed.transfer.discountPercent) || 0;
+        let shipCost = 0;
+        let baseWithShip = subtotal;
+        let discountVal = 0;
+        let finalVal = subtotal;
+
+        const shipLabelEl = document.getElementById('cart-drawer-ship-label');
+        const shipPillsEl = document.getElementById('cart-drawer-ship-pills');
+        const shipValEl = document.getElementById('cart-drawer-ship-val');
+        const cpInEl = document.getElementById('cart-drawer-cp-input');
+
+        if (window.CarritoModule && typeof window.CarritoModule.computeShippingSummary === 'function') {
+            const sum = window.CarritoModule.computeShippingSummary({ items });
+            transferDiscountPct = sum.transferDiscountPct;
+            shipCost = sum.activeShipCost;
+            baseWithShip = sum.baseWithShip;
+            discountVal = sum.transferDiscountVal;
+            finalVal = sum.finalTransferTotal;
+
+            if (cpInEl && sum.userZip && document.activeElement !== cpInEl) {
+                cpInEl.value = sum.userZip;
+            }
+
+            if (shipLabelEl && shipPillsEl && shipValEl) {
+                const hasLocalOption = sum.hasValidCp && (sum.logisticaAvailable || sum.fleteAvailable);
+                const deliveryModeKey = (sum.logisticaAvailable && (!sum.fleteAvailable || sum.totalFlexCost <= sum.totalFleteCost)) ? 'flex' : 'flete';
+
+                if (hasLocalOption) {
+                    const isPickup = sum.selectedShipMode === 'pickup';
+                    const deliveryCostPreview = deliveryModeKey === 'flex' ? sum.totalFlexCost : sum.totalFleteCost;
+                    const deliveryPriceTag = deliveryCostPreview === 0 ? ' (¡Gratis!)' : ` (+${formatPrice(deliveryCostPreview)})`;
+                    shipLabelEl.textContent = isPickup
+                        ? '🏪 Retiro en Taller (Hurlingham):'
+                        : `🚚 ${sum.activeShipLabel} · CP ${sum.userZip}:`;
+                    shipPillsEl.innerHTML = `
+                        <button type="button" class="cart-drawer-ship-pill ${isPickup ? 'active' : ''}" data-drawer-ship-mode="pickup">Retiro $0</button>
+                        <button type="button" class="cart-drawer-ship-pill ${!isPickup ? 'active' : ''}" data-drawer-ship-mode="${deliveryModeKey}">Envío CP ${sum.userZip}${deliveryPriceTag}</button>
+                        <button type="button" id="btn-drawer-edit-cp" class="cart-drawer-ship-pill" title="Cambiar código postal">Cambiar CP</button>
+                    `;
+                    if (isPickup) {
+                        shipValEl.textContent = 'Gratis';
+                        shipValEl.style.color = '#15803d';
+                    } else if (shipCost === 0) {
+                        shipValEl.textContent = '¡GRATIS!';
+                        shipValEl.style.color = '#15803d';
+                    } else {
+                        shipValEl.textContent = `+${formatPrice(shipCost)}`;
+                        shipValEl.style.color = '#0f172a';
+                    }
+                } else if (sum.hasValidCp) {
+                    const isPickup = sum.selectedShipMode === 'pickup';
+                    shipLabelEl.textContent = isPickup
+                        ? '🏪 Retiro en Taller (Hurlingham):'
+                        : `🚚 Expreso (${sum.cpLookupRes?.localidad || ('CP ' + sum.userZip)}):`;
+                    shipPillsEl.innerHTML = `
+                        <button type="button" class="cart-drawer-ship-pill ${isPickup ? 'active' : ''}" data-drawer-ship-mode="${isPickup ? 'externa' : 'pickup'}">${isPickup ? 'Retiro $0' : '¿Retirás $0?'}</button>
+                        <button type="button" id="btn-drawer-edit-cp" class="cart-drawer-ship-pill">Cambiar CP</button>
+                    `;
+                    shipValEl.textContent = isPickup ? 'Gratis' : 'A convenir';
+                    shipValEl.style.color = isPickup ? '#15803d' : '#64748b';
+                } else {
+                    const isPickup = sum.selectedShipMode === 'pickup';
+                    shipLabelEl.textContent = isPickup ? '🏪 Retiro en Taller:' : '🚚 Envío (opcional):';
+                    shipPillsEl.innerHTML = `
+                        <button type="button" id="btn-drawer-edit-cp" class="cart-drawer-ship-pill">Cotizar CP</button>
+                        <button type="button" class="cart-drawer-ship-pill ${isPickup ? 'active' : ''}" data-drawer-ship-mode="${isPickup ? 'externa' : 'pickup'}">Retiro $0</button>
+                    `;
+                    shipValEl.textContent = isPickup ? 'Gratis' : 'Según CP';
+                    shipValEl.style.color = isPickup ? '#15803d' : '#64748b';
                 }
             }
-        } catch(e) {}
-        if (!transferDiscountPct && window.sessionPaymentConfig?.transfer?.discountPercent !== undefined) {
-            transferDiscountPct = parseFloat(window.sessionPaymentConfig.transfer.discountPercent) || 0;
+        } else {
+            try {
+                const stored = localStorage.getItem('sessionPaymentConfig');
+                if (stored) {
+                    const parsed = JSON.parse(stored);
+                    if (parsed.transfer && parsed.transfer.discountPercent !== undefined) {
+                        transferDiscountPct = parseFloat(parsed.transfer.discountPercent) || 0;
+                    }
+                }
+            } catch (e) {}
+            if (window.sessionPaymentConfig?.transfer?.discountPercent !== undefined) {
+                const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+                if (!isNaN(p)) transferDiscountPct = p;
+            }
+            discountVal = Math.round((baseWithShip * (transferDiscountPct / 100)) / 100) * 100;
+            finalVal = Math.max(0, baseWithShip - discountVal);
         }
 
         const promoTextEl = document.getElementById('cart-drawer-promo-text');
@@ -643,27 +861,39 @@
             promoTextEl.textContent = `¡Sumá un ${transferDiscountPct}% OFF EXTRA acumulable pagando por Transferencia Directa!`;
         }
 
-        // Actualizar totales en el footer
-        const discountVal = Math.round((subtotal * (transferDiscountPct / 100)) / 100) * 100;
-        const finalVal = Math.max(0, subtotal - discountVal);
-
         const elSubtotal = document.getElementById('cart-drawer-subtotal');
         const elDiscount = document.getElementById('cart-drawer-discount');
         const elDiscountRow = document.getElementById('cart-drawer-discount-row');
         const elDiscountLabel = document.getElementById('cart-drawer-discount-label');
+        const elTotalLabel = document.getElementById('cart-drawer-total-label');
         const elTotal = document.getElementById('cart-drawer-total');
+        const elCaption = document.getElementById('cart-drawer-list-caption');
+        const elListPriceText = document.getElementById('cart-drawer-list-price-text');
+        const elSavingsText = document.getElementById('cart-drawer-savings-text');
 
-        if (elSubtotal) elSubtotal.textContent = formatPrice(subtotal);
+        if (elSubtotal) elSubtotal.textContent = subtotal > 0 ? formatPrice(subtotal) : 'A consultar';
         if (elDiscountRow) {
-            if (transferDiscountPct > 0) {
+            if (transferDiscountPct > 0 && baseWithShip > 0) {
                 elDiscountRow.style.display = 'flex';
-                if (elDiscountLabel) elDiscountLabel.textContent = `🎉 Descuento Transferencia (-${transferDiscountPct}% extra acumulable):`;
+                if (elDiscountLabel) elDiscountLabel.textContent = `🎉 Transferencia (-${transferDiscountPct}% en el total):`;
                 if (elDiscount) elDiscount.textContent = `-${formatPrice(discountVal)}`;
             } else {
                 elDiscountRow.style.display = 'none';
             }
         }
-        if (elTotal) elTotal.textContent = formatPrice(finalVal);
+        if (elTotalLabel) {
+            elTotalLabel.textContent = (transferDiscountPct > 0 && baseWithShip > 0) ? 'Total con Transferencia:' : 'Total estimado:';
+        }
+        if (elTotal) elTotal.textContent = subtotal > 0 ? formatPrice(finalVal) : 'A consultar';
+        if (elCaption) {
+            if (transferDiscountPct > 0 && discountVal > 0 && baseWithShip > 0) {
+                elCaption.style.display = 'flex';
+                if (elListPriceText) elListPriceText.textContent = `Precio de lista: ${formatPrice(baseWithShip)}`;
+                if (elSavingsText) elSavingsText.textContent = `Ahorrás ${formatPrice(discountVal)}`;
+            } else {
+                elCaption.style.display = 'none';
+            }
+        }
     }
 
     function openDrawer() {

@@ -77,7 +77,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 60000,
+          "price": 45000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -99,7 +99,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 35000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -237,7 +237,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795883326668,
+  "last_modified": 1796407537333,
   "optional_variant": {
     "label": "Espesor del tirante (opcional)",
     "options": [
@@ -263,11 +263,11 @@
     ]
   },
   "primaryCatId": "Barandas",
-  "history": [],
-  "rubro": "carpinteria",
-  "price": 0,
-  "views": 5,
   "categories": [
+    "carpinteria-todos",
     "Barandas"
-  ]
+  ],
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria"
 }

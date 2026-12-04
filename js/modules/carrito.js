@@ -228,6 +228,7 @@
                 _cartSyncTimer = null;
             }
             cartItems = [];
+            try { localStorage.removeItem(CART_SHIP_MODE_KEY); } catch (e) {}
             localStorage.removeItem('cartItems');
             localStorage.removeItem(CART_OWNER_KEY);
             localStorage.removeItem(CART_UPDATED_KEY);
@@ -756,6 +757,263 @@
         }
     }
 
+    const CART_SHIP_MODE_KEY = 'latarima_cart_ship_mode';
+
+    function getTransferDiscountPercent() {
+        let pct = 5;
+        try {
+            const stored = localStorage.getItem('sessionPaymentConfig');
+            if (stored) {
+                const parsed = JSON.parse(stored);
+                if (parsed?.transfer?.discountPercent !== undefined) {
+                    const p = parseFloat(parsed.transfer.discountPercent);
+                    if (!isNaN(p)) return p;
+                }
+            }
+        } catch (e) {}
+        if (window.sessionPaymentConfig?.transfer?.discountPercent !== undefined) {
+            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+            if (!isNaN(p)) return p;
+        }
+        return pct;
+    }
+
+    function resolveEffectiveUserZip(explicitCp) {
+        if (explicitCp && String(explicitCp).trim()) return String(explicitCp).trim();
+        loadUserData();
+        if (userData.zipCode && String(userData.zipCode).trim()) return String(userData.zipCode).trim();
+        try {
+            if (window.UserDataManager && typeof window.UserDataManager.get === 'function') {
+                const p = window.UserDataManager.get();
+                if (p?.zipCode && String(p.zipCode).trim()) return String(p.zipCode).trim();
+            }
+            if (window.UserDataManager && typeof window.UserDataManager.getAddresses === 'function') {
+                const addrs = window.UserDataManager.getAddresses() || [];
+                const defAddr = addrs.find(a => a && a.isDefault && a.cp) || addrs.find(a => a && a.cp);
+                if (defAddr?.cp) return String(defAddr.cp).trim();
+            }
+            const checkoutData = JSON.parse(localStorage.getItem('latarima_checkout_user_data') || '{}');
+            if (checkoutData?.cp && String(checkoutData.cp).trim()) return String(checkoutData.cp).trim();
+            const offerCp = localStorage.getItem('user_offers_cp');
+            if (offerCp && String(offerCp).trim()) return String(offerCp).trim();
+        } catch (e) {}
+        return '';
+    }
+
+    function setStoredCartShipMode(mode) {
+        try {
+            if (mode) localStorage.setItem(CART_SHIP_MODE_KEY, mode);
+        } catch (e) {}
+    }
+
+    function getStoredCartShipMode() {
+        try {
+            return localStorage.getItem(CART_SHIP_MODE_KEY) || '';
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function computeCartShippingSummary(options = {}) {
+        loadCartItems();
+        const items = Array.isArray(options.items) ? options.items : cartItems;
+        const userZip = resolveEffectiveUserZip(options.cp);
+
+        let productsSubtotal = 0;
+        let hasAnyPrice = false;
+        let logisticaAvailable = true;
+        let fleteAvailable = true;
+        let totalLogisticaPackages = 0;
+        let totalFletePackages = 0;
+        let allItemsFlexFree = items.length > 0;
+        let allItemsFleteFree = items.length > 0;
+        const productGroups = new Map();
+
+        items.forEach((item, idx) => {
+            const qty = Math.max(1, parseInt(item.qty, 10) || 1);
+            if (item.price) {
+                productsSubtotal += Number(item.price) * qty;
+                hasAnyPrice = true;
+            }
+
+            const origProd = findCartProductDetails(item);
+            let shipConf = origProd?.shippingConfig || item.shippingConfig || {};
+
+            let itemVariantObj = null;
+            if (origProd) {
+                const itemAcabadoStr = (item.acabado || '').trim();
+                const itemMedidaStr = (item.medida || '').trim();
+                if (origProd.acabados_groups && Array.isArray(origProd.acabados_groups)) {
+                    const matchingGrp = origProd.acabados_groups.find(g => (g.acabado_name || '').trim() === itemAcabadoStr) || origProd.acabados_groups[0];
+                    if (matchingGrp && matchingGrp.medidas_variants) {
+                        itemVariantObj = matchingGrp.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
+                    }
+                }
+                if (!itemVariantObj && origProd.medidas_variants && Array.isArray(origProd.medidas_variants)) {
+                    itemVariantObj = origProd.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
+                }
+            }
+
+            if (itemVariantObj) {
+                const vShipConf = itemVariantObj.shippingConfig || {};
+                shipConf = {
+                    ...shipConf,
+                    ...vShipConf,
+                    logisticaEnabled: itemVariantObj.logisticaEnabled !== undefined ? itemVariantObj.logisticaEnabled : (vShipConf.logisticaEnabled !== undefined ? vShipConf.logisticaEnabled : shipConf.logisticaEnabled),
+                    fleteEnabled: itemVariantObj.fleteEnabled !== undefined ? itemVariantObj.fleteEnabled : (vShipConf.fleteEnabled !== undefined ? vShipConf.fleteEnabled : shipConf.fleteEnabled),
+                    otroEnabled: itemVariantObj.otroEnabled !== undefined ? itemVariantObj.otroEnabled : (vShipConf.otroEnabled !== undefined ? vShipConf.otroEnabled : shipConf.otroEnabled),
+                    logisticaMaxUnits: vShipConf.logisticaMaxUnits !== undefined ? vShipConf.logisticaMaxUnits : (itemVariantObj.logisticaMaxUnits !== undefined ? itemVariantObj.logisticaMaxUnits : shipConf.logisticaMaxUnits),
+                    logisticaFreeMinUnits: vShipConf.logisticaFreeMinUnits !== undefined ? vShipConf.logisticaFreeMinUnits : (itemVariantObj.logisticaFreeMinUnits !== undefined ? itemVariantObj.logisticaFreeMinUnits : shipConf.logisticaFreeMinUnits),
+                    fleteMaxUnits: vShipConf.fleteMaxUnits !== undefined ? vShipConf.fleteMaxUnits : (itemVariantObj.fleteMaxUnits !== undefined ? itemVariantObj.fleteMaxUnits : shipConf.fleteMaxUnits),
+                    fleteFreeMinUnits: vShipConf.fleteFreeMinUnits !== undefined ? vShipConf.fleteFreeMinUnits : (itemVariantObj.fleteFreeMinUnits !== undefined ? itemVariantObj.fleteFreeMinUnits : shipConf.fleteFreeMinUnits),
+                    noFlex: itemVariantObj.noFlex || itemVariantObj.disableFlex
+                };
+            }
+
+            if (shipConf.logisticaEnabled === false || shipConf.noFlex === true || shipConf.disableFlex === true) {
+                logisticaAvailable = false;
+            }
+            if (shipConf.fleteEnabled === false) {
+                fleteAvailable = false;
+            }
+
+            const logMax = parseInt(shipConf.logisticaMaxUnits) || 0;
+            const fleteMax = parseInt(shipConf.fleteMaxUnits) || 0;
+            const isGlobalFree = !!(shipConf.isFreeShipping || shipConf.isFree || origProd?.shippingType === 'free' || item.shippingType === 'free');
+            const logFreeMin = parseInt(shipConf.logisticaFreeMinUnits) || 0;
+            const fleteFreeMin = parseInt(shipConf.fleteFreeMinUnits) || 0;
+
+            // Agrupar por producto base para que distintas variantes del mismo producto compartan bulto respetando su límite máximo
+            const prodKey = item.id ? `id:${String(item.id).trim()}` : `row:${idx}`;
+            if (!productGroups.has(prodKey)) {
+                productGroups.set(prodKey, {
+                    totalQty: 0,
+                    nonGlobalFreeQty: 0,
+                    logMax: 0,
+                    fleteMax: 0,
+                    logFreeMin: 0,
+                    fleteFreeMin: 0
+                });
+            }
+            const g = productGroups.get(prodKey);
+            g.totalQty += qty;
+            if (!isGlobalFree) g.nonGlobalFreeQty += qty;
+            if (logMax > 0) g.logMax = g.logMax > 0 ? Math.min(g.logMax, logMax) : logMax;
+            if (fleteMax > 0) g.fleteMax = g.fleteMax > 0 ? Math.min(g.fleteMax, fleteMax) : fleteMax;
+            if (logFreeMin > 0) g.logFreeMin = g.logFreeMin > 0 ? Math.min(g.logFreeMin, logFreeMin) : logFreeMin;
+            if (fleteFreeMin > 0) g.fleteFreeMin = g.fleteFreeMin > 0 ? Math.min(g.fleteFreeMin, fleteFreeMin) : fleteFreeMin;
+        });
+
+        let limitedFletePackages = 0;
+        let hasUnlimitedFleteItems = false;
+
+        productGroups.forEach(g => {
+            const isProdFlexFree = (g.nonGlobalFreeQty === 0) || (g.logFreeMin > 0 && g.totalQty >= g.logFreeMin);
+            if (!isProdFlexFree) {
+                allItemsFlexFree = false;
+                totalLogisticaPackages += g.logMax > 0 ? Math.ceil(g.nonGlobalFreeQty / g.logMax) : 1;
+            }
+
+            const isProdFleteFree = (g.nonGlobalFreeQty === 0) || (g.fleteFreeMin > 0 && g.totalQty >= g.fleteFreeMin);
+            if (!isProdFleteFree) {
+                allItemsFleteFree = false;
+                if (g.fleteMax > 0) {
+                    limitedFletePackages += Math.ceil(g.nonGlobalFreeQty / g.fleteMax);
+                } else {
+                    hasUnlimitedFleteItems = true;
+                }
+            }
+        });
+
+        totalFletePackages = allItemsFleteFree
+            ? 0
+            : Math.max(hasUnlimitedFleteItems ? 1 : 0, limitedFletePackages);
+
+        let cpLookupRes = null;
+        if (userZip && window.lookupPostalCode) {
+            cpLookupRes = window.lookupPostalCode(userZip);
+        }
+        const hasValidCp = !!(cpLookupRes && cpLookupRes.hasLocalMatch !== false);
+
+        const flexRate = hasValidCp ? (cpLookupRes?.logistica?.cost !== undefined ? cpLookupRes.logistica.cost : null) : null;
+        const fleteRate = hasValidCp ? (cpLookupRes?.flete?.cost !== undefined ? cpLookupRes.flete.cost : null) : null;
+
+        if (cpLookupRes && hasValidCp) {
+            if (cpLookupRes.logistica?.active === false || flexRate === null || flexRate <= 0 || cpLookupRes.logistica?.zoneKey === 'resto_provincias') logisticaAvailable = false;
+            if (cpLookupRes.flete?.active === false || fleteRate === null || fleteRate <= 0 || cpLookupRes.flete?.zoneKey === 'flete_fuera_rango') fleteAvailable = false;
+        } else {
+            logisticaAvailable = false;
+            fleteAvailable = false;
+        }
+
+        const isFlexFreeByQty = !!(hasValidCp && logisticaAvailable && allItemsFlexFree);
+        const isFleteFreeByQty = !!(hasValidCp && fleteAvailable && allItemsFleteFree);
+
+        const totalFlexCost = isFlexFreeByQty ? 0 : ((hasValidCp && logisticaAvailable) ? flexRate * Math.max(1, totalLogisticaPackages) : null);
+        const totalFleteCost = isFleteFreeByQty ? 0 : ((hasValidCp && fleteAvailable) ? fleteRate * Math.max(1, totalFletePackages) : null);
+
+        // Por defecto arranca en Retiro $0 (igual que Paso 1 del Checkout) salvo que el envío sea gratis o el usuario elija envío
+        let autoDefaultMode = 'pickup';
+        if (hasValidCp && ((isFlexFreeByQty && logisticaAvailable) || (isFleteFreeByQty && fleteAvailable))) {
+            autoDefaultMode = (isFlexFreeByQty && logisticaAvailable) ? 'flex' : 'flete';
+        }
+
+        const storedMode = options.mode || getStoredCartShipMode();
+        let selectedShipMode = autoDefaultMode;
+        if (storedMode === 'pickup') {
+            selectedShipMode = 'pickup';
+        } else if (storedMode === 'flex' && logisticaAvailable) {
+            selectedShipMode = 'flex';
+        } else if (storedMode === 'flete' && fleteAvailable) {
+            selectedShipMode = 'flete';
+        } else if (storedMode === 'externa' && !logisticaAvailable && !fleteAvailable) {
+            selectedShipMode = 'externa';
+        }
+
+        let activeShipCost = 0;
+        let activeShipLabel = 'Retiro Gratis en Taller';
+        if (selectedShipMode === 'flex' && hasValidCp && logisticaAvailable) {
+            activeShipCost = totalFlexCost || 0;
+            activeShipLabel = isFlexFreeByQty ? 'Logística Flex (Gratis)' : 'Logística (Flex)';
+        } else if (selectedShipMode === 'flete' && hasValidCp && fleteAvailable) {
+            activeShipCost = totalFleteCost || 0;
+            activeShipLabel = isFleteFreeByQty ? 'Flete Particular (Gratis)' : 'Flete Particular';
+        } else if (selectedShipMode === 'externa') {
+            activeShipCost = 0;
+            activeShipLabel = hasValidCp ? 'Expreso / Interior (A convenir)' : 'A calcular con CP';
+        }
+
+        const transferDiscountPct = getTransferDiscountPercent();
+        const baseWithShip = productsSubtotal + activeShipCost;
+        const transferDiscountVal = (hasAnyPrice && transferDiscountPct > 0)
+            ? Math.round((baseWithShip * (transferDiscountPct / 100)) / 100) * 100
+            : 0;
+        const finalTransferTotal = Math.max(0, baseWithShip - transferDiscountVal);
+
+        return {
+            userZip,
+            cpLookupRes,
+            hasValidCp,
+            productsSubtotal,
+            hasAnyPrice,
+            logisticaAvailable,
+            fleteAvailable,
+            totalLogisticaPackages,
+            totalFletePackages,
+            isFlexFreeByQty,
+            isFleteFreeByQty,
+            totalFlexCost,
+            totalFleteCost,
+            selectedShipMode,
+            activeShipCost,
+            activeShipLabel,
+            baseWithShip,
+            transferDiscountPct,
+            transferDiscountVal,
+            finalTransferTotal
+        };
+    }
+
     // Helper para buscar producto original en sessionProducts, sessionOffers o globales
     function findCartProductDetails(item) {
         if (!item || !item.id) return null;
@@ -813,26 +1071,14 @@
             } else {
                 const formatter = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 });
 
-                // Realizar cálculo de costos de envío y promociones de Flete Gratis
-                let productsSubtotal = 0;
-                let hasAnyPrice = false;
+                // Realizar cálculo de costos de envío y promociones con el helper unificado
+                const shipSummary = computeCartShippingSummary({ items: cartItems });
+                const productsSubtotal = shipSummary.productsSubtotal;
+                const hasAnyPrice = shipSummary.hasAnyPrice;
                 let cartTotalSavings = 0;
-
-                let logisticaAvailable = true;
-                let fleteAvailable = true;
-
-                let totalLogisticaPackages = 0;
-                let totalFletePackages = 0;
-                let allItemsFlexFree = cartItems.length > 0;
-                let allItemsFleteFree = cartItems.length > 0;
 
                 cartItems.forEach(item => {
                     const qty = item.qty || 1;
-                    if (item.price) {
-                        productsSubtotal += item.price * qty;
-                        hasAnyPrice = true;
-                    }
-
                     // Punto 61: Calcular ahorro si es oferta/combo o tiene descuento por volumen
                     try {
                         const checkProd = findCartProductDetails(item);
@@ -848,119 +1094,25 @@
                             }
                         }
                     } catch(e) {}
-
-                    // Verificar promos y bultos del producto original y variante específica
-                    const origProd = findCartProductDetails(item);
-                    let shipConf = origProd?.shippingConfig || item.shippingConfig || {};
-
-                    // Buscar variante de medida específica si existe
-                    let itemVariantObj = null;
-                    if (origProd) {
-                        const itemAcabadoStr = (item.acabado || '').trim();
-                        const itemMedidaStr = (item.medida || '').trim();
-                        if (origProd.acabados_groups && Array.isArray(origProd.acabados_groups)) {
-                            let matchingGrp = origProd.acabados_groups.find(g => (g.acabado_name || '').trim() === itemAcabadoStr) || origProd.acabados_groups[0];
-                            if (matchingGrp && matchingGrp.medidas_variants) {
-                                itemVariantObj = matchingGrp.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                            }
-                        }
-                        if (!itemVariantObj && origProd.medidas_variants && Array.isArray(origProd.medidas_variants)) {
-                            itemVariantObj = origProd.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                        }
-                    }
-
-                    // Obtener la configuración efectiva (variante especifica > producto general)
-                    if (itemVariantObj) {
-                        const vShipConf = itemVariantObj.shippingConfig || {};
-                        shipConf = {
-                            ...shipConf,
-                            ...vShipConf,
-                            logisticaEnabled: itemVariantObj.logisticaEnabled !== undefined ? itemVariantObj.logisticaEnabled : (vShipConf.logisticaEnabled !== undefined ? vShipConf.logisticaEnabled : shipConf.logisticaEnabled),
-                            fleteEnabled: itemVariantObj.fleteEnabled !== undefined ? itemVariantObj.fleteEnabled : (vShipConf.fleteEnabled !== undefined ? vShipConf.fleteEnabled : shipConf.fleteEnabled),
-                            otroEnabled: itemVariantObj.otroEnabled !== undefined ? itemVariantObj.otroEnabled : (vShipConf.otroEnabled !== undefined ? vShipConf.otroEnabled : shipConf.otroEnabled),
-                            logisticaMaxUnits: vShipConf.logisticaMaxUnits !== undefined ? vShipConf.logisticaMaxUnits : (itemVariantObj.logisticaMaxUnits !== undefined ? itemVariantObj.logisticaMaxUnits : shipConf.logisticaMaxUnits),
-                            logisticaFreeMinUnits: vShipConf.logisticaFreeMinUnits !== undefined ? vShipConf.logisticaFreeMinUnits : (itemVariantObj.logisticaFreeMinUnits !== undefined ? itemVariantObj.logisticaFreeMinUnits : shipConf.logisticaFreeMinUnits),
-                            fleteMaxUnits: vShipConf.fleteMaxUnits !== undefined ? vShipConf.fleteMaxUnits : (itemVariantObj.fleteMaxUnits !== undefined ? itemVariantObj.fleteMaxUnits : shipConf.fleteMaxUnits),
-                            fleteFreeMinUnits: vShipConf.fleteFreeMinUnits !== undefined ? vShipConf.fleteFreeMinUnits : (itemVariantObj.fleteFreeMinUnits !== undefined ? itemVariantObj.fleteFreeMinUnits : shipConf.fleteFreeMinUnits),
-                            noFlex: itemVariantObj.noFlex || itemVariantObj.disableFlex
-                        };
-                    }
-
-                    if (shipConf.logisticaEnabled === false || shipConf.noFlex === true || shipConf.disableFlex === true) {
-                        logisticaAvailable = false;
-                    }
-                    if (shipConf.fleteEnabled === false) {
-                        fleteAvailable = false;
-                    }
-
-                    const logMax = parseInt(shipConf.logisticaMaxUnits) || 0;
-                    const fleteMax = parseInt(shipConf.fleteMaxUnits) || 0;
-
-                    const isGlobalFree = !!(shipConf.isFreeShipping || shipConf.isFree || origProd?.shippingType === 'free' || item.shippingType === 'free');
-
-                    const logFreeMin = parseInt(shipConf.logisticaFreeMinUnits) || 0;
-                    const isFlexFreeItem = isGlobalFree || (logFreeMin > 0 && qty >= logFreeMin);
-                    if (!isFlexFreeItem) {
-                        allItemsFlexFree = false;
-                    }
-
-                    const fleteFreeMin = parseInt(shipConf.fleteFreeMinUnits) || 0;
-                    const isFleteFreeItem = isGlobalFree || (fleteFreeMin > 0 && qty >= fleteFreeMin);
-                    if (!isFleteFreeItem) {
-                        allItemsFleteFree = false;
-                    }
-
-                    // Calcular bultos estimados SOLO para los productos que NO tienen envío gratis
-                    if (!isFlexFreeItem) {
-                        totalLogisticaPackages += logMax > 0 ? Math.ceil(qty / logMax) : 1;
-                    }
-                    if (!isFleteFreeItem) {
-                        totalFletePackages += fleteMax > 0 ? Math.ceil(qty / fleteMax) : 1;
-                    }
                 });
 
-                let isFlexFreeByQty = allItemsFlexFree;
-                let isFleteFreeByQty = allItemsFleteFree;
-
-                // Cotizar envío según CP guardado
-                const userZip = (userData.zipCode || '').trim();
-                let cpLookupRes = null;
-                if (userZip && window.lookupPostalCode) {
-                    cpLookupRes = window.lookupPostalCode(userZip);
-                }
-
-                const hasValidCp = !!(cpLookupRes && cpLookupRes.hasLocalMatch !== false);
-
-                let flexRate = hasValidCp ? (cpLookupRes?.logistica?.cost !== undefined ? cpLookupRes.logistica.cost : null) : null;
-                let fleteRate = hasValidCp ? (cpLookupRes?.flete?.cost !== undefined ? cpLookupRes.flete.cost : null) : null;
-
-                if (cpLookupRes && hasValidCp) {
-                    if (cpLookupRes.logistica?.active === false || flexRate === null || flexRate <= 0 || cpLookupRes.logistica?.zoneKey === 'resto_provincias') logisticaAvailable = false;
-                    if (cpLookupRes.flete?.active === false || fleteRate === null || fleteRate <= 0 || cpLookupRes.flete?.zoneKey === 'flete_fuera_rango') fleteAvailable = false;
-                } else {
-                    logisticaAvailable = false;
-                    fleteAvailable = false;
-                }
-
-                isFlexFreeByQty = !!(hasValidCp && logisticaAvailable && allItemsFlexFree);
-                isFleteFreeByQty = !!(hasValidCp && fleteAvailable && allItemsFleteFree);
-
-                const totalFlexCost = isFlexFreeByQty ? 0 : ((hasValidCp && logisticaAvailable) ? flexRate * Math.max(1, totalLogisticaPackages) : null);
-                const totalFleteCost = isFleteFreeByQty ? 0 : ((hasValidCp && fleteAvailable) ? fleteRate * Math.max(1, totalFletePackages) : null);
-
-                // Determinar opción seleccionada por defecto
-                let defaultSelMode = 'externa';
-                if (hasValidCp) {
-                    if (isFlexFreeByQty && logisticaAvailable) {
-                        defaultSelMode = 'flex';
-                    } else if (isFleteFreeByQty && fleteAvailable) {
-                        defaultSelMode = 'flete';
-                    } else if (logisticaAvailable) {
-                        defaultSelMode = 'flex';
-                    } else if (fleteAvailable) {
-                        defaultSelMode = 'flete';
-                    }
-                }
+                const {
+                    cpLookupRes,
+                    hasValidCp,
+                    logisticaAvailable,
+                    fleteAvailable,
+                    totalLogisticaPackages,
+                    totalFletePackages,
+                    isFlexFreeByQty,
+                    isFleteFreeByQty,
+                    totalFlexCost,
+                    totalFleteCost,
+                    selectedShipMode: defaultSelMode,
+                    baseWithShip: initialBaseWithShip,
+                    transferDiscountPct: initialTransferPct,
+                    transferDiscountVal: initialTransferDisc,
+                    finalTransferTotal: initialTransferTotal
+                } = shipSummary;
 
                 const totalItemsQty = cartItems.reduce((acc, item) => acc + (item.qty || 1), 0);
 
@@ -1095,9 +1247,9 @@
                                     </label>
 
                                     <!-- Opción Retiro en Taller -->
-                                    <label class="ml-shipping-card" id="lbl-ship-pickup">
+                                    <label class="ml-shipping-card ${defaultSelMode === 'pickup' ? 'selected' : ''}" id="lbl-ship-pickup">
                                         <div class="ml-shipping-left">
-                                            <input type="radio" name="cart-selected-shipping" value="pickup" class="ml-shipping-radio">
+                                            <input type="radio" name="cart-selected-shipping" value="pickup" class="ml-shipping-radio" ${defaultSelMode === 'pickup' ? 'checked' : ''}>
                                             <div>
                                                 <div class="ml-shipping-title">
                                                     🏪 Retiro Gratis en Taller (Hurlingham)
@@ -1128,10 +1280,24 @@
                             </div>
                             ` : ''}
 
+                            <div class="ml-summary-row" id="cart-grand-list-row" style="margin-top: 0.65rem; font-size: 0.85rem; color: #475569;">
+                                <span>Total (Precio de Lista)</span>
+                                <span id="cart-grand-list-val" style="font-weight: 700; color: #0f172a;">
+                                    ${hasAnyPrice ? formatter.format(initialBaseWithShip) : 'A consultar'}
+                                </span>
+                            </div>
+
+                            ${initialTransferPct > 0 && hasAnyPrice ? `
+                            <div class="ml-summary-row" id="cart-transfer-discount-row" style="font-size: 0.85rem; color: #15803d; font-weight: 700;">
+                                <span id="cart-transfer-discount-label">🎉 Descuento Transferencia (-${initialTransferPct}% total):</span>
+                                <span id="cart-transfer-discount-val">-${formatter.format(initialTransferDisc)}</span>
+                            </div>
+                            ` : ''}
+
                             <div class="ml-summary-row total-row">
-                                <span>Total a pagar</span>
-                                <span id="cart-grand-total-val" style="color:#0f172a;">
-                                    ${hasAnyPrice ? formatter.format(productsSubtotal + (defaultSelMode === 'flex' ? totalFlexCost : (defaultSelMode === 'flete' ? totalFleteCost : 0))) : 'A consultar'}
+                                <span>${initialTransferPct > 0 ? 'Total con Transferencia' : 'Total a pagar'}</span>
+                                <span id="cart-grand-total-val" style="color:${initialTransferPct > 0 ? '#15803d' : '#0f172a'};">
+                                    ${hasAnyPrice ? formatter.format(initialTransferTotal) : 'A consultar'}
                                 </span>
                             </div>
                         </div>
@@ -1388,6 +1554,7 @@
                     const confirmClear = window.confirm('¿Seguro que querés vaciar todos los productos del carrito?');
                     if (confirmClear) {
                         cartItems = [];
+            try { localStorage.removeItem(CART_SHIP_MODE_KEY); } catch (e) {}
                         saveCartItems();
                         renderPerfilCarritoView();
                         const toast = document.getElementById('admin-toast');
@@ -1553,104 +1720,23 @@
             // --- Manejo de la Selección de Envío en Resumen ML ---
             const shipCards = viewContainer.querySelectorAll('.ml-shipping-card');
             const totalValEl = viewContainer.querySelector('#cart-grand-total-val');
+            const listValEl = viewContainer.querySelector('#cart-grand-list-val');
+            const discValEl = viewContainer.querySelector('#cart-transfer-discount-val');
             const formatter = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 });
 
             function recalculateMLTotal() {
                 if (!totalValEl) return;
-                let productsSubtotal = 0;
-                let hasAnyPrice = false;
-                cartItems.forEach(item => {
-                    if (item.price) {
-                        productsSubtotal += item.price * (item.qty || 1);
-                        hasAnyPrice = true;
-                    }
-                });
-
                 const checkedRadio = viewContainer.querySelector('input[name="cart-selected-shipping"]:checked');
                 const shipMode = checkedRadio ? checkedRadio.value : 'flex';
+                setStoredCartShipMode(shipMode);
 
-                let shipCost = 0;
-                const userZip = (userData.zipCode || '').trim();
-                let cpLookupRes = null;
-                if (userZip && window.lookupPostalCode) {
-                    cpLookupRes = window.lookupPostalCode(userZip);
-                }
-
-                const hasValidCp = !!(cpLookupRes && cpLookupRes.hasLocalMatch !== false);
-
-                let flexRate = hasValidCp ? (cpLookupRes?.logistica?.cost || 0) : 0;
-                let fleteRate = hasValidCp ? (cpLookupRes?.flete?.cost || 0) : 0;
-
-                let totalLogisticaPackages = 0;
-                let totalFletePackages = 0;
-                let allItemsFlexFree = cartItems.length > 0;
-                let allItemsFleteFree = cartItems.length > 0;
-
-                cartItems.forEach(item => {
-                    const qty = item.qty || 1;
-                    const origProd = findCartProductDetails(item);
-                    let shipConf = origProd?.shippingConfig || item.shippingConfig || {};
-
-                    let itemVariantObj = null;
-                    if (origProd) {
-                        const itemAcabadoStr = (item.acabado || '').trim();
-                        const itemMedidaStr = (item.medida || '').trim();
-                        if (origProd.acabados_groups && Array.isArray(origProd.acabados_groups)) {
-                            let matchingGrp = origProd.acabados_groups.find(g => (g.acabado_name || '').trim() === itemAcabadoStr) || origProd.acabados_groups[0];
-                            if (matchingGrp && matchingGrp.medidas_variants) {
-                                itemVariantObj = matchingGrp.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                            }
-                        }
-                        if (!itemVariantObj && origProd.medidas_variants && Array.isArray(origProd.medidas_variants)) {
-                            itemVariantObj = origProd.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                        }
-                    }
-
-                    if (itemVariantObj) {
-                        const vShipConf = itemVariantObj.shippingConfig || {};
-                        shipConf = {
-                            ...shipConf,
-                            ...vShipConf,
-                            logisticaMaxUnits: vShipConf.logisticaMaxUnits !== undefined ? vShipConf.logisticaMaxUnits : (itemVariantObj.logisticaMaxUnits !== undefined ? itemVariantObj.logisticaMaxUnits : shipConf.logisticaMaxUnits),
-                            logisticaFreeMinUnits: vShipConf.logisticaFreeMinUnits !== undefined ? vShipConf.logisticaFreeMinUnits : (itemVariantObj.logisticaFreeMinUnits !== undefined ? itemVariantObj.logisticaFreeMinUnits : shipConf.logisticaFreeMinUnits),
-                            fleteMaxUnits: vShipConf.fleteMaxUnits !== undefined ? vShipConf.fleteMaxUnits : (itemVariantObj.fleteMaxUnits !== undefined ? itemVariantObj.fleteMaxUnits : shipConf.fleteMaxUnits),
-                            fleteFreeMinUnits: vShipConf.fleteFreeMinUnits !== undefined ? vShipConf.fleteFreeMinUnits : (itemVariantObj.fleteFreeMinUnits !== undefined ? itemVariantObj.fleteFreeMinUnits : shipConf.fleteFreeMinUnits)
-                        };
-                    }
-                    const logMax = parseInt(shipConf.logisticaMaxUnits) || 0;
-                    const fleteMax = parseInt(shipConf.fleteMaxUnits) || 0;
-                    const isGlobalFree = !!(shipConf.isFreeShipping || shipConf.isFree || origProd?.shippingType === 'free' || item.shippingType === 'free');
-
-                    const logFreeMin = parseInt(shipConf.logisticaFreeMinUnits) || 0;
-                    const isFlexFreeItem = isGlobalFree || (logFreeMin > 0 && qty >= logFreeMin);
-                    if (!isFlexFreeItem) allItemsFlexFree = false;
-
-                    const fleteFreeMin = parseInt(shipConf.fleteFreeMinUnits) || 0;
-                    const isFleteFreeItem = isGlobalFree || (fleteFreeMin > 0 && qty >= fleteFreeMin);
-                    if (!isFleteFreeItem) allItemsFleteFree = false;
-
-                    if (!isFlexFreeItem) {
-                        totalLogisticaPackages += logMax > 0 ? Math.ceil(qty / logMax) : 1;
-                    }
-                    if (!isFleteFreeItem) {
-                        totalFletePackages += fleteMax > 0 ? Math.ceil(qty / fleteMax) : 1;
-                    }
-                });
-
-                const isFlexFreeByQty = !!(hasValidCp && flexRate > 0 && allItemsFlexFree);
-                const isFleteFreeByQty = !!(hasValidCp && fleteRate > 0 && allItemsFleteFree);
-
-                if (hasValidCp && shipMode === 'flex') {
-                    shipCost = isFlexFreeByQty ? 0 : (flexRate * Math.max(1, totalLogisticaPackages));
-                } else if (hasValidCp && shipMode === 'flete') {
-                    shipCost = isFleteFreeByQty ? 0 : (fleteRate * Math.max(1, totalFletePackages));
+                const res = computeCartShippingSummary({ items: cartItems, mode: shipMode });
+                if (res.hasAnyPrice) {
+                    if (listValEl) listValEl.textContent = formatter.format(res.baseWithShip);
+                    if (discValEl) discValEl.textContent = `-${formatter.format(res.transferDiscountVal)}`;
+                    totalValEl.textContent = formatter.format(res.finalTransferTotal);
                 } else {
-                    shipCost = 0;
-                }
-
-                if (hasAnyPrice) {
-                    totalValEl.textContent = formatter.format(productsSubtotal + shipCost);
-                } else {
+                    if (listValEl) listValEl.textContent = 'A consultar';
                     totalValEl.textContent = 'A consultar';
                 }
             }
@@ -1739,79 +1825,44 @@
                         lines.push(`*Subtotal Productos:* ${formatter.format(productsSubtotal)}`);
                     }
 
-                    // 3. Envío seleccionado
+                    // 3. Envío seleccionado (reutilizando helper unificado)
                     const checkedRadio = viewContainer.querySelector('input[name="cart-selected-shipping"]:checked');
-                    const selectedShipVal = checkedRadio ? checkedRadio.value : 'flex';
-
-                    const userZip = (userData.zipCode || '').trim();
-                    let cpLookupRes = null;
-                    if (userZip && window.lookupPostalCode) {
-                        cpLookupRes = window.lookupPostalCode(userZip);
-                    }
-                    const hasValidCp = !!(cpLookupRes && cpLookupRes.hasLocalMatch !== false);
-
-                    let totalLogisticaPackages = 0;
-                    let totalFletePackages = 0;
-                    let isFleteFreeByQty = false;
-                    let isFlexFreeByQty = false;
-
-                    cartItems.forEach(item => {
-                        const qty = item.qty || 1;
-                        const origProd = findCartProductDetails(item);
-                        const shipConf = origProd?.shippingConfig || item.shippingConfig || {};
-                        const logMax = parseInt(shipConf.logisticaMaxUnits) || 0;
-                        const fleteMax = parseInt(shipConf.fleteMaxUnits) || 0;
-
-                        const isGlobalFree = !!(shipConf.isFreeShipping || shipConf.isFree || origProd?.shippingType === 'free' || item.shippingType === 'free');
-                        const logFreeMin = parseInt(shipConf.logisticaFreeMinUnits) || 0;
-                        if (isGlobalFree || (logFreeMin > 0 && qty >= logFreeMin)) isFlexFreeByQty = true;
-
-                        const fleteFreeMin = parseInt(shipConf.fleteFreeMinUnits) || 0;
-                        if (isGlobalFree || (fleteFreeMin > 0 && qty >= fleteFreeMin)) isFleteFreeByQty = true;
-
-                        totalLogisticaPackages += logMax > 0 ? Math.ceil(qty / logMax) : 1;
-                        totalFletePackages += fleteMax > 0 ? Math.ceil(qty / fleteMax) : 1;
-                    });
-
-                    let flexRate = hasValidCp ? (cpLookupRes?.logistica?.cost || 0) : 0;
-                    let fleteRate = hasValidCp ? (cpLookupRes?.flete?.cost || 0) : 0;
+                    const selectedShipVal = checkedRadio ? checkedRadio.value : 'pickup';
+                    const waSum = computeCartShippingSummary({ items: cartItems, mode: selectedShipVal });
 
                     let shipText = "";
-                    let shipCost = 0;
+                    const shipCost = waSum.activeShipCost || 0;
 
                     if (selectedShipVal === 'flex') {
-                        if (isFlexFreeByQty) {
+                        if (waSum.isFlexFreeByQty) {
                             shipText = "Logística Flex / Express: *¡GRATIS!*";
-                            shipCost = 0;
-                        } else if (hasValidCp) {
-                            shipCost = flexRate * Math.max(1, totalLogisticaPackages);
+                        } else if (waSum.hasValidCp && waSum.logisticaAvailable) {
                             shipText = `Logística Flex / Express: *${formatter.format(shipCost)}*`;
                         } else {
                             shipText = "Logística Flex / Express _(A cotizar por CP)_";
                         }
                     } else if (selectedShipVal === 'flete') {
-                        if (isFleteFreeByQty) {
+                        if (waSum.isFleteFreeByQty) {
                             shipText = "Flete Propio: *¡GRATIS!*";
-                            shipCost = 0;
-                        } else if (hasValidCp) {
-                            shipCost = fleteRate * Math.max(1, totalFletePackages);
+                        } else if (waSum.hasValidCp && waSum.fleteAvailable) {
                             shipText = `Flete Propio: *${formatter.format(shipCost)}*`;
                         } else {
                             shipText = "Flete Propio _(A cotizar por CP)_";
                         }
                     } else if (selectedShipVal === 'externa') {
                         shipText = "Logística Externa / Expreso _(A convenir por WhatsApp)_";
-                    } else if (selectedShipVal === 'pickup') {
+                    } else {
                         shipText = "Retiro Gratis en Taller (Hurlingham)";
-                        shipCost = 0;
                     }
 
                     lines.push(`*Opción de Envío:* ${shipText}`);
 
-                    // 4. Total Estimado
+                    // 4. Total Estimado (incluyendo ahorro por transferencia igual al Checkout)
                     if (hasAnyPrice) {
-                        const grandTotal = productsSubtotal + shipCost;
-                        lines.push(`*TOTAL ESTIMADO:* *${formatter.format(grandTotal)}*`);
+                        lines.push(`*TOTAL LISTA:* *${formatter.format(waSum.baseWithShip)}*`);
+                        if (waSum.transferDiscountPct > 0 && waSum.transferDiscountVal > 0) {
+                            lines.push(`*Con Transferencia (-${waSum.transferDiscountPct}%):* *${formatter.format(waSum.finalTransferTotal)}*`);
+                        }
                     } else {
                         lines.push(`*TOTAL ESTIMADO:* A consultar`);
                     }
@@ -2182,9 +2233,12 @@
             cover_image: firstItem.image
         };
 
-        let selectedShipVal = 'flex';
         const checkedRadio = document.querySelector('input[name="cart-selected-shipping"]:checked');
-        if (checkedRadio) selectedShipVal = checkedRadio.value;
+        const initialSummary = computeCartShippingSummary({
+            items: cartItems,
+            mode: checkedRadio ? checkedRadio.value : undefined
+        });
+        const selectedShipVal = initialSummary.selectedShipMode;
         const isPickup = selectedShipVal === 'pickup';
 
         try {
@@ -2192,114 +2246,26 @@
             currentCheckoutData.name = userData.name || currentCheckoutData.name || '';
             currentCheckoutData.phone = userData.phone || currentCheckoutData.phone || '';
             currentCheckoutData.dir = userData.address || currentCheckoutData.dir || '';
-            currentCheckoutData.cp = userData.zipCode || currentCheckoutData.cp || '';
+            currentCheckoutData.cp = initialSummary.userZip || userData.zipCode || currentCheckoutData.cp || '';
             currentCheckoutData.ciudad = userData.locality || currentCheckoutData.ciudad || '';
             currentCheckoutData.provincia = userData.province || currentCheckoutData.provincia || '';
             currentCheckoutData.email = userData.email || currentCheckoutData.email || '';
-            if (!currentCheckoutData.deliveryMode) currentCheckoutData.deliveryMode = isPickup ? 'pickup' : 'shipping';
+            currentCheckoutData.deliveryMode = isPickup ? 'pickup' : 'shipping';
             localStorage.setItem('latarima_checkout_user_data', JSON.stringify(currentCheckoutData));
         } catch(e) {}
-
-        let calcLogisticaAvailable = true;
-        let calcFleteAvailable = true;
-        let calcTotalLogisticaPackages = 0;
-        let calcTotalFletePackages = 0;
-        let calcAllItemsFlexFree = cartItems.length > 0;
-        let calcAllItemsFleteFree = cartItems.length > 0;
-
-        cartItems.forEach(item => {
-            const qty = item.qty || 1;
-            const origProd = findCartProductDetails(item);
-            let shipConf = origProd?.shippingConfig || item.shippingConfig || {};
-
-            let itemVariantObj = null;
-            if (origProd) {
-                const itemAcabadoStr = (item.acabado || '').trim();
-                const itemMedidaStr = (item.medida || '').trim();
-                if (origProd.acabados_groups && Array.isArray(origProd.acabados_groups)) {
-                    let matchingGrp = origProd.acabados_groups.find(g => (g.acabado_name || '').trim() === itemAcabadoStr) || origProd.acabados_groups[0];
-                    if (matchingGrp && matchingGrp.medidas_variants) {
-                        itemVariantObj = matchingGrp.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                    }
-                }
-                if (!itemVariantObj && origProd.medidas_variants && Array.isArray(origProd.medidas_variants)) {
-                    itemVariantObj = origProd.medidas_variants.find(m => (m.medida || '').trim() === itemMedidaStr);
-                }
-            }
-
-            if (itemVariantObj) {
-                const vShipConf = itemVariantObj.shippingConfig || {};
-                shipConf = {
-                    ...shipConf,
-                    ...vShipConf,
-                    logisticaEnabled: itemVariantObj.logisticaEnabled !== undefined ? itemVariantObj.logisticaEnabled : (vShipConf.logisticaEnabled !== undefined ? vShipConf.logisticaEnabled : shipConf.logisticaEnabled),
-                    fleteEnabled: itemVariantObj.fleteEnabled !== undefined ? itemVariantObj.fleteEnabled : (vShipConf.fleteEnabled !== undefined ? vShipConf.fleteEnabled : shipConf.fleteEnabled),
-                    otroEnabled: itemVariantObj.otroEnabled !== undefined ? itemVariantObj.otroEnabled : (vShipConf.otroEnabled !== undefined ? vShipConf.otroEnabled : shipConf.otroEnabled),
-                    logisticaMaxUnits: vShipConf.logisticaMaxUnits !== undefined ? vShipConf.logisticaMaxUnits : (itemVariantObj.logisticaMaxUnits !== undefined ? itemVariantObj.logisticaMaxUnits : shipConf.logisticaMaxUnits),
-                    logisticaFreeMinUnits: vShipConf.logisticaFreeMinUnits !== undefined ? vShipConf.logisticaFreeMinUnits : (itemVariantObj.logisticaFreeMinUnits !== undefined ? itemVariantObj.logisticaFreeMinUnits : shipConf.logisticaFreeMinUnits),
-                    fleteMaxUnits: vShipConf.fleteMaxUnits !== undefined ? vShipConf.fleteMaxUnits : (itemVariantObj.fleteMaxUnits !== undefined ? itemVariantObj.fleteMaxUnits : shipConf.fleteMaxUnits),
-                    fleteFreeMinUnits: vShipConf.fleteFreeMinUnits !== undefined ? vShipConf.fleteFreeMinUnits : (itemVariantObj.fleteFreeMinUnits !== undefined ? itemVariantObj.fleteFreeMinUnits : shipConf.fleteFreeMinUnits),
-                    noFlex: itemVariantObj.noFlex || itemVariantObj.disableFlex
-                };
-            }
-
-            if (shipConf.logisticaEnabled === false || shipConf.noFlex === true || shipConf.disableFlex === true) {
-                calcLogisticaAvailable = false;
-            }
-            if (shipConf.fleteEnabled === false) {
-                calcFleteAvailable = false;
-            }
-
-            const logMax = parseInt(shipConf.logisticaMaxUnits) || 0;
-            const fleteMax = parseInt(shipConf.fleteMaxUnits) || 0;
-            const isGlobalFree = !!(shipConf.isFreeShipping || shipConf.isFree || origProd?.shippingType === 'free' || item.shippingType === 'free');
-
-            const logFreeMin = parseInt(shipConf.logisticaFreeMinUnits) || 0;
-            const isFlexFreeItem = isGlobalFree || (logFreeMin > 0 && qty >= logFreeMin);
-            if (!isFlexFreeItem) calcAllItemsFlexFree = false;
-
-            const fleteFreeMin = parseInt(shipConf.fleteFreeMinUnits) || 0;
-            const isFleteFreeItem = isGlobalFree || (fleteFreeMin > 0 && qty >= fleteFreeMin);
-            if (!isFleteFreeItem) calcAllItemsFleteFree = false;
-
-            if (!isFlexFreeItem) calcTotalLogisticaPackages += logMax > 0 ? Math.ceil(qty / logMax) : 1;
-            if (!isFleteFreeItem) calcTotalFletePackages += fleteMax > 0 ? Math.ceil(qty / fleteMax) : 1;
-        });
-
-        const userZip = (userData.zipCode || '').trim();
-        let cpLookupRes = null;
-        if (userZip && window.lookupPostalCode) cpLookupRes = window.lookupPostalCode(userZip);
-        const hasValidCp = !!(cpLookupRes && cpLookupRes.hasLocalMatch !== false);
-
-        let flexRate = hasValidCp ? (cpLookupRes?.logistica?.cost !== undefined ? cpLookupRes.logistica.cost : null) : null;
-        let fleteRate = hasValidCp ? (cpLookupRes?.flete?.cost !== undefined ? cpLookupRes.flete.cost : null) : null;
-
-        if (cpLookupRes && hasValidCp) {
-            if (cpLookupRes.logistica?.active === false || flexRate === null || flexRate <= 0 || cpLookupRes.logistica?.zoneKey === 'resto_provincias') calcLogisticaAvailable = false;
-            if (cpLookupRes.flete?.active === false || fleteRate === null || fleteRate <= 0 || cpLookupRes.flete?.zoneKey === 'flete_fuera_rango') calcFleteAvailable = false;
-        } else {
-            calcLogisticaAvailable = false;
-            calcFleteAvailable = false;
-        }
-
-        const isCalcFlexFree = !!(hasValidCp && calcLogisticaAvailable && calcAllItemsFlexFree);
-        const isCalcFleteFree = !!(hasValidCp && calcFleteAvailable && calcAllItemsFleteFree);
-
-        const calcTotalFlexCost = isCalcFlexFree ? 0 : ((hasValidCp && calcLogisticaAvailable) ? flexRate * Math.max(1, calcTotalLogisticaPackages) : null);
-        const calcTotalFleteCost = isCalcFleteFree ? 0 : ((hasValidCp && calcFleteAvailable) ? fleteRate * Math.max(1, calcTotalFletePackages) : null);
 
         const cartShippingContext = {
             isCartSummary: true,
             cartItems: cartItems,
             selectedShipVal: selectedShipVal,
-            totalLogisticaPackages: calcTotalLogisticaPackages,
-            totalFletePackages: calcTotalFletePackages,
-            logisticaAvailable: calcLogisticaAvailable,
-            fleteAvailable: calcFleteAvailable,
-            totalFlexCost: calcTotalFlexCost,
-            totalFleteCost: calcTotalFleteCost,
-            isFlexFreeByQty: isCalcFlexFree,
-            isFleteFreeByQty: isCalcFleteFree
+            totalLogisticaPackages: initialSummary.totalLogisticaPackages,
+            totalFletePackages: initialSummary.totalFletePackages,
+            logisticaAvailable: initialSummary.logisticaAvailable,
+            fleteAvailable: initialSummary.fleteAvailable,
+            totalFlexCost: initialSummary.totalFlexCost,
+            totalFleteCost: initialSummary.totalFleteCost,
+            isFlexFreeByQty: initialSummary.isFlexFreeByQty,
+            isFleteFreeByQty: initialSummary.isFleteFreeByQty
         };
 
         if (window.CartDrawer && typeof window.CartDrawer.close === 'function') {
@@ -2366,6 +2332,9 @@ window.CarritoModule = {
                         if (viewProfile && viewProfile.classList.contains('active')) {
                             renderPerfilCarritoView();
                         }
+                        if (window.CartDrawer && typeof window.CartDrawer.render === 'function') {
+                            window.CartDrawer.render();
+                        }
                     });
 
                     // Sincronización reactiva de precios en caliente (Cloud Delta)
@@ -2414,7 +2383,46 @@ window.CarritoModule = {
         removeItem: removeCartItem,
         triggerCheckout: triggerCartCheckout,
         syncFromCloud: syncCartFromCloud,
-        clearLocalSessionCart: clearLocalSessionCart
+        clearLocalSessionCart: clearLocalSessionCart,
+        computeShippingSummary: computeCartShippingSummary,
+        setShippingMode: function(mode) {
+            setStoredCartShipMode(mode);
+            if (window.CartDrawer && typeof window.CartDrawer.render === 'function') window.CartDrawer.render();
+            const viewProfile = document.getElementById('view-profile');
+            if (viewProfile && viewProfile.classList.contains('active')) renderPerfilCarritoView();
+        },
+        setShippingZip: function(rawCp) {
+            const cleanCp = String(rawCp || '').trim();
+            if (!cleanCp) return;
+            loadUserData();
+            userData.zipCode = cleanCp;
+            const res = window.lookupPostalCode ? window.lookupPostalCode(cleanCp) : null;
+            if (res && res.hasLocalMatch !== false) {
+                if (res.localidad) userData.locality = res.localidad;
+                if (res.provincia) userData.province = res.provincia;
+            }
+            saveUserData();
+            if (window.UserDataManager && typeof window.UserDataManager.save === 'function') {
+                _syncingCartCp = true;
+                try {
+                    window.UserDataManager.save({
+                        zipCode: cleanCp,
+                        locality: userData.locality || '',
+                        province: userData.province || ''
+                    });
+                } finally {
+                    _syncingCartCp = false;
+                }
+            }
+            try { localStorage.setItem('user_offers_cp', cleanCp); } catch (e) {}
+            const summary = computeCartShippingSummary({ items: cartItems, cp: cleanCp, mode: 'auto' });
+            if (summary.hasValidCp && (summary.logisticaAvailable || summary.fleteAvailable)) {
+                const nextMode = (summary.logisticaAvailable && (!summary.fleteAvailable || summary.totalFlexCost <= summary.totalFleteCost)) ? 'flex' : 'flete';
+                setStoredCartShipMode(nextMode);
+            }
+            renderPerfilCarritoView();
+            if (window.CartDrawer && typeof window.CartDrawer.render === 'function') window.CartDrawer.render();
+        }
     };
 
     // Inicializador global independiente
