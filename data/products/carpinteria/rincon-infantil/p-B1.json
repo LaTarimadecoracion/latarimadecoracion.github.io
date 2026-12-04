@@ -22,7 +22,12 @@
           "legend": "",
           "showPrice": true,
           "stock": 2,
-          "price": 18000
+          "price": 18000,
+          "external_ids": {
+            "ml": [
+              "MLA1514956491"
+            ]
+          }
         }
       ],
       "hidden": false,

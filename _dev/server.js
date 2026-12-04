@@ -5,6 +5,7 @@ const path = require('path');
 const ROOT_DIR = require('path').join(__dirname, '..');
 const multer  = require('multer');
 const sharp   = require('sharp');     // Conversión de imágenes a WebP
+const idRegistryLib = require('./id_registry_lib');
 
 
 const app = express();
@@ -485,6 +486,8 @@ app.post('/api/save-product-single', (req, res) => {
         }
 
         const pid = String(product.id).trim();
+        // Auto-hidratar IDs externos desde links (ML / TN) sin pisar IDs manuales
+        idRegistryLib.hydrateProductExternalIds(product);
 
         // Determinar rubro y categoría limpia
         let primaryCat = product.primaryCatId;
@@ -611,6 +614,13 @@ app.post('/api/save-product-single', (req, res) => {
             console.warn('⚠️ Error sincronizando js/products-data.js de respaldo:', legacyErr);
         }
 
+        // 3b. Sincronizar Base Cruzada de IDs (data/id-map.json + docs/data/id-map.json)
+        try {
+            idRegistryLib.rebuildIdMapFromProductFiles(ROOT_DIR);
+        } catch (idMapErr) {
+            console.warn('⚠️ Error actualizando data/id-map.json:', idMapErr.message);
+        }
+
         // 4. Actualizar SEO
         try {
             const { execSync } = require('child_process');
@@ -623,6 +633,32 @@ app.post('/api/save-product-single', (req, res) => {
         return res.json({ success: true, message: `Producto ${pid} guardado exitosamente.` });
     } catch (err) {
         console.error('❌ Error en /api/save-product-single:', err);
+        return res.status(500).json({ success: false, message: err.message });
+    }
+});
+
+// API Endpoints para Base Cruzada de IDs Multi-Plataforma (WEB prioritario -> ML, TN, otras)
+app.get('/api/id-map', (req, res) => {
+    res.set('Cache-Control', 'no-store, no-cache, must-revalidate');
+    try {
+        const idMapPath = path.join(ROOT_DIR, 'data', 'id-map.json');
+        if (fs.existsSync(idMapPath)) {
+            return res.json(JSON.parse(fs.readFileSync(idMapPath, 'utf8')));
+        }
+        const built = idRegistryLib.rebuildIdMapFromProductFiles(ROOT_DIR);
+        return res.json(built);
+    } catch (err) {
+        console.error('❌ Error leyendo /api/id-map:', err);
+        return res.status(500).json({ success: false, message: err.message });
+    }
+});
+
+app.post('/api/rebuild-id-map', (req, res) => {
+    try {
+        const built = idRegistryLib.rebuildIdMapFromProductFiles(ROOT_DIR);
+        return res.json({ success: true, stats: built.stats, updatedAt: built.updatedAt });
+    } catch (err) {
+        console.error('❌ Error reconstruyendo /api/rebuild-id-map:', err);
         return res.status(500).json({ success: false, message: err.message });
     }
 });
@@ -914,6 +950,13 @@ app.post('/api/save-products', (req, res) => {
         if (!Array.isArray(productsArray)) {
             return res.status(400).json({ success: false, message: 'El payload debe ser un array.' });
         }
+
+        // Auto-hidratar external_ids en todas las categorías antes de guardar
+        productsArray.forEach(cat => {
+            if (cat && Array.isArray(cat.products)) {
+                cat.products.forEach(p => idRegistryLib.hydrateProductExternalIds(p));
+            }
+        });
 
         const fileContent = 'const productsData = ' + JSON.stringify(productsArray, null, 4) + ';\n';
         const filePath = path.join(ROOT_DIR, 'js', 'data', 'products-data.js');

@@ -24,7 +24,12 @@
           "price": 9000,
           "legend": "",
           "showPrice": true,
-          "stock": 2
+          "stock": 2,
+          "external_ids": {
+            "ml": [
+              "MLAU4328185506"
+            ]
+          }
         }
       ],
       "hidden": false,

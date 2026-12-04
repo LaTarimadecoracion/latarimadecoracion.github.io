@@ -174,7 +174,7 @@ window.addEventListener('message', (event) => {
     });
 
     // Helper: Crear fila de Medida con soporte Drag & Drop y diseño horizontal amplio de igual medida
-    function createMedidaRow(groupId, medida = '', link = '', isDefault = false, isHidden = false, linkLabel = '', iconType = 'local_shipping', highlight = false, price = '', legend = '', showPrice = false, costPrice = '', multiplier = '', logisticaEnabled = undefined, specs = {}) {
+    function createMedidaRow(groupId, medida = '', link = '', isDefault = false, isHidden = false, linkLabel = '', iconType = 'local_shipping', highlight = false, price = '', legend = '', showPrice = false, costPrice = '', multiplier = '', logisticaEnabled = undefined, specs = {}, externalIds = null) {
         const row = document.createElement('div');
         row.className = 'medida-admin-row';
         row.setAttribute('draggable', 'false'); // Deshabilitado por defecto, activado al tocar el handle
@@ -187,6 +187,7 @@ window.addEventListener('message', (event) => {
         row.dataset.iconType = iconType;
         row.dataset.highlight = highlight ? 'true' : 'false';
         row.dataset.showPrice = showPrice ? 'true' : 'false';
+        row.dataset.externalIds = (externalIds && typeof externalIds === 'object' && Object.keys(externalIds).length > 0) ? JSON.stringify(externalIds) : '';
         row.dataset.logisticaEnabled = (logisticaEnabled !== undefined && logisticaEnabled !== null) ? (logisticaEnabled ? 'true' : 'false') : ((arguments[13] !== undefined && arguments[13] !== null) ? (arguments[13] ? 'true' : 'false') : 'true');
         const vSpecs = specs || arguments[14] || {};
         row.dataset.vspecMaterial = vSpecs.material || '';
@@ -1018,7 +1019,7 @@ window.addEventListener('message', (event) => {
                     armado: m.armado || m.specs?.armado || '',
                     extra: m.extra || m.specs?.extra || ''
                 };
-                medidasContainer.appendChild(createMedidaRow(groupId, m.medida, m.link, m.default, m.hidden, m.linkLabel, m.iconType, m.highlight, m.price !== undefined ? m.price : '', m.legend !== undefined ? m.legend : '', m.showPrice !== undefined ? m.showPrice : false, m.cost_price !== undefined ? m.cost_price : '', '', isLog, vSpecs));
+                medidasContainer.appendChild(createMedidaRow(groupId, m.medida, m.link, m.default, m.hidden, m.linkLabel, m.iconType, m.highlight, m.price !== undefined ? m.price : '', m.legend !== undefined ? m.legend : '', m.showPrice !== undefined ? m.showPrice : false, m.cost_price !== undefined ? m.cost_price : '', '', isLog, vSpecs, m.external_ids || null));
             });
             updateMedidaGroupColors(medidasContainer);
         }
@@ -1505,6 +1506,22 @@ window.addEventListener('message', (event) => {
                         extra: row.querySelector('.vspec-input-extra')?.value?.trim() || row.dataset.vspecExtra || ''
                     };
 
+                    // Preservar external_ids vinculados a esta variante y sincronizar si se editó el link
+                    try {
+                        let preservedExt = row.dataset.externalIds ? JSON.parse(row.dataset.externalIds) : {};
+                        if (window.TarimaIdRegistry) {
+                            const fromLink = window.TarimaIdRegistry.extractExternalFromLink(vObj.link);
+                            if (fromLink) {
+                                preservedExt = window.TarimaIdRegistry.mergeExternalIdsMaps(preservedExt, { [fromLink.platform]: [fromLink.id] });
+                            } else {
+                                preservedExt = window.TarimaIdRegistry.normalizeExternalIdsMap(preservedExt);
+                            }
+                        }
+                        if (preservedExt && Object.keys(preservedExt).length > 0) {
+                            vObj.external_ids = preservedExt;
+                        }
+                    } catch (_) {}
+
                     if (quantityDiscounts && quantityDiscounts.length > 0) {
                         vObj.volumeDiscounts = quantityDiscounts.map(d => ({
                             minQty: d.minUnits,
@@ -1565,15 +1582,19 @@ window.addEventListener('message', (event) => {
                 creditEnabled: document.getElementById('product-pay-credit-enabled')?.checked ?? true
             };
 
-            // Preservar o generar shortId estático inmutable
+            // Preservar o generar shortId estático inmutable y preservar external_ids del producto
             let existingShortId = undefined;
+            let existingProductExternalIds = undefined;
             const allCategoriesToSearch = [...(window.sessionProducts || [])];
             for (const cat of allCategoriesToSearch) {
                 if (cat && Array.isArray(cat.products)) {
                     const existingProd = cat.products.find(p => p.id === (editingProductId || idVal));
-                    if (existingProd && existingProd.shortId) {
-                        existingShortId = existingProd.shortId;
-                        break;
+                    if (existingProd) {
+                        if (!existingShortId && existingProd.shortId) existingShortId = existingProd.shortId;
+                        if (!existingProductExternalIds && existingProd.external_ids && Object.keys(existingProd.external_ids).length > 0) {
+                            existingProductExternalIds = JSON.parse(JSON.stringify(existingProd.external_ids));
+                        }
+                        if (existingShortId && existingProductExternalIds) break;
                     }
                 }
             }
@@ -1585,6 +1606,7 @@ window.addEventListener('message', (event) => {
             const product = {
                 id:          idVal,
                 shortId:     existingShortId,
+                external_ids: existingProductExternalIds,
                 title:       document.getElementById('admin-title')?.value?.trim() || '',
                 description: document.getElementById('admin-description')?.value?.trim() || '',
                 video:       pVideo !== '' ? pVideo : undefined,

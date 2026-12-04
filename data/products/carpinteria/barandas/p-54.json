@@ -67,7 +67,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3372086081"
+            ]
+          }
         },
         {
           "medida": "130 x 45 cm",
@@ -85,7 +90,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3372085021"
+            ]
+          }
         },
         {
           "medida": "110 x 45 cm",
@@ -103,7 +113,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3269858321"
+            ]
+          }
         },
         {
           "medida": "100 x 45 cm",
@@ -175,7 +190,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3372077063"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -207,7 +227,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1545790215"
+            ]
+          }
         },
         {
           "medida": "100 x 45 cm",
@@ -225,7 +250,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1545790215"
+            ]
+          }
         },
         {
           "medida": "90 x 45 cm",
@@ -243,7 +273,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1545790215"
+            ]
+          }
         },
         {
           "medida": "80 x 45 cm",
@@ -261,7 +296,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1545790215"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -292,7 +332,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1230906965"
+            ]
+          }
         },
         {
           "medida": "100 x 45 cm",
@@ -310,7 +355,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1230906965"
+            ]
+          }
         },
         {
           "medida": "90 x 45 cm",
@@ -328,7 +378,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1230906965"
+            ]
+          }
         },
         {
           "medida": "80 x 45 cm",
@@ -346,7 +401,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1230906965"
+            ]
+          }
         }
       ],
       "hidden": false

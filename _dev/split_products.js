@@ -7,6 +7,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const idRegistryLib = require('./id_registry_lib');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
@@ -135,6 +136,9 @@ console.log(`🔍 Total de productos únicos procesados: ${uniqueProductsMap.siz
 const catalogIndex = [];
 
 uniqueProductsMap.forEach((product, pid) => {
+    // Auto-hidratar external_ids desde links (ML / TN) sin pisar IDs manuales
+    idRegistryLib.hydrateProductExternalIds(product);
+
     // Determinar rubro y categoría limpia
     let primaryCat = product.primaryCatId;
     if (!primaryCat || primaryCat.endsWith('-todos')) {
@@ -196,6 +200,15 @@ uniqueProductsMap.forEach((product, pid) => {
 const catalogIndexJson = JSON.stringify(catalogIndex, null, 2);
 fs.writeFileSync(path.join(DATA_DIR, 'catalog-index.json'), catalogIndexJson, 'utf8');
 fs.writeFileSync(path.join(DOCS_DATA_DIR, 'catalog-index.json'), catalogIndexJson, 'utf8');
+
+// 7. Generar Base Cruzada de IDs multi-plataforma (data/id-map.json + docs/data/id-map.json)
+try {
+    const idMap = idRegistryLib.buildIdMapFromProducts(uniqueProductsMap.values());
+    const idMapInfo = idRegistryLib.writeIdMapFiles(ROOT_DIR, idMap);
+    console.log(`✅ data/id-map.json generado (${idMap.stats.totalProducts} WEB · ${idMap.stats.variantsWithMl} ML · ${idMap.stats.variantsWithTn} TN · ${(idMapInfo.bytes / 1024).toFixed(1)} KB)`);
+} catch (idMapErr) {
+    console.warn('⚠️ No se pudo generar data/id-map.json:', idMapErr.message);
+}
 
 console.log(`✅ ${uniqueProductsMap.size} fichas individuales creadas en subcarpetas data/products/[rubro]/[categoria]/`);
 console.log(`✅ data/catalog-index.json creado con rutas relativas 'file' (~${(catalogIndexJson.length / 1024).toFixed(1)} KB)`);

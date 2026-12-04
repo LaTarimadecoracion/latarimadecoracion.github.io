@@ -148,7 +148,7 @@ window.ensureUserProfileModalLoaded = function() {
         return Promise.resolve();
     }
     if (_userProfileModalPromise) return _userProfileModalPromise;
-    _userProfileModalPromise = loadScriptOnDemand('js/ui/user-profile-modal.js?v=6');
+    _userProfileModalPromise = loadScriptOnDemand('js/ui/user-profile-modal.js?v=7');
     return _userProfileModalPromise;
 };
 
@@ -236,7 +236,7 @@ function ensureAdminCore() {
         await loadScriptsSequential([
             'js/admin/admin-utils.js?v=2',
             'js/admin/admin-settings.js?v=4',
-            'js/admin/admin-core.js?v=6'
+            'js/admin/admin-core.js?v=8'
         ]);
 
         // Cargar librerías CDN en segundo plano sin bloquear el renderizado visual
@@ -266,7 +266,8 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'partials/admin/view-catalog.html',
                 'partials/admin/view-bulk-edit.html',
                 'partials/admin/view-offers.html',
-                'partials/admin/view-ml-importer.html',
+                'partials/admin/view-ml-importer.html?v=2',
+                'partials/admin/view-id-registry.html?v=2',
                 'partials/admin/view-tnube.html'
             ];
             await Promise.all([
@@ -275,11 +276,13 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 loadPartial('partials/admin/modals-forms.html?v=2', 'body', 'beforeend')
             ]);
             await loadScriptsSequential([
+                'js/modules/id-registry.js?v=1',
                 'js/admin/admin-categories.js?v=3',
-                'js/admin/admin-categories-form.js?v=2',
+                'js/admin/admin-categories-form.js?v=3',
                 'js/admin/admin-products.js?v=8',
-                'js/admin/admin-products-form.js?v=8',
-                'js/admin/importer/admin-ml-importer.js?v=4',
+                'js/admin/admin-products-form.js?v=9',
+                'js/admin/importer/admin-ml-importer.js?v=6',
+                'js/admin/admin-id-registry.js?v=2',
                 'js/admin/admin-tnube.js?v=2',
                 'js/admin/admin-bulk-edit.js?v=3',
                 'js/admin/admin-offers.js?v=2'

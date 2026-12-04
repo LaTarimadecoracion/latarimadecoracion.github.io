@@ -57,17 +57,50 @@
                     <span>Extraer Todo el Producto (Fotos + Datos + Precio)</span>
                 </button>
 
-                <!-- SELECCIÓN DE CATEGORÍA DESTINO -->
-                <div style="border-top: 1px solid #E2E8F0; padding-top: 1rem;">
-                    <label style="display: block; font-size: 0.82rem; font-weight: 700; color: #1E293B; margin-bottom: 6px;">
-                        📁 Asignar a Categoría de tu Tienda:
-                    </label>
-                    <select id="ml-view-target-category" style="width: 100%; padding: 0.65rem 0.85rem; border-radius: 8px; border: 1.5px solid #CBD5E1; font-size: 0.88rem; background: #FFFFFF; color: #1E293B; outline: none;">
-                        <option value="Borrador" selected>📝 Borrador (Oculto - Por defecto)</option>
-                    </select>
-                    <small style="color: #64748B; font-size: 0.75rem; margin-top: 4px; display: block;">
-                        💡 Si no sabés la categoría o querés crearla después, queda guardado seguro en <b>Borrador</b>.
-                    </small>
+                <!-- SELECCIÓN DE CATEGORÍA DESTINO Y SUBCATEGORÍAS -->
+                <div style="border-top: 1px solid #E2E8F0; padding-top: 1rem; display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px;">
+                            <label for="ml-view-target-category" style="font-size: 0.82rem; font-weight: 700; color: #1E293B; margin: 0;">
+                                📁 Categoría principal en tu tienda:
+                            </label>
+                            <button type="button" id="btn-ml-create-cat-inline" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 2px 9px; font-size: 0.72rem; border-radius: 6px; border-style: dashed;" title="Crear nueva categoría sin salir del importador">
+                                + Nueva categoría
+                            </button>
+                        </div>
+                        <select id="ml-view-target-category" style="width: 100%; padding: 0.65rem 0.85rem; border-radius: 8px; border: 1.5px solid #CBD5E1; font-size: 0.88rem; background: #FFFFFF; color: #1E293B; outline: none;">
+                            <option value="Borrador" selected>📝 Borrador (Oculto - Por defecto)</option>
+                        </select>
+                    </div>
+
+                    <!-- Subcategorías / Categorías adicionales (se mantienen mientras trabajás en esta pestaña) -->
+                    <div id="ml-view-extra-categories-box" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 0.75rem 0.85rem;">
+                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: #334155;">
+                                📂 Subcategorías / Categorías adicionales:
+                            </span>
+                            <div style="display: flex; align-items: center; gap: 6px;">
+                                <button type="button" id="btn-ml-reset-categories" style="display: none; background: none; border: none; padding: 2px 4px; font-size: 0.72rem; font-weight: 700; color: #DC2626; cursor: pointer;" title="Volver categorías a Borrador">
+                                    Resetear
+                                </button>
+                                <button type="button" id="btn-ml-toggle-extra-checklist" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 2px 8px; font-size: 0.72rem; border-radius: 6px;">
+                                    Lista múltiple
+                                </button>
+                            </div>
+                        </div>
+
+                        <div id="ml-view-extra-cats-chips" style="display: flex; flex-wrap: wrap; gap: 5px; min-height: 22px; margin-bottom: 8px; align-items: center;"></div>
+
+                        <select id="ml-view-extra-cat-picker" style="width: 100%; padding: 0.52rem 0.75rem; border-radius: 8px; border: 1px dashed #94A3B8; font-size: 0.82rem; background: #F8FAFC; color: #1E293B; outline: none; cursor: pointer;">
+                            <option value="">+ Agregar otra subcategoría...</option>
+                        </select>
+
+                        <div id="ml-view-extra-cats-checklist" style="display: none; margin-top: 8px; padding-top: 8px; border-top: 1px solid #E2E8F0; max-height: 170px; overflow-y: auto; flex-direction: column; gap: 4px;"></div>
+
+                        <small style="color: #64748B; font-size: 0.72rem; margin-top: 6px; display: block; line-height: 1.35;">
+                            💡 Quedan guardadas mientras importás varios productos seguidos; al salir o cambiar de página se resetean.
+                        </small>
+                    </div>
                 </div>
 
                 <!-- Estado / Mensajes -->

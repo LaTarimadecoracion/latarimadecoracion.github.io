@@ -1,0 +1,203 @@
+<!-- partials/admin/view-id-registry.html -->
+<!-- BASE MAESTRA DE IDs MULTI-PLATAFORMA (WEB prioritario -> ML, TN y otras plataformas) -->
+<div id="admin-id-registry-view" class="admin-section-view" style="display: none;">
+    <!-- CABECERA -->
+    <div class="admin-page-header" style="margin-bottom: 1.15rem; flex-wrap: wrap; gap: 12px;">
+        <div>
+            <h3 class="admin-header-title" style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 26px;">fingerprint</span>
+                <span>Base de IDs Multi-Plataforma</span>
+            </h3>
+            <p class="admin-header-desc" style="margin: 4px 0 0 0; color: var(--admin-text-muted); font-size: 0.84rem;">
+                <strong>ID WEB</strong> es siempre el identificador maestro prioritario. Vinculá y reconocé al instante los IDs de <strong>Mercado Libre (ML)</strong>, <strong>Tiendanube (TN)</strong> y cualquier otra plataforma sin duplicar productos.
+            </p>
+        </div>
+        <div class="admin-header-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+            <button type="button" id="btn-idreg-auto-extract" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.55rem 0.95rem; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 5px;" title="Extraer automáticamente IDs de ML y TN desde los links actuales">
+                <span class="material-symbols-outlined" style="font-size: 17px;">auto_fix_high</span>
+                <span>Auto-extraer de links</span>
+            </button>
+            <button type="button" id="btn-idreg-export-csv" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.55rem 0.95rem; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 5px;" title="Descargar tabla completa de equivalencias en CSV">
+                <span class="material-symbols-outlined" style="font-size: 17px;">download</span>
+                <span>Exportar CSV</span>
+            </button>
+            <button type="button" id="btn-idreg-save" class="btn-primary" style="width: auto; max-width: none; white-space: nowrap; padding: 0.6rem 1.35rem; font-size: 0.86rem; display: inline-flex; align-items: center; gap: 6px;">
+                <span class="material-symbols-outlined" style="font-size: 18px;">save</span>
+                <span id="btn-idreg-save-label">Guardar Base de IDs</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 1. IDENTIFICADOR INSTANTÁNEO DE IDs ("¿Cuál es cuál?") -->
+    <div class="admin-card" style="padding: 1.15rem 1.25rem; margin-bottom: 1rem; border: 1.5px solid var(--admin-border-color);">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 0.65rem;">
+            <strong style="font-size: 0.88rem; color: var(--admin-text-main); display: inline-flex; align-items: center; gap: 6px;">
+                <span class="material-symbols-outlined" style="font-size: 19px; color: var(--admin-accent);">manage_search</span>
+                <span>Identificador rápido de IDs (pegá cualquier ID o link y te dice cuál es cuál)</span>
+            </strong>
+            <span style="font-size: 0.74rem; color: var(--admin-text-muted);">
+                Ejemplos: <code>57</code> · <code>MLA-1241768126</code> · <code>MLAU3348310629</code> · <code>tn:21948321</code> · URL de ML
+            </span>
+        </div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <input type="text" id="idreg-resolver-input" class="premium-input" placeholder="Pegá un ID propio WEB, un MLA/MLAU de Mercado Libre, ID de Tiendanube o URL completa..." style="flex: 1; min-width: 260px; padding: 0.6rem 0.9rem; font-size: 0.88rem;">
+            <button type="button" id="btn-idreg-resolve" class="btn-primary" style="width: auto; max-width: none; white-space: nowrap; padding: 0.55rem 1.15rem; font-size: 0.84rem; display: inline-flex; align-items: center; gap: 5px;">
+                <span class="material-symbols-outlined" style="font-size: 18px;">search</span>
+                <span>Identificar</span>
+            </button>
+            <button type="button" id="btn-idreg-resolve-clear" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.55rem 0.85rem; font-size: 0.82rem; display: none;">Limpiar</button>
+        </div>
+        <div id="idreg-resolver-result" style="display: none; margin-top: 0.85rem;"></div>
+    </div>
+
+    <!-- 2. TARJETAS KPI / FILTROS RÁPIDOS -->
+    <div id="idreg-stats-row" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; margin-bottom: 1rem;">
+        <div class="admin-card" style="padding: 0.85rem 1rem; border-left: 4px solid #0f172a;">
+            <div style="font-size: 0.72rem; font-weight: 800; color: var(--admin-text-muted); text-transform: uppercase;">Prioritario · WEB</div>
+            <div id="idreg-stat-web" style="font-size: 1.35rem; font-weight: 900; color: var(--admin-text-main); margin-top: 2px;">0</div>
+            <div id="idreg-stat-variants" style="font-size: 0.72rem; color: var(--admin-text-muted);">0 variantes</div>
+        </div>
+        <div class="admin-card" style="padding: 0.85rem 1rem; border-left: 4px solid #eab308;">
+            <div style="font-size: 0.72rem; font-weight: 800; color: #a16207; text-transform: uppercase;">Mercado Libre (ML)</div>
+            <div id="idreg-stat-ml" style="font-size: 1.35rem; font-weight: 900; color: var(--admin-text-main); margin-top: 2px;">0</div>
+            <div id="idreg-stat-ml-pct" style="font-size: 0.72rem; color: var(--admin-text-muted);">0% vinculado</div>
+        </div>
+        <div class="admin-card" style="padding: 0.85rem 1rem; border-left: 4px solid #2563eb;">
+            <div style="font-size: 0.72rem; font-weight: 800; color: #1d4ed8; text-transform: uppercase;">Tiendanube (TN)</div>
+            <div id="idreg-stat-tn" style="font-size: 1.35rem; font-weight: 900; color: var(--admin-text-main); margin-top: 2px;">0</div>
+            <div id="idreg-stat-tn-pct" style="font-size: 0.72rem; color: var(--admin-text-muted);">0% vinculado</div>
+        </div>
+        <div class="admin-card" style="padding: 0.85rem 1rem; border-left: 4px solid #7c3aed;">
+            <div style="font-size: 0.72rem; font-weight: 800; color: #6d28d9; text-transform: uppercase;">Otras Plataformas</div>
+            <div id="idreg-stat-other" style="font-size: 1.35rem; font-weight: 900; color: var(--admin-text-main); margin-top: 2px;">0</div>
+            <div id="idreg-stat-unique" style="font-size: 0.72rem; color: var(--admin-text-muted);">0 IDs externos únicos</div>
+        </div>
+    </div>
+
+    <!-- 3. PANEL PLEGABLE: CRUCE MASIVO DE LISTAS (ML / TN / OTRA WEB) -->
+    <details class="admin-card" style="padding: 1rem 1.25rem; margin-bottom: 1rem;">
+        <summary style="cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; font-weight: 800; font-size: 0.9rem; color: var(--admin-text-main); user-select: none;">
+            <span style="display: inline-flex; align-items: center; gap: 8px;">
+                <span class="material-symbols-outlined" style="color: var(--admin-accent);">compare_arrows</span>
+                <span>Cruzar lista masiva de IDs (Mercado Libre, Tiendanube u otra web)</span>
+            </span>
+            <span class="material-symbols-outlined" style="color: var(--admin-text-muted); font-size: 20px;">expand_more</span>
+        </summary>
+
+        <div style="margin-top: 0.95rem; padding-top: 0.95rem; border-top: 1px solid var(--admin-border-color); display: flex; flex-direction: column; gap: 0.85rem;">
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;">
+                <div class="form-group" style="margin: 0; min-width: 190px;">
+                    <label for="idreg-batch-platform" style="font-size: 0.75rem; font-weight: 800;">Plataforma de la lista:</label>
+                    <select id="idreg-batch-platform" class="premium-select" style="padding: 0.48rem 0.7rem; font-size: 0.84rem;">
+                        <option value="ml">Mercado Libre (ML)</option>
+                        <option value="tn">Tiendanube (TN)</option>
+                        <option value="ml2">Mercado Libre 2 (ML2)</option>
+                        <option value="other">Otra Plataforma (EXT)</option>
+                        <option value="__custom__">Personalizada...</option>
+                    </select>
+                </div>
+                <div id="idreg-batch-custom-wrap" class="form-group" style="margin: 0; min-width: 160px; display: none;">
+                    <label for="idreg-batch-custom-plat" style="font-size: 0.75rem; font-weight: 800;">Código plataforma:</label>
+                    <input type="text" id="idreg-batch-custom-plat" class="premium-input" placeholder="ej: shopify, woo" style="padding: 0.48rem 0.7rem; font-size: 0.84rem;">
+                </div>
+                <div>
+                    <input type="file" id="idreg-batch-file" accept=".csv,.tsv,.txt" style="display: none;">
+                    <button type="button" class="btn-outline" onclick="document.getElementById('idreg-batch-file').click();" style="width: auto; max-width: none; white-space: nowrap; padding: 0.5rem 0.9rem; font-size: 0.8rem; display: inline-flex; align-items: center; gap: 5px;">
+                        <span class="material-symbols-outlined" style="font-size: 16px;">upload_file</span>
+                        <span>Cargar archivo CSV / TXT</span>
+                    </button>
+                </div>
+                <button type="button" id="btn-idreg-batch-analyze" class="btn-primary" style="width: auto; max-width: none; white-space: nowrap; padding: 0.5rem 1.05rem; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 5px;">
+                    <span class="material-symbols-outlined" style="font-size: 17px;">fact_check</span>
+                    <span>Analizar y Cruzar</span>
+                </button>
+            </div>
+
+            <div class="form-group" style="margin: 0;">
+                <label for="idreg-batch-input" style="font-size: 0.75rem; font-weight: 700; color: var(--admin-text-muted);">
+                    Pegá una fila por publicación (acepta <code>ID;Título</code>, <code>ID,Título</code>, <code>ID[TAB]Título</code> o solo URLs/IDs):
+                </label>
+                <textarea id="idreg-batch-input" class="premium-input" rows="4" placeholder="MLA1389743400;Baranda De Seguridad Para Cama Infantil 110x45 Cm&#10;MLA4219494356;Mesa Mesita De Luz Flotante 1 Cajón Pino" style="padding: 0.6rem 0.8rem; font-size: 0.82rem; font-family: monospace; resize: vertical;"></textarea>
+            </div>
+
+            <div id="idreg-batch-results" style="display: none;"></div>
+        </div>
+    </details>
+
+    <!-- 4. FILTROS Y TABLA MAESTRA DE EQUIVALENCIAS -->
+    <div class="admin-card" style="padding: 1.15rem 1.25rem;">
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 0.9rem;">
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; flex: 1; min-width: 240px;">
+                <input type="text" id="idreg-table-search" class="premium-input" placeholder="Filtrar por ID WEB, MLA, TN, título o medida..." style="flex: 1; min-width: 210px; padding: 0.5rem 0.8rem; font-size: 0.85rem;">
+                <select id="idreg-table-category" class="premium-select" style="min-width: 170px; padding: 0.5rem 0.75rem; font-size: 0.83rem;">
+                    <option value="all">Todas las categorías</option>
+                </select>
+                <select id="idreg-table-filter" class="premium-select" style="min-width: 175px; padding: 0.5rem 0.75rem; font-size: 0.83rem;">
+                    <option value="all">Todos los ítems</option>
+                    <option value="has-ml">Con ID Mercado Libre</option>
+                    <option value="no-ml">Sin ID Mercado Libre</option>
+                    <option value="has-tn">Con ID Tiendanube</option>
+                    <option value="no-tn">Sin ID Tiendanube</option>
+                    <option value="has-other">Con Otra Plataforma</option>
+                    <option value="shared">ID compartido (+1 variante)</option>
+                </select>
+            </div>
+            <div id="idreg-table-count" style="font-size: 0.78rem; font-weight: 700; color: var(--admin-text-muted);">
+                Mostrando 0 filas
+            </div>
+        </div>
+
+        <div style="overflow-x: auto; border: 1px solid var(--admin-border-color); border-radius: 10px;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 820px;">
+                <thead>
+                    <tr style="background: var(--admin-surface-hover); border-bottom: 1.5px solid var(--admin-border-color); text-align: left;">
+                        <th style="padding: 10px 12px; width: 110px; font-weight: 800; color: #0f172a;">ID WEB ★</th>
+                        <th style="padding: 10px 12px; min-width: 240px; font-weight: 800;">Producto / Variante</th>
+                        <th style="padding: 10px 12px; min-width: 210px; font-weight: 800; color: #a16207;">Mercado Libre (ML)</th>
+                        <th style="padding: 10px 12px; min-width: 170px; font-weight: 800; color: #1d4ed8;">Tiendanube (TN)</th>
+                        <th style="padding: 10px 12px; min-width: 180px; font-weight: 800; color: #6d28d9;">Otras Plataformas</th>
+                    </tr>
+                </thead>
+                <tbody id="idreg-table-tbody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL LIVIANO PARA AGREGAR UN ID EXTERNO A UNA VARIANTE -->
+<div id="idreg-add-modal" class="modal-overlay" style="display: none; z-index: 10060;">
+    <div class="modal-content" style="max-width: 460px; padding: 1.35rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem;">
+            <h4 id="idreg-add-modal-title" style="margin: 0; font-size: 1rem; font-weight: 800; color: var(--admin-text-main);">Vincular ID externo</h4>
+            <button type="button" id="btn-idreg-modal-close" class="btn-outline" style="width: auto; max-width: none; padding: 0.3rem 0.7rem; font-size: 0.8rem;">Cerrar</button>
+        </div>
+        <div id="idreg-add-modal-subtitle" style="font-size: 0.8rem; color: var(--admin-text-muted); margin-bottom: 0.9rem; background: var(--admin-surface-hover); padding: 0.6rem 0.75rem; border-radius: 8px; border: 1px solid var(--admin-border-color);"></div>
+
+        <div class="form-group" style="margin-bottom: 0.8rem;">
+            <label for="idreg-modal-platform" style="font-size: 0.76rem; font-weight: 800;">Plataforma:</label>
+            <select id="idreg-modal-platform" class="premium-select" style="padding: 0.5rem 0.75rem; font-size: 0.86rem;">
+                <option value="ml">Mercado Libre (ML)</option>
+                <option value="tn">Tiendanube (TN)</option>
+                <option value="ml2">Mercado Libre 2 (ML2)</option>
+                <option value="other">Otra Plataforma (EXT)</option>
+                <option value="__custom__">Plataforma personalizada...</option>
+            </select>
+        </div>
+
+        <div id="idreg-modal-custom-plat-wrap" class="form-group" style="margin-bottom: 0.8rem; display: none;">
+            <label for="idreg-modal-custom-plat" style="font-size: 0.76rem; font-weight: 800;">Nombre corto de la plataforma (sin espacios):</label>
+            <input type="text" id="idreg-modal-custom-plat" class="premium-input" placeholder="ej: shopify, woo, amazon" style="padding: 0.5rem 0.75rem; font-size: 0.86rem;">
+        </div>
+
+        <div class="form-group" style="margin-bottom: 0.7rem;">
+            <label for="idreg-modal-value" style="font-size: 0.76rem; font-weight: 800;">ID o URL de la publicación:</label>
+            <input type="text" id="idreg-modal-value" class="premium-input" placeholder="Pegá MLA123456789, URL de ML o ID de TN..." style="padding: 0.55rem 0.8rem; font-size: 0.88rem;">
+            <div id="idreg-modal-preview" style="font-size: 0.75rem; margin-top: 6px; color: var(--admin-text-muted);"></div>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 1rem;">
+            <button type="button" id="btn-idreg-modal-cancel" class="btn-outline" style="width: auto; max-width: none; padding: 0.5rem 0.95rem; font-size: 0.84rem;">Cancelar</button>
+            <button type="button" id="btn-idreg-modal-confirm" class="btn-primary" style="width: auto; max-width: none; padding: 0.5rem 1.15rem; font-size: 0.84rem;">Vincular ID</button>
+        </div>
+    </div>
+</div>

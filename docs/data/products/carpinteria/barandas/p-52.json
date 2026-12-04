@@ -82,7 +82,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU244203090"
+            ]
+          }
         },
         {
           "medida": "100 x 45 cm",
@@ -99,7 +104,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3438278874"
+            ]
+          }
         },
         {
           "medida": "90 x 45 cm",
@@ -116,7 +126,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3438278874"
+            ]
+          }
         },
         {
           "medida": "80 x 45 cm",
@@ -133,7 +148,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU233718554"
+            ]
+          }
         },
         {
           "medida": "70 x 45 cm",
@@ -150,7 +170,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1539322017"
+            ]
+          }
         },
         {
           "medida": "60 x 45 cm",
@@ -167,7 +192,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3438284744"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -513,5 +543,6 @@
   ],
   "history": [],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "views": 18
 }

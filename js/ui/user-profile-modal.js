@@ -314,10 +314,10 @@
 
             const subViewTitles = {
                 menu: 'Mi Cuenta y Perfil',
-                personal: 'Mis Datos Personales',
-                contact: 'Mis Datos Personales',
+                personal: 'Mis Datos',
+                contact: 'Mis Datos',
                 addresses: 'Mis Direcciones',
-                notifications: 'Notificaciones y Avisos'
+                notifications: 'Notificaciones'
             };
 
             const subViewIcons = {
@@ -426,7 +426,7 @@
                             <button type="button" class="profile-menu-btn" id="btn-opt-cart">
                                 <div class="profile-menu-btn-content">
                                     <span class="material-symbols-outlined profile-menu-icon">shopping_cart</span>
-                                    <span class="profile-menu-title">Mi Carrito de Compras</span>
+                                    <span class="profile-menu-title">Mi Carrito</span>
                                 </div>
                                 <div style="display: flex; align-items: center; gap: 8px;">
                                     ${cartCount > 0 ? `
@@ -458,7 +458,7 @@
                             <button type="button" class="profile-menu-btn" id="btn-opt-personal">
                                 <div class="profile-menu-btn-content">
                                     <span class="material-symbols-outlined profile-menu-icon">person</span>
-                                    <span class="profile-menu-title">Mis Datos Personales</span>
+                                    <span class="profile-menu-title">Mis Datos</span>
                                 </div>
                                 <span class="material-symbols-outlined profile-menu-chevron">chevron_right</span>
                             </button>
@@ -467,7 +467,7 @@
                             <button type="button" class="profile-menu-btn" id="btn-opt-notif">
                                 <div class="profile-menu-btn-content">
                                     <span class="material-symbols-outlined profile-menu-icon">notifications</span>
-                                    <span class="profile-menu-title">Notificaciones y Avisos</span>
+                                    <span class="profile-menu-title">Notificaciones</span>
                                 </div>
                                 <div style="display: flex; align-items: center; gap: 8px;">
                                     ${unreadNotifCount > 0 ? `
@@ -503,7 +503,7 @@
                                 <button type="button" class="profile-menu-btn" id="btn-opt-admin">
                                     <div class="profile-menu-btn-content">
                                         <span class="material-symbols-outlined profile-menu-icon" style="color: #0f172a;">admin_panel_settings</span>
-                                        <span class="profile-menu-title" style="color: #0f172a;">Panel de Administración</span>
+                                        <span class="profile-menu-title" style="color: #0f172a;">Admin</span>
                                     </div>
                                     <span class="material-symbols-outlined profile-menu-chevron">chevron_right</span>
                                 </button>

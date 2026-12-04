@@ -23,7 +23,12 @@
           "highlight": false,
           "price": 33000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3289044905"
+            ]
+          }
         }
       ],
       "hidden": false

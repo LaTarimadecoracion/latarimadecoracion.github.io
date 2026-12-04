@@ -71,6 +71,7 @@ const ADMIN_MASTER_AREAS = {
             { key: 'bulk-edit', label: 'Editor Masivo', icon: 'table_chart' },
             { key: 'offers', label: 'Ofertas & Combos', icon: 'local_offer' },
             { key: 'ml-importer', label: 'Importar ML', icon: 'storefront' },
+            { key: 'id-registry', label: 'Base de IDs', icon: 'fingerprint' },
             { key: 'tnube', label: 'Tiendanube', icon: 'cloud_upload' }
         ]
     },
@@ -118,6 +119,7 @@ const ADMIN_TAB_TO_MASTER = {
     'bulk-edit': 'catalog',
     offers: 'catalog',
     'ml-importer': 'catalog',
+    'id-registry': 'catalog',
     tnube: 'catalog',
     cortes: 'workshop',
     cajones: 'workshop',
@@ -167,6 +169,11 @@ window.switchAdminTab = async function(targetTab) {
             tabKey = fallbackTab;
             masterKey = ADMIN_TAB_TO_MASTER[tabKey] || 'sales';
         }
+    }
+
+    const prevAdminTab = currentAdminTab;
+    if (prevAdminTab === 'ml-importer' && tabKey !== 'ml-importer' && typeof window.resetMlWorkingCategories === 'function') {
+        window.resetMlWorkingCategories();
     }
 
     if (typeof window.ensureAdminAreaLoaded === 'function') {
@@ -669,6 +676,7 @@ function renderAdminUX() {
         'bulk-edit': { title: 'Editor Masivo de Precios & Productos', icon: 'table_chart' },
         offers: { title: 'Ofertas & Combos', icon: 'local_offer' },
         'ml-importer': { title: 'Importador de Mercado Libre', icon: 'storefront' },
+        'id-registry': { title: 'Base de IDs Multi-Plataforma', icon: 'fingerprint' },
         tnube: { title: 'Exportador Tiendanube', icon: 'cloud_upload' },
         cortes: { title: 'Cortes de Madera & Precios', icon: 'carpenter' },
         cajones: { title: 'Cajones CrossFit & Pliométricos', icon: 'sports_gymnastics' },
@@ -692,6 +700,7 @@ function renderAdminUX() {
             settings: 'admin-settings-view',
             catalog: 'admin-catalog-view',
             'ml-importer': 'admin-ml-importer-view',
+            'id-registry': 'admin-id-registry-view',
             'tnube': 'admin-tnube-view',
             'bulk-edit': 'admin-bulk-edit-view',
             offers: 'admin-offers-view',
@@ -760,6 +769,10 @@ function renderAdminUX() {
         } else if (currentAdminTab === 'inventory-v3') {
             if (typeof window.renderAdminInventoryV3 === 'function') {
                 window.renderAdminInventoryV3();
+            }
+        } else if (currentAdminTab === 'id-registry') {
+            if (typeof window.initIdRegistryAdmin === 'function') {
+                window.initIdRegistryAdmin();
             }
         } else if (currentAdminTab === 'tnube' && window.AdminTnubeModule) {
             window.AdminTnubeModule.init();

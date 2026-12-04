@@ -21,7 +21,12 @@
           "highlight": false,
           "price": 4500,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU4960167374"
+            ]
+          }
         },
         {
           "medida": "2 Un.",
@@ -33,7 +38,12 @@
           "highlight": false,
           "price": 8000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU4960301854"
+            ]
+          }
         }
       ],
       "hidden": false

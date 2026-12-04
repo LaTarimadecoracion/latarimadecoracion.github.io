@@ -1,0 +1,75 @@
+{
+  "id": "EG",
+  "shortId": "3L",
+  "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul",
+  "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
+  "image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "description": "",
+      "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
+      "images_list": [
+        "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_697401-MLA119592264200_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_688695-MLA121311729803_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_870733-MLA121310809413_112026-F.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2282133277-silla-reposera-playera-de-madera-para-ninos-con-3-posiciones-azul-_JM",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "Ver en Mercado Libre",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 47000,
+          "cost_price": 23500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA2282133277"
+            ]
+          }
+        }
+      ],
+      "hidden": false
+    }
+  ],
+  "tags": [],
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 4,
+    "logisticaFreeMinUnits": 1,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "fleteMaxUnits": 20,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [],
+  "last_modified": 1796386281895,
+  "primaryCatId": "Juguetes",
+  "categories": [
+    "carpinteria-todos",
+    "Juguetes"
+  ],
+  "history": [],
+  "rubro": "carpinteria",
+  "visible": true
+}

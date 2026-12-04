@@ -24,7 +24,12 @@
           "price": 22000,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1487292863"
+            ]
+          }
         }
       ],
       "hidden": false

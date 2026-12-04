@@ -282,7 +282,7 @@ window.initCategoriesFormAdmin = function() {
 
         // Delegación global de click para abrir y cancelar modal de categorías
         document.addEventListener('click', (e) => {
-            const btnOpen = e.target.closest('#btn-open-add-category, #btn-create-cat-inline');
+            const btnOpen = e.target.closest('#btn-open-add-category, #btn-create-cat-inline, #btn-ml-create-cat-inline');
             if (btnOpen) {
                 e.stopPropagation();
                 openCategoryModalHandler();
@@ -415,6 +415,7 @@ window.initCategoriesFormAdmin = function() {
                         const catModal = document.getElementById('admin-category-modal');
                         if (catModal) catModal.style.display = 'none';
 
+                        if (typeof window.populateMlTargetCategories === 'function') window.populateMlTargetCategories();
                         if (typeof renderAdminUX === 'function') renderAdminUX();
                     } catch (err) {
                         console.error('Error al guardar categoría:', err);

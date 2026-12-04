@@ -174,6 +174,44 @@ window.siteConfig = {
     ],
     "sessionAvisos": [
         {
+            "title": "¡Nuevo Ingreso: Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
+            "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
+            "mediaType": "image",
+            "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+            "videoUrl": "",
+            "mapQuery": "",
+            "links": [
+                {
+                    "text": "Ver Producto",
+                    "url": "?view=view-product-detail&prod=EH",
+                    "newTab": false
+                }
+            ],
+            "linkUrl": "?view=view-product-detail&prod=EH",
+            "linkText": "Ver Producto",
+            "linkNewTab": false,
+            "timestamp": 1796385988919
+        },
+        {
+            "title": "¡Nuevo Ingreso: Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul!",
+            "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul!",
+            "mediaType": "image",
+            "image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
+            "videoUrl": "",
+            "mapQuery": "",
+            "links": [
+                {
+                    "text": "Ver Producto",
+                    "url": "?view=view-product-detail&prod=EG",
+                    "newTab": false
+                }
+            ],
+            "linkUrl": "?view=view-product-detail&prod=EG",
+            "linkText": "Ver Producto",
+            "linkNewTab": false,
+            "timestamp": 1796385911496
+        },
+        {
             "title": "¡Nuevo Ingreso: Exhibidor Organizador 4 Estantes De Madera!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Exhibidor Organizador 4 Estantes De Madera!",
             "mediaType": "image",
@@ -804,6 +842,54 @@ window.siteConfig = {
         "addressDetail": "Retiro por taller con coordinación previa",
         "mapsUrl": "",
         "showSocialLinks": true,
-        "copyrightText": "© 2026 La Tarima Decoración · Todos los derechos reservados."
+        "copyrightText": "© 2026 La Tarima Decoración · Todos los derechos reservados.",
+        "showLogo": true,
+        "logoUrl": "img/logo_provisional.png",
+        "socialHeading": "Seguinos en redes",
+        "visibleSocials": {
+            "instagram": true,
+            "tiktok": true,
+            "facebook": true,
+            "youtube": true,
+            "whatsapp": true,
+            "mercadolibre": true
+        },
+        "showContactCol": true,
+        "contactTitle": "Contacto",
+        "quickLinks": [
+            {
+                "label": "Catálogo",
+                "action": "view-catalogo",
+                "url": ""
+            },
+            {
+                "label": "Seguir pedido",
+                "action": "tracking",
+                "url": ""
+            },
+            {
+                "label": "Nosotros",
+                "action": "view-about",
+                "url": ""
+            }
+        ],
+        "showLocationCol": true,
+        "locationTitle": "Dónde estamos",
+        "shippingNote": "Envíos a todo el país",
+        "mapsButtonText": "Ver en Google Maps",
+        "showBadge": true,
+        "badgeText": "🏆 MercadoLíder Platinum · Directo de Fábrica",
+        "badgeUrl": "",
+        "style": {
+            "bgStart": "#241f1a",
+            "bgEnd": "#171310",
+            "borderColor": "#c0510a",
+            "titleColor": "#ffffff",
+            "textColor": "#e7dfd6",
+            "mutedColor": "#b8aea3",
+            "accentColor": "#eab308",
+            "badgeBg": "#0c2738",
+            "badgeTextColor": "#7dd3fc"
+        }
     }
 };

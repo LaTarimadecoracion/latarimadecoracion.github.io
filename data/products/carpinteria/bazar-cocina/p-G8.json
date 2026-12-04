@@ -32,7 +32,12 @@
               "discountPercent": 25,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU5146280044"
+            ]
+          }
         },
         {
           "medida": "30 Cm",
@@ -53,7 +58,12 @@
               "discountPercent": 25,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU5146287732"
+            ]
+          }
         },
         {
           "medida": "50 cm",
@@ -74,7 +84,12 @@
               "discountPercent": 25,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU5145970482"
+            ]
+          }
         }
       ],
       "hidden": false

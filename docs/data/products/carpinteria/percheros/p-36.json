@@ -39,7 +39,12 @@
               "discountPercent": 15,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU4337170294"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -174,7 +179,7 @@
   "primaryCatId": "Percheros",
   "history": [],
   "price": 24000,
-  "views": 3,
+  "views": 5,
   "categories": [
     "carpinteria-todos",
     "Percheros"

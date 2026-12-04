@@ -1,7 +1,30 @@
 {
-  "updatedAt": 1796258671543,
+  "updatedAt": 1796385990610,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
+    "28": {
+      "updatedAt": 1796385797094,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "replaceVariants": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
     "51": {
       "updatedAt": 1796258588596,
       "visible": true,
@@ -466,6 +489,52 @@
     },
     "H2": {
       "price": 350000
+    },
+    "EG": {
+      "updatedAt": 1796385911487,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "replaceVariants": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "EH": {
+      "updatedAt": 1796385988911,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "replaceVariants": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     }
   },
   "deletedProducts": {},

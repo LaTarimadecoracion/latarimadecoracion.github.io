@@ -22,7 +22,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2413115814"
+            ]
+          }
         },
         {
           "medida": "(Combo x2)",
@@ -34,7 +39,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2416052694"
+            ]
+          }
         },
         {
           "medida": "(Combo x3)",
@@ -46,7 +56,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2416026574"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -69,7 +84,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3974458202"
+            ]
+          }
         },
         {
           "medida": "(2 Unidad)",
@@ -116,7 +136,12 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3755092617"
+            ]
+          }
         },
         {
           "medida": "(Combo x2)",

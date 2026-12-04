@@ -40,7 +40,12 @@
               "discountPercent": 25,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU5148491060"
+            ]
+          }
         }
       ],
       "hidden": false

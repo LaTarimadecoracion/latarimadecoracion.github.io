@@ -29,7 +29,12 @@
           "cost_price": 4500,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU4305469806"
+            ]
+          }
         }
       ],
       "hidden": false

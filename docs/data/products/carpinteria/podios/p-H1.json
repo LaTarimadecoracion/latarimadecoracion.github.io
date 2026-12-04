@@ -23,7 +23,12 @@
           "price": 450000,
           "stock": 0,
           "showPrice": true,
-          "weight": 2.5
+          "weight": 2.5,
+          "external_ids": {
+            "ml": [
+              "MLAU3923567631"
+            ]
+          }
         }
       ]
     }
@@ -89,7 +94,7 @@
     "podios individuales",
     "podios de madera"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796385774912,
   "primaryCatId": "Podios",
   "views": 3,
   "stock": 0,

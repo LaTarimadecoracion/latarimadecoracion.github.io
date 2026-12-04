@@ -33,7 +33,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU5552344028"
+            ]
+          }
         }
       ],
       "hidden": false

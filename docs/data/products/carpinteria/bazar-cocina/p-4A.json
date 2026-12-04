@@ -22,7 +22,12 @@
           "highlight": false,
           "price": 12500,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3618805830"
+            ]
+          }
         },
         {
           "medida": "28 Diam x 17 Alto",
@@ -34,7 +39,12 @@
           "highlight": false,
           "price": 12500,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3610970883"
+            ]
+          }
         }
       ],
       "hidden": false

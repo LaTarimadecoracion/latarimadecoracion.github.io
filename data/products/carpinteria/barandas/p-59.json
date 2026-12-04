@@ -22,7 +22,12 @@
           "highlight": false,
           "legend": "",
           "showPrice": true,
-          "price": 11000
+          "price": 11000,
+          "external_ids": {
+            "ml": [
+              "MLA1380333706"
+            ]
+          }
         }
       ],
       "hidden": false

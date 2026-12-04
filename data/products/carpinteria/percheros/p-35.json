@@ -29,7 +29,12 @@
           "cost_price": 9500,
           "legend": "",
           "showPrice": true,
-          "stock": 0
+          "stock": 0,
+          "external_ids": {
+            "ml": [
+              "MLAU4315193911"
+            ]
+          }
         }
       ],
       "hidden": false,

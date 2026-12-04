@@ -2909,7 +2909,7 @@
       "podios de madera"
     ],
     "visible": true,
-    "last_modified": 1795719905445,
+    "last_modified": 1796385774912,
     "file": "data/products/carpinteria/podios/p-H1.json"
   },
   {
@@ -2963,7 +2963,7 @@
       "podios de madera"
     ],
     "visible": true,
-    "last_modified": 1795719905445,
+    "last_modified": 1796385774912,
     "file": "data/products/carpinteria/podios/p-H2.json"
   },
   {
@@ -4309,6 +4309,61 @@
     "visible": true,
     "last_modified": 1796258776998,
     "file": "data/products/carpinteria/barandas/p-52.json"
+  },
+  {
+    "id": "28",
+    "shortId": "3K",
+    "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Verde",
+    "rubro": "carpinteria",
+    "primaryCatId": "Juguetes",
+    "categories": [
+      "carpinteria-todos",
+      "Juguetes",
+      "sillas-sillones"
+    ],
+    "subcategoria": "",
+    "price": 47000,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_612689-MLA121933164815_112026-F.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796385797094,
+    "file": "data/products/carpinteria/rincon-infantil/p-28.json"
+  },
+  {
+    "id": "EG",
+    "shortId": "3L",
+    "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul",
+    "rubro": "carpinteria",
+    "primaryCatId": "Juguetes",
+    "categories": [
+      "carpinteria-todos",
+      "Juguetes"
+    ],
+    "subcategoria": "",
+    "price": 47000,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796386281895,
+    "file": "data/products/carpinteria/rincon-infantil/p-EG.json"
+  },
+  {
+    "id": "EH",
+    "shortId": "3M",
+    "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
+    "rubro": "carpinteria",
+    "primaryCatId": "Juguetes",
+    "categories": [
+      "carpinteria-todos",
+      "Juguetes"
+    ],
+    "subcategoria": "",
+    "price": 47000,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796386281895,
+    "file": "data/products/carpinteria/rincon-infantil/p-EH.json"
   },
   {
     "id": "24",

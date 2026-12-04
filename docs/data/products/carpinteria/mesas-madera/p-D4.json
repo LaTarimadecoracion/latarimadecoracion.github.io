@@ -22,7 +22,12 @@
           "highlight": false,
           "price": 80000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA3596310578"
+            ]
+          }
         },
         {
           "medida": "Chica",
@@ -228,7 +233,7 @@
   "last_modified": 1795719905445,
   "primaryCatId": "Mesas-madera",
   "visible": true,
-  "views": 9,
+  "views": 8,
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,

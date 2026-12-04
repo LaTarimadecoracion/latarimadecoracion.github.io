@@ -37,7 +37,12 @@
               "discountPercent": 15,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU4772440234"
+            ]
+          }
         },
         {
           "medida": "2 Unidad",

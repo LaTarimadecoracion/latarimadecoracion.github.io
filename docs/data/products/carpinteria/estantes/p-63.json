@@ -24,7 +24,12 @@
           "price": "",
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1546524765"
+            ]
+          }
         },
         {
           "medida": "100 (Combo x2)",
@@ -63,7 +68,12 @@
           "price": "",
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1546434559"
+            ]
+          }
         },
         {
           "medida": "80 (Combo x2)",
@@ -102,7 +112,12 @@
           "price": "",
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2066246148"
+            ]
+          }
         },
         {
           "medida": "60 (Combo x2)",

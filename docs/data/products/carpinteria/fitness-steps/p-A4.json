@@ -29,7 +29,12 @@
           "price": 17000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1513002287"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -57,7 +62,12 @@
           "price": 25000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2072143834"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -85,7 +95,12 @@
           "price": 31000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1372002007"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -113,7 +128,12 @@
           "price": 32000,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU256659868"
+            ]
+          }
         }
       ],
       "hidden": false

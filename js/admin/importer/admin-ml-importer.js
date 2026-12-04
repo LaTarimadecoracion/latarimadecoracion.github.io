@@ -9,6 +9,51 @@
     let isProcessing = false;
     let activePreviewToken = 0;
 
+    // Estado temporal en memoria de categorías mientras se trabaja en el importador
+    // (NO usa localStorage: sobrevive entre importaciones seguidas y se resetea al cambiar de pestaña/página o recargar)
+    let workingPrimaryCatId = 'Borrador';
+    let workingExtraCatIds = [];
+
+    function escAttr(str) {
+        return String(str ?? '')
+            .replace(/&/g, '&amp;')
+            .replace(/"/g, '&quot;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;');
+    }
+
+    function getSelectableCategories() {
+        return (window.sessionProducts || []).filter(c =>
+            c && c.id && !String(c.id).endsWith('-todos') && c.id !== 'Borrador'
+        );
+    }
+
+    function getRubroLabel(rubroId) {
+        const key = rubroId || 'carpinteria';
+        const found = (window.rubros || []).find(r => r && r.id === key);
+        if (found && found.name) return found.name;
+        return key.charAt(0).toUpperCase() + key.slice(1);
+    }
+
+    function groupCategoriesByRubro(catList) {
+        const groups = new Map();
+        catList.forEach(c => {
+            const rubroKey = c.rubro || 'carpinteria';
+            if (!groups.has(rubroKey)) groups.set(rubroKey, []);
+            groups.get(rubroKey).push(c);
+        });
+        return groups;
+    }
+
+    function syncWorkingCategoryState() {
+        const validIds = new Set(getSelectableCategories().map(c => c.id));
+        if (workingPrimaryCatId !== 'Borrador' && !validIds.has(workingPrimaryCatId)) {
+            workingPrimaryCatId = 'Borrador';
+        }
+        workingExtraCatIds = Array.from(new Set(workingExtraCatIds))
+            .filter(id => validIds.has(id) && id !== workingPrimaryCatId && id !== 'Borrador');
+    }
+
     // Umbral mínimo para considerar una foto "grande" (descarta miniaturas, íconos y muestras)
     const MIN_LARGE_MAX_SIDE = 500;
     const MIN_LARGE_MIN_SIDE = 250;
@@ -197,22 +242,182 @@
         return { large, discardedSmall };
     }
 
+    function renderMlExtraCategoriesUI() {
+        syncWorkingCategoryState();
+
+        const cats = getSelectableCategories();
+        const catById = new Map(cats.map(c => [c.id, c]));
+        const chipsEl = document.getElementById('ml-view-extra-cats-chips');
+        const pickerEl = document.getElementById('ml-view-extra-cat-picker');
+        const checklistEl = document.getElementById('ml-view-extra-cats-checklist');
+        const resetBtn = document.getElementById('btn-ml-reset-categories');
+
+        if (resetBtn) {
+            const hasSelection = workingPrimaryCatId !== 'Borrador' || workingExtraCatIds.length > 0;
+            resetBtn.style.display = hasSelection ? 'inline-block' : 'none';
+        }
+
+        if (chipsEl) {
+            if (workingExtraCatIds.length === 0) {
+                chipsEl.innerHTML = `<span style="font-size: 0.74rem; color: #94A3B8; font-style: italic;">Ninguna subcategoría adicional seleccionada</span>`;
+            } else {
+                chipsEl.innerHTML = workingExtraCatIds.map(id => {
+                    const cat = catById.get(id);
+                    const label = cat ? (cat.name || id) : id;
+                    return `
+                        <span style="display: inline-flex; align-items: center; gap: 5px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; border-radius: 999px; padding: 2px 9px; font-size: 0.75rem; font-weight: 700;">
+                            <span>${escAttr(label)}</span>
+                            <button type="button" class="btn-ml-remove-extra-cat" data-cat-id="${escAttr(id)}" title="Quitar" style="background: none; border: none; color: #1E40AF; cursor: pointer; font-weight: 900; padding: 0 2px; line-height: 1; font-size: 0.9rem;">×</button>
+                        </span>
+                    `;
+                }).join('');
+            }
+        }
+
+        if (pickerEl) {
+            const extraSet = new Set(workingExtraCatIds);
+            const available = cats.filter(c => c.id !== workingPrimaryCatId && !extraSet.has(c.id));
+            const grouped = groupCategoriesByRubro(available);
+            let optsHtml = `<option value="">+ Agregar otra subcategoría...</option>`;
+            grouped.forEach((groupCats, rubroKey) => {
+                optsHtml += `<optgroup label="${escAttr(getRubroLabel(rubroKey))}">`;
+                groupCats.forEach(c => {
+                    optsHtml += `<option value="${escAttr(c.id)}">${escAttr(c.name || c.id)}</option>`;
+                });
+                optsHtml += `</optgroup>`;
+            });
+            pickerEl.innerHTML = optsHtml;
+            pickerEl.value = '';
+        }
+
+        if (checklistEl) {
+            const extraSet = new Set(workingExtraCatIds);
+            const grouped = groupCategoriesByRubro(cats);
+            let listHtml = '';
+            grouped.forEach((groupCats, rubroKey) => {
+                listHtml += `<div style="font-size: 0.68rem; font-weight: 800; color: #64748B; text-transform: uppercase; letter-spacing: 0.4px; margin-top: 4px;">${escAttr(getRubroLabel(rubroKey))}</div>`;
+                groupCats.forEach(c => {
+                    const isPrimary = c.id === workingPrimaryCatId;
+                    const isChecked = isPrimary || extraSet.has(c.id);
+                    listHtml += `
+                        <label style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 3px 6px; border-radius: 6px; cursor: ${isPrimary ? 'default' : 'pointer'}; background: ${isPrimary ? '#F1F5F9' : 'transparent'}; font-size: 0.8rem; color: #1E293B; margin: 0;">
+                            <span style="display: inline-flex; align-items: center; gap: 7px;">
+                                <input type="checkbox" class="ml-extra-cat-cb" value="${escAttr(c.id)}" ${isChecked ? 'checked' : ''} ${isPrimary ? 'disabled' : ''} style="width: 15px; height: 15px; cursor: ${isPrimary ? 'default' : 'pointer'};">
+                                <span>${escAttr(c.name || c.id)}</span>
+                            </span>
+                            ${isPrimary ? '<span style="font-size: 0.68rem; font-weight: 700; color: #475569;">Principal</span>' : ''}
+                        </label>
+                    `;
+                });
+            });
+            checklistEl.innerHTML = listHtml || `<span style="font-size: 0.76rem; color: #94A3B8;">No hay categorías disponibles.</span>`;
+        }
+    }
+
+    function bindMlCategoryControlsOnce() {
+        const primarySelect = document.getElementById('ml-view-target-category');
+        if (!primarySelect || primarySelect.dataset.mlCatBound === 'true') return;
+        primarySelect.dataset.mlCatBound = 'true';
+
+        primarySelect.addEventListener('change', () => {
+            workingPrimaryCatId = primarySelect.value || 'Borrador';
+            workingExtraCatIds = workingExtraCatIds.filter(id => id !== workingPrimaryCatId);
+            renderMlExtraCategoriesUI();
+        });
+
+        const picker = document.getElementById('ml-view-extra-cat-picker');
+        if (picker) {
+            picker.addEventListener('change', () => {
+                const picked = picker.value;
+                if (picked && picked !== 'Borrador' && picked !== workingPrimaryCatId && !workingExtraCatIds.includes(picked)) {
+                    workingExtraCatIds.push(picked);
+                }
+                renderMlExtraCategoriesUI();
+            });
+        }
+
+        const chips = document.getElementById('ml-view-extra-cats-chips');
+        if (chips) {
+            chips.addEventListener('click', (e) => {
+                const delBtn = e.target.closest('.btn-ml-remove-extra-cat');
+                if (!delBtn) return;
+                const catId = delBtn.dataset.catId;
+                workingExtraCatIds = workingExtraCatIds.filter(id => id !== catId);
+                renderMlExtraCategoriesUI();
+            });
+        }
+
+        const checklist = document.getElementById('ml-view-extra-cats-checklist');
+        if (checklist) {
+            checklist.addEventListener('change', (e) => {
+                const cb = e.target.closest('.ml-extra-cat-cb');
+                if (!cb || cb.disabled) return;
+                const id = cb.value;
+                if (cb.checked) {
+                    if (!workingExtraCatIds.includes(id) && id !== workingPrimaryCatId) {
+                        workingExtraCatIds.push(id);
+                    }
+                } else {
+                    workingExtraCatIds = workingExtraCatIds.filter(x => x !== id);
+                }
+                renderMlExtraCategoriesUI();
+            });
+        }
+
+        const toggleBtn = document.getElementById('btn-ml-toggle-extra-checklist');
+        if (toggleBtn && checklist) {
+            toggleBtn.addEventListener('click', () => {
+                const isOpen = checklist.style.display === 'flex';
+                checklist.style.display = isOpen ? 'none' : 'flex';
+                toggleBtn.textContent = isOpen ? 'Lista múltiple' : 'Ocultar lista';
+            });
+        }
+
+        const resetBtn = document.getElementById('btn-ml-reset-categories');
+        if (resetBtn) {
+            resetBtn.addEventListener('click', () => {
+                window.resetMlWorkingCategories();
+            });
+        }
+    }
+
+    // Resetear categorías de trabajo al salir o cambiar de página
+    window.resetMlWorkingCategories = function() {
+        workingPrimaryCatId = 'Borrador';
+        workingExtraCatIds = [];
+
+        const select = document.getElementById('ml-view-target-category');
+        if (select) select.value = 'Borrador';
+
+        const checklist = document.getElementById('ml-view-extra-cats-checklist');
+        const toggleBtn = document.getElementById('btn-ml-toggle-extra-checklist');
+        if (checklist) checklist.style.display = 'none';
+        if (toggleBtn) toggleBtn.textContent = 'Lista múltiple';
+
+        renderMlExtraCategoriesUI();
+    };
+
     // Inicializar selector de categorías al cargar o abrir la pestaña
     window.populateMlTargetCategories = function() {
         const select = document.getElementById('ml-view-target-category');
         if (!select) return;
 
-        const cats = window.sessionProducts || [];
-        
-        let html = '<option value="Borrador" selected>📝 Borrador (Oculto - Por defecto)</option>';
-        cats.forEach(c => {
-            // Evitar categorías virtuales tipo -todos y no duplicar Borrador
-            if (c.id && !c.id.endsWith('-todos') && c.id !== 'Borrador') {
-                html += `<option value="${c.id}">${c.name || c.id}</option>`;
-            }
+        syncWorkingCategoryState();
+        const grouped = groupCategoriesByRubro(getSelectableCategories());
+
+        let html = '<option value="Borrador">📝 Borrador (Oculto - Por defecto)</option>';
+        grouped.forEach((groupCats, rubroKey) => {
+            html += `<optgroup label="${escAttr(getRubroLabel(rubroKey))}">`;
+            groupCats.forEach(c => {
+                html += `<option value="${escAttr(c.id)}">${escAttr(c.name || c.id)}</option>`;
+            });
+            html += `</optgroup>`;
         });
 
         select.innerHTML = html;
+        select.value = workingPrimaryCatId || 'Borrador';
+        bindMlCategoryControlsOnce();
+        renderMlExtraCategoriesUI();
     };
 
     // Cambio de pestañas en la vista dedicada
@@ -306,16 +511,27 @@
                 .trim();
         }
 
-        // 5. Detectar enlace original si está en el HTML
+        // 5. Detectar enlace original e ID MLA/MLAU si están en el HTML
         let permalink = '';
         const canonicalMatch = rawHtml.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i);
         if (canonicalMatch) permalink = canonicalMatch[1];
+
+        let mlId = '';
+        if (window.TarimaIdRegistry) {
+            const fromPermalink = window.TarimaIdRegistry.extractExternalFromLink(permalink);
+            if (fromPermalink) mlId = fromPermalink.id;
+        }
+        if (!mlId) {
+            const idMatch = rawHtml.match(/\b(ML[A-Z]U\d{5,})\b/i) || rawHtml.match(/\b(ML[A-Z])[-_]?(\d{5,})\b/i);
+            if (idMatch) mlId = idMatch[2] ? `${idMatch[1].toUpperCase()}${idMatch[2]}` : idMatch[1].toUpperCase();
+        }
 
         currentImportData = {
             title: title || 'Producto Mercado Libre',
             price: price,
             description: description,
             permalink: permalink,
+            mlId: mlId,
             pictures: cleanPictures
         };
 
@@ -570,22 +786,85 @@
 
         const priceNum = Number(prod.price) || 0;
         const discText = discardedSmall > 0 ? ` (se descartaron automáticamente ${discardedSmall} miniaturas pequeñas)` : '';
+
+        // Verificar en la Base de IDs si este MLA ya existe en el catálogo WEB (evitar duplicados)
+        let detectedMlId = prod.mlId || '';
+        if (!detectedMlId && window.TarimaIdRegistry) {
+            const ext = window.TarimaIdRegistry.extractExternalFromLink(prod.permalink || '');
+            if (ext) detectedMlId = ext.id;
+        }
+        let dupAlertHtml = '';
+        let statusType = 'success';
+        if (detectedMlId && window.TarimaIdRegistry) {
+            const dupCheck = window.TarimaIdRegistry.resolveId(`ml:${detectedMlId}`);
+            if (dupCheck.found && dupCheck.matches.length > 0) {
+                const m = dupCheck.matches[0];
+                statusType = 'error';
+                dupAlertHtml = `<div style="margin-top:8px; padding:8px 10px; background:#fef2f2; border:1.5px solid #fca5a5; border-radius:8px; color:#991b1b; font-size:0.82rem;">⚠️ <b>¡ATENCIÓN — ID YA VINCULADO!</b> El código <code>${detectedMlId}</code> ya pertenece al producto <b>ID WEB #${m.webId}</b> ("${m.title}"${m.medida ? ' · ' + m.medida : ''}). Revisalo antes de guardar para no duplicar.</div>`;
+            }
+        }
+        const idTag = detectedMlId ? ` · ID ML: <code>${detectedMlId}</code>` : '';
+
         setStatus(
-            `🎉 <b>¡Extracción Lista!</b> "${prod.title || 'Producto'}", Precio: $${priceNum.toLocaleString('es-AR')} — <b>${large.length} foto(s) grande(s)</b>${discText}.`,
-            'success'
+            `🎉 <b>¡Extracción Lista!</b> "${prod.title || 'Producto'}", Precio: $${priceNum.toLocaleString('es-AR')} — <b>${large.length} foto(s) grande(s)</b>${discText}${idTag}.${dupAlertHtml}`,
+            statusType
         );
     }
 
-    // Resetear formulario
-    window.resetMlImporterView = function() {
+    function collectWorkingProductCategories() {
+        syncWorkingCategoryState();
+        const selectEl = document.getElementById('ml-view-target-category');
+        const targetCatId = (selectEl && selectEl.value) ? selectEl.value : (workingPrimaryCatId || 'Borrador');
+        workingPrimaryCatId = targetCatId;
+
+        const extraIds = workingExtraCatIds.filter(id => id && id !== targetCatId && id !== 'Borrador');
+        const realIds = Array.from(new Set([
+            ...(targetCatId !== 'Borrador' ? [targetCatId] : []),
+            ...extraIds
+        ]));
+
+        const todosSet = new Set();
+        realIds.forEach(cid => {
+            const cat = (window.sessionProducts || []).find(c => c.id === cid);
+            const rubro = cat?.rubro || 'carpinteria';
+            todosSet.add(`${rubro}-todos`);
+        });
+
+        const productCategories = targetCatId === 'Borrador'
+            ? Array.from(new Set(['Borrador', ...realIds, ...todosSet]))
+            : Array.from(new Set([targetCatId, ...realIds, ...todosSet]));
+
+        return {
+            targetCatId,
+            extraIds,
+            realIds,
+            productCategories
+        };
+    }
+
+    // Resetear formulario (mantiene categoría principal y subcategorías mientras trabajás, salvo que resetCategories=true)
+    window.resetMlImporterView = function(resetCategories = false, options = {}) {
         currentImportData = null;
         const htmlInput = document.getElementById('ml-view-input-html');
         const card = document.getElementById('ml-view-preview-card');
         const badge = document.getElementById('ml-view-badge-status');
         const btnSave = document.getElementById('btn-ml-save-direct');
         const btnEditor = document.getElementById('btn-ml-open-in-editor');
+        const titleIn = document.getElementById('ml-view-prev-title-input');
+        const priceIn = document.getElementById('ml-view-prev-price-input');
+        const descIn = document.getElementById('ml-view-prev-desc');
+        const imgEl = document.getElementById('ml-view-prev-img');
+        const countEl = document.getElementById('ml-view-prev-photos-count');
+        const thumbsEl = document.getElementById('ml-view-prev-thumbnails');
 
         if (htmlInput) htmlInput.value = '';
+        if (titleIn) titleIn.value = '';
+        if (priceIn) priceIn.value = '';
+        if (descIn) descIn.value = '';
+        if (imgEl) imgEl.src = 'img/logo_provisional.png';
+        if (countEl) countEl.textContent = '0 fotos listas para descargar';
+        if (thumbsEl) thumbsEl.innerHTML = '';
+
         if (card) {
             card.style.opacity = '0.6';
             card.style.pointerEvents = 'none';
@@ -598,14 +877,20 @@
         }
         if (btnSave) btnSave.disabled = true;
         if (btnEditor) btnEditor.disabled = true;
-        setStatus('');
+
+        if (resetCategories === true) {
+            window.resetMlWorkingCategories();
+        }
+        if (!options.keepStatus) {
+            setStatus('');
+        }
     };
 
     // Guardar directamente en la tienda
     window.saveMlProductDirectly = async function() {
         if (!currentImportData || isProcessing) return;
 
-        const targetCatId = document.getElementById('ml-view-target-category')?.value;
+        const { targetCatId, extraIds, productCategories } = collectWorkingProductCategories();
         if (!targetCatId) {
             alert('Por favor elegí una categoría de destino.');
             return;
@@ -621,7 +906,7 @@
             btnSave.innerHTML = `<span class="material-symbols-outlined spin" style="font-size: 20px;">sync</span> <span>Descargando fotos y guardando...</span>`;
         }
         isProcessing = true;
-        setStatus('Procesando imágenes en WebP y guardando en la categoría...', 'info');
+        setStatus('Procesando imágenes en WebP y guardando en las categorías seleccionadas...', 'info');
 
         try {
             // 1. Descargar y optimizar imágenes si vinieron
@@ -644,13 +929,13 @@
 
             const coverImage = localImages[0] || photos[0] || 'img/logo_provisional.png';
 
-            // 2. Construir objeto de producto estándar (incluyendo categories y last_modified para evitar fantasmas)
-            const catObj = (window.sessionProducts || []).find(c => c.id === targetCatId);
-            const rubro = catObj?.rubro || 'carpinteria';
-            const todosCatId = `${rubro}-todos`;
-            const productCategories = targetCatId === 'Borrador'
-                ? ['Borrador']
-                : Array.from(new Set([targetCatId, todosCatId]));
+            // 2. Construir objeto de producto estándar (incluyendo principal + subcategorías adicionales + todos)
+            let mlIdToSave = currentImportData.mlId || '';
+            if (!mlIdToSave && window.TarimaIdRegistry) {
+                const ext = window.TarimaIdRegistry.extractExternalFromLink(currentImportData.permalink || '');
+                if (ext) mlIdToSave = ext.id;
+            }
+            const extIdsObj = mlIdToSave ? { ml: [mlIdToSave] } : undefined;
 
             const newProd = {
                 id: String(Date.now()),
@@ -661,6 +946,7 @@
                 visible: targetCatId !== 'Borrador',
                 primaryCatId: targetCatId,
                 categories: productCategories,
+                external_ids: extIdsObj,
                 last_modified: Date.now(),
                 acabados_groups: [
                     {
@@ -674,6 +960,7 @@
                                 cost_price: Math.round(priceVal * 0.5),
                                 link: currentImportData.permalink || '',
                                 linkLabel: currentImportData.permalink ? 'Ver en Mercado Libre' : '',
+                                external_ids: extIdsObj,
                                 iconType: 'local_shipping',
                                 stock: 5,
                                 showPrice: true,
@@ -686,20 +973,15 @@
                 ]
             };
 
-            // 3. Insertar en sessionProducts
-            if (catObj) {
+            // 3. Insertar en todas las categorías elegidas de sessionProducts (principal, adicionales y -todos)
+            productCategories.forEach(cid => {
+                const catObj = (window.sessionProducts || []).find(c => c.id === cid);
+                if (!catObj) return;
                 if (!catObj.products) catObj.products = [];
-                catObj.products.unshift(newProd);
-            }
-
-            // También agregar a la categoría "todos" del rubro (excepto Borrador)
-            if (targetCatId !== 'Borrador') {
-                const todosCat = (window.sessionProducts || []).find(c => c.id === todosCatId);
-                if (todosCat) {
-                    if (!todosCat.products) todosCat.products = [];
-                    todosCat.products.unshift(newProd);
+                if (!catObj.products.some(p => p && String(p.id) === String(newProd.id))) {
+                    catObj.products.unshift(newProd);
                 }
-            }
+            });
 
             // 4. Guardar producto individual en el servidor
             let saved = false;
@@ -726,12 +1008,13 @@
                 localStorage.setItem('sessionProducts', JSON.stringify(window.sessionProducts));
             } catch (e) {}
 
-            setStatus(`🎉 ¡Producto <b>"${titleVal}"</b> importado y guardado con éxito en la categoría!`, 'success');
+            const totalCatsCount = 1 + extraIds.length;
+            const extraNote = extraIds.length > 0 ? ` (+${extraIds.length} subcategoría${extraIds.length > 1 ? 's' : ''})` : '';
+            window.resetMlImporterView(false, { keepStatus: true });
+            setStatus(`🎉 ¡Producto <b>"${titleVal}"</b> guardado en ${totalCatsCount} categoría(s)${extraNote}! Ya podés pegar el siguiente.`, 'success');
             if (typeof window.showToast === 'function') {
                 window.showToast('✅ Producto importado correctamente.', 'success');
             }
-
-            window.resetMlImporterView();
         } catch (err) {
             console.error(err);
             setStatus(`❌ Error al guardar producto: ${err.message}`, 'error');
@@ -752,10 +1035,11 @@
         const priceVal = parseFloat(document.getElementById('ml-view-prev-price-input')?.value) || currentImportData.price || 0;
         const descVal = document.getElementById('ml-view-prev-desc')?.value.trim() || currentImportData.description || '';
 
-        const targetCatId = document.getElementById('ml-view-target-category')?.value;
+        const { targetCatId, extraIds, productCategories } = collectWorkingProductCategories();
         let catIdx = 0;
         if (targetCatId && window.sessionProducts) {
-            const foundIdx = window.sessionProducts.findIndex(c => c.id === targetCatId);
+            const preferredCatId = targetCatId !== 'Borrador' ? targetCatId : (extraIds[0] || targetCatId);
+            const foundIdx = window.sessionProducts.findIndex(c => c.id === preferredCatId);
             if (foundIdx !== -1) catIdx = foundIdx;
         }
 
@@ -767,12 +1051,29 @@
             prodModal.style.display = 'flex';
         }
 
-        // 2. Llenar los campos en el modal de producto
+        // 2. Llenar los campos y categorías múltiples en el modal de producto
         setTimeout(() => {
             const inTitle = document.getElementById('admin-title');
             const inDesc = document.getElementById('admin-description');
             if (inTitle) inTitle.value = titleVal;
             if (inDesc) inDesc.value = descVal;
+
+            const checkboxesContainer = document.getElementById('product-categories-checkboxes');
+            if (checkboxesContainer) {
+                const selectedSet = new Set(productCategories);
+                checkboxesContainer.querySelectorAll('.cat-checkbox').forEach(cb => {
+                    cb.checked = selectedSet.has(cb.value);
+                });
+                const preferredPrimary = targetCatId !== 'Borrador' ? targetCatId : (extraIds[0] || null);
+                if (preferredPrimary) {
+                    checkboxesContainer.querySelectorAll('.cat-primary-radio').forEach(radio => {
+                        if (radio.value === preferredPrimary) {
+                            radio.checked = true;
+                            radio.dispatchEvent(new Event('change'));
+                        }
+                    });
+                }
+            }
 
             if (typeof window.createAcabadoGroupUI === 'function') {
                 const groupsContainer = document.getElementById('admin-acabados-groups');

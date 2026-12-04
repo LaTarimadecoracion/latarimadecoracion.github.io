@@ -37,7 +37,12 @@
               "discountPercent": 15,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLAU3276272833"
+            ]
+          }
         },
         {
           "medida": "5 Ganchos",
@@ -62,7 +67,12 @@
               "discountPercent": 15,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLA1508082125"
+            ]
+          }
         },
         {
           "medida": "7 Ganchos",

@@ -27,7 +27,12 @@
           "price": 17500,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3318838885"
+            ]
+          }
         },
         {
           "medida": "30 x 60 x 10 cm",
@@ -53,7 +58,12 @@
           "price": 11000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU4167320361"
+            ]
+          }
         },
         {
           "medida": "34 x 60 x 10 cm",

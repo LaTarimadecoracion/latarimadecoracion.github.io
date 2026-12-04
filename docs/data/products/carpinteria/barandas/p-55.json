@@ -31,7 +31,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU3734270229"
+            ]
+          }
         },
         {
           "medida": "110 x 60 cm",
@@ -48,7 +53,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1439861656"
+            ]
+          }
         },
         {
           "medida": "70 x 60 cm",
@@ -65,7 +75,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1393562489"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -161,7 +176,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1348081575"
+            ]
+          }
         },
         {
           "medida": "70 x 60 cm",
@@ -178,7 +198,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA1348081575"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -254,5 +279,6 @@
   ],
   "history": [],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "views": 66
 }

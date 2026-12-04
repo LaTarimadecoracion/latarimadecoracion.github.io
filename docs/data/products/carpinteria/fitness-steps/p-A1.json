@@ -29,7 +29,12 @@
           "price": 80000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3866210927"
+            ]
+          }
         },
         {
           "medida": "70 x 28 x 12 cm",
@@ -42,7 +47,12 @@
           "price": 40000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3876890188"
+            ]
+          }
         },
         {
           "medida": "60 x 28 x 9",
@@ -55,7 +65,12 @@
           "price": 35000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLAU3658086641"
+            ]
+          }
         }
       ],
       "hidden": false

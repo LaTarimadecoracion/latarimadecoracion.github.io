@@ -211,6 +211,10 @@
             window.navigationHistory.pop();
         }
 
+        if (currentActiveViewId === 'view-admin' && viewId !== 'view-admin' && typeof window.resetMlWorkingCategories === 'function') {
+            window.resetMlWorkingCategories();
+        }
+
         hideAllViews();
 
         const targetView = document.getElementById(viewId);
@@ -439,7 +443,7 @@
             } else if (viewId === 'view-admin') {
                 const urlParams = new URLSearchParams(window.location.search);
                 const tabFromUrl = (context && context.tab) || urlParams.get('tab') || window.location.hash.replace('#', '');
-                const validTabs = ['orders', 'quotes', 'catalog', 'bulk-edit', 'offers', 'ml-importer', 'tnube', 'cortes', 'cajones', 'pages', 'notifications', 'settings', 'payments', 'shipping', 'users', 'dashboard', 'maintenance'];
+                const validTabs = ['orders', 'quotes', 'catalog', 'bulk-edit', 'offers', 'ml-importer', 'id-registry', 'tnube', 'cortes', 'cajones', 'pages', 'notifications', 'settings', 'payments', 'shipping', 'users', 'dashboard', 'maintenance'];
                 if (tabFromUrl && validTabs.includes(tabFromUrl)) {
                     window.currentAdminTab = tabFromUrl;
                 } else if (!window.currentAdminTab) {

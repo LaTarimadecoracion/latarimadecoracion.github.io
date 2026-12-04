@@ -27,7 +27,12 @@
           "price": 13000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1493678535"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 60 (Combo x2)",
@@ -40,7 +45,12 @@
           "price": 25000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA879117338"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 60 (Combo x3)",
@@ -53,7 +63,12 @@
           "price": 35000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1507820713"
+            ]
+          }
         },
         {
           "medida": "Combo x3 (60, 80, 100cm)",
@@ -66,7 +81,12 @@
           "price": 33000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2151722386"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -92,7 +112,12 @@
           "price": 14000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1422364710"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 80 (Combo x2)",
@@ -105,7 +130,12 @@
           "price": 26000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2149399578"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 80 (Combo x3)",
@@ -118,7 +148,12 @@
           "price": 35998,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2151042000"
+            ]
+          }
         },
         {
           "medida": "Combo x3 (60, 80, 100cm)",
@@ -131,7 +166,12 @@
           "price": 33000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2151722386"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -157,7 +197,12 @@
           "price": 15000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1422199184"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 100 (Combo x2)",
@@ -170,7 +215,12 @@
           "price": 28000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2149386462"
+            ]
+          }
         },
         {
           "medida": "10 x 10 x 100 (Combo x3)",
@@ -183,7 +233,12 @@
           "price": 40000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2149399932"
+            ]
+          }
         },
         {
           "medida": "Combo x3 (60, 80, 100cm)",
@@ -196,7 +251,12 @@
           "price": 33000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2151722386"
+            ]
+          }
         }
       ],
       "hidden": false

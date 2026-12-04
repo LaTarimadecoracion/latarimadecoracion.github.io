@@ -15,7 +15,12 @@
           "name": "Medida Única",
           "price": 14500,
           "stock": 989,
-          "link": "https://articulo.mercadolibre.com.ar/MLA-3322888876"
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3322888876",
+          "external_ids": {
+            "ml": [
+              "MLA3322888876"
+            ]
+          }
         }
       ]
     }

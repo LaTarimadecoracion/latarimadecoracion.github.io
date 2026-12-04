@@ -39,7 +39,12 @@
               "discountPercent": 15,
               "shippingDiscountPercent": 0
             }
-          ]
+          ],
+          "external_ids": {
+            "ml": [
+              "MLA2015388606"
+            ]
+          }
         },
         {
           "medida": "2 Unidad",
@@ -146,7 +151,7 @@
     }
   ],
   "visible": true,
-  "views": 21,
+  "views": 20,
   "categories": [
     "carpinteria-todos",
     "Percheros"

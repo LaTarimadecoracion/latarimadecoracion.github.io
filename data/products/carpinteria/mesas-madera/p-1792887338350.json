@@ -29,7 +29,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU5168740588"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -58,7 +63,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU5168740588"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -87,7 +97,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU5168740588"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -116,7 +131,12 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLAU5168740588"
+            ]
+          }
         }
       ],
       "hidden": false

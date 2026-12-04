@@ -35,7 +35,12 @@
           "showPrice": true,
           "highlight": false,
           "default": true,
-          "hidden": false
+          "hidden": false,
+          "external_ids": {
+            "ml": [
+              "MLAU5782902933"
+            ]
+          }
         }
       ]
     }

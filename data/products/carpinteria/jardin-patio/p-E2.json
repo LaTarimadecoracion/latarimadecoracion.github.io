@@ -22,7 +22,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLAU3454515164"
+            ]
+          }
         },
         {
           "medida": "2 Unidades",
@@ -35,7 +40,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLAU3466094368"
+            ]
+          }
         },
         {
           "medida": "3 Unidades",
@@ -48,7 +58,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLAU3459333947"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -71,7 +86,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA1483178333"
+            ]
+          }
         },
         {
           "medida": "30 x 30 cm (Combo x2)",
@@ -84,7 +104,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA2415999608"
+            ]
+          }
         },
         {
           "medida": "30 x 30 cm (Combo x3)",
@@ -97,7 +122,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA2169149306"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -120,7 +150,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA2308177372"
+            ]
+          }
         },
         {
           "medida": "40 x 40 cm (Combo x2)",
@@ -133,7 +168,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA2416155916"
+            ]
+          }
         },
         {
           "medida": "40 x 40 cm (Combo x3)",
@@ -146,7 +186,12 @@
           "price": "",
           "cost_price": "",
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "external_ids": {
+            "ml": [
+              "MLA2416156026"
+            ]
+          }
         }
       ],
       "hidden": false
