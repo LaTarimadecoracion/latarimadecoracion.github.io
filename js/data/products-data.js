@@ -11215,7 +11215,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2304189537"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -11240,8 +11247,15 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796385797094,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796385797094,
+                "last_modified": 1796600980853,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -11250,8 +11264,7 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 1
+                "rubro": "carpinteria"
             },
             {
                 "id": "EG",
@@ -11292,7 +11305,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2282133277"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -11317,17 +11337,23 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796386281895,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796386281895,
+                "last_modified": 1796601033500,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
                     "Juguetes"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 0
+                "rubro": "carpinteria"
             },
             {
                 "id": "EH",
@@ -11367,7 +11393,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2282123473"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -11392,17 +11425,23 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796386281895,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796386281895,
+                "last_modified": 1796601043525,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
                     "Juguetes"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 1
+                "rubro": "carpinteria"
             },
             {
                 "id": "53",
@@ -25058,7 +25097,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2304189537"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -25083,8 +25129,15 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796385797094,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796385797094,
+                "last_modified": 1796600980853,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25093,8 +25146,7 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 1
+                "rubro": "carpinteria"
             },
             {
                 "id": "EG",
@@ -25135,7 +25187,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2282133277"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -25160,17 +25219,23 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796386281895,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796386281895,
+                "last_modified": 1796601033500,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
                     "Juguetes"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 0
+                "rubro": "carpinteria"
             },
             {
                 "id": "EH",
@@ -25210,7 +25275,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2282123473"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -25235,17 +25307,23 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796386281895,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796386281895,
+                "last_modified": 1796601043525,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
                     "Juguetes"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 1
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -25534,7 +25612,14 @@ const productsData = [
                                     "ml": [
                                         "MLA2304189537"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             }
                         ],
                         "hidden": false
@@ -25559,8 +25644,15 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "quantityDiscounts": [],
-                "last_modified": 1796385797094,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796385797094,
+                "last_modified": 1796600980853,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25569,8 +25661,7 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 1
+                "rubro": "carpinteria"
             }
         ]
     },

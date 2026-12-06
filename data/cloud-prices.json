@@ -1,17 +1,28 @@
 {
-  "updatedAt": 1796408686131,
-  "updatedBy": "cloud",
+  "updatedAt": 1796601044898,
+  "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "28": {
       "price": 0,
       "variants": {
         "Estándar::Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         }
-      }
+      },
+      "updatedAt": 1796600980853,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "51": {
       "price": 0,
@@ -106,7 +117,8 @@
         "Barnizado::60 x 45 cm": {
           "price": 45000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "52": {
       "price": 0,
@@ -201,7 +213,8 @@
         "Barnizado::60 x 45 cm": {
           "price": 45000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "53": {
       "price": 0,
@@ -242,7 +255,8 @@
         "Blanco::70 x 60 cm": {
           "price": 55000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "55": {
       "price": 0,
@@ -280,35 +294,60 @@
         "Blanco::70 x 60 cm": {
           "price": 75000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "H1": {
-      "price": 450000
+      "price": 450000,
+      "updatedAt": 1796408686131
     },
     "H2": {
-      "price": 350000
+      "price": 350000,
+      "updatedAt": 1796408686131
     },
     "EG": {
       "price": 0,
       "variants": {
         "Estándar::Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         }
-      }
+      },
+      "updatedAt": 1796601033500,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "EH": {
       "price": 0,
       "variants": {
         "Estándar::Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 47000
+          "price": 47000,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
         }
-      }
+      },
+      "updatedAt": 1796601043525,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "1796408622905": {
       "price": 33000,
@@ -319,7 +358,8 @@
         "Estándar": {
           "price": 33000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "1792123134173": {
       "price": 31000,
@@ -330,7 +370,8 @@
         "Estándar": {
           "price": 31000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "1792154576619": {
       "price": 28000,
@@ -341,7 +382,8 @@
         "Estándar": {
           "price": 28000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "S3": {
       "price": 25000,
@@ -352,7 +394,8 @@
         "Estándar": {
           "price": 25000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     },
     "1792887338334": {
       "price": 23000,
@@ -363,7 +406,8 @@
         "Pizzaron x3": {
           "price": 23000
         }
-      }
+      },
+      "updatedAt": 1796408686131
     }
   },
   "deletedProducts": {},

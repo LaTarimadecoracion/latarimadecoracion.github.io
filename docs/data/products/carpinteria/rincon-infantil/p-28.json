@@ -24,7 +24,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 47000,
-          "cost_price": 23500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -36,7 +35,14 @@
             "ml": [
               "MLA2304189537"
             ]
-          }
+          },
+          "volumeDiscounts": [
+            {
+              "minQty": 1,
+              "discountPercent": 10,
+              "shippingDiscountPercent": 0
+            }
+          ]
         }
       ],
       "hidden": false
@@ -61,8 +67,15 @@
     "linkEnabled": true,
     "creditEnabled": true
   },
-  "quantityDiscounts": [],
-  "last_modified": 1796385797094,
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 10,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1796385797094,
+  "last_modified": 1796600980853,
   "primaryCatId": "Juguetes",
   "categories": [
     "carpinteria-todos",
@@ -71,6 +84,5 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria",
-  "views": 1
+  "rubro": "carpinteria"
 }
