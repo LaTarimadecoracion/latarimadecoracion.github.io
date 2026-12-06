@@ -370,6 +370,48 @@
         modal.style.display = 'flex';
     }
 
+    function getProductCreationTimestamp(product) {
+        if (!product) return 0;
+        if (product.createdAt || product.created_at) {
+            const ts = Number(product.createdAt || product.created_at);
+            if (!isNaN(ts) && ts > 0) return ts;
+        }
+        const idStr = String(product.id || '').trim();
+        if (/^\d{13}$/.test(idStr)) {
+            const idNum = Number(idStr);
+            if (idNum > 1577836800000 && idNum < 4102444800000) return idNum;
+        }
+        let minImgTs = Infinity;
+        const checkPath = (path) => {
+            if (path && typeof path === 'string') {
+                const match = path.match(/(\d{13})/);
+                if (match) {
+                    const ts = parseInt(match[1], 10);
+                    if (ts > 1577836800000 && ts < 4102444800000 && ts < minImgTs) {
+                        minImgTs = ts;
+                    }
+                }
+            }
+        };
+        if (typeof product.image === 'string') {
+            checkPath(product.image);
+        } else if (Array.isArray(product.image)) {
+            product.image.forEach(checkPath);
+        }
+        if (Array.isArray(product.acabados_groups)) {
+            product.acabados_groups.forEach(g => {
+                checkPath(g.cover_image);
+                if (Array.isArray(g.images_list)) g.images_list.forEach(checkPath);
+            });
+        }
+        if (minImgTs < Infinity) return minImgTs;
+        if (product.last_modified) {
+            const ts = Number(product.last_modified);
+            if (!isNaN(ts)) return ts;
+        }
+        return 0;
+    }
+
     function getProductTimestamp(product) {
         if (!product) return 0;
         if (product.last_modified) {
@@ -549,6 +591,7 @@
     window.findProductById = findProductById;
     window.openProductLightbox = openProductLightbox;
     window.getProductTimestamp = getProductTimestamp;
+    window.getProductCreationTimestamp = getProductCreationTimestamp;
     window.getLatestModificationYear = getLatestModificationYear;
     window.updateActionLinks = updateActionLinks;
     window.updateMetaTags = updateMetaTags;

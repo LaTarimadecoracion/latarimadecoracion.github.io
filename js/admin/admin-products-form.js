@@ -1582,19 +1582,24 @@ window.addEventListener('message', (event) => {
                 creditEnabled: document.getElementById('product-pay-credit-enabled')?.checked ?? true
             };
 
-            // Preservar o generar shortId estático inmutable y preservar external_ids del producto
+            // Preservar o generar shortId estático inmutable, external_ids y createdAt del producto
             let existingShortId = undefined;
             let existingProductExternalIds = undefined;
+            let existingCreatedAt = undefined;
             const allCategoriesToSearch = [...(window.sessionProducts || [])];
             for (const cat of allCategoriesToSearch) {
                 if (cat && Array.isArray(cat.products)) {
                     const existingProd = cat.products.find(p => p.id === (editingProductId || idVal));
                     if (existingProd) {
                         if (!existingShortId && existingProd.shortId) existingShortId = existingProd.shortId;
+                        if (!existingCreatedAt) {
+                            existingCreatedAt = existingProd.createdAt || existingProd.created_at ||
+                                (typeof window.getProductCreationTimestamp === 'function' ? window.getProductCreationTimestamp(existingProd) : undefined);
+                        }
                         if (!existingProductExternalIds && existingProd.external_ids && Object.keys(existingProd.external_ids).length > 0) {
                             existingProductExternalIds = JSON.parse(JSON.stringify(existingProd.external_ids));
                         }
-                        if (existingShortId && existingProductExternalIds) break;
+                        if (existingShortId && existingProductExternalIds && existingCreatedAt) break;
                     }
                 }
             }
@@ -1617,6 +1622,7 @@ window.addEventListener('message', (event) => {
                 shippingConfig: shippingConfig,
                 paymentConfig: paymentConfig,
                 quantityDiscounts: quantityDiscounts,
+                createdAt:   existingCreatedAt || Date.now(),
                 last_modified: Date.now()
             };
 

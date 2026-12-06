@@ -947,6 +947,7 @@
                 primaryCatId: targetCatId,
                 categories: productCategories,
                 external_ids: extIdsObj,
+                createdAt: Date.now(),
                 last_modified: Date.now(),
                 acabados_groups: [
                     {

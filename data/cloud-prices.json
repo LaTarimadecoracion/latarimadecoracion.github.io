@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1796408686222,
-  "updatedBy": "yonatanorellana1990@gmail.com",
+  "updatedAt": 1796408686131,
+  "updatedBy": "cloud",
   "products": {
     "28": {
       "price": 0,
@@ -11,8 +11,7 @@
         "Estándar": {
           "price": 47000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "51": {
       "price": 0,
@@ -107,8 +106,7 @@
         "Barnizado::60 x 45 cm": {
           "price": 45000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "52": {
       "price": 0,
@@ -203,88 +201,46 @@
         "Barnizado::60 x 45 cm": {
           "price": 45000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "53": {
-      "updatedAt": 1796407537333,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 0,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Natural::200 x 60 cm": {
-          "price": 85000,
-          "cost_price": 85000,
-          "showPrice": true,
-          "hidden": false
+          "price": 85000
         },
         "200 x 60 cm": {
-          "price": 85000,
-          "cost_price": 85000,
-          "showPrice": true,
-          "hidden": false
+          "price": 85000
         },
         "Natural::190 x 60 cm": {
-          "price": 85000,
-          "cost_price": 85000,
-          "showPrice": true,
-          "hidden": false
+          "price": 85000
         },
         "190 x 60 cm": {
-          "price": 85000,
-          "cost_price": 85000,
-          "showPrice": true,
-          "hidden": false
+          "price": 85000
         },
         "Natural::140 x 60 cm": {
-          "price": 60000,
-          "cost_price": 60000,
-          "showPrice": true,
-          "hidden": false
+          "price": 60000
         },
         "140 x 60 cm": {
-          "price": 60000,
-          "cost_price": 60000,
-          "showPrice": true,
-          "hidden": false
+          "price": 60000
         },
         "Natural::110 x 60 cm": {
-          "price": 45000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 45000
         },
         "110 x 60 cm": {
-          "price": 45000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 45000
         },
         "Natural::70 x 60 cm": {
-          "price": 35000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 35000
         },
         "70 x 60 cm": {
-          "price": 35000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 35000
         },
         "Blanco::110 x 60 cm": {
-          "price": 60000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 60000
         },
         "Blanco::70 x 60 cm": {
-          "price": 55000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 55000
         }
       }
     },
@@ -324,16 +280,13 @@
         "Blanco::70 x 60 cm": {
           "price": 75000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "H1": {
-      "price": 450000,
-      "updatedAt": 1796385990610
+      "price": 450000
     },
     "H2": {
-      "price": 350000,
-      "updatedAt": 1796385990610
+      "price": 350000
     },
     "EG": {
       "price": 0,
@@ -344,8 +297,7 @@
         "Estándar": {
           "price": 47000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "EH": {
       "price": 0,
@@ -356,116 +308,60 @@
         "Estándar": {
           "price": 47000
         }
-      },
-      "updatedAt": 1796385990610
+      }
     },
     "1796408622905": {
-      "updatedAt": 1796408664828,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 33000,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Estándar::Estándar": {
-          "price": 33000,
-          "cost_price": 16500,
-          "showPrice": true,
-          "hidden": false
+          "price": 33000
         },
         "Estándar": {
-          "price": 33000,
-          "cost_price": 16500,
-          "showPrice": true,
-          "hidden": false
+          "price": 33000
         }
       }
     },
     "1792123134173": {
-      "updatedAt": 1796408669764,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 31000,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Estándar::Estándar": {
-          "price": 31000,
-          "cost_price": 15500,
-          "showPrice": true,
-          "hidden": false
+          "price": 31000
         },
         "Estándar": {
-          "price": 31000,
-          "cost_price": 15500,
-          "showPrice": true,
-          "hidden": false
+          "price": 31000
         }
       }
     },
     "1792154576619": {
-      "updatedAt": 1796408672789,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 28000,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Estándar::Estándar": {
-          "price": 28000,
-          "cost_price": 11500,
-          "showPrice": true,
-          "hidden": false
+          "price": 28000
         },
         "Estándar": {
-          "price": 28000,
-          "cost_price": 11500,
-          "showPrice": true,
-          "hidden": false
+          "price": 28000
         }
       }
     },
     "S3": {
-      "updatedAt": 1796408682837,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 25000,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Estándar::Estándar": {
-          "price": 25000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 25000
         },
         "Estándar": {
-          "price": 25000,
-          "cost_price": 10000,
-          "showPrice": true,
-          "hidden": false
+          "price": 25000
         }
       }
     },
     "1792887338334": {
-      "updatedAt": 1796408685844,
-      "visible": true,
-      "hasRootPrice": false,
       "price": 23000,
-      "cost_price": 0,
-      "showPrice": true,
       "variants": {
         "Único::Pizzaron x3": {
-          "price": 23000,
-          "cost_price": 20500,
-          "showPrice": true,
-          "hidden": false
+          "price": 23000
         },
         "Pizzaron x3": {
-          "price": 23000,
-          "cost_price": 20500,
-          "showPrice": true,
-          "hidden": false
+          "price": 23000
         }
       }
     }

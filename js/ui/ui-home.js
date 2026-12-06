@@ -620,9 +620,9 @@
                                 });
 
                                 const limit = config.limit ? parseInt(config.limit, 10) : 10;
-                                const getTs = (typeof getProductTimestamp === 'function')
-                                    ? getProductTimestamp
-                                    : (window.getProductTimestamp || ((p) => Number(p?.last_modified || 0)));
+                                const getTs = (typeof getProductCreationTimestamp === 'function')
+                                    ? getProductCreationTimestamp
+                                    : (window.getProductCreationTimestamp || ((p) => Number(p?.createdAt || p?.created_at || p?.last_modified || 0)));
                                 
                                 const latestProducts = [...allProducts]
                                     .sort((a, b) => getTs(b.product) - getTs(a.product))
