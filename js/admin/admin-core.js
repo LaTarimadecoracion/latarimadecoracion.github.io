@@ -371,12 +371,14 @@ function initAdminUX20() {
         });
     }
 
-    // Botón de retroceso de productos a categorías
-    const btnBackToCategories = document.getElementById('btn-back-to-categories');
-    if (btnBackToCategories) {
-        btnBackToCategories.addEventListener('click', () => {
+    // Botón de retroceso de productos a categorías (delegación global para soportar carga diferida de view-catalog.html)
+    if (!window._backToCategoriesBound) {
+        window._backToCategoriesBound = true;
+        document.addEventListener('click', (e) => {
+            const btnBack = e.target.closest('#btn-back-to-categories');
+            if (!btnBack) return;
             currentAdminPhase = 'categories';
-            renderAdminUX();
+            if (typeof renderAdminUX === 'function') renderAdminUX();
         });
     }
 
