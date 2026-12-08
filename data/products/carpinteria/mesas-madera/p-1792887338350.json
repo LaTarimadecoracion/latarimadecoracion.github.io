@@ -168,7 +168,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "Mesas-madera",
   "history": [
     {
@@ -178,6 +178,7 @@
     }
   ],
   "views": 23,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Mesas-madera"

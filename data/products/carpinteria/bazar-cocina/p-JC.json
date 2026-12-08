@@ -35,7 +35,8 @@
             "ml": [
               "MLAU5309185446"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -60,12 +61,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905678950,
+  "last_modified": 1796697430858,
   "primaryCatId": "bazar-cocina",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 3,
+  "visible": true,
   "categories": [
     "bazar-cocina"
   ]

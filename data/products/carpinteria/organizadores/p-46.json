@@ -38,7 +38,8 @@
             "ml": [
               "MLAU3500170200"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -114,12 +115,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905741222,
+  "last_modified": 1796697430858,
   "primaryCatId": "Organizadores",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 3,
+  "visible": true,
   "categories": [
     "Organizadores"
   ]

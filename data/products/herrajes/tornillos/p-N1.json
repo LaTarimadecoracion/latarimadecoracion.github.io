@@ -21,7 +21,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 17000,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true
@@ -61,7 +61,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "cat-23-mu93q76a",
   "history": [],
   "views": 1,
@@ -69,5 +69,6 @@
     "herrajes-todos",
     "cat-23-mu93q76a"
   ],
-  "rubro": "herrajes"
+  "rubro": "herrajes",
+  "visible": true
 }

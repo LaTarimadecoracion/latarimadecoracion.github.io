@@ -48,7 +48,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 9000,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -74,7 +74,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 12000,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -119,7 +119,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "bazar-cocina",
   "history": [],
   "views": 4,
@@ -127,5 +127,6 @@
     "carpinteria-todos",
     "bazar-cocina"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

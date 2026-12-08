@@ -22,7 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 17500,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -67,7 +67,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "bazar-cocina",
   "history": [],
   "views": 7,
@@ -76,5 +76,6 @@
     "bazar-cocina"
   ],
   "rubro": "carpinteria",
-  "price": 17500
+  "price": 17500,
+  "visible": true
 }

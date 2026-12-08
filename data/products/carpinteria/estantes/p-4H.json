@@ -37,7 +37,7 @@
     }
   ],
   "tags": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "Estantes",
   "views": 2,
   "paymentConfig": {
@@ -56,5 +56,6 @@
     "Estantes",
     "Juguetes"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

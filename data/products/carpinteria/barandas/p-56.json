@@ -24,7 +24,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 0,
+          "price": "",
           "cost_price": 10000,
           "legend": "",
           "showPrice": false,
@@ -32,7 +32,8 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "weight": 3
         }
       ],
       "hidden": false
@@ -84,7 +85,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795883524746,
+  "last_modified": 1796697430857,
   "primaryCatId": "Barandas",
   "history": [],
   "visible": true,

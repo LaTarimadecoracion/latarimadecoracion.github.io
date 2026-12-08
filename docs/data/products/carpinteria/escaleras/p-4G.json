@@ -35,7 +35,8 @@
             "ml": [
               "MLAU3294874194"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -59,12 +60,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795985161420,
+  "last_modified": 1796697430858,
   "primaryCatId": "muebles",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 5,
+  "visible": true,
   "categories": [
     "muebles"
   ]

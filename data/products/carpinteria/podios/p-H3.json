@@ -34,7 +34,8 @@
             "ml": [
               "MLA2351358716"
             ]
-          }
+          },
+          "weight": 3
         },
         {
           "medida": "80 x 40 x 30",
@@ -57,7 +58,8 @@
             "ml": [
               "MLA2242326346"
             ]
-          }
+          },
+          "weight": 3
         },
         {
           "medida": "80 x 40 x 20",
@@ -80,7 +82,8 @@
             "ml": [
               "MLA2351255318"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -138,7 +141,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796063324635,
+  "last_modified": 1796697430858,
   "primaryCatId": "Podios",
   "history": [
     {
@@ -164,6 +167,7 @@
   ],
   "rubro": "carpinteria",
   "views": 8,
+  "visible": true,
   "categories": [
     "Podios"
   ]

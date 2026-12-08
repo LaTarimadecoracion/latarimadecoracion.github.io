@@ -22,7 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 250000,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true
@@ -50,7 +50,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "cat-21-mu7q9i7y",
   "history": [],
   "views": 1,
@@ -58,5 +58,6 @@
     "electricidad-todos",
     "cat-21-mu7q9i7y"
   ],
-  "rubro": "electricidad"
+  "rubro": "electricidad",
+  "visible": true
 }

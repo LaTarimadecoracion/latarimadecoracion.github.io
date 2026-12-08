@@ -67,7 +67,7 @@
     "juguete de madera",
     "jenga madera"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "Juguetes",
   "views": 1,
   "paymentConfig": {
@@ -87,5 +87,6 @@
     "Juguetes"
   ],
   "rubro": "carpinteria",
-  "price": 18000
+  "price": 18000,
+  "visible": true
 }

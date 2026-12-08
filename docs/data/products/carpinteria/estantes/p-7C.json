@@ -44,7 +44,8 @@
             "ml": [
               "MLAU5148491060"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -75,7 +76,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795905656322,
+  "last_modified": 1796697430858,
   "primaryCatId": "Estantes",
   "history": [],
   "visible": true,

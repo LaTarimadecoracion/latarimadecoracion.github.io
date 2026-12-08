@@ -89,7 +89,7 @@
     "vajilla de algarrobo",
     "plato rustico"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "productos-algarrobo",
   "views": 2,
   "paymentConfig": {
@@ -109,5 +109,6 @@
     "productos-algarrobo",
     "bazar-cocina"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

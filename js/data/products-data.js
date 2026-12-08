@@ -24,7 +24,7 @@ const productsData = [
                         "MLAU5309079417"
                     ]
                 },
-                "last_modified": 1796408664828,
+                "last_modified": 1796697430857,
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
@@ -57,7 +57,8 @@ const productsData = [
                         ]
                     }
                 ],
-                "price": 33000
+                "price": 33000,
+                "views": 0
             },
             {
                 "id": "1794021665338",
@@ -112,7 +113,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445
+                "last_modified": 1796697430858
             },
             {
                 "id": "1794021585691",
@@ -165,7 +166,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445
+                "last_modified": 1796697430858
             },
             {
                 "id": "57",
@@ -196,7 +197,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1241768126"
                                     ]
-                                }
+                                },
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -241,7 +243,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "views": 10,
                 "paymentConfig": {
@@ -259,7 +261,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Barandas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "58",
@@ -356,10 +359,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "history": [],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "59",
@@ -390,7 +394,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1380333706"
                                     ]
-                                }
+                                },
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -434,9 +439,9 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
-                "views": 4,
+                "views": 5,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -452,7 +457,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Barandas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "42",
@@ -593,7 +599,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [
                     {
@@ -608,7 +614,8 @@ const productsData = [
                     }
                 ],
                 "views": 11,
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "4A",
@@ -678,7 +685,7 @@ const productsData = [
                     "torneado",
                     "madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "views": 0,
                 "paymentConfig": {
@@ -697,7 +704,8 @@ const productsData = [
                     "Juguetes",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "41",
@@ -773,7 +781,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 9,
                 "paymentConfig": {
@@ -793,7 +801,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "J1",
@@ -869,7 +878,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 2,
                 "paymentConfig": {
@@ -889,7 +898,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "J2",
@@ -964,7 +974,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 3,
                 "paymentConfig": {
@@ -984,7 +994,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "81",
@@ -1302,7 +1313,7 @@ const productsData = [
                     "cunas de madera",
                     "cunas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
                 "views": 1,
                 "paymentConfig": {
@@ -1319,7 +1330,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "74",
@@ -1404,7 +1416,7 @@ const productsData = [
                     "corral de madera",
                     "corral funcional"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
                 "views": 1,
                 "paymentConfig": {
@@ -1421,7 +1433,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "75",
@@ -1837,7 +1850,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "views": 1,
                 "paymentConfig": {
@@ -1855,7 +1868,8 @@ const productsData = [
                     "carpinteria-todos",
                     "muebles"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "91",
@@ -1976,7 +1990,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "history": [],
                 "views": 12,
@@ -1985,7 +1999,8 @@ const productsData = [
                     "camas-madera-pino",
                     "muebles"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "92",
@@ -2381,11 +2396,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "order": 5,
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "4H",
@@ -2426,7 +2442,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 2,
                 "paymentConfig": {
@@ -2445,7 +2461,8 @@ const productsData = [
                     "Estantes",
                     "Juguetes"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "62",
@@ -2528,7 +2545,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
@@ -2558,9 +2575,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
@@ -2577,9 +2594,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             },
                             {
@@ -2591,9 +2608,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             },
                             {
@@ -2605,9 +2622,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
@@ -2624,9 +2641,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             },
                             {
@@ -2638,9 +2655,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             },
                             {
@@ -2652,9 +2669,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
@@ -2671,9 +2688,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             },
                             {
@@ -2685,9 +2702,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true
                             }
                         ],
@@ -2737,10 +2754,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 1
+                "views": 1,
+                "visible": true
             },
             {
                 "id": "64",
@@ -2826,10 +2844,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 6
+                "views": 6,
+                "visible": true
             },
             {
                 "id": "65",
@@ -2916,10 +2935,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "7D",
@@ -2976,7 +2996,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 12,
@@ -2985,7 +3005,8 @@ const productsData = [
                     "Estantes",
                     "Juguetes"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "A4",
@@ -3190,10 +3211,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "79",
@@ -3284,7 +3306,7 @@ const productsData = [
                     "muebles de calidad",
                     "diseño artesanal"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "camas-madera-pino",
                 "visible": true,
                 "views": 0,
@@ -3395,7 +3417,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 9000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -3421,7 +3443,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 12000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -3466,7 +3488,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "views": 4,
@@ -3474,7 +3496,8 @@ const productsData = [
                     "carpinteria-todos",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "G9",
@@ -3500,7 +3523,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -3545,7 +3568,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "views": 7,
@@ -3554,7 +3577,8 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "E1",
@@ -3579,9 +3603,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2413115814"
@@ -3597,9 +3621,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416052694"
@@ -3615,9 +3639,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416026574"
@@ -3644,9 +3668,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3974458202"
@@ -3662,9 +3686,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false
                             },
                             {
                                 "medida": "(3 Unidad)",
@@ -3675,9 +3699,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false
                             }
                         ],
                         "hidden": false
@@ -3699,9 +3723,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3755092617"
@@ -3717,9 +3741,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -3730,9 +3754,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false
                             }
                         ],
                         "hidden": false
@@ -3799,7 +3823,7 @@ const productsData = [
                     "piso jardin",
                     "deck jardin"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 13,
                 "paymentConfig": {
@@ -3817,7 +3841,8 @@ const productsData = [
                     "carpinteria-todos",
                     "jardin-patio"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "E2",
@@ -3841,7 +3866,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3859,7 +3884,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3877,7 +3902,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3905,7 +3930,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3923,7 +3948,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3941,7 +3966,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3969,7 +3994,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -3987,7 +4012,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -4005,7 +4030,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
@@ -4128,7 +4153,7 @@ const productsData = [
                     "piso jardin",
                     "deck jardin"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 5,
                 "paymentConfig": {
@@ -4146,7 +4171,8 @@ const productsData = [
                     "carpinteria-todos",
                     "jardin-patio"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "E5",
@@ -4173,7 +4199,8 @@ const productsData = [
                                 "highlight": false,
                                 "price": 55000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -4197,7 +4224,8 @@ const productsData = [
                                 "highlight": false,
                                 "price": 85000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -4235,7 +4263,7 @@ const productsData = [
                     "papelera de madera",
                     "papelera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 7,
                 "paymentConfig": {
@@ -4252,7 +4280,8 @@ const productsData = [
                     "carpinteria-todos",
                     "jardin-patio"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "D2",
@@ -4446,7 +4475,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -4459,7 +4488,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -4472,7 +4501,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -4485,7 +4514,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             }
@@ -4595,7 +4624,7 @@ const productsData = [
                     "banquetes",
                     "atriles"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
                 "views": 9,
@@ -4781,10 +4810,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22
+                "views": 22,
+                "visible": true
             },
             {
                 "id": "4B",
@@ -4870,7 +4900,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 10000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true
                             },
@@ -4999,7 +5029,7 @@ const productsData = [
                     "mensulas rusticas",
                     "mensula decorativa"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 1,
                 "paymentConfig": {
@@ -5019,7 +5049,8 @@ const productsData = [
                     "Mesas-madera"
                 ],
                 "rubro": "carpinteria",
-                "category": "Estantes"
+                "category": "Estantes",
+                "visible": true
             },
             {
                 "id": "4C",
@@ -5128,9 +5159,9 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false
                             }
                         ],
                         "hidden": false
@@ -5156,7 +5187,7 @@ const productsData = [
                     "mensulas rusticas",
                     "mensula decorativa"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 0,
                 "paymentConfig": {
@@ -5176,7 +5207,8 @@ const productsData = [
                     "Estantes"
                 ],
                 "rubro": "carpinteria",
-                "category": "Estantes"
+                "category": "Estantes",
+                "visible": true
             },
             {
                 "id": "31",
@@ -5316,7 +5348,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -5469,7 +5501,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -5483,7 +5515,8 @@ const productsData = [
                         "detail": "Costo: $26.000 ➔ $20.000"
                     }
                 ],
-                "views": 10
+                "views": 11,
+                "visible": true
             },
             {
                 "id": "33",
@@ -5617,7 +5650,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -5763,7 +5796,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -5925,7 +5958,7 @@ const productsData = [
                     "colgador abrigo pared",
                     "perchero minimalista madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "views": 6,
                 "paymentConfig": {
@@ -5945,7 +5978,8 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 30000
+                "price": 30000,
+                "visible": true
             },
             {
                 "id": "36",
@@ -6125,11 +6159,12 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [],
                 "price": 24000,
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "37",
@@ -6224,7 +6259,7 @@ const productsData = [
                     "perchero toallero",
                     "perchero baño"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "visible": true,
                 "views": 1,
@@ -6348,7 +6383,7 @@ const productsData = [
                     "perchero toallero",
                     "perchero baño"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "visible": true,
                 "views": 3,
@@ -6558,7 +6593,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -6572,7 +6607,8 @@ const productsData = [
                         "detail": "Costo: $0 ➔ $7.500"
                     }
                 ],
-                "views": 9
+                "views": 9,
+                "visible": true
             },
             {
                 "id": "H1",
@@ -6605,7 +6641,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3923567631"
                                     ]
-                                }
+                                },
+                                "hidden": false
                             }
                         ]
                     }
@@ -6671,7 +6708,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796408685845,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Podios",
                 "views": 3,
                 "stock": 0,
@@ -6707,7 +6744,8 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 450000
+                "price": 450000,
+                "visible": true
             },
             {
                 "id": "H2",
@@ -6787,7 +6825,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796408685845,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Podios",
                 "views": 5,
                 "stock": 0,
@@ -6818,7 +6856,8 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 300000
+                "price": 300000,
+                "visible": true
             },
             {
                 "id": "G1",
@@ -6911,7 +6950,7 @@ const productsData = [
                     "vajilla de algarrobo",
                     "plato rustico"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "views": 2,
                 "paymentConfig": {
@@ -6931,7 +6970,8 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "G2",
@@ -7137,10 +7177,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "history": [],
-                "views": 16
+                "views": 16,
+                "visible": true
             },
             {
                 "id": "4I",
@@ -7217,10 +7258,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "B1",
@@ -7251,7 +7293,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1514956491"
                                     ]
-                                }
+                                },
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false,
@@ -7291,7 +7334,7 @@ const productsData = [
                     "juguete de madera",
                     "jenga madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 1,
                 "paymentConfig": {
@@ -7311,7 +7354,8 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "price": 18000
+                "price": 18000,
+                "visible": true
             },
             {
                 "id": "B4",
@@ -7370,11 +7414,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "order": 1,
-                "views": 11
+                "views": 11,
+                "visible": true
             },
             {
                 "id": "B5",
@@ -7407,7 +7452,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 6,
                 "paymentConfig": {
@@ -7425,7 +7470,8 @@ const productsData = [
                     "Juguetes",
                     "sillas-sillones"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "B6",
@@ -7458,7 +7504,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 4,
                 "paymentConfig": {
@@ -7476,7 +7522,8 @@ const productsData = [
                     "Juguetes",
                     "sillas-sillones"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "C1",
@@ -7528,7 +7575,7 @@ const productsData = [
                     "chicos",
                     "decoracion"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
                 "views": 17,
                 "paymentConfig": {
@@ -7548,7 +7595,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "price": 35000
+                "price": 35000,
+                "visible": true
             },
             {
                 "id": "C2",
@@ -7657,7 +7705,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "views": 2,
@@ -7668,7 +7716,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Juguetes",
-                "price": 23000
+                "price": 23000,
+                "visible": true
             },
             {
                 "id": "C3",
@@ -7759,7 +7808,7 @@ const productsData = [
                     "muebles de exterior",
                     "muebles de living"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "visible": true,
                 "views": 2,
@@ -7857,7 +7906,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -7881,7 +7930,8 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 150
+                "views": 150,
+                "visible": true
             },
             {
                 "id": "22",
@@ -8012,7 +8062,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -8021,7 +8071,8 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 28
+                "views": 28,
+                "visible": true
             },
             {
                 "id": "23",
@@ -8152,7 +8203,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -8161,7 +8212,8 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "25",
@@ -8248,7 +8300,7 @@ const productsData = [
                     "guarda botellas",
                     "guarda vinos"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "visible": true,
                 "views": 12,
@@ -8305,7 +8357,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "visible": true,
                 "views": 5,
@@ -8365,7 +8417,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "views": 11,
                 "stock": 0,
@@ -8424,7 +8476,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 5800,
+                                "price": 6800,
                                 "cost_price": 1458,
                                 "legend": "",
                                 "showPrice": true,
@@ -8438,7 +8490,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 7700,
+                                "price": 9000,
                                 "cost_price": 1944,
                                 "legend": "",
                                 "showPrice": true,
@@ -8452,7 +8504,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9700,
+                                "price": 11300,
                                 "cost_price": 2431,
                                 "legend": "",
                                 "showPrice": true,
@@ -8466,7 +8518,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 8750,
+                                "price": 10100,
                                 "cost_price": 2188,
                                 "legend": "",
                                 "showPrice": true,
@@ -8480,7 +8532,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 11600,
+                                "price": 13500,
                                 "cost_price": 2917,
                                 "legend": "",
                                 "showPrice": true,
@@ -8494,7 +8546,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 14500,
+                                "price": 16800,
                                 "cost_price": 3646,
                                 "legend": "",
                                 "showPrice": true,
@@ -8524,7 +8576,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "categories": [
@@ -8533,7 +8585,8 @@ const productsData = [
                     "cortes-madera"
                 ],
                 "rubro": "carpinteria",
-                "views": 21
+                "views": 21,
+                "visible": true
             },
             {
                 "id": "68",
@@ -8558,7 +8611,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27500,
+                                "price": 31900,
                                 "cost_price": 16500,
                                 "legend": "",
                                 "showPrice": true,
@@ -8572,7 +8625,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": true,
-                                "price": 39600,
+                                "price": 45800,
                                 "cost_price": 23500,
                                 "legend": "",
                                 "showPrice": true,
@@ -8586,7 +8639,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 46200,
+                                "price": 53400,
                                 "cost_price": 27500,
                                 "legend": "",
                                 "showPrice": true,
@@ -8600,7 +8653,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 53900,
+                                "price": 62300,
                                 "cost_price": 32000,
                                 "legend": "",
                                 "showPrice": true,
@@ -8638,10 +8691,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "93",
@@ -8706,7 +8760,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -8775,7 +8829,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -8843,7 +8897,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -9017,7 +9071,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
@@ -9255,7 +9309,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -9264,7 +9318,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3946285696)"
                     }
                 ],
-                "views": 1
+                "views": 1,
+                "visible": true
             },
             {
                 "id": "1792887338335",
@@ -9332,7 +9387,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -9341,7 +9396,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2164674452)"
                     }
                 ],
-                "views": 4
+                "views": 4,
+                "visible": true
             },
             {
                 "id": "1792887338342",
@@ -9409,7 +9465,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -9418,7 +9474,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
                     }
                 ],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "1792887338350",
@@ -9590,7 +9647,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "history": [
                     {
@@ -9599,7 +9656,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3936801982)"
                     }
                 ],
-                "views": 23
+                "views": 23,
+                "visible": true
             },
             {
                 "id": "1792887338348",
@@ -9666,7 +9724,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "history": [
                     {
@@ -9675,7 +9733,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2083657243)"
                     }
                 ],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "55",
@@ -9958,7 +10017,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776998,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
@@ -10573,7 +10632,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776998,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -11132,7 +11191,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776998,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -11175,7 +11234,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 18
+                "views": 19
             },
             {
                 "id": "28",
@@ -11255,7 +11314,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796385797094,
-                "last_modified": 1796600980853,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -11264,7 +11323,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 3
             },
             {
                 "id": "EG",
@@ -11345,7 +11405,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796601033500,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -11353,7 +11413,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "EH",
@@ -11433,7 +11494,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796601043525,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -11441,7 +11502,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "53",
@@ -11689,7 +11751,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796407537333,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -11720,7 +11782,8 @@ const productsData = [
                     "Barandas"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "views": 8
             }
         ]
     },
@@ -11784,7 +11847,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1562167173"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -11816,7 +11880,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -11840,7 +11904,8 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 150
+                "views": 150,
+                "visible": true
             },
             {
                 "id": "22",
@@ -11887,7 +11952,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3969313254"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -11971,7 +12037,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -11980,7 +12046,8 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 28
+                "views": 28,
+                "visible": true
             },
             {
                 "id": "23",
@@ -12027,7 +12094,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2630634704"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12111,7 +12179,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -12120,7 +12188,8 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "24",
@@ -12166,7 +12235,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1561953897"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12250,7 +12320,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "history": [
                     {
@@ -12260,7 +12330,8 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 23
+                "views": 23,
+                "visible": true
             },
             {
                 "id": "25",
@@ -12289,7 +12360,8 @@ const productsData = [
                                 "price": 25000,
                                 "cost_price": 15000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12347,7 +12419,7 @@ const productsData = [
                     "guarda botellas",
                     "guarda vinos"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "visible": true,
                 "views": 12,
@@ -12397,14 +12469,15 @@ const productsData = [
                                 "price": 25000,
                                 "cost_price": 5000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "visible": true,
                 "views": 5,
@@ -12457,14 +12530,15 @@ const productsData = [
                                 "price": 35000,
                                 "cost_price": 7000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "views": 11,
                 "stock": 0,
@@ -12554,7 +12628,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2015388606"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Unidad",
@@ -12579,7 +12654,8 @@ const productsData = [
                                         "discountPercent": 15,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12646,7 +12722,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -12707,7 +12783,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4772440234"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Unidad",
@@ -12732,7 +12809,8 @@ const productsData = [
                                         "discountPercent": 15,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12799,7 +12877,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -12813,7 +12891,8 @@ const productsData = [
                         "detail": "Costo: $26.000 ➔ $20.000"
                     }
                 ],
-                "views": 10
+                "views": 11,
+                "visible": true
             },
             {
                 "id": "4I",
@@ -12860,7 +12939,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5114065953"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -12890,10 +12970,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "33",
@@ -12946,7 +13027,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4387056305"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -13027,7 +13109,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -13092,7 +13174,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4386927211"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -13173,7 +13256,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -13226,7 +13309,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4315193911"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -13335,7 +13419,7 @@ const productsData = [
                     "colgador abrigo pared",
                     "perchero minimalista madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "views": 6,
                 "paymentConfig": {
@@ -13355,7 +13439,8 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 30000
+                "price": 30000,
+                "visible": true
             },
             {
                 "id": "36",
@@ -13404,7 +13489,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4337170294"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -13535,11 +13621,12 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [],
                 "price": 24000,
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "37",
@@ -13575,7 +13662,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4410348762"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -13634,7 +13722,7 @@ const productsData = [
                     "perchero toallero",
                     "perchero baño"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "visible": true,
                 "views": 1,
@@ -13699,7 +13787,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4410318352"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -13758,7 +13847,7 @@ const productsData = [
                     "perchero toallero",
                     "perchero baño"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "visible": true,
                 "views": 3,
@@ -13837,7 +13926,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3276272833"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "5 Ganchos",
@@ -13867,7 +13957,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1508082125"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "7 Ganchos",
@@ -13892,7 +13983,8 @@ const productsData = [
                                         "discountPercent": 15,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -13968,7 +14060,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
                 "history": [
                     {
@@ -13982,7 +14074,8 @@ const productsData = [
                         "detail": "Costo: $0 ➔ $7.500"
                     }
                 ],
-                "views": 9
+                "views": 9,
+                "visible": true
             }
         ]
     },
@@ -14032,7 +14125,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "190 x 45 cm",
@@ -14050,7 +14144,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "140 x 45 cm",
@@ -14073,7 +14168,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2102398740"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 45 cm",
@@ -14096,7 +14192,8 @@ const productsData = [
                                     "ml": [
                                         "MLA932165982"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -14119,7 +14216,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1370369419"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -14142,7 +14240,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1140300239"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -14165,7 +14264,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1166496084"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -14188,7 +14288,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1511557955"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -14211,7 +14312,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1372978437"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -14251,7 +14353,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -14274,7 +14377,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -14297,7 +14401,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -14320,7 +14425,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -14343,7 +14449,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -14366,7 +14473,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3348310629"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -14406,7 +14514,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2013955994"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -14429,7 +14538,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2371339468"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -14452,7 +14562,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2371261458"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -14475,7 +14586,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2371326668"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -14498,7 +14610,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2371404684"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -14521,7 +14634,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2371249088"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -14598,7 +14712,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776998,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -14631,7 +14745,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 106
+                "views": 107
             },
             {
                 "id": "52",
@@ -14667,7 +14781,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "190 x 45 cm",
@@ -14685,7 +14800,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "140 x 45 cm",
@@ -14703,7 +14819,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 45 cm",
@@ -14726,7 +14843,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU244203090"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -14749,7 +14867,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438278874"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -14772,7 +14891,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438278874"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -14795,7 +14915,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU233718554"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -14818,7 +14939,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1539322017"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -14841,7 +14963,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438284744"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -14876,7 +14999,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -14894,7 +15018,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -14912,7 +15037,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -14930,7 +15056,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -14948,7 +15075,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -14966,7 +15094,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -14998,7 +15127,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -15016,7 +15146,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -15034,7 +15165,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -15052,7 +15184,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -15070,7 +15203,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -15088,7 +15222,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15157,7 +15292,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776999,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -15200,7 +15335,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 18
+                "views": 19
             },
             {
                 "id": "53",
@@ -15233,7 +15368,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "190 x 60 cm",
@@ -15251,7 +15387,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "140 x 60 cm",
@@ -15274,7 +15411,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2639109142"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 60 cm",
@@ -15297,7 +15435,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3898036346"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -15320,7 +15459,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU236600873"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15357,7 +15497,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1393165069"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -15380,7 +15521,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1393165069"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15448,7 +15590,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796407537333,
+                "last_modified": 1796697430857,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -15479,7 +15621,8 @@ const productsData = [
                     "Barandas"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "views": 8
             },
             {
                 "id": "54",
@@ -15514,7 +15657,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "190 x 45 cm",
@@ -15532,7 +15676,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "140 x 45 cm",
@@ -15555,7 +15700,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3372086081"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "130 x 45 cm",
@@ -15578,7 +15724,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3372085021"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 45 cm",
@@ -15601,7 +15748,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3269858321"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -15619,7 +15767,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -15637,7 +15786,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -15655,7 +15805,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -15678,7 +15829,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3372077063"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15715,7 +15867,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1545790215"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -15738,7 +15891,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1545790215"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -15761,7 +15915,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1545790215"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -15784,7 +15939,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1545790215"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15820,7 +15976,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1230906965"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -15843,7 +16000,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1230906965"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -15866,7 +16024,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1230906965"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -15889,7 +16048,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1230906965"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -15957,12 +16117,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795883495922,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "55",
@@ -16003,7 +16164,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3734270229"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 60 cm",
@@ -16026,7 +16188,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1439861656"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -16049,7 +16212,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1393562489"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16081,7 +16245,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "110 x 60 cm",
@@ -16099,7 +16264,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -16117,7 +16283,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16154,7 +16321,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1348081575"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -16177,7 +16345,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1348081575"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16245,7 +16414,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796258776999,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
@@ -16282,7 +16451,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 0,
+                                "price": "",
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": false,
@@ -16290,7 +16459,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16342,7 +16512,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795883524746,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "history": [],
                 "visible": true,
@@ -16379,7 +16549,9 @@ const productsData = [
                                     "ml": [
                                         "MLA1241768126"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -16424,7 +16596,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "views": 10,
                 "paymentConfig": {
@@ -16442,7 +16614,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Barandas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "58",
@@ -16477,7 +16650,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1145213600"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16539,10 +16713,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
                 "history": [],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "59",
@@ -16573,7 +16748,9 @@ const productsData = [
                                     "ml": [
                                         "MLA1380333706"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -16617,9 +16794,9 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Barandas",
-                "views": 4,
+                "views": 5,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -16635,7 +16812,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Barandas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             }
         ]
     },
@@ -16663,7 +16841,7 @@ const productsData = [
                         "MLAU5309079417"
                     ]
                 },
-                "last_modified": 1796408664828,
+                "last_modified": 1796697430857,
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
@@ -16691,12 +16869,14 @@ const productsData = [
                                 "showPrice": true,
                                 "highlight": false,
                                 "default": true,
-                                "hidden": false
+                                "hidden": false,
+                                "weight": 3
                             }
                         ]
                     }
                 ],
-                "price": 33000
+                "price": 33000,
+                "views": 0
             },
             {
                 "id": "1792123134173",
@@ -16740,7 +16920,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5156448073"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16766,7 +16947,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796408669764,
+                "last_modified": 1796697430857,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
@@ -16812,7 +16993,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5507345905"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16838,7 +17020,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796408672789,
+                "last_modified": 1796697430857,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "visible": true,
@@ -16886,7 +17068,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5552344028"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16912,12 +17095,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796408682837,
+                "last_modified": 1796697430857,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 25000,
-                "views": 2,
+                "views": 3,
                 "visible": true
             },
             {
@@ -16952,7 +17135,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -16986,7 +17170,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796408685844,
+                "last_modified": 1796697430857,
                 "primaryCatId": "cat-28-mvay9cq6",
                 "history": [
                     {
@@ -17050,7 +17234,8 @@ const productsData = [
                                         "discountPercent": 12,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             },
                             {
                                 "medida": "Mediano (40 × 50 × 60 cm)",
@@ -17076,7 +17261,8 @@ const productsData = [
                                         "discountPercent": 12,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             },
                             {
                                 "medida": "Chico (30 × 40 × 50 cm)",
@@ -17102,7 +17288,8 @@ const productsData = [
                                         "discountPercent": 12,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             },
                             {
                                 "medida": "A Medida Especial",
@@ -17128,7 +17315,8 @@ const productsData = [
                                         "discountPercent": 12,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17177,7 +17365,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
@@ -17220,7 +17408,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3866210927"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 28 x 12 cm",
@@ -17239,7 +17428,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3876890188"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 28 x 9",
@@ -17258,7 +17448,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3658086641"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17303,11 +17494,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 10
+                "views": 10,
+                "visible": true
             },
             {
                 "id": "A2",
@@ -17346,7 +17538,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1512937623"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17380,7 +17573,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1512989405"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17414,7 +17608,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1513002101"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17478,11 +17673,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "A3",
@@ -17521,7 +17717,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2188770122"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17555,7 +17752,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1512989387"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17589,7 +17787,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1512885451"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17623,7 +17822,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3432796747"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17687,11 +17887,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 4
+                "views": 4,
+                "visible": true
             },
             {
                 "id": "A4",
@@ -17730,7 +17931,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1513002287"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17764,7 +17966,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2072143834"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17798,7 +18001,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1372002007"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17832,7 +18036,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU256659868"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -17896,10 +18101,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Steps",
                 "history": [],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "1792887338329",
@@ -17923,7 +18129,11 @@ const productsData = [
                                     "ml": [
                                         "MLA1375418215"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "showPrice": true,
+                                "cost_price": 0,
+                                "hidden": false
                             }
                         ]
                     }
@@ -17939,7 +18149,7 @@ const productsData = [
                     "plataforma",
                     "fitness"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "optional_variant": null,
                 "primaryCatId": "Steps",
                 "history": [
@@ -17966,7 +18176,8 @@ const productsData = [
                     "Steps"
                 ],
                 "rubro": "carpinteria",
-                "subcategoria": "fitness"
+                "subcategoria": "fitness",
+                "visible": true
             },
             {
                 "id": "1792887338332",
@@ -17990,7 +18201,11 @@ const productsData = [
                                     "ml": [
                                         "MLA2180486792"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "showPrice": true,
+                                "cost_price": 0,
+                                "hidden": false
                             }
                         ]
                     }
@@ -18006,7 +18221,7 @@ const productsData = [
                     "cajón",
                     "escalón"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "optional_variant": null,
                 "primaryCatId": "Steps",
                 "history": [
@@ -18033,7 +18248,8 @@ const productsData = [
                     "Steps"
                 ],
                 "rubro": "carpinteria",
-                "subcategoria": "fitness"
+                "subcategoria": "fitness",
+                "visible": true
             },
             {
                 "id": "J8",
@@ -18121,7 +18337,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3318838885"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 60 x 10 cm",
@@ -18135,7 +18352,8 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "34 x 34 x 10 cm",
@@ -18154,7 +18372,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4167320361"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "34 x 60 x 10 cm",
@@ -18168,7 +18387,8 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18225,7 +18445,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [
                     {
@@ -18241,7 +18461,8 @@ const productsData = [
                 ],
                 "views": 11,
                 "order": 0,
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "1794021715927",
@@ -18282,7 +18503,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5835370576"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18307,7 +18529,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905621126,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "visible": true,
@@ -18361,7 +18583,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2107815138"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18428,12 +18651,13 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795905637206,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "9K",
@@ -18479,7 +18703,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5177919188"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18510,12 +18735,13 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795905645918,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 26
+                "views": 26,
+                "visible": true
             },
             {
                 "id": "49",
@@ -18549,7 +18775,8 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": ""
+                                "extra": "",
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18625,12 +18852,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905665814,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 1
+                "views": 1,
+                "visible": true
             },
             {
                 "id": "1792887338354",
@@ -18680,7 +18908,8 @@ const productsData = [
                                     "ml": [
                                         "MLA4087248102"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -18719,7 +18948,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795905704822,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [
                     {
@@ -18730,7 +18959,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 6
+                "views": 6,
+                "visible": true
             },
             {
                 "id": "41",
@@ -18760,7 +18990,8 @@ const productsData = [
                                 "cost_price": 34000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 1
+                                "stock": 1,
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -18806,7 +19037,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 9,
                 "paymentConfig": {
@@ -18827,7 +19058,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 10
+                "order": 10,
+                "visible": true
             },
             {
                 "id": "J1",
@@ -18857,7 +19089,8 @@ const productsData = [
                                 "cost_price": 32000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 1
+                                "stock": 1,
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -18903,7 +19136,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 2,
                 "paymentConfig": {
@@ -18924,7 +19157,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 11
+                "order": 11,
+                "visible": true
             },
             {
                 "id": "J2",
@@ -18953,7 +19187,8 @@ const productsData = [
                                 "cost_price": 36000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 1
+                                "stock": 1,
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -18999,7 +19234,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 3,
                 "paymentConfig": {
@@ -19020,7 +19255,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 12
+                "order": 12,
+                "visible": true
             },
             {
                 "id": "48",
@@ -19065,7 +19301,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2168998242"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19146,10 +19383,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22
+                "views": 22,
+                "visible": true
             },
             {
                 "id": "46",
@@ -19191,7 +19429,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3500170200"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19267,12 +19506,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905741222,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 3
+                "views": 3,
+                "visible": true
             }
         ]
     },
@@ -19311,7 +19551,8 @@ const productsData = [
                                 "cost_price": 2000,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19346,7 +19587,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -19380,7 +19621,8 @@ const productsData = [
                                 "cost_price": 1458,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "20 x 80 cm",
@@ -19394,7 +19636,8 @@ const productsData = [
                                 "cost_price": 1944,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "20 x 100 cm",
@@ -19408,7 +19651,8 @@ const productsData = [
                                 "cost_price": 2431,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 60 cm",
@@ -19422,7 +19666,8 @@ const productsData = [
                                 "cost_price": 2188,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 80 cm",
@@ -19436,7 +19681,8 @@ const productsData = [
                                 "cost_price": 2917,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 100 cm",
@@ -19450,7 +19696,8 @@ const productsData = [
                                 "cost_price": 3646,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19476,7 +19723,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "categories": [
@@ -19485,7 +19732,8 @@ const productsData = [
                     "cortes-madera"
                 ],
                 "rubro": "carpinteria",
-                "views": 21
+                "views": 21,
+                "visible": true
             },
             {
                 "id": "68",
@@ -19514,7 +19762,8 @@ const productsData = [
                                 "cost_price": 16500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 120 cm",
@@ -19528,7 +19777,8 @@ const productsData = [
                                 "cost_price": 23500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "60 x 140 cm",
@@ -19542,7 +19792,8 @@ const productsData = [
                                 "cost_price": 27500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "70 x 140 cm",
@@ -19556,7 +19807,8 @@ const productsData = [
                                 "cost_price": 32000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19590,10 +19842,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "93",
@@ -19622,7 +19875,8 @@ const productsData = [
                                 "cost_price": 35000,
                                 "legend": "Consultar precio / cotización inmediata por WhatsApp",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19658,7 +19912,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -19691,7 +19945,8 @@ const productsData = [
                                 "cost_price": 40000,
                                 "legend": "Consultar precio / cotización inmediata por WhatsApp",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -19727,7 +19982,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
@@ -19774,14 +20029,15 @@ const productsData = [
                                     "ml": [
                                         "MLAU4928059473"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 2,
                 "paymentConfig": {
@@ -19800,7 +20056,8 @@ const productsData = [
                     "Estantes",
                     "Juguetes"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "42",
@@ -19941,7 +20198,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [
                     {
@@ -19956,7 +20213,8 @@ const productsData = [
                     }
                 ],
                 "views": 11,
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "7C",
@@ -20005,7 +20263,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5148491060"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20036,7 +20295,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795905656322,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
@@ -20079,7 +20338,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1493678535"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 60 (Combo x2)",
@@ -20098,7 +20358,8 @@ const productsData = [
                                     "ml": [
                                         "MLA879117338"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 60 (Combo x3)",
@@ -20117,7 +20378,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1507820713"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "Combo x3 (60, 80, 100cm)",
@@ -20136,7 +20398,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2151722386"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20168,7 +20431,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1422364710"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 80 (Combo x2)",
@@ -20187,7 +20451,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2149399578"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 80 (Combo x3)",
@@ -20206,7 +20471,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2151042000"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "Combo x3 (60, 80, 100cm)",
@@ -20225,7 +20491,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2151722386"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20257,7 +20524,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1422199184"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 100 (Combo x2)",
@@ -20276,7 +20544,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2149386462"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "10 x 10 x 100 (Combo x3)",
@@ -20295,7 +20564,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2149399932"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "Combo x3 (60, 80, 100cm)",
@@ -20314,7 +20584,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2151722386"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20371,11 +20642,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "order": 5,
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "63",
@@ -20401,15 +20673,16 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546524765"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "100 (Combo x2)",
@@ -20420,10 +20693,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "100 (Combo x3)",
@@ -20434,10 +20708,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "80 (1 Unidad)",
@@ -20448,15 +20723,16 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546434559"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 (Combo x2)",
@@ -20467,10 +20743,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "80 (Combo x3)",
@@ -20481,10 +20758,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "60 (1 Unidad)",
@@ -20495,15 +20773,16 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2066246148"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "60 (Combo x2)",
@@ -20514,10 +20793,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "60 (Combo x3)",
@@ -20528,10 +20808,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20580,10 +20861,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 1
+                "views": 1,
+                "visible": true
             },
             {
                 "id": "62",
@@ -20617,7 +20899,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1487292863"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20666,7 +20949,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
@@ -20709,7 +20992,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2278025688"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20756,10 +21040,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 6
+                "views": 6,
+                "visible": true
             },
             {
                 "id": "65",
@@ -20799,7 +21084,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1508934203"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20846,10 +21132,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "7D",
@@ -20880,7 +21167,8 @@ const productsData = [
                                 "cost_price": 20000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -20906,7 +21194,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 12,
@@ -20915,7 +21203,8 @@ const productsData = [
                     "Estantes",
                     "Juguetes"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "48",
@@ -21041,10 +21330,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22
+                "views": 22,
+                "visible": true
             },
             {
                 "id": "1792887338328",
@@ -21236,7 +21526,8 @@ const productsData = [
                                 "price": 9000,
                                 "cost_price": 9000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Un.",
@@ -21249,7 +21540,8 @@ const productsData = [
                                 "price": 17000,
                                 "cost_price": 17000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "4 Un.",
@@ -21262,7 +21554,8 @@ const productsData = [
                                 "price": 33000,
                                 "cost_price": 33000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "6 Un.",
@@ -21275,7 +21568,8 @@ const productsData = [
                                 "price": 47998,
                                 "cost_price": 47998,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21296,9 +21590,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 10000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Un.",
@@ -21311,7 +21606,8 @@ const productsData = [
                                 "price": 18000,
                                 "cost_price": 18000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "4 Un.",
@@ -21324,7 +21620,8 @@ const productsData = [
                                 "price": 35000,
                                 "cost_price": 35000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "6 Un.",
@@ -21337,7 +21634,8 @@ const productsData = [
                                 "price": 50000,
                                 "cost_price": 50000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21360,7 +21658,8 @@ const productsData = [
                                 "price": 11500,
                                 "cost_price": 11500,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Un.",
@@ -21373,7 +21672,8 @@ const productsData = [
                                 "price": 22000,
                                 "cost_price": 22000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "4 Un.",
@@ -21386,7 +21686,8 @@ const productsData = [
                                 "price": 43000,
                                 "cost_price": 43000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "6 Un.",
@@ -21399,7 +21700,8 @@ const productsData = [
                                 "price": 62999,
                                 "cost_price": 62999,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21425,7 +21727,7 @@ const productsData = [
                     "mensulas rusticas",
                     "mensula decorativa"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 1,
                 "paymentConfig": {
@@ -21445,7 +21747,8 @@ const productsData = [
                     "Mesas-madera"
                 ],
                 "rubro": "carpinteria",
-                "category": "Estantes"
+                "category": "Estantes",
+                "visible": true
             },
             {
                 "id": "4C",
@@ -21476,7 +21779,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4960167374"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Un.",
@@ -21494,7 +21798,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4960301854"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21517,7 +21822,8 @@ const productsData = [
                                 "price": 4500,
                                 "cost_price": 4500,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Un.",
@@ -21530,7 +21836,8 @@ const productsData = [
                                 "price": 8500,
                                 "cost_price": 8500,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "4 Un.",
@@ -21543,7 +21850,8 @@ const productsData = [
                                 "price": 17000,
                                 "cost_price": 17000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "6 Un.",
@@ -21554,9 +21862,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21582,7 +21891,7 @@ const productsData = [
                     "mensulas rusticas",
                     "mensula decorativa"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 0,
                 "paymentConfig": {
@@ -21602,7 +21911,8 @@ const productsData = [
                     "Estantes"
                 ],
                 "rubro": "carpinteria",
-                "category": "Estantes"
+                "category": "Estantes",
+                "visible": true
             }
         ]
     },
@@ -21827,7 +22137,8 @@ const productsData = [
                                 "price": 75000,
                                 "cost_price": 50000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21891,7 +22202,7 @@ const productsData = [
                     "cunas de madera",
                     "cunas de pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
                 "views": 1,
                 "paymentConfig": {
@@ -21908,7 +22219,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "74",
@@ -21935,7 +22247,8 @@ const productsData = [
                                 "price": 103500,
                                 "cost_price": 69000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -21993,7 +22306,7 @@ const productsData = [
                     "corral de madera",
                     "corral funcional"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
                 "views": 1,
                 "paymentConfig": {
@@ -22010,7 +22323,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "75",
@@ -22434,7 +22748,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5310445256"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -22459,12 +22774,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795984982901,
+                "last_modified": 1796697430858,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 21
+                "views": 21,
+                "visible": true
             },
             {
                 "id": "1793239693996",
@@ -22505,7 +22821,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5669889579"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -22528,7 +22845,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
                 "visible": true,
@@ -22601,7 +22918,8 @@ const productsData = [
                                 "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": false
+                                "logisticaEnabled": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "Vertical 150 a 200 cm",
@@ -22615,7 +22933,8 @@ const productsData = [
                                 "cost_price": 50000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": false
+                                "logisticaEnabled": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "Inclinada 100 a 150 cm",
@@ -22629,7 +22948,8 @@ const productsData = [
                                 "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "Vertical 100 a 150 cm",
@@ -22643,7 +22963,8 @@ const productsData = [
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "Inclinada 0 a 100 cm",
@@ -22657,7 +22978,8 @@ const productsData = [
                                 "cost_price": 35000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "Vertical 0 a 100 cm",
@@ -22671,7 +22993,8 @@ const productsData = [
                                 "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -22694,7 +23017,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "history": [],
                 "views": 12,
@@ -22704,7 +23027,8 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "order": 3
+                "order": 3,
+                "visible": true
             },
             {
                 "id": "41",
@@ -22780,7 +23104,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 9,
                 "paymentConfig": {
@@ -22801,7 +23125,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 4
+                "order": 4,
+                "visible": true
             },
             {
                 "id": "J1",
@@ -22877,7 +23202,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 2,
                 "paymentConfig": {
@@ -22898,7 +23223,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 5
+                "order": 5,
+                "visible": true
             },
             {
                 "id": "J2",
@@ -22973,7 +23299,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 3,
                 "paymentConfig": {
@@ -22994,7 +23320,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 6
+                "order": 6,
+                "visible": true
             },
             {
                 "id": "81",
@@ -23066,7 +23393,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4772479312"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -23125,7 +23453,7 @@ const productsData = [
                     "muebles de calidad",
                     "diseño artesanal"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "camas-madera-pino",
                 "visible": true,
                 "views": 0,
@@ -23276,7 +23604,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "history": [],
                 "views": 12,
@@ -23285,7 +23613,8 @@ const productsData = [
                     "camas-madera-pino",
                     "muebles"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "92",
@@ -23385,14 +23714,15 @@ const productsData = [
                                     "ml": [
                                         "MLAU3289044905"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "views": 1,
                 "paymentConfig": {
@@ -23410,7 +23740,8 @@ const productsData = [
                     "carpinteria-todos",
                     "muebles"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "4G",
@@ -23450,7 +23781,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3294874194"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -23474,12 +23806,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795985161420,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "1793485821041",
@@ -23520,7 +23853,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5336395874"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -23544,7 +23878,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795985146165,
+                "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
                 "history": [],
                 "visible": true,
@@ -23592,7 +23926,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3378028588"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -23611,7 +23946,7 @@ const productsData = [
                     "chicos",
                     "decoracion"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
                 "views": 17,
                 "paymentConfig": {
@@ -23632,7 +23967,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 0,
-                "price": 35000
+                "price": 35000,
+                "visible": true
             },
             {
                 "id": "C2",
@@ -23666,7 +24002,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1516454739"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -23741,7 +24078,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "views": 2,
@@ -23753,7 +24090,8 @@ const productsData = [
                 "rubro": "carpinteria",
                 "category": "Juguetes",
                 "order": 1,
-                "price": 23000
+                "price": 23000,
+                "visible": true
             },
             {
                 "id": "B4",
@@ -23789,7 +24127,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4772559126"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -23812,11 +24151,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "order": 2,
-                "views": 11
+                "views": 11,
+                "visible": true
             },
             {
                 "id": "4I",
@@ -23893,10 +24233,11 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5
+                "views": 5,
+                "visible": true
             },
             {
                 "id": "4A",
@@ -23928,7 +24269,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3618805830"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "28 Diam x 17 Alto",
@@ -23946,7 +24288,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3610970883"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -23966,7 +24309,7 @@ const productsData = [
                     "torneado",
                     "madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "views": 0,
                 "paymentConfig": {
@@ -23986,7 +24329,8 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "order": 4
+                "order": 4,
+                "visible": true
             },
             {
                 "id": "4E",
@@ -24315,11 +24659,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "order": 5,
-                "views": 8
+                "views": 8,
+                "visible": true
             },
             {
                 "id": "4H",
@@ -24360,7 +24705,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "views": 2,
                 "paymentConfig": {
@@ -24380,7 +24725,8 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "order": 6
+                "order": 6,
+                "visible": true
             },
             {
                 "id": "7D",
@@ -24437,7 +24783,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 12,
@@ -24447,7 +24793,8 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "order": 7
+                "order": 7,
+                "visible": true
             },
             {
                 "id": "B5",
@@ -24473,14 +24820,15 @@ const productsData = [
                                 "price": 60000,
                                 "cost_price": 40000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 6,
                 "paymentConfig": {
@@ -24499,7 +24847,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "order": 8
+                "order": 8,
+                "visible": true
             },
             {
                 "id": "B1",
@@ -24530,7 +24879,9 @@ const productsData = [
                                     "ml": [
                                         "MLA1514956491"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false,
@@ -24570,7 +24921,7 @@ const productsData = [
                     "juguete de madera",
                     "jenga madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 1,
                 "paymentConfig": {
@@ -24591,7 +24942,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 9,
-                "price": 18000
+                "price": 18000,
+                "visible": true
             },
             {
                 "id": "81",
@@ -24663,7 +25015,8 @@ const productsData = [
                                     "ml": [
                                         "MLA3596310578"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "Chica",
@@ -24676,7 +25029,8 @@ const productsData = [
                                 "price": 28000,
                                 "cost_price": 14000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "Mediana",
@@ -24689,7 +25043,8 @@ const productsData = [
                                 "price": 34000,
                                 "cost_price": 17000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "Grande",
@@ -24702,7 +25057,8 @@ const productsData = [
                                 "price": 40000,
                                 "cost_price": 20000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -24724,9 +25080,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "Chica",
@@ -24737,9 +25094,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "Mediana",
@@ -24750,9 +25108,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "Grande",
@@ -24763,9 +25122,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -24873,7 +25233,7 @@ const productsData = [
                     "banquetes",
                     "atriles"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
                 "views": 9,
@@ -24919,14 +25279,15 @@ const productsData = [
                                 "price": 60000,
                                 "cost_price": 40000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 4,
                 "paymentConfig": {
@@ -24945,7 +25306,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "order": 12
+                "order": 12,
+                "visible": true
             },
             {
                 "id": "C3",
@@ -24978,7 +25340,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4284162507"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -25036,7 +25399,7 @@ const productsData = [
                     "muebles de exterior",
                     "muebles de living"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "visible": true,
                 "views": 2,
@@ -25104,7 +25467,8 @@ const productsData = [
                                         "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -25137,7 +25501,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796385797094,
-                "last_modified": 1796600980853,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25146,7 +25510,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 3
             },
             {
                 "id": "EG",
@@ -25194,7 +25559,8 @@ const productsData = [
                                         "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -25227,7 +25593,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796601033500,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25235,7 +25601,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "EH",
@@ -25282,7 +25649,8 @@ const productsData = [
                                         "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
-                                ]
+                                ],
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -25315,7 +25683,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796601043525,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25323,7 +25691,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             }
         ]
     },
@@ -25384,7 +25753,7 @@ const productsData = [
                     "chicos",
                     "decoracion"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
                 "views": 17,
                 "paymentConfig": {
@@ -25405,7 +25774,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 0,
-                "price": 35000
+                "price": 35000,
+                "visible": true
             },
             {
                 "id": "B4",
@@ -25464,11 +25834,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "order": 1,
-                "views": 11
+                "views": 11,
+                "visible": true
             },
             {
                 "id": "B5",
@@ -25501,7 +25872,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 6,
                 "paymentConfig": {
@@ -25520,7 +25891,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "order": 2
+                "order": 2,
+                "visible": true
             },
             {
                 "id": "B6",
@@ -25553,7 +25925,7 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "views": 4,
                 "paymentConfig": {
@@ -25572,7 +25944,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "order": 3
+                "order": 3,
+                "visible": true
             },
             {
                 "id": "28",
@@ -25652,7 +26025,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796385797094,
-                "last_modified": 1796600980853,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -25661,7 +26034,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 3
             }
         ]
     },
@@ -25864,7 +26238,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -25877,7 +26251,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -25890,7 +26264,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             },
@@ -25903,7 +26277,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false
                             }
@@ -26013,7 +26387,7 @@ const productsData = [
                     "banquetes",
                     "atriles"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "visible": true,
                 "views": 9,
@@ -26108,7 +26482,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2083657243"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26140,7 +26515,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "history": [
                     {
@@ -26149,7 +26524,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2083657243)"
                     }
                 ],
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "1792887338350",
@@ -26187,7 +26563,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26221,7 +26598,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26255,7 +26633,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26289,7 +26668,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26321,7 +26701,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Mesas-madera",
                 "history": [
                     {
@@ -26330,7 +26710,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3936801982)"
                     }
                 ],
-                "views": 23
+                "views": 23,
+                "visible": true
             }
         ]
     },
@@ -26383,7 +26764,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3980462508"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26459,11 +26841,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 13
+                "views": 13,
+                "visible": true
             },
             {
                 "id": "1792887338335",
@@ -26499,7 +26882,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2164674452"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26531,7 +26915,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -26541,7 +26925,8 @@ const productsData = [
                     }
                 ],
                 "views": 4,
-                "order": 1
+                "order": 1,
+                "visible": true
             },
             {
                 "id": "D2",
@@ -26629,7 +27014,8 @@ const productsData = [
                                     "ml": [
                                         "MLA3946285696"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26661,7 +27047,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -26671,7 +27057,8 @@ const productsData = [
                     }
                 ],
                 "views": 1,
-                "order": 3
+                "order": 3,
+                "visible": true
             },
             {
                 "id": "1792887338342",
@@ -26707,7 +27094,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1475679709"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26739,7 +27127,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -26749,7 +27137,8 @@ const productsData = [
                     }
                 ],
                 "views": 5,
-                "order": 4
+                "order": 4,
+                "visible": true
             },
             {
                 "id": "D3",
@@ -26827,7 +27216,9 @@ const productsData = [
                                 "highlight": false,
                                 "price": 55000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -26851,7 +27242,9 @@ const productsData = [
                                 "highlight": false,
                                 "price": 85000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3,
+                                "cost_price": 0
                             }
                         ],
                         "hidden": false
@@ -26889,7 +27282,7 @@ const productsData = [
                     "papelera de madera",
                     "papelera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 7,
                 "paymentConfig": {
@@ -26907,7 +27300,8 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "order": 6
+                "order": 6,
+                "visible": true
             },
             {
                 "id": "E1",
@@ -26932,14 +27326,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2413115814"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -26950,14 +27345,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416052694"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -26968,14 +27364,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416026574"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -26997,14 +27394,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3974458202"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "(2 Unidad)",
@@ -27015,9 +27413,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "(3 Unidad)",
@@ -27028,9 +27427,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27052,14 +27452,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true,
+                                "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3755092617"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -27070,9 +27471,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false,
+                                "weight": 3
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -27083,9 +27485,10 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": false,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27152,7 +27555,7 @@ const productsData = [
                     "piso jardin",
                     "deck jardin"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 13,
                 "paymentConfig": {
@@ -27171,7 +27574,8 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "order": 7
+                "order": 7,
+                "visible": true
             },
             {
                 "id": "E2",
@@ -27195,14 +27599,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3454515164"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Unidades",
@@ -27213,14 +27618,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3466094368"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "3 Unidades",
@@ -27231,14 +27637,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3459333947"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27259,14 +27666,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1483178333"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x2)",
@@ -27277,14 +27685,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2415999608"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x3)",
@@ -27295,14 +27704,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2169149306"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27323,14 +27733,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2308177372"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x2)",
@@ -27341,14 +27752,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416155916"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x3)",
@@ -27359,14 +27771,15 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": "",
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
                                 "external_ids": {
                                     "ml": [
                                         "MLA2416156026"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27389,7 +27802,8 @@ const productsData = [
                                 "price": 20000,
                                 "cost_price": 20000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "2 Unidades",
@@ -27402,7 +27816,8 @@ const productsData = [
                                 "price": 38000,
                                 "cost_price": 38000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "3 Unidades",
@@ -27415,7 +27830,8 @@ const productsData = [
                                 "price": 55000,
                                 "cost_price": 55000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27482,7 +27898,7 @@ const productsData = [
                     "piso jardin",
                     "deck jardin"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "views": 5,
                 "paymentConfig": {
@@ -27501,7 +27917,8 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "order": 8
+                "order": 8,
+                "visible": true
             },
             {
                 "id": "1792887338333",
@@ -27525,7 +27942,11 @@ const productsData = [
                                     "ml": [
                                         "MLA3322888876"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "showPrice": true,
+                                "cost_price": 0,
+                                "hidden": false
                             }
                         ]
                     }
@@ -27539,7 +27960,7 @@ const productsData = [
                     "macetas",
                     "madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "optional_variant": null,
                 "primaryCatId": "jardin-patio",
                 "history": [
@@ -27567,7 +27988,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "subcategoria": "decks-macetas",
-                "order": 9
+                "order": 9,
+                "visible": true
             },
             {
                 "id": "1792887338338",
@@ -27605,7 +28027,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2149413391"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27636,7 +28059,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -27646,7 +28069,8 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 5
+                "views": 6,
+                "visible": true
             },
             {
                 "id": "1792887338345",
@@ -27684,7 +28108,8 @@ const productsData = [
                                     "ml": [
                                         "MLA3941452422"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -27715,7 +28140,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "jardin-patio",
                 "history": [
                     {
@@ -27725,7 +28150,8 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 1
+                "views": 1,
+                "visible": true
             }
         ]
     },
@@ -27768,7 +28194,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4328185506"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false,
@@ -27827,7 +28254,7 @@ const productsData = [
                     "vajilla de algarrobo",
                     "plato rustico"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "views": 2,
                 "paymentConfig": {
@@ -27847,7 +28274,8 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "G2",
@@ -27978,7 +28406,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU4305469806"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -28053,10 +28482,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "history": [],
-                "views": 16
+                "views": 16,
+                "visible": true
             },
             {
                 "id": "1792887338352",
@@ -28080,7 +28510,11 @@ const productsData = [
                                     "ml": [
                                         "MLA3993235002"
                                     ]
-                                }
+                                },
+                                "weight": 3,
+                                "showPrice": true,
+                                "cost_price": 0,
+                                "hidden": false
                             }
                         ]
                     }
@@ -28097,7 +28531,7 @@ const productsData = [
                     "redonda",
                     "calada"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "optional_variant": null,
                 "primaryCatId": "productos-algarrobo",
                 "history": [
@@ -28124,7 +28558,8 @@ const productsData = [
                     "productos-algarrobo"
                 ],
                 "rubro": "carpinteria",
-                "subcategoria": "platos-asado"
+                "subcategoria": "platos-asado",
+                "visible": true
             }
         ]
     },
@@ -28178,7 +28613,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5782902933"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ]
                     }
@@ -28189,7 +28625,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445
+                "last_modified": 1796697430858
             },
             {
                 "id": "1794021585691",
@@ -28231,7 +28667,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5782447121"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ]
                     }
@@ -28242,7 +28679,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1795719905445
+                "last_modified": 1796697430858
             },
             {
                 "id": "42",
@@ -28383,7 +28820,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [
                     {
@@ -28398,7 +28835,8 @@ const productsData = [
                     }
                 ],
                 "views": 11,
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "44",
@@ -28441,7 +28879,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1508818173"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -28502,11 +28941,12 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 6
+                "views": 6,
+                "visible": true
             },
             {
                 "id": "4A",
@@ -28576,7 +29016,7 @@ const productsData = [
                     "torneado",
                     "madera"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "views": 0,
                 "paymentConfig": {
@@ -28595,7 +29035,8 @@ const productsData = [
                     "Juguetes",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "JC",
@@ -28634,7 +29075,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5309185446"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -28659,12 +29101,13 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795905678950,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 3
+                "views": 3,
+                "visible": true
             },
             {
                 "id": "G8",
@@ -28705,7 +29148,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5146280044"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "30 Cm",
@@ -28716,7 +29160,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 9000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -28731,7 +29175,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5146287732"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "50 cm",
@@ -28742,7 +29187,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 12000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -28757,7 +29202,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5145970482"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -28787,7 +29233,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "views": 4,
@@ -28795,7 +29241,8 @@ const productsData = [
                     "carpinteria-todos",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "G9",
@@ -28821,7 +29268,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -28836,7 +29283,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU5145322972"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -28866,7 +29314,7 @@ const productsData = [
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
                 "views": 7,
@@ -28875,7 +29323,8 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "price": 17500
+                "price": 17500,
+                "visible": true
             },
             {
                 "id": "G1",
@@ -28968,7 +29417,7 @@ const productsData = [
                     "vajilla de algarrobo",
                     "plato rustico"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "views": 2,
                 "paymentConfig": {
@@ -28988,7 +29437,8 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "G2",
@@ -29194,10 +29644,11 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "productos-algarrobo",
                 "history": [],
-                "views": 16
+                "views": 16,
+                "visible": true
             },
             {
                 "id": "25",
@@ -29284,7 +29735,7 @@ const productsData = [
                     "guarda botellas",
                     "guarda vinos"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430857,
                 "primaryCatId": "Vinotecas",
                 "visible": true,
                 "views": 12,
@@ -29343,7 +29794,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 78600,
+                                "price": 68000,
                                 "cost_price": 34000,
                                 "legend": "",
                                 "showPrice": true,
@@ -29393,7 +29844,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 9,
                 "paymentConfig": {
@@ -29413,7 +29864,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "J1",
@@ -29439,7 +29891,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 74000,
+                                "price": 64000,
                                 "cost_price": 32000,
                                 "legend": "",
                                 "showPrice": true,
@@ -29489,7 +29941,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 2,
                 "paymentConfig": {
@@ -29509,7 +29961,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             },
             {
                 "id": "J2",
@@ -29534,7 +29987,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 83200,
+                                "price": 72000,
                                 "cost_price": 36000,
                                 "legend": "",
                                 "showPrice": true,
@@ -29584,7 +30037,7 @@ const productsData = [
                     "baulera de madera",
                     "baulera pino"
                 ],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
                 "views": 3,
                 "paymentConfig": {
@@ -29604,7 +30057,8 @@ const productsData = [
                     "camas-madera-pino",
                     "cajones-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true
             }
         ]
     },
@@ -29641,12 +30095,13 @@ const productsData = [
                                 "price": 450000,
                                 "stock": 0,
                                 "showPrice": true,
-                                "weight": 2.5,
+                                "weight": 3,
                                 "external_ids": {
                                     "ml": [
                                         "MLAU3923567631"
                                     ]
-                                }
+                                },
+                                "hidden": false
                             }
                         ]
                     }
@@ -29712,7 +30167,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796408685845,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Podios",
                 "views": 3,
                 "stock": 0,
@@ -29748,7 +30203,8 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 450000
+                "price": 450000,
+                "visible": true
             },
             {
                 "id": "H2",
@@ -29785,7 +30241,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2235353348"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -29828,7 +30285,7 @@ const productsData = [
                     "podios individuales",
                     "podios de madera"
                 ],
-                "last_modified": 1796408685845,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Podios",
                 "views": 5,
                 "stock": 0,
@@ -29859,7 +30316,8 @@ const productsData = [
                     "Podios"
                 ],
                 "rubro": "carpinteria",
-                "price": 300000
+                "price": 300000,
+                "visible": true
             },
             {
                 "id": "H3",
@@ -29897,7 +30355,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2351358716"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 40 x 30",
@@ -29920,7 +30379,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2242326346"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             },
                             {
                                 "medida": "80 x 40 x 20",
@@ -29943,7 +30403,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2351255318"
                                     ]
-                                }
+                                },
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30001,7 +30462,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796063324635,
+                "last_modified": 1796697430858,
                 "primaryCatId": "Podios",
                 "history": [
                     {
@@ -30026,7 +30487,8 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 8
+                "views": 8,
+                "visible": true
             }
         ]
     },
@@ -30099,7 +30561,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 14,
@@ -30107,7 +30569,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             },
             {
                 "id": "L2",
@@ -30133,7 +30596,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 250000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true
@@ -30161,7 +30624,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 1,
@@ -30169,7 +30632,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             },
             {
                 "id": "L3",
@@ -30223,7 +30687,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "visible": true,
@@ -30286,7 +30750,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 7,
@@ -30294,7 +30758,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             }
         ]
     },
@@ -30333,7 +30798,8 @@ const productsData = [
                                 "cost_price": 123500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30358,7 +30824,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 14,
@@ -30366,7 +30832,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             },
             {
                 "id": "L2",
@@ -30392,10 +30859,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 250000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30420,7 +30888,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 1,
@@ -30428,7 +30896,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             },
             {
                 "id": "L3",
@@ -30457,7 +30926,8 @@ const productsData = [
                                 "cost_price": 390000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30482,7 +30952,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "visible": true,
@@ -30520,7 +30990,8 @@ const productsData = [
                                 "cost_price": 599000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30545,7 +31016,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-21-mu7q9i7y",
                 "history": [],
                 "views": 7,
@@ -30553,7 +31024,8 @@ const productsData = [
                     "electricidad-todos",
                     "cat-21-mu7q9i7y"
                 ],
-                "rubro": "electricidad"
+                "rubro": "electricidad",
+                "visible": true
             }
         ]
     },
@@ -30588,7 +31060,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true
@@ -30628,7 +31100,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-23-mu93q76a",
                 "history": [],
                 "views": 1,
@@ -30636,7 +31108,8 @@ const productsData = [
                     "herrajes-todos",
                     "cat-23-mu93q76a"
                 ],
-                "rubro": "herrajes"
+                "rubro": "herrajes",
+                "visible": true
             }
         ]
     },
@@ -30671,10 +31144,11 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17000,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             },
                             {
                                 "medida": "500 un",
@@ -30688,7 +31162,8 @@ const productsData = [
                                 "cost_price": 17000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "weight": 3
                             }
                         ],
                         "hidden": false
@@ -30711,7 +31186,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1796697430858,
                 "primaryCatId": "cat-23-mu93q76a",
                 "history": [],
                 "views": 1,
@@ -30719,7 +31194,8 @@ const productsData = [
                     "herrajes-todos",
                     "cat-23-mu93q76a"
                 ],
-                "rubro": "herrajes"
+                "rubro": "herrajes",
+                "visible": true
             }
         ]
     }

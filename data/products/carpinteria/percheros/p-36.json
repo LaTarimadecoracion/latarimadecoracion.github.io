@@ -176,11 +176,12 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Percheros",
   "history": [],
   "price": 24000,
   "views": 5,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Percheros"

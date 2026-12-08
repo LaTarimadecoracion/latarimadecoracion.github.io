@@ -27,7 +27,8 @@
             "ml": [
               "MLA1241768126"
             ]
-          }
+          },
+          "cost_price": 0
         }
       ],
       "hidden": false
@@ -72,7 +73,7 @@
     "protector cuna",
     "barandas de pino"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Barandas",
   "views": 10,
   "paymentConfig": {
@@ -90,5 +91,6 @@
     "carpinteria-todos",
     "Barandas"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

@@ -48,7 +48,7 @@
     "chicos",
     "decoracion"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "sillas-sillones",
   "views": 17,
   "paymentConfig": {
@@ -68,5 +68,6 @@
     "sillas-sillones"
   ],
   "rubro": "carpinteria",
-  "price": 35000
+  "price": 35000,
+  "visible": true
 }

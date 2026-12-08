@@ -43,7 +43,8 @@
             "ml": [
               "MLA2107815138"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -110,12 +111,13 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795905637206,
+  "last_modified": 1796697430858,
   "primaryCatId": "Organizadores",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 5,
+  "visible": true,
   "categories": [
     "Organizadores"
   ]

@@ -35,7 +35,8 @@
             "ml": [
               "MLAU3866210927"
             ]
-          }
+          },
+          "weight": 3
         },
         {
           "medida": "70 x 28 x 12 cm",
@@ -54,7 +55,8 @@
             "ml": [
               "MLAU3876890188"
             ]
-          }
+          },
+          "weight": 3
         },
         {
           "medida": "60 x 28 x 9",
@@ -73,7 +75,8 @@
             "ml": [
               "MLAU3658086641"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -118,11 +121,12 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Steps",
   "history": [],
   "rubro": "carpinteria",
   "views": 10,
+  "visible": true,
   "categories": [
     "Steps"
   ]

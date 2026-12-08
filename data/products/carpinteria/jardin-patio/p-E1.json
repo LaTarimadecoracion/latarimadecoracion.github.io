@@ -21,9 +21,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2413115814"
@@ -39,9 +39,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416052694"
@@ -57,9 +57,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416026574"
@@ -86,9 +86,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3974458202"
@@ -104,9 +104,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         },
         {
           "medida": "(3 Unidad)",
@@ -117,9 +117,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         }
       ],
       "hidden": false
@@ -141,9 +141,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3755092617"
@@ -159,9 +159,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         },
         {
           "medida": "(Combo x3)",
@@ -172,9 +172,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         }
       ],
       "hidden": false
@@ -241,7 +241,7 @@
     "piso jardin",
     "deck jardin"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "jardin-patio",
   "views": 13,
   "paymentConfig": {
@@ -259,5 +259,6 @@
     "carpinteria-todos",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

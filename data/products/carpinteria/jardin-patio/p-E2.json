@@ -20,7 +20,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -38,7 +38,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -56,7 +56,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -84,7 +84,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -102,7 +102,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -120,7 +120,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -148,7 +148,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -166,7 +166,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -184,7 +184,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -307,7 +307,7 @@
     "piso jardin",
     "deck jardin"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "jardin-patio",
   "views": 5,
   "paymentConfig": {
@@ -325,5 +325,6 @@
     "carpinteria-todos",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

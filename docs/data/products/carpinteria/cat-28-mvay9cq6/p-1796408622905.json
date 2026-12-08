@@ -15,7 +15,7 @@
       "MLAU5309079417"
     ]
   },
-  "last_modified": 1796408664828,
+  "last_modified": 1796697430857,
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
@@ -48,5 +48,6 @@
     }
   ],
   "price": 33000,
+  "views": 0,
   "rubro": "carpinteria"
 }

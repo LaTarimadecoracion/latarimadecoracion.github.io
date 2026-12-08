@@ -20,7 +20,11 @@
             "ml": [
               "MLA3993235002"
             ]
-          }
+          },
+          "weight": 3,
+          "showPrice": true,
+          "cost_price": 0,
+          "hidden": false
         }
       ]
     }
@@ -37,7 +41,7 @@
     "redonda",
     "calada"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "optional_variant": null,
   "primaryCatId": "productos-algarrobo",
   "history": [
@@ -63,5 +67,6 @@
     "productos-algarrobo"
   ],
   "rubro": "carpinteria",
-  "subcategoria": "platos-asado"
+  "subcategoria": "platos-asado",
+  "visible": true
 }

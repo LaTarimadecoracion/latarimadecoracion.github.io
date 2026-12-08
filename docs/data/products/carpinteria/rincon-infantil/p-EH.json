@@ -75,7 +75,7 @@
     }
   ],
   "createdAt": 1796386281895,
-  "last_modified": 1796601043525,
+  "last_modified": 1796697430858,
   "primaryCatId": "Juguetes",
   "categories": [
     "carpinteria-todos",
@@ -83,5 +83,6 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "views": 1
 }

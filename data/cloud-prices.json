@@ -1,7 +1,161 @@
 {
-  "updatedAt": 1796601044898,
+  "updatedAt": 1796697430951,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
+    "21": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Tintado::5 Vinos": {
+          "price": 100000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "5 Vinos": {
+          "price": 100000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "22": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Tintado::9 Vinos": {
+          "price": 135000,
+          "cost_price": 27000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "9 Vinos": {
+          "price": 135000,
+          "cost_price": 27000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "23": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Tintado::13 Vinos": {
+          "price": 150000,
+          "cost_price": 31000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "13 Vinos": {
+          "price": 150000,
+          "cost_price": 31000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "24": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Wengue::17 Vinos": {
+          "price": 160000,
+          "cost_price": 36000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "17 Vinos": {
+          "price": 160000,
+          "cost_price": 36000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "25": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 25000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::bodega 6 Vinos": {
+          "price": 25000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "bodega 6 Vinos": {
+          "price": 25000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "26": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::6 Vinos": {
+          "price": 25000,
+          "cost_price": 5000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "6 Vinos": {
+          "price": 25000,
+          "cost_price": 5000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "27": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 35000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::12 Vinos": {
+          "price": 35000,
+          "cost_price": 7000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "12 Vinos": {
+          "price": 35000,
+          "cost_price": 7000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
     "28": {
       "price": 0,
       "variants": {
@@ -18,292 +172,1879 @@
           "hidden": false
         }
       },
-      "updatedAt": 1796600980853,
+      "updatedAt": 1796697430858,
       "visible": true,
       "hasRootPrice": false,
       "cost_price": 0,
       "showPrice": true
     },
+    "31": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::1 Unidad": {
+          "price": 60000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "1 Unidad": {
+          "price": 60000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::2 Unidad": {
+          "price": 35000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "2 Unidad": {
+          "price": 35000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "32": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::1 Unidad": {
+          "price": 60000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "1 Unidad": {
+          "price": 60000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::2 Unidad": {
+          "price": 39000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "2 Unidad": {
+          "price": 39000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "33": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Rustico 5 Ganchos": {
+          "price": 35000,
+          "cost_price": 12500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Rustico 5 Ganchos": {
+          "price": 35000,
+          "cost_price": 12500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "34": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::3 Ganchos": {
+          "price": 30000,
+          "cost_price": 10500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "3 Ganchos": {
+          "price": 30000,
+          "cost_price": 10500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "35": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 30000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::x 5": {
+          "price": 30000,
+          "cost_price": 9500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "x 5": {
+          "price": 30000,
+          "cost_price": 9500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "36": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 24000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::x 3": {
+          "price": 24000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "x 3": {
+          "price": 24000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "37": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 23000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::5 Ganchitos": {
+          "price": 23000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "5 Ganchitos": {
+          "price": 23000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "38": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 24000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::6 Ganchitos": {
+          "price": 24000,
+          "cost_price": 8500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "6 Ganchitos": {
+          "price": 24000,
+          "cost_price": 8500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "39": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::3 Ganchos": {
+          "price": 19000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "3 Ganchos": {
+          "price": 19000,
+          "cost_price": 7500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::5 Ganchos": {
+          "price": 15000,
+          "cost_price": 7500,
+          "showPrice": false,
+          "hidden": false
+        },
+        "5 Ganchos": {
+          "price": 15000,
+          "cost_price": 7500,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::7 Ganchos": {
+          "price": 15000,
+          "cost_price": 7500,
+          "showPrice": false,
+          "hidden": false
+        },
+        "7 Ganchos": {
+          "price": 15000,
+          "cost_price": 7500,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "41": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::80 x 40 x 40 cm": {
+          "price": 68000,
+          "cost_price": 34000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 40 x 40 cm": {
+          "price": 68000,
+          "cost_price": 34000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "42": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 17500,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::30 x 30 x 10 cm": {
+          "price": 17500,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30 x 10 cm": {
+          "price": 17500,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::30 x 60 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 60 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::34 x 34 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "34 x 34 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::34 x 60 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "34 x 60 x 10 cm": {
+          "price": 11000,
+          "cost_price": 2500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "44": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Chico": {
+          "price": 13000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Chico": {
+          "price": 13000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "45": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Único": {
+          "price": 30000,
+          "cost_price": 30000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Único": {
+          "price": 30000,
+          "cost_price": 30000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "46": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::60 x 45 x 30 cm": {
+          "price": 30000,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 45 x 30 cm": {
+          "price": 30000,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "48": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Único": {
+          "price": 75000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Único": {
+          "price": 75000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "49": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Único": {
+          "price": 9000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Único": {
+          "price": 9000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
     "51": {
       "price": 0,
       "variants": {
         "Natural::200 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "200 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::190 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "190 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::140 x 45 cm": {
-          "price": 40000
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "140 x 45 cm": {
-          "price": 40000
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::110 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "110 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::100 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "100 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::90 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "90 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::80 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "80 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::70 x 45 cm": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "70 x 45 cm": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::60 x 45 cm": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "60 x 45 cm": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::110 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::100 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::90 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::80 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::70 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::60 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::110 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::100 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::90 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::80 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::70 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::60 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "52": {
       "price": 0,
       "variants": {
         "Natural::200 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "200 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::190 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "190 x 45 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::140 x 45 cm": {
-          "price": 40000
+          "price": 40000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "140 x 45 cm": {
-          "price": 40000
+          "price": 40000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::110 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "110 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::100 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "100 x 45 cm": {
-          "price": 30000
+          "price": 30000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::90 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "90 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::80 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "80 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::70 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "70 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::60 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "60 x 45 cm": {
-          "price": 27000
+          "price": 27000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::110 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::100 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::90 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::80 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::70 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanca::60 x 45 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::110 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::100 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::90 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::80 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::70 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::60 x 45 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "53": {
       "price": 0,
       "variants": {
         "Natural::200 x 60 cm": {
-          "price": 85000
+          "price": 85000,
+          "cost_price": 85000,
+          "showPrice": true,
+          "hidden": false
         },
         "200 x 60 cm": {
-          "price": 85000
+          "price": 85000,
+          "cost_price": 85000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::190 x 60 cm": {
-          "price": 85000
+          "price": 85000,
+          "cost_price": 85000,
+          "showPrice": true,
+          "hidden": false
         },
         "190 x 60 cm": {
-          "price": 85000
+          "price": 85000,
+          "cost_price": 85000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::140 x 60 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "140 x 60 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::110 x 60 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "110 x 60 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::70 x 60 cm": {
-          "price": 35000
+          "price": 35000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "70 x 60 cm": {
-          "price": 35000
+          "price": 35000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanco::110 x 60 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanco::70 x 60 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
+    },
+    "54": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::200 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "200 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::190 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "190 x 45 cm": {
+          "price": 75000,
+          "cost_price": 65000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::140 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "140 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::130 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "130 x 45 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::110 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "110 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::100 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::90 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "90 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::80 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::70 x 45 cm": {
+          "price": 40000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "70 x 45 cm": {
+          "price": 40000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Barnizado::110 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Barnizado::100 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Barnizado::90 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Barnizado::80 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Blanca::110 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Blanca::100 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Blanca::90 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Blanca::80 x 45 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     },
     "55": {
       "price": 0,
       "variants": {
         "Natural::140 x 60 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "140 x 60 cm": {
-          "price": 60000
+          "price": 60000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::110 x 60 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "110 x 60 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Natural::70 x 60 cm": {
-          "price": 35000
+          "price": 35000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "70 x 60 cm": {
-          "price": 35000
+          "price": 35000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::140 x 60 cm": {
-          "price": 70000
+          "price": 70000,
+          "cost_price": 70000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::110 x 60 cm": {
-          "price": 55000
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
         },
         "Barnizado::70 x 60 cm": {
-          "price": 45000
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanco::110 x 60 cm": {
-          "price": 75000
+          "price": 75000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Blanco::70 x 60 cm": {
-          "price": 75000
+          "price": 75000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
+    },
+    "56": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::170 x 55 cm": {
+          "price": 0,
+          "cost_price": 10000,
+          "showPrice": false,
+          "hidden": false
+        },
+        "170 x 55 cm": {
+          "price": 0,
+          "cost_price": 10000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "57": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::45 x 60 cm": {
+          "price": 15000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 60 cm": {
+          "price": 15000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "58": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::45 x 60 cm": {
+          "price": 15000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 60 cm": {
+          "price": 15000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "59": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::35 x 60 cm": {
+          "price": 11000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "35 x 60 cm": {
+          "price": 11000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "62": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Combo": {
+          "price": 22000,
+          "cost_price": 11000,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Combo": {
+          "price": 22000,
+          "cost_price": 11000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "63": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::100 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "100 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::100 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "100 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::100 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "100 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::80 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "80 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::80 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "80 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::80 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "80 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::60 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "60 (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::60 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "60 (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Natural::60 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "60 (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "64": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Combo x3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Combo x3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "65": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Combo x3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Combo x3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "67": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::20 x 60 cm": {
+          "price": 6800,
+          "cost_price": 1458,
+          "showPrice": true,
+          "hidden": false
+        },
+        "20 x 60 cm": {
+          "price": 6800,
+          "cost_price": 1458,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::20 x 80 cm": {
+          "price": 9000,
+          "cost_price": 1944,
+          "showPrice": true,
+          "hidden": false
+        },
+        "20 x 80 cm": {
+          "price": 9000,
+          "cost_price": 1944,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::20 x 100 cm": {
+          "price": 11300,
+          "cost_price": 2431,
+          "showPrice": true,
+          "hidden": false
+        },
+        "20 x 100 cm": {
+          "price": 11300,
+          "cost_price": 2431,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::30 x 60 cm": {
+          "price": 10100,
+          "cost_price": 2188,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 60 cm": {
+          "price": 10100,
+          "cost_price": 2188,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::30 x 80 cm": {
+          "price": 13500,
+          "cost_price": 2917,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 80 cm": {
+          "price": 13500,
+          "cost_price": 2917,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::30 x 100 cm": {
+          "price": 16800,
+          "cost_price": 3646,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 100 cm": {
+          "price": 16800,
+          "cost_price": 3646,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "68": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::50 x 100 cm": {
+          "price": 31900,
+          "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 100 cm": {
+          "price": 31900,
+          "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::60 x 120 cm": {
+          "price": 45800,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 120 cm": {
+          "price": 45800,
+          "cost_price": 23500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::60 x 140 cm": {
+          "price": 53400,
+          "cost_price": 27500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 140 cm": {
+          "price": 53400,
+          "cost_price": 27500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::70 x 140 cm": {
+          "price": 62300,
+          "cost_price": 32000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "70 x 140 cm": {
+          "price": 62300,
+          "cost_price": 32000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "69": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::A Medida": {
+          "price": 0,
+          "cost_price": 2000,
+          "showPrice": false,
+          "hidden": false
+        },
+        "A Medida": {
+          "price": 0,
+          "cost_price": 2000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "73": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Unida medida": {
+          "price": 75000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Unida medida": {
+          "price": 75000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "74": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Eco Revatible": {
+          "price": 103500,
+          "cost_price": 69000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Eco Revatible": {
+          "price": 103500,
+          "cost_price": 69000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "79": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::80 cm": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 cm": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "91": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Inclinada 150 a 200 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Inclinada 150 a 200 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Vertical 150 a 200 cm": {
+          "price": 50000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Vertical 150 a 200 cm": {
+          "price": 50000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Inclinada 100 a 150 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Inclinada 100 a 150 cm": {
+          "price": 45000,
+          "cost_price": 45000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Vertical 100 a 150 cm": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Vertical 100 a 150 cm": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Inclinada 0 a 100 cm": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Inclinada 0 a 100 cm": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Vertical 0 a 100 cm": {
+          "price": 30000,
+          "cost_price": 30000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Vertical 0 a 100 cm": {
+          "price": 30000,
+          "cost_price": 30000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "93": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::124 × 244 cm (18 mm)": {
+          "price": 0,
+          "cost_price": 35000,
+          "showPrice": false,
+          "hidden": false
+        },
+        "124 × 244 cm (18 mm)": {
+          "price": 0,
+          "cost_price": 35000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "94": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::124 × 244 cm (18 mm)": {
+          "price": 0,
+          "cost_price": 40000,
+          "showPrice": false,
+          "hidden": false
+        },
+        "124 × 244 cm (18 mm)": {
+          "price": 0,
+          "cost_price": 40000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "95": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Fenólico 18mm::Grande Oficial (50 × 60 × 75 cm)": {
+          "price": 72000,
+          "cost_price": 22000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Grande Oficial (50 × 60 × 75 cm)": {
+          "price": 72000,
+          "cost_price": 22000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Fenólico 18mm::Mediano (40 × 50 × 60 cm)": {
+          "price": 58000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Mediano (40 × 50 × 60 cm)": {
+          "price": 58000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Fenólico 18mm::Chico (30 × 40 × 50 cm)": {
+          "price": 42000,
+          "cost_price": 12000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Chico (30 × 40 × 50 cm)": {
+          "price": 42000,
+          "cost_price": 12000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Fenólico 18mm::A Medida Especial": {
+          "price": 72000,
+          "cost_price": 22000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "A Medida Especial": {
+          "price": 72000,
+          "cost_price": 22000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     },
     "H1": {
       "price": 450000,
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Negro::Grande": {
+          "price": 450000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Grande": {
+          "price": 450000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     },
     "H2": {
-      "price": 350000,
-      "updatedAt": 1796408686131
+      "price": 300000,
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Único combo": {
+          "price": 300000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Único combo": {
+          "price": 300000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     },
     "EG": {
       "price": 0,
@@ -321,7 +2062,7 @@
           "hidden": false
         }
       },
-      "updatedAt": 1796601033500,
+      "updatedAt": 1796697430858,
       "visible": true,
       "hasRootPrice": false,
       "cost_price": 0,
@@ -343,7 +2084,7 @@
           "hidden": false
         }
       },
-      "updatedAt": 1796601043525,
+      "updatedAt": 1796697430858,
       "visible": true,
       "hasRootPrice": false,
       "cost_price": 0,
@@ -353,61 +2094,1957 @@
       "price": 33000,
       "variants": {
         "Estándar::Estándar": {
-          "price": 33000
+          "price": 33000,
+          "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 33000
+          "price": 33000,
+          "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "1792123134173": {
       "price": 31000,
       "variants": {
         "Estándar::Estándar": {
-          "price": 31000
+          "price": 31000,
+          "cost_price": 15500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 31000
+          "price": 31000,
+          "cost_price": 15500,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "1792154576619": {
       "price": 28000,
       "variants": {
         "Estándar::Estándar": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 11500,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 28000
+          "price": 28000,
+          "cost_price": 11500,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "S3": {
       "price": 25000,
       "variants": {
         "Estándar::Estándar": {
-          "price": 25000
+          "price": 25000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         },
         "Estándar": {
-          "price": 25000
+          "price": 25000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
     },
     "1792887338334": {
       "price": 23000,
       "variants": {
         "Único::Pizzaron x3": {
-          "price": 23000
+          "price": 23000,
+          "cost_price": 20500,
+          "showPrice": true,
+          "hidden": false
         },
         "Pizzaron x3": {
-          "price": 23000
+          "price": 23000,
+          "cost_price": 20500,
+          "showPrice": true,
+          "hidden": false
         }
       },
-      "updatedAt": 1796408686131
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "cost_price": 0,
+      "showPrice": true
+    },
+    "4I": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Percherito::Alto 110 cm": {
+          "price": 42000,
+          "cost_price": 42000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Alto 110 cm": {
+          "price": 42000,
+          "cost_price": 42000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "A1": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::120 x 60 x 20 cm": {
+          "price": 80000,
+          "cost_price": 80000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "120 x 60 x 20 cm": {
+          "price": 80000,
+          "cost_price": 80000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::70 x 28 x 12 cm": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "70 x 28 x 12 cm": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::60 x 28 x 9": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 28 x 9": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "A2": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "30x28x9 cm::30x28x9 cm": {
+          "price": 15000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30x28x9 cm": {
+          "price": 15000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30x28x16 cm::30x28x16 cm": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30x28x23 cm::30x28x23 cm": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "A3": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "40x28x9 cm::40x28x9 cm": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40x28x9 cm": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40x28x16 cm::40x28x16 cm": {
+          "price": 24000,
+          "cost_price": 24000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40x28x23 cm::40x28x23 cm": {
+          "price": 32000,
+          "cost_price": 32000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40x28x30 cm::40x28x30 cm": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "A4": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "50x28x9 cm::50x28x9 cm": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50x28x9 cm": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50x28x16 cm::50x28x16 cm": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50x28x23 cm::50x28x23 cm": {
+          "price": 31000,
+          "cost_price": 31000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50x50x9 cm::50x50x9 cm": {
+          "price": 32000,
+          "cost_price": 32000,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338329": {
+      "updatedAt": 1796697430857,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::var_0": {
+          "price": 55000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "var_0": {
+          "price": 55000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338332": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::var_0": {
+          "price": 30000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "var_0": {
+          "price": 30000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1794021715927": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 33000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 33000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "9K": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Natural": {
+          "price": 33000,
+          "cost_price": 23000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural": {
+          "price": 33000,
+          "cost_price": 23000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338354": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::4 Unidades": {
+          "price": 88000,
+          "cost_price": 88000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "4 Unidades": {
+          "price": 88000,
+          "cost_price": 88000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "J1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::60 x 40 x 40 cm": {
+          "price": 64000,
+          "cost_price": 32000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 40 x 40 cm": {
+          "price": 64000,
+          "cost_price": 32000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "J2": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::100 x 40 x 40 cm": {
+          "price": 72000,
+          "cost_price": 36000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 x 40 x 40 cm": {
+          "price": 72000,
+          "cost_price": 36000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4H": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::75 x 60 x 15 cm": {
+          "price": 37000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "75 x 60 x 15 cm": {
+          "price": 37000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "7C": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Unico": {
+          "price": 25000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Unico": {
+          "price": 25000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4E": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "60 CM::10 x 10 x 60 (1 Unidad)": {
+          "price": 13000,
+          "cost_price": 13000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "10 x 10 x 60 (1 Unidad)": {
+          "price": 13000,
+          "cost_price": 13000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 CM::10 x 10 x 60 (Combo x2)": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "10 x 10 x 60 (Combo x2)": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 CM::10 x 10 x 60 (Combo x3)": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "10 x 10 x 60 (Combo x3)": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 CM::Combo x3 (60, 80, 100cm)": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Combo x3 (60, 80, 100cm)": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 CM::10 x 10 x 80 (1 Unidad)": {
+          "price": 14000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 CM::10 x 10 x 80 (Combo x2)": {
+          "price": 26000,
+          "cost_price": 26000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 CM::10 x 10 x 80 (Combo x3)": {
+          "price": 35998,
+          "cost_price": 35998,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 CM::Combo x3 (60, 80, 100cm)": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 cm::10 x 10 x 100 (1 Unidad)": {
+          "price": 15000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 cm::10 x 10 x 100 (Combo x2)": {
+          "price": 28000,
+          "cost_price": 28000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 cm::10 x 10 x 100 (Combo x3)": {
+          "price": 40000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "100 cm::Combo x3 (60, 80, 100cm)": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "7D": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Casita X3::Casita X 3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Casita X 3": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4B": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "40 x 40 cm::1 Un.": {
+          "price": 9000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "1 Un.": {
+          "price": 9000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40 x 40 cm::2 Un.": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "2 Un.": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40 x 40 cm::4 Un.": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "4 Un.": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40 x 40 cm::6 Un.": {
+          "price": 47998,
+          "cost_price": 47998,
+          "showPrice": true,
+          "hidden": false
+        },
+        "6 Un.": {
+          "price": 47998,
+          "cost_price": 47998,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 45 cm::1 Un.": {
+          "price": 10000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 45 cm::2 Un.": {
+          "price": 18000,
+          "cost_price": 18000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 45 cm::4 Un.": {
+          "price": 35000,
+          "cost_price": 35000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "45 x 45 cm::6 Un.": {
+          "price": 50000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::1 Un.": {
+          "price": 11500,
+          "cost_price": 11500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::2 Un.": {
+          "price": 22000,
+          "cost_price": 22000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::4 Un.": {
+          "price": 43000,
+          "cost_price": 43000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::6 Un.": {
+          "price": 62999,
+          "cost_price": 62999,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4C": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "20 x 20 cm::1 Un.": {
+          "price": 4500,
+          "cost_price": 500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "1 Un.": {
+          "price": 4500,
+          "cost_price": 500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "20 x 20 cm::2 Un.": {
+          "price": 8000,
+          "cost_price": 5500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "2 Un.": {
+          "price": 8000,
+          "cost_price": 5500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30 cm::1 Un.": {
+          "price": 4500,
+          "cost_price": 4500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30 cm::2 Un.": {
+          "price": 8500,
+          "cost_price": 8500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30 cm::4 Un.": {
+          "price": 17000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30 cm::6 Un.": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "F3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Mesita": {
+          "price": 30000,
+          "cost_price": 18000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Mesita": {
+          "price": 30000,
+          "cost_price": 18000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1793239693996": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 35000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 35000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4D": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::60 x 40 x 35 cm": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "60 x 40 x 35 cm": {
+          "price": 33000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4G": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::30 x 30": {
+          "price": 25000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 x 30": {
+          "price": 25000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1793485821041": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 25000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 25000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "C1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 35000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Doble": {
+          "price": 35000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Doble": {
+          "price": 35000,
+          "cost_price": 33000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "C2": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 23000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Colonial (1 Unidad)": {
+          "price": 23000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Colonial (1 Unidad)": {
+          "price": 23000,
+          "cost_price": 15000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "B4": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Pino::(Combo 1)": {
+          "price": 100000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "(Combo 1)": {
+          "price": 100000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "4A": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::22 Diam X 21 Alto": {
+          "price": 12500,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "22 Diam X 21 Alto": {
+          "price": 12500,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::28 Diam x 17 Alto": {
+          "price": 12500,
+          "cost_price": 7000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "28 Diam x 17 Alto": {
+          "price": 12500,
+          "cost_price": 7000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "B5": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Pino::(Combo 1)": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "(Combo 1)": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "B1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 18000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::63 Piezas": {
+          "price": 18000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "63 Piezas": {
+          "price": 18000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "D4": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Combo x 3": {
+          "price": 80000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Combo x 3": {
+          "price": 80000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Chica": {
+          "price": 28000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Chica": {
+          "price": 28000,
+          "cost_price": 14000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Mediana": {
+          "price": 34000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Mediana": {
+          "price": 34000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::Grande": {
+          "price": 40000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Grande": {
+          "price": 40000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Blanca::Juego x 3": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Blanca::Chica": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Blanca::Mediana": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "Blanca::Grande": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "B6": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Pino::(Combo 1)": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "(Combo 1)": {
+          "price": 60000,
+          "cost_price": 40000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "C3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Chico": {
+          "price": 36000,
+          "cost_price": 18000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Chico": {
+          "price": 36000,
+          "cost_price": 18000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338348": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Redonda": {
+          "price": 37000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Redonda": {
+          "price": 37000,
+          "cost_price": 50000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338350": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Wengue::Algarrobo": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Algarrobo": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Vivaro::Algarrobo": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Algarrobo::Algarrobo": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Pitiribi::Algarrobo": {
+          "price": 25000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "E3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::26 x 26 x 11 cm": {
+          "price": 20000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "26 x 26 x 11 cm": {
+          "price": 20000,
+          "cost_price": 9000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338335": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Fanales": {
+          "price": 20000,
+          "cost_price": 24500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Fanales": {
+          "price": 20000,
+          "cost_price": 24500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338351": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Combo": {
+          "price": 45000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Combo": {
+          "price": 45000,
+          "cost_price": 60000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338342": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Mesita": {
+          "price": 25000,
+          "cost_price": 32999,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Mesita": {
+          "price": 25000,
+          "cost_price": 32999,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "E5": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Natural": {
+          "price": 55000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural": {
+          "price": 55000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Barniz + Brea::Barniz + Brea": {
+          "price": 85000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "E1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "25 x 50 cm::(1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "(1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "25 x 50 cm::(Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "(Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "25 x 50 cm::(Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "(Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 40 cm::(1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 40 cm::(2 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 40 cm::(3 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 80 cm::1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 80 cm::(Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 80 cm::(Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        }
+      }
+    },
+    "E2": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "25 x 25 cm::1 Unidad": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "1 Unidad": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "25 x 25 cm::2 Unidades": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "2 Unidades": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "25 x 25 cm::3 Unidades": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "3 Unidades": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 30 cm::30 x 30 cm (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 30 cm::30 x 30 cm (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "30 x 30 cm::30 x 30 cm (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "40 x 40 cm::40 x 40 cm (1 Unidad)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "40 x 40 cm::40 x 40 cm (Combo x2)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "40 x 40 cm::40 x 40 cm (Combo x3)": {
+          "price": 0,
+          "cost_price": 0,
+          "showPrice": false,
+          "hidden": false
+        },
+        "50 x 50 cm::1 Unidad": {
+          "price": 20000,
+          "cost_price": 20000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::2 Unidades": {
+          "price": 38000,
+          "cost_price": 38000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 50 cm::3 Unidades": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338333": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::var_0": {
+          "price": 14500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "var_0": {
+          "price": 14500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338338": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::50 x 20 cm": {
+          "price": 8500,
+          "cost_price": 8500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 x 20 cm": {
+          "price": 8500,
+          "cost_price": 8500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338345": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::80 x 40 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 40 cm": {
+          "price": 55000,
+          "cost_price": 55000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "G1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::20 cm": {
+          "price": 9000,
+          "cost_price": 4500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "20 cm": {
+          "price": 9000,
+          "cost_price": 4500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "G3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Algarrobo::Mate": {
+          "price": 9000,
+          "cost_price": 4500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Mate": {
+          "price": 9000,
+          "cost_price": 4500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1792887338352": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::var_0": {
+          "price": 12000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "var_0": {
+          "price": 12000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1794021665338": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 13000,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 13000,
+          "cost_price": 6500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1794021585691": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 7500,
+          "cost_price": 3750,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 7500,
+          "cost_price": 3750,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "JC": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::Porta Rollo": {
+          "price": 8000,
+          "cost_price": 8000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Porta Rollo": {
+          "price": 8000,
+          "cost_price": 8000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "G8": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::40 cm": {
+          "price": 10000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "40 cm": {
+          "price": 10000,
+          "cost_price": 10000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::30 Cm": {
+          "price": 9000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "30 Cm": {
+          "price": 9000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::50 cm": {
+          "price": 12000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "50 cm": {
+          "price": 12000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "G9": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 17500,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Argentina!!!": {
+          "price": 17500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Argentina!!!": {
+          "price": 17500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "H3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::80 x 40 x 40": {
+          "price": 120000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 40 x 40": {
+          "price": 120000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::80 x 40 x 30": {
+          "price": 100000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 40 x 30": {
+          "price": 100000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Natural::80 x 40 x 20": {
+          "price": 80000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "80 x 40 x 20": {
+          "price": 80000,
+          "cost_price": 25000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "L1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Kit 001": {
+          "price": 123500,
+          "cost_price": 123500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Kit 001": {
+          "price": 123500,
+          "cost_price": 123500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "L2": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Kit::Kit": {
+          "price": 250000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Kit": {
+          "price": 250000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "L3": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Kit": {
+          "price": 390000,
+          "cost_price": 390000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Kit": {
+          "price": 390000,
+          "cost_price": 390000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "L4": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::Kit": {
+          "price": 599000,
+          "cost_price": 599000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Kit": {
+          "price": 599000,
+          "cost_price": 599000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "N1": {
+      "updatedAt": 1796697430858,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::1000 un": {
+          "price": 17000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "1000 un": {
+          "price": 17000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Único::500 un": {
+          "price": 9000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        },
+        "500 un": {
+          "price": 9000,
+          "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
     }
   },
   "deletedProducts": {},

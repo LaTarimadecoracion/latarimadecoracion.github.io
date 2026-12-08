@@ -41,7 +41,8 @@
             "ml": [
               "MLA1561953897"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -125,7 +126,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Vinotecas",
   "history": [
     {
@@ -136,6 +137,7 @@
   ],
   "rubro": "carpinteria",
   "views": 23,
+  "visible": true,
   "categories": [
     "Vinotecas"
   ]

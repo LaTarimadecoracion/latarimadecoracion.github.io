@@ -22,7 +22,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2413115814"
@@ -39,7 +39,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416052694"
@@ -56,7 +56,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416026574"
@@ -84,7 +84,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3974458202"
@@ -101,7 +101,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         },
         {
           "medida": "(3 Unidad)",
@@ -113,7 +113,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         }
       ],
       "hidden": false
@@ -136,7 +136,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3755092617"
@@ -153,7 +153,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         },
         {
           "medida": "(Combo x3)",
@@ -165,7 +165,7 @@
           "highlight": false,
           "price": "",
           "legend": "",
-          "showPrice": true
+          "showPrice": false
         }
       ],
       "hidden": false
@@ -232,7 +232,7 @@
     "piso jardin",
     "deck jardin"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "jardin-patio",
   "views": 13,
   "paymentConfig": {
@@ -250,5 +250,6 @@
     "carpinteria-todos",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

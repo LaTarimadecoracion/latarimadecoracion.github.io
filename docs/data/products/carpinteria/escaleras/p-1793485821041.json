@@ -36,7 +36,8 @@
             "ml": [
               "MLAU5336395874"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -60,7 +61,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795985146165,
+  "last_modified": 1796697430858,
   "primaryCatId": "muebles",
   "history": [],
   "visible": true,

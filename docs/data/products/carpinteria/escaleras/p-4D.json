@@ -35,7 +35,7 @@
     }
   ],
   "tags": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "muebles",
   "views": 1,
   "paymentConfig": {
@@ -53,5 +53,6 @@
     "carpinteria-todos",
     "muebles"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

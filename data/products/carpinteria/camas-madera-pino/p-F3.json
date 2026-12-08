@@ -35,7 +35,8 @@
             "ml": [
               "MLAU5310445256"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -60,12 +61,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795984982901,
+  "last_modified": 1796697430858,
   "primaryCatId": "camas-madera-pino",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 21,
+  "visible": true,
   "categories": [
     "camas-madera-pino"
   ]

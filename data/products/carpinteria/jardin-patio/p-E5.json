@@ -23,7 +23,8 @@
           "highlight": false,
           "price": 55000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "cost_price": 0
         }
       ],
       "hidden": false
@@ -47,7 +48,8 @@
           "highlight": false,
           "price": 85000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "cost_price": 0
         }
       ],
       "hidden": false
@@ -85,7 +87,7 @@
     "papelera de madera",
     "papelera pino"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "jardin-patio",
   "views": 7,
   "paymentConfig": {
@@ -102,5 +104,6 @@
     "carpinteria-todos",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

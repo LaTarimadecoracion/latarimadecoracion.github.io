@@ -137,7 +137,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "bazar-cocina",
   "history": [
     {
@@ -153,6 +153,7 @@
   ],
   "views": 11,
   "price": 17500,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Organizadores",

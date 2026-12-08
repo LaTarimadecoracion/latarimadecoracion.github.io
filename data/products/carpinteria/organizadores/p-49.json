@@ -30,7 +30,8 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "weight": 3
         }
       ],
       "hidden": false
@@ -106,12 +107,13 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905665814,
+  "last_modified": 1796697430858,
   "primaryCatId": "Organizadores",
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
   "views": 1,
+  "visible": true,
   "categories": [
     "Organizadores"
   ]

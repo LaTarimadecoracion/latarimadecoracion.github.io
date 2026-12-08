@@ -72,7 +72,7 @@
     "baulera de madera",
     "baulera pino"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "cajones-madera",
   "views": 2,
   "paymentConfig": {
@@ -92,5 +92,6 @@
     "camas-madera-pino",
     "cajones-madera"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

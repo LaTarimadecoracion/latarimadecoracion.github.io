@@ -20,7 +20,10 @@
             "ml": [
               "MLA2180486792"
             ]
-          }
+          },
+          "weight": 3,
+          "showPrice": true,
+          "hidden": false
         }
       ]
     }
@@ -36,7 +39,7 @@
     "cajón",
     "escalón"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "optional_variant": null,
   "primaryCatId": "Steps",
   "history": [
@@ -62,5 +65,6 @@
     "Steps"
   ],
   "rubro": "carpinteria",
-  "subcategoria": "fitness"
+  "subcategoria": "fitness",
+  "visible": true
 }

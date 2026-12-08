@@ -109,10 +109,11 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "productos-algarrobo",
   "history": [],
   "views": 16,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "productos-algarrobo",

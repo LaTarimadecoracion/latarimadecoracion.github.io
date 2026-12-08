@@ -34,7 +34,8 @@
             "ml": [
               "MLA2188770122"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -67,7 +68,8 @@
             "ml": [
               "MLA1512989387"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -100,7 +102,8 @@
             "ml": [
               "MLA1512885451"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -133,7 +136,8 @@
             "ml": [
               "MLAU3432796747"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -197,11 +201,12 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Steps",
   "history": [],
   "rubro": "carpinteria",
   "views": 4,
+  "visible": true,
   "categories": [
     "Steps"
   ]

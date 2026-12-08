@@ -38,7 +38,8 @@
             "ml": [
               "MLAU5552344028"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -64,12 +65,12 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796408682837,
+  "last_modified": 1796697430857,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
   "rubro": "carpinteria",
   "price": 25000,
-  "views": 2,
+  "views": 3,
   "visible": true,
   "categories": [
     "cat-28-mvay9cq6"

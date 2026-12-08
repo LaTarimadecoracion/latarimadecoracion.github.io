@@ -22,7 +22,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 5800,
+          "price": 6800,
           "cost_price": 1458,
           "legend": "",
           "showPrice": true,
@@ -36,7 +36,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 7700,
+          "price": 9000,
           "cost_price": 1944,
           "legend": "",
           "showPrice": true,
@@ -50,7 +50,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 9700,
+          "price": 11300,
           "cost_price": 2431,
           "legend": "",
           "showPrice": true,
@@ -64,7 +64,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 8750,
+          "price": 10100,
           "cost_price": 2188,
           "legend": "",
           "showPrice": true,
@@ -78,7 +78,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 11600,
+          "price": 13500,
           "cost_price": 2917,
           "legend": "",
           "showPrice": true,
@@ -92,7 +92,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 14500,
+          "price": 16800,
           "cost_price": 3646,
           "legend": "",
           "showPrice": true,
@@ -122,7 +122,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "cortes-madera",
   "history": [],
   "categories": [
@@ -130,5 +130,6 @@
     "cortes-madera"
   ],
   "rubro": "carpinteria",
-  "views": 21
+  "views": 21,
+  "visible": true
 }

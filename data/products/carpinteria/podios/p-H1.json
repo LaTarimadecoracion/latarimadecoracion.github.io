@@ -29,7 +29,8 @@
             "ml": [
               "MLAU3923567631"
             ]
-          }
+          },
+          "hidden": false
         }
       ]
     }
@@ -95,7 +96,7 @@
     "podios individuales",
     "podios de madera"
   ],
-  "last_modified": 1796408685845,
+  "last_modified": 1796697430858,
   "primaryCatId": "Podios",
   "views": 3,
   "stock": 0,
@@ -131,5 +132,6 @@
     "Podios"
   ],
   "rubro": "carpinteria",
-  "price": 450000
+  "price": 450000,
+  "visible": true
 }

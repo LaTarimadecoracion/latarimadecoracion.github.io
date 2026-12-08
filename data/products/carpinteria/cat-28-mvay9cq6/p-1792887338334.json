@@ -30,7 +30,8 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": ""
+          "extra": "",
+          "weight": 3
         }
       ],
       "hidden": false
@@ -64,7 +65,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796408685844,
+  "last_modified": 1796697430857,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [
     {

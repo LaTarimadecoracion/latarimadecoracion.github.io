@@ -74,7 +74,7 @@
       "shippingDiscountPercent": 0
     }
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "primaryCatId": "Vinotecas",
   "history": [
     {
@@ -99,6 +99,7 @@
     }
   ],
   "views": 150,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Vinotecas"

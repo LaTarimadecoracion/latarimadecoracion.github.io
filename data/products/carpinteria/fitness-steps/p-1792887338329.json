@@ -20,7 +20,11 @@
             "ml": [
               "MLA1375418215"
             ]
-          }
+          },
+          "weight": 3,
+          "showPrice": true,
+          "cost_price": 0,
+          "hidden": false
         }
       ]
     }
@@ -36,7 +40,7 @@
     "plataforma",
     "fitness"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430857,
   "optional_variant": null,
   "primaryCatId": "Steps",
   "history": [
@@ -62,5 +66,6 @@
     "Steps"
   ],
   "rubro": "carpinteria",
-  "subcategoria": "fitness"
+  "subcategoria": "fitness",
+  "visible": true
 }

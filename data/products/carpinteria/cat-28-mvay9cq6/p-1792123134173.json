@@ -40,7 +40,8 @@
             "ml": [
               "MLAU5156448073"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -66,7 +67,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796408669764,
+  "last_modified": 1796697430857,
   "primaryCatId": "cat-28-mvay9cq6",
   "history": [],
   "visible": true,

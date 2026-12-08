@@ -22,9 +22,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true,
           "external_ids": {
             "ml": [
@@ -41,9 +41,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         },
         {
@@ -55,9 +55,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         },
         {
@@ -69,9 +69,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true,
           "external_ids": {
             "ml": [
@@ -88,9 +88,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         },
         {
@@ -102,9 +102,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         },
         {
@@ -116,9 +116,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true,
           "external_ids": {
             "ml": [
@@ -135,9 +135,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         },
         {
@@ -149,9 +149,9 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
-          "showPrice": true,
+          "showPrice": false,
           "logisticaEnabled": true
         }
       ],
@@ -201,10 +201,11 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "Estantes",
   "history": [],
   "views": 1,
+  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Estantes"

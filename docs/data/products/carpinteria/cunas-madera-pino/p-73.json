@@ -85,7 +85,7 @@
     "cunas de madera",
     "cunas de pino"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "cunas-madera-pino",
   "views": 1,
   "paymentConfig": {
@@ -102,5 +102,6 @@
     "carpinteria-todos",
     "cunas-madera-pino"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true
 }

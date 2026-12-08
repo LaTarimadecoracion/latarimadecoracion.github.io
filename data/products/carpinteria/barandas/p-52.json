@@ -522,7 +522,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796258776998,
+  "last_modified": 1796697430857,
   "optional_variant": {
     "label": "Espesor del tirante (opcional)",
     "options": [
@@ -565,5 +565,5 @@
   "history": [],
   "rubro": "carpinteria",
   "visible": true,
-  "views": 18
+  "views": 19
 }

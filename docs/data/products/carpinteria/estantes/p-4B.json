@@ -199,7 +199,7 @@
     "mensulas rusticas",
     "mensula decorativa"
   ],
-  "last_modified": 1795719905445,
+  "last_modified": 1796697430858,
   "primaryCatId": "Estantes",
   "views": 1,
   "paymentConfig": {
@@ -218,5 +218,6 @@
     "Estantes"
   ],
   "rubro": "carpinteria",
-  "category": "Estantes"
+  "category": "Estantes",
+  "visible": true
 }

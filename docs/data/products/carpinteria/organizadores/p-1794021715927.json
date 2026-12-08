@@ -36,7 +36,8 @@
             "ml": [
               "MLAU5835370576"
             ]
-          }
+          },
+          "weight": 3
         }
       ],
       "hidden": false
@@ -61,7 +62,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795905621126,
+  "last_modified": 1796697430858,
   "primaryCatId": "Organizadores",
   "history": [],
   "visible": true,
