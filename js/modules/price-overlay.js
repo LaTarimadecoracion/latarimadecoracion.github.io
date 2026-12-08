@@ -358,7 +358,7 @@
             const prodTs = Number(p.last_modified || 0);
             if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) continue;
             if (live.visible !== undefined) p.visible = Boolean(live.visible);
-            if (live.variants && typeof live.variants === 'object') {
+            if (live.variants && typeof live.variants === 'object' && Object.keys(live.variants).length > 0) {
                 const validPrices = Object.values(live.variants)
                     .filter(v => v && v.showPrice !== false && !v.hidden && Number(v.price) > 0)
                     .map(v => Number(v.price));

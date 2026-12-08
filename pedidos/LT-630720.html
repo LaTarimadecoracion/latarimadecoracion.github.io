@@ -843,6 +843,7 @@
                     } else if (isReadyDay) {
                         const readyDescCfg = (ordersConfigData.milestones && ordersConfigData.milestones.readyDesc) || '¡Tu mueble ya está listo! ✅';
                         const isFinished = (orderData.status === 'listo' || orderData.status === 'entregado');
+                        const maxDays = parseInt(orderData.maxDays || (ordersConfigData && ordersConfigData.defaultMaxDays) || 10, 10);
                         const isEarly = isFinished && businessDayCounter < maxDays;
                         const daysSaved = maxDays - businessDayCounter;
                         title = `${capitalizedWeekday} &bull; ${dateStr} — ${(isEarly && daysSaved > 0) ? '¡Pedido Listo con Anticipación! ⚡' : 'Fin de Fabricación'}`;

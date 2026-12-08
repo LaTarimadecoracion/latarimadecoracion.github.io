@@ -386,7 +386,7 @@
 }
 
 /* Responsividad Móvil */
-@media (max-width: 768px) {
+@media (max-width: 899.98px) {
     .assistant-fab {
         bottom: 86px; /* Para no tapar la navegación inferior */
         right: 16px;

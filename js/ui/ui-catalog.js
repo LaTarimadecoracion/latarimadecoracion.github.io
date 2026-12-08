@@ -17,6 +17,7 @@
                 window.dispatchEvent(new CustomEvent('latarima:cp-updated'));
             });
         }
+        if (!product) return;
         if ((product.isCajonProduct === true || product.id === '95' || product.primaryCatId === 'cajones-crossfit') && typeof window.initCajonesWidget !== 'function' && window.ensureCajonesModulesLoaded) {
             window.ensureCajonesModulesLoaded().then(() => {
                 showProductDetail(product, categoryName, preselectedAcabado, preselectedMedida, preselectedOpcion, isBack);
@@ -29,7 +30,6 @@
             });
             return;
         }
-        if (!product) return;
         if (window.PriceOverlay && typeof window.PriceOverlay.applyToProduct === 'function') {
             window.PriceOverlay.applyToProduct(product);
         }

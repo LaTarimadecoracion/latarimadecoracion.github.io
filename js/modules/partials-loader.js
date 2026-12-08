@@ -96,7 +96,12 @@ let _videosModulePromise = null;
 window.ensureVideosModuleLoaded = function() {
     if (typeof window.renderVideosView === 'function') return Promise.resolve();
     if (_videosModulePromise) return _videosModulePromise;
-    _videosModulePromise = loadScriptOnDemand('js/modules/videos.js?v=2');
+    _videosModulePromise = (async () => {
+        if (typeof window.ensureRentalsMediaLoaded === 'function') {
+            await window.ensureRentalsMediaLoaded();
+        }
+        await loadScriptOnDemand('js/modules/videos.js?v=3');
+    })();
     return _videosModulePromise;
 };
 
@@ -223,7 +228,7 @@ function ensureAdminCore() {
 
         // 2. Librerías externas CDN del Admin (en paralelo, sin bloquear)
         const cdnPromises = [
-            loadScriptOnDemand('https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.min.js'),
+            loadScriptOnDemand('https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js'),
             loadScriptOnDemand('https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js'),
             loadScriptOnDemand('https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js'),
             loadScriptOnDemand('https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js')

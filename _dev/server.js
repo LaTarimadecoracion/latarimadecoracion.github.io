@@ -167,8 +167,11 @@ const serveIndexWithOG = (req, res) => {
                         const protocol = req.headers['x-forwarded-proto'] || req.protocol || 'http';
                         const baseUrl = `${protocol}://${host}`;
                         
-                        let imageUrl = foundProduct.image;
-                        if (imageUrl && !imageUrl.startsWith('http://') && !imageUrl.startsWith('https://')) {
+                        let imageUrl = Array.isArray(foundProduct.image) ? foundProduct.image[0] : foundProduct.image;
+                        if (!imageUrl && Array.isArray(foundProduct.acabados_groups) && foundProduct.acabados_groups[0]) {
+                            imageUrl = foundProduct.acabados_groups[0].cover_image;
+                        }
+                        if (imageUrl && typeof imageUrl === 'string' && !imageUrl.startsWith('http://') && !imageUrl.startsWith('https://')) {
                             imageUrl = `${baseUrl}/${imageUrl.replace(/^\//, '')}`;
                         } else if (!imageUrl) {
                             imageUrl = `${baseUrl}/img/logo_provisional.png`;
@@ -308,40 +311,7 @@ const storage = multer.diskStorage({
 
 const upload = multer({ storage: storage });
 
-// API Endpoint to upload product/category image to disk
-app.post('/api/upload-image', upload.single('image'), (req, res) => {
-    try {
-        if (!req.file) {
-            return res.status(400).json({ success: false, message: 'No se recibió ningún archivo de imagen.' });
-        }
-        // Retornar la ruta relativa amigable web (ej: img/carpinteria/combos/mate/1725838000-foto.webp)
-        const relativePath = path.relative(ROOT_DIR, req.file.path).replace(/\\/g, '/');
-        console.log(`📸 Imagen subida y procesada en: ${relativePath}`);
-
-        // Si se subió un logo de tienda, actualizar automáticamente favicon.ico, LOGO.png y logo_provisional.png
-        if (req.body.category === 'logos') {
-            try {
-                const faviconPath = path.join(ROOT_DIR, 'favicon.ico');
-                fs.copyFileSync(req.file.path, faviconPath);
-                
-                const logoPngPath = path.join(ROOT_DIR, 'img', 'LOGO.png');
-                fs.copyFileSync(req.file.path, logoPngPath);
-
-                const logoProvPath = path.join(ROOT_DIR, 'img', 'logo_provisional.png');
-                fs.copyFileSync(req.file.path, logoProvPath);
-                
-                console.log('📌 Favicon, LOGO.png y logo_provisional.png actualizados automáticamente desde el nuevo logo.');
-            } catch (favErr) {
-                console.warn('⚠️ No se pudo copiar el logo como favicon/LOGO.png:', favErr);
-            }
-        }
-
-        res.json({ success: true, imagePath: relativePath, url: relativePath });
-    } catch (err) {
-        console.error('❌ Error guardando imagen en el servidor:', err);
-        res.status(500).json({ success: false, message: 'Error interno guardando la imagen.' });
-    }
-});
+// (La ruta activa /api/upload-image con Sharp WebP + _thumb.webp está definida más abajo)
 
 // Function to generate SEO HTML stubs for WhatsApp/Facebook
 function generateSeoStubs(productsArray) {
@@ -3242,6 +3212,7 @@ function generateClientPage(order) {
                     } else if (isReadyDay) {
                         const readyDescCfg = (ordersConfigData.milestones && ordersConfigData.milestones.readyDesc) || '¡Tu mueble ya está listo! ✅';
                         const isFinished = (orderData.status === 'listo' || orderData.status === 'entregado');
+                        const maxDays = parseInt(orderData.maxDays || (ordersConfigData && ordersConfigData.defaultMaxDays) || 10, 10);
                         const isEarly = isFinished && businessDayCounter < maxDays;
                         const daysSaved = maxDays - businessDayCounter;
                         title = \`\${capitalizedWeekday} \&bull; \${dateStr} — \${(isEarly && daysSaved > 0) ? '¡Pedido Listo con Anticipación! ⚡' : 'Fin de Fabricación'}\`;
@@ -3859,7 +3830,11 @@ function cleanOrphanImages() {
 app.listen(PORT, '0.0.0.0', () => {
     bumpServiceWorkerVersion();
     regenerateAllClientPages();
-    generateSocialPreviewPages();
+    try {
+        require('child_process').execSync('node _dev/update_seo.js', { cwd: ROOT_DIR, stdio: 'inherit' });
+    } catch (e) {
+        console.warn('⚠️ No se pudo ejecutar update_seo.js al iniciar:', e.message);
+    }
     cleanOrphanImages();
     const ips = getLocalIPs();
     console.log(`

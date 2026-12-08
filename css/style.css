@@ -6398,7 +6398,7 @@ a .material-symbols-outlined {
 .stamp-badge.oportunidad {
     background: linear-gradient(135deg, #e5a93b, #fff2a1, #c5861b);
     color: #261600;
-    border: 1.5.px solid #fff5b8;
+    border: 1.5px solid #fff5b8;
     box-shadow: 0 4px 14px rgba(229, 169, 59, 0.5);
     animation: pulseStamp 2s infinite ease-in-out;
 }
@@ -7632,10 +7632,15 @@ a .material-symbols-outlined {
 
 /* Nunca mostrar el pie de página público, cintillo ni botones flotantes de la tienda dentro del Admin Panel */
 body:has(#view-admin.active) #trust-top-bar,
+body:has(#view-admin.active) #vacation-top-banner,
+body:has(#view-admin.active) .vacation-top-banner,
 body:has(#view-admin.active) #global-site-footer,
 #view-admin.active ~ #global-site-footer,
 body:has(#view-admin.active) #btn-tracking-fab,
 body:has(#view-admin.active) .tracking-fab,
+body:has(#view-admin.active) .assistant-fab,
+body:has(#view-admin.active) #lt-speaker-btn,
+body:has(#view-admin.active) #lt-pwa-banner,
 #view-admin.active ~ #btn-tracking-fab,
 #view-admin.active ~ .tracking-fab {
     display: none !important;

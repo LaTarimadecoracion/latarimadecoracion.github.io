@@ -352,7 +352,7 @@ function openImmersiveVideo(videoList, startIndex) {
     }, 50);
 
     // Cerrar modal
-    tiktokCloseBtn.onclick = closeImmersiveVideo;
+    if (tiktokCloseBtn) tiktokCloseBtn.onclick = closeImmersiveVideo;
 }
 
 // Configurar el Intersection Observer para AutoPlay

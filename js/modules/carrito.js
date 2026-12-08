@@ -1363,7 +1363,7 @@
                                         <p style="margin: 2px 0 0 0; color: #94A3B8; font-size: 0.75rem;">${wholesaleKeys.length} items listos.</p>
                                     </div>
                                 </div>
-                                <button type="button" onclick="window.location.href='mayorista.html'" style="background: #10B981; color: #ffffff; border: none; padding: 0.4rem 0.75rem; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700; font-family: var(--font-main);">
+                                <button type="button" onclick="window.location.href='apps/mayorista.html'" style="background: #10B981; color: #ffffff; border: none; padding: 0.4rem 0.75rem; border-radius: 6px; cursor: pointer; font-size: 0.75rem; font-weight: 700; font-family: var(--font-main);">
                                     Retomar
                                 </button>
                             </div>

@@ -1004,10 +1004,11 @@
                                 ` : `
                                     ${addrs.map((a, index) => {
                                         const isDef = Boolean(a.isDefault);
-                                        const aliasEmoji = a.alias.toLowerCase().includes('casa') ? '🏠' :
-                                                           a.alias.toLowerCase().includes('trabajo') || a.alias.toLowerCase().includes('oficina') ? '💼' :
-                                                           a.alias.toLowerCase().includes('obra') ? '🏗️' :
-                                                           a.alias.toLowerCase().includes('taller') ? '🔨' : '📍';
+                                        const aliasLow = (a.alias || '').toLowerCase();
+                                        const aliasEmoji = aliasLow.includes('casa') ? '🏠' :
+                                                           aliasLow.includes('trabajo') || aliasLow.includes('oficina') ? '💼' :
+                                                           aliasLow.includes('obra') ? '🏗️' :
+                                                           aliasLow.includes('taller') ? '🔨' : '📍';
 
                                         return `
                                             <div style="background: #ffffff; border: 1.5px solid ${isDef ? '#86efac' : '#e2e8f0'}; border-radius: 14px; padding: 1rem 1.15rem; box-shadow: ${isDef ? '0 4px 14px rgba(22, 163, 74, 0.08)' : '0 1px 3px rgba(0,0,0,0.02)'}; display: flex; flex-direction: column; gap: 8px; transition: all 0.2s;">

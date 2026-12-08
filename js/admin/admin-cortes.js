@@ -27,11 +27,7 @@
             });
         }
 
-        // Listener para el botón de guardar
-        const btnSave = document.getElementById('btn-save-cortes-config');
-        if (btnSave) {
-            btnSave.onclick = saveCortesConfigFromUI;
-        }
+        // (El botón de guardar se maneja abajo por delegación global para evitar doble disparo)
     }
 
     // Delegación global para el botón de guardar por si los partials se inyectan dinámicamente

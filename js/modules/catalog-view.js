@@ -1094,7 +1094,7 @@
             const price = selectedVar.price || null;
 
             if (window.CarritoModule && typeof window.CarritoModule.toggle === 'function') {
-                window.CarritoModule.toggle(product, acabado, product.categoryName || 'Catálogo', medida, '', '', price);
+                window.CarritoModule.toggle(product, acabado, product.categoryName || 'Catálogo', medida, '', '', price, 1, true);
             }
             refreshCartButtonUI(acabado);
             syncCartBadges();

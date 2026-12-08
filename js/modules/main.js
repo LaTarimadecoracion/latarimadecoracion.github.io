@@ -156,16 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Eventos Globales (Nav Items creados dinámicamente)
-    document.querySelector('.bottom-nav').addEventListener('click', (e) => {
-        const item = e.target.closest('.nav-item');
-        if (item) {
-            e.preventDefault();
-            const targetId = item.getAttribute('data-target');
-            window.navigationHistory = [];
-            if (window.navigateToView) window.navigateToView(targetId);
-        }
-    });
+    // (Los clics en .bottom-nav .nav-item se manejan en ui-navigation.js para evitar navegación duplicada)
 
     // 3. Deep Linking Router para Productos Compartidos (?prod=id-producto) y Vistas (?view=id-vista)
     function getVariantsFromUrl(product, urlParams) {

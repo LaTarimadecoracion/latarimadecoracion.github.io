@@ -27,29 +27,32 @@
     };
 
     window.initBulkEditAdmin = function() {
-        // Asignar listeners del panel de edición masiva
-        const searchInput = document.getElementById('admin-bulk-search');
-        if (searchInput) {
-            searchInput.addEventListener('input', (e) => {
-                bulkSearchQuery = e.target.value;
-                renderBulkEditTable();
-            });
-        }
+        if (!window._bulkEditListenersBound) {
+            window._bulkEditListenersBound = true;
+            // Asignar listeners del panel de edición masiva
+            const searchInput = document.getElementById('admin-bulk-search');
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    bulkSearchQuery = e.target.value;
+                    renderBulkEditTable();
+                });
+            }
 
-        const catSelect = document.getElementById('admin-bulk-cat-filter');
-        if (catSelect) {
-            catSelect.addEventListener('change', (e) => {
-                bulkFilterCategory = e.target.value;
-                renderBulkEditTable();
-            });
-        }
+            const catSelect = document.getElementById('admin-bulk-cat-filter');
+            if (catSelect) {
+                catSelect.addEventListener('change', (e) => {
+                    bulkFilterCategory = e.target.value;
+                    renderBulkEditTable();
+                });
+            }
 
-        const missingCheckbox = document.getElementById('admin-bulk-missing-check');
-        if (missingCheckbox) {
-            missingCheckbox.addEventListener('change', (e) => {
-                bulkOnlyMissingPrice = e.target.checked;
-                renderBulkEditTable();
-            });
+            const missingCheckbox = document.getElementById('admin-bulk-missing-check');
+            if (missingCheckbox) {
+                missingCheckbox.addEventListener('change', (e) => {
+                    bulkOnlyMissingPrice = e.target.checked;
+                    renderBulkEditTable();
+                });
+            }
         }
 
         // Cargar categorías en el select del filtro
@@ -142,7 +145,7 @@
                                     medida: v.medida || 'Única',
                                     price: currentPrice,
                                     cost_price: Number(v.cost_price || 0),
-                                    weight: (v.weight !== undefined && v.weight !== null) ? v.weight : ((prod.weight !== undefined && prod.weight !== null) ? prod.weight : ''),
+                                    weight: (v.weight !== undefined && v.weight !== null) ? v.weight : ((prod.estimatedWeight !== undefined && prod.estimatedWeight !== null) ? prod.estimatedWeight : ((prod.weight !== undefined && prod.weight !== null) ? prod.weight : '')),
                                     showPrice: v.showPrice !== false,
                                     link: v.link || '',
                                     targetObj: v,
@@ -168,7 +171,7 @@
                         medida: 'Única',
                         price: currentPrice,
                         cost_price: Number(prod.cost_price || 0),
-                        weight: (prod.weight !== undefined && prod.weight !== null) ? prod.weight : '',
+                        weight: (prod.estimatedWeight !== undefined && prod.estimatedWeight !== null) ? prod.estimatedWeight : ((prod.weight !== undefined && prod.weight !== null) ? prod.weight : ''),
                         showPrice: true,
                         link: '',
                         targetObj: prod,
@@ -224,7 +227,7 @@
         if (rows.length === 0) {
             tbody.innerHTML = `
                 <tr>
-                    <td colspan="8" style="text-align: center; padding: 2.5rem; color: var(--admin-text-subtle); font-style: italic;">
+                    <td colspan="7" style="text-align: center; padding: 2.5rem; color: var(--admin-text-subtle); font-style: italic;">
                         No se encontraron productos con los filtros aplicados.
                     </td>
                 </tr>

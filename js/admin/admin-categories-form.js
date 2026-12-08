@@ -150,6 +150,8 @@ window.renderRubrosSelect = function(selectedValue = 'carpinteria') {
 };
 
 window.initCategoriesFormAdmin = function() {
+    if (window._categoriesFormAdminBound) return;
+    window._categoriesFormAdminBound = true;
     // --- LISTENERS DE FORMULARIO DE CATEGORÍAS ---
         const btnOpenAddCategory = document.getElementById('btn-open-add-category');
         const btnCreateCatInline = document.getElementById('btn-create-cat-inline');
@@ -247,7 +249,7 @@ window.initCategoriesFormAdmin = function() {
                     if (isAuto) {
                         idInput.readOnly = true;
                         idInput.style.background = '#F1F5F9';
-                        if (!window.editingCategoryIndex) {
+                        if (window.editingCategoryIndex === null || window.editingCategoryIndex === undefined) {
                             const catCount = sessionProducts.length + 1;
                             idInput.value = `cat-${catCount}-${Date.now().toString(36)}`;
                         }
@@ -255,7 +257,7 @@ window.initCategoriesFormAdmin = function() {
                     } else {
                         idInput.readOnly = false;
                         idInput.style.background = '#FFFFFF';
-                        if (!window.editingCategoryIndex) idInput.value = '';
+                        if (window.editingCategoryIndex === null || window.editingCategoryIndex === undefined) idInput.value = '';
                         idInput.focus();
                         if (scanBtn) scanBtn.style.display = 'inline-flex';
                     }

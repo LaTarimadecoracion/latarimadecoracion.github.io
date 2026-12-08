@@ -57,7 +57,7 @@ categories.forEach(cat => {
         if (prod.acabados_groups && prod.acabados_groups.length > 0) {
             for (const group of prod.acabados_groups) {
                 if (group.medidas_variants && group.medidas_variants.length > 0) {
-                    const defVar = group.medidas_variants.find(v => v.default) || group.medidas_variants[v => v.price > 0] || group.medidas_variants[0];
+                    const defVar = group.medidas_variants.find(v => v.default) || group.medidas_variants.find(v => v.price > 0) || group.medidas_variants[0];
                     if (defVar && defVar.price) {
                         priceNum = defVar.price;
                         break;
@@ -65,11 +65,12 @@ categories.forEach(cat => {
                 }
             }
         }
+        if (!priceNum && prod.price) priceNum = prod.price;
         
         const priceFormatted = priceNum > 0 ? `${priceNum} ARS` : "";
         
         // Imagen
-        let imgUrl = prod.image || 'img/logo_provisional.png';
+        let imgUrl = Array.isArray(prod.image) ? (prod.image[0] || 'img/logo_provisional.png') : (prod.image || 'img/logo_provisional.png');
         if (!imgUrl.startsWith('http')) {
             imgUrl = `${BASE_URL}/${imgUrl.replace(/^\//, '')}`;
         }

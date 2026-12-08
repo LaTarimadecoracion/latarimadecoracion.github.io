@@ -1242,43 +1242,43 @@
         border-radius: 10px !important;
     }
 
-    /* Grillas y Formulario Líquidos */
-    .form-row,
-    div[style*="display: grid"],
-    div[style*="grid-template-columns"] {
+    /* Grillas y Formulario Líquidos (aislados dentro de #view-admin) */
+    #view-admin .form-row,
+    #view-admin div[style*="display: grid"],
+    #view-admin div[style*="grid-template-columns"] {
         grid-template-columns: 1fr !important;
         gap: 0.65rem !important;
     }
 
-    .admin-page-header {
+    #view-admin .admin-page-header {
         flex-direction: column !important;
         align-items: flex-start !important;
         gap: 0.65rem !important;
     }
 
-    .admin-header-actions {
+    #view-admin .admin-header-actions {
         width: 100% !important;
         justify-content: flex-start !important;
         flex-wrap: wrap !important;
     }
 
     /* Botones Táctiles Grandes */
-    .btn-primary,
-    .btn-outline,
-    .btn-secondary {
+    #view-admin .btn-primary,
+    #view-admin .btn-outline,
+    #view-admin .btn-secondary {
         padding: 0.6rem 0.85rem !important;
         font-size: 0.82rem !important;
         touch-action: manipulation;
     }
 
     /* Formularios Optimizado para Escribir en Pantallas Táctiles */
-    .premium-input,
-    .form-control,
-    input[type="text"],
-    input[type="number"],
-    input[type="email"],
-    select,
-    textarea {
+    #view-admin .premium-input,
+    #view-admin .form-control,
+    #view-admin input[type="text"],
+    #view-admin input[type="number"],
+    #view-admin input[type="email"],
+    #view-admin select,
+    #view-admin textarea {
         font-size: 0.88rem !important; /* Previene auto-zoom molesto en iOS WebKit */
         padding: 0.55rem 0.65rem !important;
     }

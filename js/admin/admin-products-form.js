@@ -1552,7 +1552,7 @@ window.addEventListener('message', (event) => {
             const tagsList   = tagsRaw ? tagsRaw.split(',').map(s => s.trim()).filter(s => s) : [];
             const pVideo     = document.getElementById('admin-video')?.value?.trim() || '';
 
-            const prodWeightVal = parseFloat(document.getElementById('product-ship-weight')?.value);
+            const prodWeightVal = parseFloat(document.getElementById('product-estimated-weight')?.value);
 
             // Configuración de Envíos del Producto
             const logMaxUnitsVal = parseInt(document.getElementById('product-ship-logistica-max-units')?.value);

@@ -48,7 +48,11 @@
             freshItem = (freshOffers || []).find(o => String(o.id) === String(offerInput?.id)) || offerInput;
         }
 
-        const offer = freshItem;
+        const offer = freshItem || (offerInput && typeof offerInput === 'object' ? offerInput : null);
+        if (!offer) {
+            console.warn('[Checkout] Oferta/producto no encontrado.');
+            return;
+        }
         const phone = '5491167007723';
 
         // Calcular precio base del item (oferta u opción de producto)
@@ -1752,7 +1756,7 @@
 
         function updateTotalDisplay() {
             const info = getCurrentFinalTotalInfo();
-            const { isShipping, isFacturaA, shipCost, shipLabel, transferDiscountPct, transferDiscountVal, potentialTransferSavings, subtotalWithPayMethod, ivaVal, iibbVal, totalFactA, finalTotal, activePayVal } = info;
+            const { isShipping, isFacturaA, shipCost, shipLabel, transferDiscountPct, transferDiscountVal, potentialTransferSavings, mpSurchargeVal, subtotalWithPayMethod, ivaVal, iibbVal, totalFactA, finalTotal, activePayVal } = info;
 
             const priceDisplay = document.getElementById('pay-modal-display-price');
             if (priceDisplay) priceDisplay.textContent = formatCurr(finalTotal);

@@ -102,8 +102,8 @@ async function build() {
         const folderDest = path.join(distDir, folder);
         if (fs.existsSync(folderSrc)) {
             console.log(`📂 Sincronizando carpeta ${folder}...`);
-            if (folder === 'img' || folder === 'partials' || folder === 'data' || folder === 'p' || folder === 'pedidos') {
-                // Borrar archivos en docs/img que ya no existen en img/
+            if (['img', 'partials', 'data', 'p', 'pedidos', 'apps', 'asist', 'audio', 'Musica'].includes(folder)) {
+                // Borrar archivos en docs/ que ya no existen en la raíz
                 removeOrphans(folderSrc, folderDest);
             }
             smartCopySync(folderSrc, folderDest);
@@ -214,7 +214,11 @@ async function build() {
             if (entry.isDirectory()) {
                 await processJsDirectory(srcPath, distPath);
             } else if (entry.name.endsWith('.js')) {
-                const content = fs.readFileSync(srcPath, 'utf8');
+                let content = fs.readFileSync(srcPath, 'utf8');
+                if (entry.name === 'products-data.js') {
+                    // Sanitizar cost_price en copias públicas de products-data.js
+                    content = content.replace(/"cost_price"\s*:\s*[^,\n\r}\]]+,?/g, '');
+                }
                 try {
                     const minified = await minify(content, {
                         mangle: false,

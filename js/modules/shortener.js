@@ -302,15 +302,26 @@
         };
     }
 
+    function getOffersSource() {
+        if (typeof window.sessionOffers !== 'undefined' && Array.isArray(window.sessionOffers) && window.sessionOffers.length > 0) {
+            return window.sessionOffers;
+        }
+        if (typeof window.offersData !== 'undefined' && Array.isArray(window.offersData)) {
+            return window.offersData;
+        }
+        if (typeof offersData !== 'undefined' && Array.isArray(offersData)) {
+            return offersData;
+        }
+        return [];
+    }
+
     /**
      * Codifica una oferta de flash sale a código Base36 (ej: O.1)
      */
     function encodeOfferShortCode(offerId) {
         if (!offerId) return 'O.1';
-        const offersData = (typeof window.offersData !== 'undefined' && Array.isArray(window.offersData))
-            ? window.offersData
-            : [];
-        const index = offersData.findIndex(o => o && o.id === offerId);
+        const offersList = getOffersSource();
+        const index = offersList.findIndex(o => o && o.id === offerId);
         const codeNum = index !== -1 ? (index + 1) : 1;
         return `O.${toBase36(codeNum)}`;
     }
@@ -325,15 +336,13 @@
         if (!match) return null;
 
         const idx = fromBase36(match[1]) - 1;
-        const offersData = (typeof window.offersData !== 'undefined' && Array.isArray(window.offersData))
-            ? window.offersData
-            : [];
+        const offersList = getOffersSource();
 
-        if (idx >= 0 && idx < offersData.length) {
-            return offersData[idx];
+        if (idx >= 0 && idx < offersList.length) {
+            return offersList[idx];
         }
 
-        const foundDirect = offersData.find(o => o && o.id === clean);
+        const foundDirect = offersList.find(o => o && o.id === clean);
         return foundDirect || null;
     }
 
