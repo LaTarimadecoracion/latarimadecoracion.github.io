@@ -494,4 +494,108 @@
         transform: scale(0.97);
         filter: brightness(0.95);
     }
+
+    /* =========================================================================
+       SECCIÓN OFERTAS EN MÓVIL (Tarjetas compactas y limpias a 2 columnas)
+       ========================================================================= */
+    #view-offers .view-content {
+        padding: 0.75rem 0.6rem 5.5rem !important;
+    }
+
+    #offers-grid-container.offers-grid-layout {
+        gap: 10px !important;
+    }
+
+    .offer-feed-card {
+        border-radius: 13px !important;
+    }
+
+    .offer-feed-card .offer-photo-wrapper {
+        aspect-ratio: 4 / 3 !important;
+    }
+
+    .offer-feed-card .offer-card-badges {
+        top: 6px !important;
+        left: 6px !important;
+        right: 6px !important;
+        gap: 3px !important;
+    }
+
+    .offer-feed-card .offer-card-badge {
+        font-size: 0.58rem !important;
+        padding: 2px 6px !important;
+        line-height: 1.25 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 100% !important;
+        display: block !important;
+    }
+
+    .offer-feed-card .offer-card-badge-secondary {
+        display: none !important;
+    }
+
+    .offer-feed-card .offer-card-body {
+        padding: 0.55rem 0.6rem 0.6rem !important;
+        gap: 6px !important;
+    }
+
+    .offer-feed-card .offer-card-title {
+        font-size: 0.84rem !important;
+        line-height: 1.22 !important;
+        margin: 0 !important;
+        line-clamp: 2 !important;
+        -webkit-line-clamp: 2 !important;
+    }
+
+    .offer-feed-card .offer-card-desc {
+        display: none !important;
+    }
+
+    .offer-feed-card .offer-card-price-box {
+        padding: 0.42rem 0.5rem !important;
+        border-radius: 9px !important;
+    }
+
+    .offer-feed-card .offer-card-old-row {
+        gap: 4px !important;
+        margin-bottom: 2px !important;
+    }
+
+    .offer-feed-card .offer-card-old-price {
+        font-size: 0.72rem !important;
+    }
+
+    .offer-feed-card .offer-card-off-pill {
+        font-size: 0.6rem !important;
+        padding: 1px 5px !important;
+    }
+
+    .offer-feed-card .offer-card-final-row {
+        gap: 4px !important;
+    }
+
+    .offer-feed-card .offer-card-final-price {
+        font-size: 1.12rem !important;
+    }
+
+    .offer-feed-card .btn-offer-transfer-info {
+        width: 20px !important;
+        max-width: 20px !important;
+        height: 20px !important;
+    }
+
+    .offer-feed-card .btn-offer-transfer-info .material-symbols-outlined {
+        font-size: 13px !important;
+    }
+
+    .offer-feed-card .offer-card-extra-tag {
+        display: none !important;
+    }
+
+    #view-offers .offers-clarifications-card {
+        padding: 0.9rem 1rem !important;
+        margin-top: 1.25rem !important;
+    }
 }

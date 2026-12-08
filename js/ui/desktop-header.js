@@ -449,7 +449,63 @@
         }
     }
 
+    let isQuickPublishingGithub = false;
+
+    function syncQuickPublishTrigger() {
+        const btn = document.getElementById('btn-desktop-publish-github');
+        if (!btn) return;
+        const host = window.location.hostname || '';
+        const isLocalServer = host === 'localhost' || host === '127.0.0.1' || host.startsWith('192.168.') || host.startsWith('10.');
+        const currentUser = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
+            ? window.AdminAuth.getCurrentUser()
+            : ((window.AdminAuth && typeof window.AdminAuth.getPublicUser === 'function') ? window.AdminAuth.getPublicUser() : null);
+        const isSuperAdmin = Boolean(currentUser && currentUser.role === 'superadmin');
+        btn.style.display = (isLocalServer && isSuperAdmin) ? 'inline-flex' : 'none';
+    }
+
+    async function triggerQuickPublishGithub() {
+        if (isQuickPublishingGithub) return;
+        const btn = document.getElementById('btn-desktop-publish-github');
+        if (!confirm('¿Querés compilar y subir todos los cambios actuales al servidor de GitHub?')) {
+            return;
+        }
+        isQuickPublishingGithub = true;
+        const origHtml = btn ? btn.innerHTML : '';
+        if (btn) {
+            btn.disabled = true;
+            btn.style.opacity = '0.75';
+            btn.style.pointerEvents = 'none';
+            btn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 16px; color: #fbbf24; animation: spin 1.2s linear infinite;">sync</span><span>Subiendo...</span>';
+        }
+        try {
+            const res = await fetch('/api/publish-github', { method: 'POST' });
+            let data = {};
+            try { data = await res.json(); } catch (_) {}
+            if (res.ok && data.success) {
+                if (typeof window.showToast === 'function') {
+                    window.showToast('✅ ¡Cambios publicados en GitHub Pages!');
+                } else {
+                    alert('✅ ¡Web compilada y publicada exitosamente en GitHub Pages!');
+                }
+            } else {
+                throw new Error(data.message || data.error || 'Error al publicar en GitHub (' + res.status + ')');
+            }
+        } catch (err) {
+            console.error('[DesktopHeader] Error publicando a GitHub:', err);
+            alert('⚠️ ' + (err.message || 'No se pudo subir a GitHub. Verificá que el servidor local esté activo.'));
+        } finally {
+            isQuickPublishingGithub = false;
+            if (btn) {
+                btn.disabled = false;
+                btn.style.opacity = '';
+                btn.style.pointerEvents = '';
+                btn.innerHTML = origHtml;
+            }
+        }
+    }
+
     function syncGodModeTrigger() {
+        syncQuickPublishTrigger();
         const btn = document.getElementById('btn-god-mode-trigger');
         if (!btn) return;
         const canGodMode = Boolean(
@@ -645,6 +701,8 @@
         syncCartBadge,
         syncNotifBadge,
         syncGodModeTrigger,
+        syncQuickPublishTrigger,
+        triggerQuickPublishGithub,
         renderLocation,
         openLocationModal,
         renderAccount,

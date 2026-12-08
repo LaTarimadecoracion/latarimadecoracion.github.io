@@ -129,7 +129,7 @@ window.ensureCajonesModulesLoaded = function() {
     if (typeof window.initCajonesWidget === 'function' && window.cajonesConfig) return Promise.resolve();
     if (_cajonesModulePromise) return _cajonesModulePromise;
     _cajonesModulePromise = loadScriptsSequential([
-        'js/data/cajones-config.js?v=2',
+        'js/data/cajones-config.js?t=' + Date.now(),
         'js/modules/cajones/cajones-calc.js?v=2',
         'js/modules/cajones/cajones-ui.js?v=3',
         'js/modules/cajones-widget.js?v=5'
@@ -167,7 +167,7 @@ window.ensureCheckoutModalLoaded = function() {
         if (typeof window.ensurePostalLookupLoaded === 'function') {
             await window.ensurePostalLookupLoaded();
         }
-        await loadScriptOnDemand('js/ui/checkout-modal.js?v=12');
+        await loadScriptOnDemand('js/ui/checkout-modal.js?v=13');
     })();
     return _checkoutModalPromise;
 };
@@ -207,7 +207,7 @@ window.ensureCatalogModuleLoaded = function() {
     if (_catalogModulePromise) return _catalogModulePromise;
     _catalogModulePromise = Promise.all([
         loadStyleOnDemand('css/catalogo.css?v=16'),
-        loadScriptOnDemand('js/modules/catalog-view.js?v=9')
+        loadScriptOnDemand('js/modules/catalog-view.js?v=10')
     ]);
     return _catalogModulePromise;
 };
@@ -285,7 +285,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'js/admin/admin-categories.js?v=3',
                 'js/admin/admin-categories-form.js?v=3',
                 'js/admin/admin-products.js?v=8',
-                'js/admin/admin-products-form.js?v=9',
+                'js/admin/admin-products-form.js?v=10',
                 'js/admin/importer/admin-ml-importer.js?v=6',
                 'js/admin/admin-id-registry.js?v=2',
                 'js/admin/admin-tnube.js?v=2',
@@ -325,11 +325,11 @@ window.ensureAdminAreaLoaded = function(masterKey) {
             await loadScriptsSequential([
                 'js/admin/admin-cortes.js?v=2',
                 'js/admin/cajones/cajones-drag.js?v=2',
-                'js/admin/cajones/cajones-materials.js?v=2',
+                'js/admin/cajones/cajones-materials.js?v=3',
                 'js/admin/cajones/cajones-rules.js?v=2',
                 'js/admin/cajones/cajones-discounts.js?v=2',
                 'js/admin/cajones/cajones-simulator.js?v=2',
-                'js/admin/admin-cajones.js?v=4'
+                'js/admin/admin-cajones.js?v=5'
             ]);
         } else if (masterKey === 'design') {
             await Promise.all([

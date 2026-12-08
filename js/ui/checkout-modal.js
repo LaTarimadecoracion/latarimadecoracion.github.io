@@ -57,30 +57,33 @@
 
         // Calcular precio base del item (oferta u opción de producto)
         let basePrice = 0;
+        let extraProductTransferPct = 0;
         let itemDisplayName = offer.title || 'Producto';
 
         if (isProductItem) {
             const grupoName = productContext?.grupo?.acabado_name || '';
             const medidaName = productContext?.medida || '';
             const opcionName = productContext?.opcion || '';
-            let variantPrice = productContext?.price !== undefined ? productContext.price : (parseFloat(offer.price) || 0);
-
-            // Resguardo: Si vino el precio de lista bruto sin descontar, evaluar regla de volumen/descuento
             const activeVariant = (productContext?.grupo?.medidas_variants || offer.medidas_variants || []).find(m => m && (m.medida || '').trim() === (medidaName || '').trim());
             const origListPrice = activeVariant?.price !== undefined ? parseFloat(activeVariant.price) : (parseFloat(offer.price) || 0);
-            if (variantPrice === origListPrice && typeof window.getBestDiscountRule === 'function') {
+            let variantPrice = productContext?.price !== undefined ? productContext.price : origListPrice;
+
+            // Los descuentos de producto/volumen se aplican exclusivamente al elegir Transferencia Bancaria
+            if (typeof window.getBestDiscountRule === 'function') {
                 const discRule = window.getBestDiscountRule(offer, packQty, activeVariant);
                 if (discRule) {
                     if (discRule.discountPercent !== undefined && Number(discRule.discountPercent) > 0) {
-                        variantPrice = Math.round(variantPrice * (1 - Number(discRule.discountPercent) / 100));
-                    } else if (discRule.discountValue !== undefined && Number(discRule.discountValue) > 0) {
+                        extraProductTransferPct = Number(discRule.discountPercent);
+                    } else if (discRule.discountValue !== undefined && Number(discRule.discountValue) > 0 && variantPrice > 0) {
                         const minU = discRule.minQty !== undefined ? discRule.minQty : discRule.minUnits;
                         const totalDisc = Math.floor(packQty / minU) * discRule.discountValue;
-                        variantPrice = Math.max(0, variantPrice - Math.round(totalDisc / packQty));
+                        extraProductTransferPct = Math.round((totalDisc / (variantPrice * packQty)) * 100);
                     }
                 } else if (offer.discountPercent && Number(offer.discountPercent) > 0) {
-                    variantPrice = Math.round(variantPrice * (1 - Number(offer.discountPercent) / 100));
+                    extraProductTransferPct = Number(offer.discountPercent);
                 }
+            } else if (offer.discountPercent && Number(offer.discountPercent) > 0) {
+                extraProductTransferPct = Number(offer.discountPercent);
             }
 
             basePrice = variantPrice;
@@ -170,10 +173,11 @@
         const bank = transferConf.bank || (isResaleOrMixed ? 'Mercado Pago' : 'Banco Santander');
         const titular = transferConf.titular || (isResaleOrMixed ? 'Cecilia Beatriz Cerón' : 'Yonatan Lucas Orellana');
         const cuit = transferConf.cuit || (isResaleOrMixed ? '27-28767339-1' : '20-35281538-2');
-        let transferDiscountPct = parseFloat(transferConf?.discountPercent);
-        if (isNaN(transferDiscountPct)) {
-            transferDiscountPct = parseFloat(window.sessionPaymentConfig?.transfer?.discountPercent) || 5;
+        let baseTransferDiscountPct = parseFloat(transferConf?.discountPercent);
+        if (isNaN(baseTransferDiscountPct)) {
+            baseTransferDiscountPct = parseFloat(window.sessionPaymentConfig?.transfer?.discountPercent) || 5;
         }
+        let transferDiscountPct = Math.min(95, Math.round(baseTransferDiscountPct + extraProductTransferPct));
 
         const mpConf = payConf.mercadopago || {};
         const isMpGlobalActive = mpConf.active !== false;
@@ -1715,16 +1719,20 @@
             const shipLabel = window._checkoutSelectedShipLabel || '';
             const activePayVal = window._checkoutSelectedPayMethod || 'transfer';
 
-            // Descuento Transferencia Directa (dinámico según configuración)
-            let transferDiscountPct = parseFloat(transferConf?.discountPercent);
-            if (isNaN(transferDiscountPct)) {
-                transferDiscountPct = parseFloat(window.sessionPaymentConfig?.transfer?.discountPercent) || 5;
+            // Descuento Transferencia Directa (dinámico + descuento exclusivo de producto por transferencia)
+            let baseTransferPct = parseFloat(transferConf?.discountPercent);
+            if (isNaN(baseTransferPct)) {
+                baseTransferPct = parseFloat(window.sessionPaymentConfig?.transfer?.discountPercent) || 5;
             }
+            const effectiveProductTransferPct = Math.min(95, Math.round(baseTransferPct + extraProductTransferPct));
 
             const baseWithShip = totalOfferVal + shipCost;
-            // Cálculo del ahorro que se obtiene por pagar vía transferencia
-            const potentialTransferSavings = Math.round((baseWithShip * (transferDiscountPct / 100)) / 100) * 100;
+            // Descuento total exclusivo para transferencia (descuento combinado en producto + base en envío)
+            const prodSavings = Math.round(totalOfferVal * (effectiveProductTransferPct / 100));
+            const shipSavings = shipCost > 0 ? Math.round(shipCost * (baseTransferPct / 100)) : 0;
+            const potentialTransferSavings = prodSavings + shipSavings;
             const transferDiscountVal = (activePayVal === 'transfer') ? potentialTransferSavings : 0;
+            const transferDiscountPct = effectiveProductTransferPct;
 
             const mpSurchargeVal = 0; // Mercado Pago y Tarjeta siempre toman Precio de Lista (0% adicional)
             const subtotalWithPayMethod = baseWithShip - transferDiscountVal;

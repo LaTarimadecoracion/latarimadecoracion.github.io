@@ -1893,7 +1893,16 @@ window.addEventListener('message', (event) => {
 
             const productModal = document.getElementById('admin-product-modal');
             if (productModal) productModal.style.display = 'none';
-            renderAdminUX();
+            if (typeof renderAdminUX === 'function') renderAdminUX();
+
+            // Si se editó desde la publicación pública (botón lápiz), refrescar la ficha en vivo
+            const detailView = document.getElementById('view-product-detail');
+            if (detailView && detailView.classList.contains('active') &&
+                window._activeDetailProductForEdit?.product &&
+                String(window._activeDetailProductForEdit.product.id).trim() === String(product.id).trim() &&
+                typeof window.showProductDetail === 'function') {
+                window.showProductDetail(product, window._activeDetailProductForEdit.categoryName || '', { replaceState: true });
+            }
 
             resetSaveButtons();
         } catch (err) {

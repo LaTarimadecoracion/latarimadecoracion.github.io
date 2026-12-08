@@ -31,10 +31,13 @@
             const max_largo = parseFloat(card.querySelector('.mat-inp-max-largo')?.value) || 244;
             const max_ancho = parseFloat(card.querySelector('.mat-inp-max-ancho')?.value) || 124;
             const peso_placa = parseFloat(card.querySelector('.mat-inp-peso-placa')?.value) || 35;
-            const costo_placa = parseFloat(card.querySelector('.mat-inp-costo-placa')?.value) || 20000;
-            const costo_m2 = parseFloat(card.querySelector('.mat-inp-costo')?.value) || 6611;
-            const margen_pct = parseFloat(card.querySelector('.mat-inp-margen-pct')?.value) || 140;
-            const precio_m2 = parseFloat(card.querySelector('.mat-inp-precio')?.value) || Math.round(costo_m2 * (1 + (margen_pct / 100)));
+            const rawCostoPlaca = parseFloat(card.querySelector('.mat-inp-costo-placa')?.value);
+            const costo_placa = !isNaN(rawCostoPlaca) ? rawCostoPlaca : 20000;
+            const rawCostoM2 = parseFloat(card.querySelector('.mat-inp-costo')?.value);
+            const costo_m2 = !isNaN(rawCostoM2) ? rawCostoM2 : 6611;
+            const rawMargen = parseFloat(card.querySelector('.mat-inp-margen-pct')?.value);
+            const margen_pct = !isNaN(rawMargen) ? rawMargen : 140;
+            const precio_m2 = Math.round(costo_m2 * (1 + (margen_pct / 100)));
             const espesores_texto = card.querySelector('.mat-inp-espesor')?.value.trim() || '18 mm';
             const limite_mensaje = card.querySelector('.mat-inp-limite-msg')?.value.trim() || '';
 
@@ -237,8 +240,9 @@
     // Acciones globales
     window.addCajonMaterialRow = function() {
         syncMaterialsFromDOM();
+        const newId = 'mat_' + Date.now();
         materialsList.push({
-            id: 'mat_' + Date.now(),
+            id: newId,
             name: 'Nuevo Material',
             max_largo: 244,
             max_ancho: 124,
@@ -255,6 +259,19 @@
             es_tirante: false
         });
         renderMaterialsUI();
+
+        // Desplazar y enfocar la nueva tarjeta para que el usuario la vea y pueda escribir al instante
+        const container = document.getElementById('cajones-materiales-container');
+        const newCard = container ? container.querySelector(`.cajones-material-card[data-material-id="${newId}"]`) : null;
+        if (newCard) {
+            newCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            newCard.style.outline = '2px solid #16a34a';
+            setTimeout(() => { newCard.style.outline = ''; }, 1800);
+            const nameInput = newCard.querySelector('.mat-inp-name');
+            if (nameInput) {
+                setTimeout(() => { nameInput.focus(); nameInput.select(); }, 120);
+            }
+        }
     };
 
     window.removeCajonMaterialRow = function(idx) {

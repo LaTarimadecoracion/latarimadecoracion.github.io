@@ -318,93 +318,75 @@
                         }
                     }
 
-                    let finalCalculatedStickyPrice = '';
-
-                    // Cálculo dinámico de descuento extra acumulable por Transferencia
+                    // Cálculo dinámico de descuento unificado (exclusivo para pagos por Transferencia Bancaria)
                     let transferDiscountPct = 0;
-                    try {
-                        const storedPayConf = localStorage.getItem('sessionPaymentConfig');
-                        if (storedPayConf) {
-                            const parsed = JSON.parse(storedPayConf);
-                            if (parsed.transfer && parsed.transfer.discountPercent !== undefined) {
-                                transferDiscountPct = parseFloat(parsed.transfer.discountPercent) || 0;
+                    const transferAllowed = !(product && product.paymentConfig && product.paymentConfig.transferEnabled === false);
+                    if (transferAllowed) {
+                        try {
+                            const storedPayConf = localStorage.getItem('sessionPaymentConfig');
+                            if (storedPayConf) {
+                                const parsed = JSON.parse(storedPayConf);
+                                if (parsed.transfer && parsed.transfer.enabled !== false && parsed.transfer.discountPercent !== undefined) {
+                                    transferDiscountPct = parseFloat(parsed.transfer.discountPercent) || 0;
+                                }
                             }
+                        } catch(e) {}
+                        if (!transferDiscountPct && window.sessionPaymentConfig?.transfer?.enabled !== false && window.sessionPaymentConfig?.transfer?.discountPercent !== undefined) {
+                            transferDiscountPct = parseFloat(window.sessionPaymentConfig.transfer.discountPercent) || 0;
                         }
-                    } catch(e) {}
-                    if (!transferDiscountPct && window.sessionPaymentConfig?.transfer?.discountPercent !== undefined) {
-                        transferDiscountPct = parseFloat(window.sessionPaymentConfig.transfer.discountPercent) || 0;
                     }
 
-                    let transferLineHtml = '';
-                    let transferPriceFormatted = '';
+                    const originalTotalPrice = effectiveSubtotal;
+                    const formattedOriginalPrice = formatter.format(originalTotalPrice);
+                    const productDiscPct = (totalDiscountAmount > 0 && originalTotalPrice > 0)
+                        ? Math.round((totalDiscountAmount / originalTotalPrice) * 100)
+                        : 0;
+                    const combinedTransferPct = transferAllowed
+                        ? Math.min(95, Math.round(productDiscPct + transferDiscountPct))
+                        : 0;
 
-                    if (totalDiscountAmount > 0) {
-                        const originalTotalPrice = effectiveSubtotal;
-                        const totalPrice = originalTotalPrice - totalDiscountAmount;
-                        const formattedOriginalPrice = formatter.format(originalTotalPrice);
-                        const formattedTotalPrice = formatter.format(totalPrice);
-                        finalCalculatedStickyPrice = formattedTotalPrice;
-                        const effectivePct = Math.round((totalDiscountAmount / originalTotalPrice) * 100);
-                        const badgeText = effectivePct > 0 ? `${effectivePct}% OFF` : `-\$${formatter.format(totalDiscountAmount).replace('$', '').trim()}`;
-                        
-                        if (transferDiscountPct > 0 && totalPrice > 0) {
-                            const transferTotal = Math.round(totalPrice * (1 - transferDiscountPct / 100));
-                            transferPriceFormatted = formatter.format(transferTotal);
-                            transferLineHtml = `
-                                <div style="font-size: 0.85rem; font-weight: 700; color: #059669; margin-top: 3px; display: flex; align-items: center; justify-content: flex-end; gap: 4px; flex-wrap: wrap;">
-                                    <span>${transferPriceFormatted}</span>
-                                    <span style="font-size: 0.70rem; color: #166534; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 6px; padding: 1px 6px; font-weight: 800;">con Transferencia (-${transferDiscountPct}% extra)</span>
-                                </div>
-                            `;
-                        }
+                    let finalCalculatedStickyPrice = formattedOriginalPrice;
+                    let hasUnifiedTransferDiscount = combinedTransferPct > 0 && originalTotalPrice > 0;
+                    let transferFinalTotal = hasUnifiedTransferDiscount
+                        ? Math.round(originalTotalPrice * (1 - combinedTransferPct / 100))
+                        : originalTotalPrice;
+
+                    if (hasUnifiedTransferDiscount) {
+                        const formattedFinalTransfer = formatter.format(transferFinalTotal);
+                        finalCalculatedStickyPrice = formattedFinalTransfer;
+                        const badgeText = `${combinedTransferPct}% OFF`;
 
                         priceDisplay.innerHTML = `
                             <div style="display: flex; flex-direction: column; align-items: flex-end;">
                                 <div style="display: flex; align-items: center; gap: 6px;">
                                     <span style="text-decoration: line-through; color: #94A3B8; font-size: 0.95rem; font-weight: 500;">${formattedOriginalPrice}</span>
-                                    <span style="background-color: #10B981; color: white; font-size: 0.72rem; font-weight: 700; padding: 2px 6px; border-radius: 12px; font-family: var(--font-main);">${badgeText}</span>
+                                    <span style="background-color: #10B981; color: white; font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 12px; font-family: var(--font-main);">${badgeText}</span>
                                 </div>
                                 <div style="display: flex; align-items: center; gap: 4px;">
-                                    <span style="font-size:1.65rem; font-weight:900; color:#c0510a; line-height: 1.2;">${formattedTotalPrice}</span>
+                                    <span style="font-size:1.7rem; font-weight:900; color:#15803d; line-height: 1.2;">${formattedFinalTransfer}</span>
                                     <div class="price-info-wrapper" style="position: relative; display: inline-flex; align-items: center;">
-                                        <span class="material-symbols-outlined price-info-icon" style="font-size: 20px; color: #94A3B8; cursor: pointer; user-select: none; transition: color 0.2s; display: flex; align-items: center; justify-content: center; padding: 4px;">help_outline</span>
-                                        <div class="price-tooltip" style="display: none; position: absolute; bottom: 125%; right: 0; width: 260px; background: #1E293B; color: #FFFFFF; padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.78rem; line-height: 1.4; font-weight: 500; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 1000; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; box-sizing: border-box;">
-                                            Precio de lista oficial (no incluye costos de envío). Pagando por transferencia bancaria directa sumás un descuento extra acumulable.
+                                        <span class="material-symbols-outlined price-info-icon" style="font-size: 20px; color: #15803d; cursor: pointer; user-select: none; transition: color 0.2s; display: flex; align-items: center; justify-content: center; padding: 4px;">help_outline</span>
+                                        <div class="price-tooltip" style="display: none; position: absolute; bottom: 125%; right: 0; width: 265px; background: #1E293B; color: #FFFFFF; padding: 0.65rem 0.85rem; border-radius: 8px; font-size: 0.78rem; line-height: 1.4; font-weight: 500; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 1000; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; box-sizing: border-box;">
+                                            Precio final con <strong>${combinedTransferPct}% OFF exclusivo por transferencia bancaria</strong>. Con otros medios de pago (Mercado Pago / Tarjeta) aplica el precio de lista (${formattedOriginalPrice}). No incluye envío.
                                             <div style="position: absolute; top: 100%; right: 8px; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 6px solid #1E293B;"></div>
                                         </div>
                                     </div>
                                 </div>
-                                ${transferLineHtml}
                             </div>
                         `;
                     } else {
-                        const formattedPrice = formatter.format(effectiveSubtotal);
-                        finalCalculatedStickyPrice = formattedPrice;
-
-                        if (transferDiscountPct > 0 && effectiveSubtotal > 0) {
-                            const transferTotal = Math.round(effectiveSubtotal * (1 - transferDiscountPct / 100));
-                            transferPriceFormatted = formatter.format(transferTotal);
-                            transferLineHtml = `
-                                <div style="font-size: 0.85rem; font-weight: 700; color: #059669; margin-top: 3px; display: flex; align-items: center; justify-content: flex-end; gap: 4px; flex-wrap: wrap;">
-                                    <span>${transferPriceFormatted}</span>
-                                    <span style="font-size: 0.70rem; color: #166534; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 6px; padding: 1px 6px; font-weight: 800;">con Transferencia (-${transferDiscountPct}% extra)</span>
-                                </div>
-                            `;
-                        }
-
                         priceDisplay.innerHTML = `
                             <div style="display: flex; flex-direction: column; align-items: flex-end;">
                                 <div style="display: flex; align-items: center; gap: 4px;">
-                                    <span style="font-size:1.65rem; font-weight:900; color:#c0510a; line-height: 1.2;">${formattedPrice}</span>
+                                    <span style="font-size:1.65rem; font-weight:900; color:#c0510a; line-height: 1.2;">${formattedOriginalPrice}</span>
                                     <div class="price-info-wrapper" style="position: relative; display: inline-flex; align-items: center;">
                                         <span class="material-symbols-outlined price-info-icon" style="font-size: 20px; color: #94A3B8; cursor: pointer; user-select: none; transition: color 0.2s; display: flex; align-items: center; justify-content: center; padding: 4px;">help_outline</span>
                                         <div class="price-tooltip" style="display: none; position: absolute; bottom: 125%; right: 0; width: 260px; background: #1E293B; color: #FFFFFF; padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.78rem; line-height: 1.4; font-weight: 500; text-align: left; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 1000; pointer-events: none; opacity: 0; transition: opacity 0.2s ease; box-sizing: border-box;">
-                                            Precio de lista oficial (no incluye costos de envío). Pagando por transferencia bancaria directa sumás un descuento extra acumulable.
+                                            Precio de lista oficial (no incluye costos de envío).
                                             <div style="position: absolute; top: 100%; right: 8px; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 6px solid #1E293B;"></div>
                                         </div>
                                     </div>
                                 </div>
-                                ${transferLineHtml}
                             </div>
                         `;
                     }
@@ -412,10 +394,10 @@
                     // Sincronizar SIEMPRE el precio con la barra de compra rápida móvil
                     const stickyPriceEl = document.getElementById('sticky-bar-price');
                     if (stickyPriceEl && finalCalculatedStickyPrice) {
-                        if (transferPriceFormatted) {
+                        if (hasUnifiedTransferDiscount) {
                             stickyPriceEl.innerHTML = `
-                                <span>${finalCalculatedStickyPrice}</span>
-                                <span style="display: block; font-size: 0.68rem; font-weight: 800; color: #059669; line-height: 1.1;">${transferPriceFormatted} transf.</span>
+                                <span style="color: #15803d;">${finalCalculatedStickyPrice}</span>
+                                <span style="display: block; font-size: 0.66rem; font-weight: 800; color: #166534; line-height: 1.1;">-${combinedTransferPct}% transf.</span>
                             `;
                         } else {
                             stickyPriceEl.textContent = finalCalculatedStickyPrice;
@@ -431,7 +413,10 @@
                                 .map(d => {
                                     const minU = d.minQty !== undefined ? d.minQty : d.minUnits;
                                     const parts = [];
-                                    if (d.discountPercent > 0) parts.push(`${d.discountPercent}% OFF prod.`);
+                                    if (d.discountPercent > 0) {
+                                        const totalTierPct = transferAllowed ? Math.min(95, Math.round(Number(d.discountPercent) + transferDiscountPct)) : d.discountPercent;
+                                        parts.push(`${totalTierPct}% OFF transf.`);
+                                    }
                                     if (d.shippingDiscountPercent > 0) parts.push(d.shippingDiscountPercent >= 100 ? 'Envío GRATIS' : `${d.shippingDiscountPercent}% OFF envío`);
                                     return `${minU}+ uds: ${parts.join(' + ') || (d.discountPercent + '% OFF')}`;
                                 })
@@ -443,7 +428,7 @@
                                     discountBanner.style.background = '#f0fdf4';
                                     discountBanner.style.border = '1px solid #bbf7d0';
                                     discountBanner.style.color = '#15803d';
-                                    discountBanner.innerHTML = `🎉 ¡Descuento por cantidad aplicado en cortes idénticos! Ahorrás <strong>$${formatter.format(totalDiscountAmount).replace('$', '').trim()}</strong>.`;
+                                    discountBanner.innerHTML = `🎉 ¡Descuento por cantidad aplicado pagando por transferencia!`;
                                 } else {
                                     discountBanner.style.display = 'block';
                                     discountBanner.style.background = '#eff6ff';
@@ -457,7 +442,7 @@
                                 discountBanner.style.border = '1px solid #bbf7d0';
                                 discountBanner.style.color = '#15803d';
                                 const activeParts = [];
-                                if (discountRule.discountPercent > 0) activeParts.push(`<strong>${discountRule.discountPercent}% OFF en producto</strong>`);
+                                if (combinedTransferPct > 0) activeParts.push(`<strong>${combinedTransferPct}% OFF por transferencia</strong>`);
                                 if (discountRule.shippingDiscountPercent > 0) {
                                     activeParts.push(discountRule.shippingDiscountPercent >= 100 ? '<strong>ENVÍO GRATIS</strong>' : `<strong>${discountRule.shippingDiscountPercent}% OFF en envío</strong>`);
                                 }

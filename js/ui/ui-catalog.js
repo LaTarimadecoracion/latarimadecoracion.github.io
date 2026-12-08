@@ -160,6 +160,92 @@
 
         const detailImgContainer = document.querySelector('.detail-img-container');
         const detailDescription = document.getElementById('detail-description');
+
+        // Botón lápiz de edición directa en la publicación (solo visible para Admins)
+        window._activeDetailProductForEdit = { product, categoryName };
+        const syncDetailAdminEditBtn = () => {
+            const editBtn = document.getElementById('btn-detail-admin-edit');
+            if (!editBtn) return;
+            const user = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
+                ? window.AdminAuth.getCurrentUser()
+                : null;
+            const isAdminStaff = Boolean(
+                window.AdminAuth && (
+                    (user && (user.role === 'superadmin' || user.role === 'colaborador')) ||
+                    (typeof window.AdminAuth.hasPermission === 'function' && window.AdminAuth.hasPermission('catalog')) ||
+                    (typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated())
+                )
+            );
+            editBtn.style.display = isAdminStaff ? 'inline-flex' : 'none';
+        };
+        syncDetailAdminEditBtn();
+        if (!window._detailAdminEditAuthBound) {
+            window._detailAdminEditAuthBound = true;
+            window.addEventListener('latarima:auth-changed', syncDetailAdminEditBtn);
+        }
+        const detailEditBtn = document.getElementById('btn-detail-admin-edit');
+        if (detailEditBtn) {
+            detailEditBtn.onclick = async (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const targetInfo = window._activeDetailProductForEdit;
+                if (!targetInfo || !targetInfo.product) return;
+                const origIcon = detailEditBtn.innerHTML;
+                detailEditBtn.disabled = true;
+                detailEditBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 18px; animation: spin 1s linear infinite;">sync</span>';
+                try {
+                    if (typeof window.openProductForm !== 'function' && typeof window.ensureAdminAreaLoaded === 'function') {
+                        await window.ensureAdminAreaLoaded('catalog');
+                    }
+                    if (!Array.isArray(window.sessionProducts) || window.sessionProducts.length === 0) {
+                        if (Array.isArray(window.productsData)) {
+                            window.sessionProducts = JSON.parse(JSON.stringify(window.productsData));
+                        }
+                    }
+                    const pid = String(targetInfo.product.id || '').trim();
+                    let foundCatIdx = -1;
+                    let foundProd = targetInfo.product;
+                    const cats = Array.isArray(window.sessionProducts) ? window.sessionProducts : [];
+                    // 1. Priorizar categoría principal (que no sea -todos)
+                    if (targetInfo.product.primaryCatId) {
+                        const pIdx = cats.findIndex(c => c && c.id === targetInfo.product.primaryCatId);
+                        if (pIdx >= 0 && Array.isArray(cats[pIdx].products)) {
+                            const match = cats[pIdx].products.find(p => p && String(p.id).trim() === pid);
+                            if (match) { foundCatIdx = pIdx; foundProd = match; }
+                        }
+                    }
+                    // 2. Fallback: primera categoría real (no -todos) que contenga el producto
+                    if (foundCatIdx === -1) {
+                        for (let i = 0; i < cats.length; i++) {
+                            const c = cats[i];
+                            if (!c || !Array.isArray(c.products) || String(c.id || '').endsWith('-todos')) continue;
+                            const match = c.products.find(p => p && String(p.id).trim() === pid);
+                            if (match) { foundCatIdx = i; foundProd = match; break; }
+                        }
+                    }
+                    // 3. Fallback final: cualquier categoría
+                    if (foundCatIdx === -1) {
+                        for (let i = 0; i < cats.length; i++) {
+                            const c = cats[i];
+                            if (!c || !Array.isArray(c.products)) continue;
+                            const match = c.products.find(p => p && String(p.id).trim() === pid);
+                            if (match) { foundCatIdx = i; foundProd = match; break; }
+                        }
+                    }
+                    if (typeof window.openProductForm === 'function') {
+                        window.openProductForm(foundCatIdx >= 0 ? foundCatIdx : null, foundProd);
+                    } else {
+                        alert('No se pudo cargar el editor de productos. Intentá abrirlo desde el Panel de Administración.');
+                    }
+                } catch (err) {
+                    console.error('[DetailAdminEdit] Error abriendo editor:', err);
+                    alert('No se pudo abrir el editor de la publicación.');
+                } finally {
+                    detailEditBtn.disabled = false;
+                    detailEditBtn.innerHTML = origIcon;
+                }
+            };
+        }
         
         function isProductInFavorites(productId, acabado, medida = '', opcion = '') {
             try {
@@ -978,19 +1064,8 @@
                 variantPrice = Math.round(netSubtotal / totalPieces);
                 qtyVal = totalPieces;
             } else {
-                // Producto estándar: evaluar descuentos por cantidad/volumen o descuento directo
-                const rule = window.getBestDiscountRule ? window.getBestDiscountRule(product, qtyVal, activeVariant) : null;
-                if (rule) {
-                    if (rule.discountPercent !== undefined && Number(rule.discountPercent) > 0) {
-                        variantPrice = Math.round(variantPrice * (1 - Number(rule.discountPercent) / 100));
-                    } else if (rule.discountValue !== undefined && Number(rule.discountValue) > 0) {
-                        const minU = rule.minQty !== undefined ? rule.minQty : rule.minUnits;
-                        const totalDisc = Math.floor(qtyVal / minU) * rule.discountValue;
-                        variantPrice = Math.max(0, variantPrice - Math.round(totalDisc / qtyVal));
-                    }
-                } else if (product.discountPercent && Number(product.discountPercent) > 0) {
-                    variantPrice = Math.round(variantPrice * (1 - Number(product.discountPercent) / 100));
-                }
+                // Producto estándar: pasar precio de lista bruto al checkout;
+                // los descuentos de producto/volumen se suman y aplican exclusivamente al elegir Transferencia Bancaria.
             }
 
             if (window.showProductPaymentModal) {

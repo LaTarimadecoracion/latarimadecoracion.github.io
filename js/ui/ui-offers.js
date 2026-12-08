@@ -302,12 +302,14 @@
                                 cortesPromoLabel = `Envío Gratis desde ${fleteBen.envioGratisMin} u. (Flete)`;
                             }
 
-                            // Descuentos por cantidad en cortes
+                            // Descuentos por cantidad en cortes (sumando también el descuento por transferencia)
                             const descConf = cortesConf.descuentos;
                             if (descConf && descConf.activo !== false && Array.isArray(descConf.escalas) && descConf.escalas.length > 0) {
                                 const maxEscala = descConf.escalas.reduce((prev, curr) => (curr.discountPercent > prev.discountPercent) ? curr : prev, descConf.escalas[0]);
                                 if (maxEscala && maxEscala.discountPercent > 0) {
-                                    cortesDiscountLabel = `Hasta ${maxEscala.discountPercent}% OFF x cantidad`;
+                                    const extraTransfPct = getOfferTransferDiscountPercent(prod);
+                                    const combinedMaxPct = Math.round(Number(maxEscala.discountPercent) + extraTransfPct);
+                                    cortesDiscountLabel = `Hasta ${combinedMaxPct}% OFF`;
                                 }
                             }
                         }
@@ -446,6 +448,73 @@
         return offer;
     };
 
+    function openTransferPriceInfoModal(info = {}) {
+        const existing = document.getElementById('lt-offer-transfer-info-modal');
+        if (existing) existing.remove();
+        if (window._ltTransferInfoEsc) {
+            document.removeEventListener('keydown', window._ltTransferInfoEsc);
+            window._ltTransferInfoEsc = null;
+        }
+
+        const fmt = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 });
+        const baseVal = Number(info.basePrice) || 0;
+        const finalVal = Number(info.finalPrice) || 0;
+        const savingsVal = Math.max(0, baseVal - finalVal);
+        const transferPct = Number(info.transferPct) || 0;
+        const totalOffPct = Number(info.totalOffPct) || 0;
+
+        const overlay = document.createElement('div');
+        overlay.id = 'lt-offer-transfer-info-modal';
+        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,0.5);backdrop-filter:blur(3px);z-index:100050;display:flex;align-items:center;justify-content:center;padding:1rem;box-sizing:border-box;font-family:var(--font-main,inherit);';
+        overlay.innerHTML = `
+            <div role="dialog" aria-modal="true" style="background:#ffffff;border-radius:16px;width:100%;max-width:340px;padding:1.2rem 1.25rem;box-shadow:0 20px 44px rgba(15,23,42,0.24);color:#0f172a;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:0.65rem;">
+                    <div style="display:flex;align-items:center;gap:6px;font-size:0.96rem;font-weight:800;color:#0f172a;">
+                        <span class="material-symbols-outlined" style="font-size:20px;color:#15803d;">account_balance</span>
+                        <span>Precio por transferencia</span>
+                    </div>
+                    <button type="button" id="btn-close-transfer-info-x" aria-label="Cerrar" style="width:auto;max-width:none;min-height:0;margin:0;padding:2px 6px;background:none;border:none;font-size:1.35rem;line-height:1;color:#64748b;cursor:pointer;box-shadow:none;">&times;</button>
+                </div>
+                <p style="margin:0 0 0.85rem 0;font-size:0.83rem;color:#475569;line-height:1.45;">
+                    Este valor corresponde al <strong>precio final abonando por transferencia bancaria</strong>${transferPct > 0 ? ` (incluye descuentos vigentes + <strong>${transferPct}% OFF extra</strong> por transferencia)` : ''}.
+                </p>
+                ${baseVal > finalVal ? `
+                    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:0.65rem 0.8rem;margin-bottom:0.9rem;font-size:0.82rem;display:flex;flex-direction:column;gap:4px;">
+                        <div style="display:flex;justify-content:space-between;color:#64748b;">
+                            <span>Precio de lista</span>
+                            <span style="text-decoration:line-through;font-weight:600;">${fmt.format(baseVal)}</span>
+                        </div>
+                        <div style="display:flex;justify-content:space-between;color:#15803d;font-weight:800;font-size:0.92rem;">
+                            <span>Final por transferencia</span>
+                            <span>${fmt.format(finalVal)}</span>
+                        </div>
+                        <div style="display:flex;justify-content:space-between;color:#0f766e;font-size:0.76rem;font-weight:700;border-top:1px dashed #cbd5e1;padding-top:4px;margin-top:2px;">
+                            <span>Ahorro total</span>
+                            <span>${fmt.format(savingsVal)}${totalOffPct > 0 ? ` (-${totalOffPct}% OFF)` : ''}</span>
+                        </div>
+                    </div>
+                ` : ''}
+                <button type="button" id="btn-close-transfer-info-ok" style="width:100%;max-width:none;min-height:0;margin:0;background:#15803d;color:#ffffff;border:none;border-radius:10px;padding:0.65rem 1rem;font-size:0.86rem;font-weight:700;cursor:pointer;box-shadow:none;">
+                    Entendido
+                </button>
+            </div>
+        `;
+        document.body.appendChild(overlay);
+
+        const close = () => {
+            overlay.remove();
+            if (window._ltTransferInfoEsc) {
+                document.removeEventListener('keydown', window._ltTransferInfoEsc);
+                window._ltTransferInfoEsc = null;
+            }
+        };
+        overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
+        overlay.querySelector('#btn-close-transfer-info-x')?.addEventListener('click', close);
+        overlay.querySelector('#btn-close-transfer-info-ok')?.addEventListener('click', close);
+        window._ltTransferInfoEsc = (e) => { if (e.key === 'Escape') close(); };
+        document.addEventListener('keydown', window._ltTransferInfoEsc);
+    }
+
     function getOfferTransferDiscountPercent(product = null) {
         if (product && product.paymentConfig && product.paymentConfig.transferEnabled === false) {
             return 0;
@@ -481,38 +550,38 @@
             }
         }
 
-        let afterProductDiscount = basePrice;
+        let productDiscPct = 0;
         if (basePrice > 0) {
             const rule = (typeof window.getBestDiscountRule === 'function')
                 ? window.getBestDiscountRule(product, 1, defaultVariant)
                 : null;
             if (rule) {
                 if (rule.discountPercent !== undefined && Number(rule.discountPercent) > 0) {
-                    afterProductDiscount = Math.round(basePrice * (1 - Number(rule.discountPercent) / 100));
+                    productDiscPct = Number(rule.discountPercent);
                 } else if (rule.discountValue !== undefined && Number(rule.discountValue) > 0) {
                     const minU = rule.minQty !== undefined ? rule.minQty : (rule.minUnits || 1);
                     if (minU <= 1) {
-                        afterProductDiscount = Math.max(0, basePrice - Number(rule.discountValue));
+                        productDiscPct = Math.round((Number(rule.discountValue) / basePrice) * 100);
                     }
                 }
             } else if (product && product.discountPercent && Number(product.discountPercent) > 0) {
-                afterProductDiscount = Math.round(basePrice * (1 - Number(product.discountPercent) / 100));
+                productDiscPct = Number(product.discountPercent);
             }
         }
 
         const transferPct = getOfferTransferDiscountPercent(product);
-        const finalTransferPrice = (afterProductDiscount > 0 && transferPct > 0)
-            ? Math.round(afterProductDiscount * (1 - transferPct / 100))
-            : afterProductDiscount;
+        const totalOffPct = transferPct > 0 ? Math.min(95, Math.round(productDiscPct + transferPct)) : 0;
+        const finalTransferPrice = (basePrice > 0 && totalOffPct > 0)
+            ? Math.round(basePrice * (1 - totalOffPct / 100))
+            : basePrice;
 
         const hasDiscount = basePrice > 0 && finalTransferPrice > 0 && finalTransferPrice < basePrice;
-        const totalOffPct = hasDiscount ? Math.round((1 - finalTransferPrice / basePrice) * 100) : 0;
 
         return {
             basePrice,
-            afterProductDiscount,
+            afterProductDiscount: finalTransferPrice,
             finalTransferPrice,
-            transferPct,
+            transferPct: totalOffPct,
             totalOffPct,
             hasDiscount
         };
@@ -550,27 +619,27 @@
             let badgesList = [];
             if (discountLabel) {
                 badgesList.push(`
-                    <div style="background: #dc2626; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4); display: flex; align-items: center; gap: 4px;">
+                    <div class="offer-card-badge" style="background: #dc2626; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4); display: inline-flex; align-items: center; gap: 4px; width: fit-content; max-width: 100%;">
                         🔥 ${discountLabel}
                     </div>
                 `);
             }
             if (promoLabel) {
                 badgesList.push(`
-                    <div style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: flex; align-items: center; gap: 4px;">
+                    <div class="offer-card-badge ${discountLabel ? 'offer-card-badge-secondary' : ''}" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: inline-flex; align-items: center; gap: 4px; width: fit-content; max-width: 100%;">
                         🚚 ${promoLabel}
                     </div>
                 `);
             } else if (cpQualified === true && minUnits > 0) {
                 badgesList.push(`
-                    <div style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: flex; align-items: center; gap: 4px;">
+                    <div class="offer-card-badge ${discountLabel ? 'offer-card-badge-secondary' : ''}" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: inline-flex; align-items: center; gap: 4px; width: fit-content; max-width: 100%;">
                         🎉 ENVÍO GRATIS (Mín. ${minUnits} U.)
                     </div>
                 `);
             }
             if (badgesList.length > 0) {
                 badgesHTML = `
-                    <div style="position: absolute; top: 8px; left: 8px; z-index: 5; display: flex; flex-direction: column; gap: 4px;">
+                    <div class="offer-card-badges" style="position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; pointer-events: none;">
                         ${badgesList.join('')}
                     </div>
                 `;
@@ -582,38 +651,41 @@
                 : `🎉 ENVÍO GRATIS (Mín. ${minUnits} U.)`;
             
             badgesHTML = `
-                <div style="position: absolute; top: 8px; left: 8px; z-index: 5; background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: flex; align-items: center; gap: 4px;">
-                    ${shipBadgeText}
+                <div class="offer-card-badges" style="position: absolute; top: 8px; left: 8px; right: 8px; z-index: 5; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; pointer-events: none;">
+                    <div class="offer-card-badge" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.68rem; padding: 3px 8px; border-radius: 20px; box-shadow: 0 2px 8px rgba(22, 163, 74, 0.4); display: inline-flex; align-items: center; gap: 4px; width: fit-content; max-width: 100%;">
+                        ${shipBadgeText}
+                    </div>
                 </div>
             `;
         }
 
         const cardSubdesc = product.subtitle || product.description || 'Producto destacado con beneficio de envío.';
-        const promoTagBottom = isCortes
+        const cortesTagBottom = isCortes
             ? (discountLabel ? `⚡ ${discountLabel}` : '🪵 Corte en Taller')
-            : (pricing.transferPct > 0 ? '🏦 Precio final por transferencia' : '⚡ Precio Promocional');
+            : '';
 
         const priceBoxHTML = pricing.hasDiscount ? `
-            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
-                <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
-                    <span style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedBasePrice}</span>
-                    ${pricing.totalOffPct > 0 ? `<span style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${pricing.totalOffPct}% OFF</span>` : ''}
+            <div class="offer-card-price-box" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
+                <div class="offer-card-old-row" style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
+                    <span class="offer-card-old-price" style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedBasePrice}</span>
+                    ${pricing.totalOffPct > 0 ? `<span class="offer-card-off-pill" style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${pricing.totalOffPct}% OFF</span>` : ''}
                 </div>
-                <div style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">
-                    ${formattedFinalPrice}
+                <div class="offer-card-final-row" style="display: flex; align-items: center; justify-content: flex-end; gap: 6px;">
+                    <span class="offer-card-final-price" style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">${formattedFinalPrice}</span>
+                    ${pricing.transferPct > 0 ? `
+                        <button type="button" class="btn-offer-transfer-info" aria-label="Información del precio por transferencia" title="Precio final por transferencia (tocá para ver detalle)" style="width: 24px; max-width: 24px; height: 24px; min-height: 0; margin: 0; padding: 0; border-radius: 50%; background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; box-shadow: none;">
+                            <span class="material-symbols-outlined" style="font-size: 15px;">info</span>
+                        </button>
+                    ` : ''}
                 </div>
-                <div style="margin-top: 3px; font-size: 0.74rem; color: #166534; font-weight: 700;">
-                    ${promoTagBottom}
-                </div>
+                ${cortesTagBottom ? `<div class="offer-card-extra-tag" style="margin-top: 3px; font-size: 0.74rem; color: #166534; font-weight: 700;">${cortesTagBottom}</div>` : ''}
             </div>
         ` : `
-            <div style="background: #fafafa; border: 1px solid #f0f0f0; border-radius: 10px; padding: 0.6rem 0.8rem;">
-                <div style="display: flex; align-items: baseline; justify-content: flex-end; gap: 6px;">
-                    <span style="font-size: 1.35rem; font-weight: 900; color: #dc2626;">${formattedFinalPrice}</span>
+            <div class="offer-card-price-box" style="background: #fafafa; border: 1px solid #f0f0f0; border-radius: 10px; padding: 0.6rem 0.8rem;">
+                <div class="offer-card-final-row" style="display: flex; align-items: center; justify-content: flex-end; gap: 6px;">
+                    <span class="offer-card-final-price" style="font-size: 1.35rem; font-weight: 900; color: #dc2626;">${formattedFinalPrice}</span>
                 </div>
-                <div style="margin-top: 2px; font-size: 0.76rem; color: #16a34a; font-weight: 800; text-align: right;">
-                    ${promoTagBottom}
-                </div>
+                ${cortesTagBottom ? `<div class="offer-card-extra-tag" style="margin-top: 2px; font-size: 0.76rem; color: #16a34a; font-weight: 800; text-align: right;">${cortesTagBottom}</div>` : ''}
             </div>
         `;
 
@@ -625,15 +697,27 @@
                 ${badgesHTML}
             </div>
 
-            <div style="padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; flex: 1;">
+            <div class="offer-card-body" style="padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; flex: 1;">
                 <div>
-                    <h3 style="margin: 0 0 0.35rem 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main); line-clamp: 1; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;">${product.title}</h3>
-                    <p style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${cardSubdesc}</p>
+                    <h3 class="offer-card-title" style="margin: 0 0 0.35rem 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main); line-clamp: 1; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;">${product.title}</h3>
+                    <p class="offer-card-desc" style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${cardSubdesc}</p>
                 </div>
 
                 ${priceBoxHTML}
             </div>
         `;
+
+        card.querySelector('.btn-offer-transfer-info')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            openTransferPriceInfoModal({
+                title: product.title,
+                basePrice: pricing.basePrice,
+                finalPrice: pricing.finalTransferPrice,
+                transferPct: pricing.transferPct,
+                totalOffPct: pricing.totalOffPct
+            });
+        });
 
         card.addEventListener('click', () => {
             if (window.showProductDetail) window.showProductDetail(product, catName);
@@ -897,9 +981,9 @@
                 </div>
 
                 <!-- Discount Badge -->
-                ${offer.discountPercent ? `
+                ${totalComboOffPct > 0 ? `
                     <div style="position: absolute; top: 8px; right: 8px; z-index: 5; background: #dc2626; color: white; font-weight: 900; font-size: 0.7rem; padding: 2px 7px; border-radius: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.3);">
-                        -${offer.discountPercent}% OFF
+                        -${totalComboOffPct}% OFF
                     </div>
                 ` : ''}
 
@@ -944,9 +1028,9 @@
                 </div>
 
                 <!-- Discount Badge -->
-                ${offer.discountPercent ? `
+                ${totalComboOffPct > 0 ? `
                     <div style="position: absolute; top: 10px; right: 10px; z-index: 5; background: linear-gradient(135deg, #dc2626, #ef4444); color: white; font-weight: 900; font-size: 0.8rem; padding: 4px 10px; border-radius: 20px; box-shadow: 0 4px 12px rgba(220,38,38,0.4); text-transform: uppercase; letter-spacing: 0.5px;">
-                        -${offer.discountPercent}% OFF
+                        -${totalComboOffPct}% OFF
                     </div>
                 ` : ''}
 
@@ -958,22 +1042,24 @@
                 ` : ''}
             </div>
 
-            <div style="padding: 1rem; display: flex; flex-direction: column; justify-content: space-between;">
+            <div class="offer-card-body" style="padding: 1rem; display: flex; flex-direction: column; justify-content: space-between;">
                 <div>
-                    <h3 style="margin: 0 0 0.35rem 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main); line-clamp: 1; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;">${offer.title}</h3>
-                    <p style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${offer.description || 'Combo exclusivo por tiempo limitado.'}</p>
+                    <h3 class="offer-card-title" style="margin: 0 0 0.35rem 0; font-size: 1.1rem; font-weight: 800; color: var(--text-main); line-clamp: 1; -webkit-line-clamp: 1; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden;">${offer.title}</h3>
+                    <p class="offer-card-desc" style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${offer.description || 'Combo exclusivo por tiempo limitado.'}</p>
                 </div>
 
-                <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
-                    <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
-                        <span style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedSubtotal}</span>
-                        ${totalComboOffPct > 0 ? `<span style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${totalComboOffPct}% OFF</span>` : ''}
+                <div class="offer-card-price-box" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
+                    <div class="offer-card-old-row" style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
+                        <span class="offer-card-old-price" style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedSubtotal}</span>
+                        ${totalComboOffPct > 0 ? `<span class="offer-card-off-pill" style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${totalComboOffPct}% OFF</span>` : ''}
                     </div>
-                    <div style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">
-                        ${formattedOfferPrice}
-                    </div>
-                    <div style="margin-top: 3px; font-size: 0.74rem; color: #166534; font-weight: 700;">
-                        ${transferPctCombo > 0 ? '🏦 Precio final por transferencia' : ''}${savings > 0 ? (transferPctCombo > 0 ? ` · Ahorrás ${formattedSavings}` : `💰 Ahorrás ${formattedSavings}`) : ''}
+                    <div class="offer-card-final-row" style="display: flex; align-items: center; justify-content: flex-end; gap: 6px;">
+                        <span class="offer-card-final-price" style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">${formattedOfferPrice}</span>
+                        ${transferPctCombo > 0 ? `
+                            <button type="button" class="btn-offer-transfer-info" aria-label="Información del precio por transferencia" title="Precio final por transferencia (tocá para ver detalle)" style="width: 24px; max-width: 24px; height: 24px; min-height: 0; margin: 0; padding: 0; border-radius: 50%; background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; box-shadow: none;">
+                                <span class="material-symbols-outlined" style="font-size: 15px;">info</span>
+                            </button>
+                        ` : ''}
                     </div>
                 </div>
 
@@ -984,6 +1070,18 @@
                 ` : ''}
             </div>
         `;
+
+        card.querySelector('.btn-offer-transfer-info')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            openTransferPriceInfoModal({
+                title: offer.title,
+                basePrice: baseSubtotalCombo,
+                finalPrice: finalComboTransferPrice,
+                transferPct: transferPctCombo,
+                totalOffPct: totalComboOffPct
+            });
+        });
 
         card.addEventListener('click', () => {
             openOfferDetailView(offer);

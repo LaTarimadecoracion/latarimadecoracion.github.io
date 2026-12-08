@@ -63,6 +63,26 @@ window.cajonesConfig = {
             "es_placa": false,
             "es_tirante": true,
             "is_default": false
+        },
+        {
+            "id": "mat_1796758032956",
+            "name": "Placa Fenólico 9 mm",
+            "max_largo": 244,
+            "max_ancho": 124,
+            "peso_placa": 35,
+            "costo_placa": 30000,
+            "costo_m2": 9915,
+            "margen_pct": 140,
+            "precio_m2": 23796,
+            "espesores_texto": "18 mm",
+            "espesores_disponibles": [
+                "18 mm"
+            ],
+            "limite_mensaje": "",
+            "activo": true,
+            "es_placa": true,
+            "es_tirante": false,
+            "is_default": false
         }
     ],
     "reglas_construccion": [

@@ -269,6 +269,8 @@
         const qDisc = product.quantityDiscounts || baseProd.quantityDiscounts;
         const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
         const activePct = directPercent > 0 ? directPercent : (tier1 ? Number(tier1.discountPercent) : 0);
+        const transferPct = getFeedTransferDiscountPct(baseProd);
+        const combinedPct = transferPct > 0 ? Math.min(95, Math.round(activePct + transferPct)) : activePct;
 
         let oldPriceHtml = '';
         let discountBadgeHtml = '';
@@ -277,14 +279,17 @@
         if (allComparePrices.length > 0) {
             const maxCompare = Math.max(...allComparePrices);
             if (maxCompare > minPrice) {
+                displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
                 oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(maxCompare)}</span>`;
             }
         } else if (product.comparePrice && Number(product.comparePrice) > minPrice) {
+            displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
             oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(Number(product.comparePrice))}</span>`;
         } else if (product.originalPrice && Number(product.originalPrice) > minPrice) {
+            displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
             oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(Number(product.originalPrice))}</span>`;
-        } else if (activePct > 0) {
-            displayPrice = Math.round(minPrice * (1 - activePct / 100));
+        } else if (combinedPct > 0) {
+            displayPrice = Math.round(minPrice * (1 - combinedPct / 100));
             oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(minPrice)}</span>`;
         }
 
@@ -356,15 +361,39 @@
         return null;
     }
 
-    // Helper: Evaluar información de Descuento en el precio del producto
+    function getFeedTransferDiscountPct(product) {
+        const base = (product && product.product) ? product.product : product;
+        if (base && base.paymentConfig && base.paymentConfig.transferEnabled === false) return 0;
+        try {
+            const raw = localStorage.getItem('sessionPaymentConfig');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.transfer) {
+                    if (parsed.transfer.enabled === false) return 0;
+                    const p = parseFloat(parsed.transfer.discountPercent);
+                    if (!isNaN(p) && p > 0) return p;
+                }
+            }
+        } catch (_) {}
+        if (window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
+            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
+            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+            if (!isNaN(p) && p > 0) return p;
+        }
+        return 0;
+    }
+
+    // Helper: Evaluar información de Descuento en el precio del producto (incluyendo transferencia)
     function getProductDiscountInfo(product, specificAcabadoName = null) {
         if (!product) return null;
         const baseProd = product.product || product;
+        const transferPct = getFeedTransferDiscountPct(baseProd);
 
         // 1. Descuento porcentual directo en el producto
         const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
         if (directPercent > 0) {
-            return { type: 'percent', percent: directPercent, label: `${directPercent}% OFF`, badgeText: `${directPercent}% OFF` };
+            const totalPct = Math.min(95, Math.round(directPercent + transferPct));
+            return { type: 'percent', percent: totalPct, label: `${totalPct}% OFF`, badgeText: `${totalPct}% OFF` };
         }
 
         // 2. Comparación de precio tachado
@@ -391,11 +420,12 @@
         if (product.originalPrice && Number(product.originalPrice) > maxCompare) maxCompare = Number(product.originalPrice);
 
         if (maxCompare > minNormal && isFinite(minNormal)) {
-            const pct = Math.round(((maxCompare - minNormal) / maxCompare) * 100);
+            const basePct = Math.round(((maxCompare - minNormal) / maxCompare) * 100);
+            const pct = Math.min(95, Math.round(basePct + transferPct));
             return {
                 type: 'compare',
                 oldPrice: maxCompare,
-                currentPrice: minNormal,
+                currentPrice: transferPct > 0 ? Math.round(minNormal * (1 - transferPct / 100)) : minNormal,
                 percent: pct > 0 ? pct : null,
                 label: pct > 0 ? `${pct}% OFF` : 'OFERTA',
                 badgeText: pct > 0 ? `${pct}% OFF` : 'OFERTA'
@@ -408,14 +438,26 @@
             if (tiers.length > 0) {
                 const firstTier = tiers[0];
                 const isSingleUnit = Number(firstTier.minUnits) <= 1;
+                const totalPct = Math.min(95, Math.round(Number(firstTier.discountPercent) + transferPct));
                 return {
                     type: 'volume',
-                    percent: firstTier.discountPercent,
+                    percent: totalPct,
                     minUnits: firstTier.minUnits,
-                    label: isSingleUnit ? `${firstTier.discountPercent}% OFF` : `${firstTier.discountPercent}% OFF desde ${firstTier.minUnits} u.`,
-                    badgeText: `${firstTier.discountPercent}% OFF`
+                    label: isSingleUnit ? `${totalPct}% OFF` : `${totalPct}% OFF desde ${firstTier.minUnits} u.`,
+                    badgeText: `${totalPct}% OFF`
                 };
             }
+        }
+
+        // 4. Descuento base por transferencia (si el producto tiene precio visible)
+        if (transferPct > 0 && isFinite(minNormal)) {
+            const totalPct = Math.round(transferPct);
+            return {
+                type: 'transfer',
+                percent: totalPct,
+                label: `${totalPct}% OFF`,
+                badgeText: `${totalPct}% OFF`
+            };
         }
 
         return null;
@@ -454,25 +496,13 @@
         const rawCoverImg = imageOverride || (Array.isArray(product.image) ? product.image[0] : (product.image || 'img/logo_provisional.png'));
         const coverImg = window.getThumbUrl ? window.getThumbUrl(rawCoverImg) : rawCoverImg;
 
-        // Badges flotantes superiores izquierdos (Acabados, Envío Gratis, Descuento)
-        const variantsCount = (product.acabados_groups && product.acabados_groups.length) || 0;
+        // Badges flotantes superiores izquierdos (solo Descuento, sin etiqueta de acabado para mantener limpia la miniatura)
         const badgesList = [];
 
-        // 1. Badge de acabados (Limpio, sin icono confuso de paleta / signo de interrogación)
-        if (variantsCount > 1) {
-            badgesList.push(`<div class="feed-card-floating-badge" title="${variantsCount} acabados disponibles">
-                <span>${variantsCount} acabados</span>
-            </div>`);
-        } else if (acabado && acabado.toLowerCase() !== 'único' && acabado.toLowerCase() !== 'unico' && acabado.toLowerCase() !== 'estándar') {
-            badgesList.push(`<div class="feed-card-floating-badge" title="Acabado: ${acabado}">
-                <span>${acabado}</span>
-            </div>`);
-        }
-
-        // 2. Envío Gratis se muestra debajo del precio en .feed-card-promo-line (no sobre la foto)
+        // 1. Envío Gratis se muestra debajo del precio en .feed-card-promo-line (no sobre la foto)
         const freeShipInfo = getProductFreeShippingInfo(product);
 
-        // 3. Badge de Descuento
+        // 2. Badge de Descuento
         const discountInfo = getProductDiscountInfo(product, acabado);
         if (discountInfo) {
             badgesList.push(`<div class="feed-card-floating-badge badge-discount" title="${discountInfo.label}">

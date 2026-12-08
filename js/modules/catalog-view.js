@@ -43,13 +43,37 @@
         return null;
     }
 
-    // Helper autónomo para evaluar Descuento / Precio tachado en catálogo
+    function getCatalogTransferDiscountPct(product) {
+        const base = (product && product.product) ? product.product : product;
+        if (base && base.paymentConfig && base.paymentConfig.transferEnabled === false) return 0;
+        try {
+            const raw = localStorage.getItem('sessionPaymentConfig');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.transfer) {
+                    if (parsed.transfer.enabled === false) return 0;
+                    const p = parseFloat(parsed.transfer.discountPercent);
+                    if (!isNaN(p) && p > 0) return p;
+                }
+            }
+        } catch (_) {}
+        if (window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
+            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
+            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+            if (!isNaN(p) && p > 0) return p;
+        }
+        return 0;
+    }
+
+    // Helper autónomo para evaluar Descuento / Precio tachado en catálogo (sumando transferencia)
     function evalCatalogDiscount(product, acabadoName = '') {
         if (!product) return null;
         const baseProd = product.product || product;
+        const transferPct = getCatalogTransferDiscountPct(baseProd);
         const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
         if (directPercent > 0) {
-            return { type: 'percent', percent: directPercent, label: `${directPercent}% OFF`, badgeText: `${directPercent}% OFF` };
+            const totalPct = Math.min(95, Math.round(directPercent + transferPct));
+            return { type: 'percent', percent: totalPct, label: `${totalPct}% OFF`, badgeText: `${totalPct}% OFF` };
         }
         let maxCompare = 0;
         let minNormal = Infinity;
@@ -76,11 +100,12 @@
         if (cp > maxCompare) maxCompare = cp;
 
         if (maxCompare > minNormal && isFinite(minNormal)) {
-            const pct = Math.round(((maxCompare - minNormal) / maxCompare) * 100);
+            const basePct = Math.round(((maxCompare - minNormal) / maxCompare) * 100);
+            const pct = Math.min(95, Math.round(basePct + transferPct));
             return {
                 type: 'compare',
                 oldPrice: maxCompare,
-                currentPrice: minNormal,
+                currentPrice: transferPct > 0 ? Math.round(minNormal * (1 - transferPct / 100)) : minNormal,
                 percent: pct > 0 ? pct : null,
                 label: pct > 0 ? `${pct}% OFF` : 'OFERTA',
                 badgeText: pct > 0 ? `${pct}% OFF` : 'OFERTA'
@@ -92,14 +117,24 @@
             if (tiers.length > 0) {
                 const first = tiers[0];
                 const isSingleUnit = Number(first.minUnits) <= 1;
+                const totalPct = Math.min(95, Math.round(Number(first.discountPercent) + transferPct));
                 return {
                     type: 'volume',
-                    percent: first.discountPercent,
+                    percent: totalPct,
                     minUnits: first.minUnits,
-                    label: isSingleUnit ? `${first.discountPercent}% OFF` : `${first.discountPercent}% OFF desde ${first.minUnits} u.`,
-                    badgeText: `${first.discountPercent}% OFF`
+                    label: isSingleUnit ? `${totalPct}% OFF` : `${totalPct}% OFF desde ${first.minUnits} u.`,
+                    badgeText: `${totalPct}% OFF`
                 };
             }
+        }
+        if (transferPct > 0 && isFinite(minNormal)) {
+            const totalPct = Math.round(transferPct);
+            return {
+                type: 'transfer',
+                percent: totalPct,
+                label: `${totalPct}% OFF`,
+                badgeText: `${totalPct}% OFF`
+            };
         }
         return null;
     }
@@ -908,6 +943,8 @@
             const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
             const volTier = Array.isArray(qDisc) ? qDisc.find(d => Number(d.discountPercent) > 0) : null;
             const activePct = directPercent > 0 ? directPercent : (tier1 ? Number(tier1.discountPercent) : 0);
+            const transferPct = getCatalogTransferDiscountPct(baseProd);
+            const combinedPct = transferPct > 0 ? Math.min(95, Math.round(activePct + transferPct)) : activePct;
 
             let rawPrice = (v && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : null;
             let comparePrice = (v && v.comparePrice) ? parseFloat(v.comparePrice) : (product.comparePrice || product.originalPrice || baseProd.comparePrice || baseProd.originalPrice ? parseFloat(product.comparePrice || product.originalPrice || baseProd.comparePrice || baseProd.originalPrice) : null);
@@ -936,25 +973,27 @@
 
             // 1. Compare price mayor al precio base
             if (comparePrice && !isNaN(comparePrice) && comparePrice > rawPrice) {
-                const pct = Math.round(((comparePrice - rawPrice) / comparePrice) * 100);
+                const finalP = transferPct > 0 ? Math.round(rawPrice * (1 - transferPct / 100)) : rawPrice;
+                const basePct = Math.round(((comparePrice - rawPrice) / comparePrice) * 100);
+                const pct = Math.min(95, Math.round(basePct + transferPct));
                 return {
                     isConsult: false,
                     oldPriceText: currencyFormatter.format(comparePrice),
-                    finalPriceText: isRange ? `Desde ${currencyFormatter.format(rawPrice)}` : currencyFormatter.format(rawPrice),
+                    finalPriceText: isRange ? `Desde ${currencyFormatter.format(finalP)}` : currencyFormatter.format(finalP),
                     discountLabel: `${pct}% OFF`,
                     hasDiscount: true,
-                    finalPriceNumber: rawPrice
+                    finalPriceNumber: finalP
                 };
             }
 
-            // 2. Descuento porcentual directo o desde 1 unidad
-            if (activePct > 0) {
-                const discounted = Math.round(rawPrice * (1 - activePct / 100));
+            // 2. Descuento porcentual directo, desde 1 unidad o transferencia
+            if (combinedPct > 0) {
+                const discounted = Math.round(rawPrice * (1 - combinedPct / 100));
                 return {
                     isConsult: false,
                     oldPriceText: currencyFormatter.format(rawPrice),
                     finalPriceText: isRange ? `Desde ${currencyFormatter.format(discounted)}` : currencyFormatter.format(discounted),
-                    discountLabel: `${activePct}% OFF`,
+                    discountLabel: `${combinedPct}% OFF`,
                     hasDiscount: true,
                     finalPriceNumber: discounted
                 };

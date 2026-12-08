@@ -5398,18 +5398,18 @@ const productsData = [
                                 "espesor": "",
                                 "armado": "",
                                 "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4772440234"
                                     ]
-                                }
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             },
                             {
                                 "medida": "2 Unidad",
@@ -5431,7 +5431,7 @@ const productsData = [
                                 "volumeDiscounts": [
                                     {
                                         "minQty": 1,
-                                        "discountPercent": 15,
+                                        "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
                                 ]
@@ -5497,12 +5497,60 @@ const productsData = [
                 "quantityDiscounts": [
                     {
                         "minUnits": 1,
-                        "discountPercent": 15,
+                        "discountPercent": 10,
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1796697430857,
+                "createdAt": 1786839928203,
+                "last_modified": 1796761841895,
+                "audit": {
+                    "created": {
+                        "timestamp": 1786839928203,
+                        "day": 15,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 25,
+                        "seconds": 28,
+                        "date": "15/08/2026",
+                        "time": "21:25:28",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796761841895,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 17,
+                            "minutes": 30,
+                            "seconds": 41,
+                            "date": "08/12/2026",
+                            "time": "17:30:41",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "Percheros",
+                "categories": [
+                    "carpinteria-todos",
+                    "Percheros"
+                ],
                 "history": [
                     {
                         "date": "27/8, 12:04 a. m.",
@@ -5515,8 +5563,8 @@ const productsData = [
                         "detail": "Costo: $26.000 ➔ $20.000"
                     }
                 ],
-                "views": 11,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "33",
@@ -12772,19 +12820,18 @@ const productsData = [
                                 "espesor": "",
                                 "armado": "",
                                 "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4772440234"
                                     ]
                                 },
-                                "weight": 3
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
                             },
                             {
                                 "medida": "2 Unidad",
@@ -12806,11 +12853,10 @@ const productsData = [
                                 "volumeDiscounts": [
                                     {
                                         "minQty": 1,
-                                        "discountPercent": 15,
+                                        "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
-                                ],
-                                "weight": 3
+                                ]
                             }
                         ],
                         "hidden": false
@@ -12873,12 +12919,60 @@ const productsData = [
                 "quantityDiscounts": [
                     {
                         "minUnits": 1,
-                        "discountPercent": 15,
+                        "discountPercent": 10,
                         "shippingDiscountPercent": 0
                     }
                 ],
-                "last_modified": 1796697430857,
+                "createdAt": 1786839928203,
+                "last_modified": 1796761841895,
+                "audit": {
+                    "created": {
+                        "timestamp": 1786839928203,
+                        "day": 15,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 25,
+                        "seconds": 28,
+                        "date": "15/08/2026",
+                        "time": "21:25:28",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796761841895,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 17,
+                            "minutes": 30,
+                            "seconds": 41,
+                            "date": "08/12/2026",
+                            "time": "17:30:41",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "Percheros",
+                "categories": [
+                    "carpinteria-todos",
+                    "Percheros"
+                ],
                 "history": [
                     {
                         "date": "27/8, 12:04 a. m.",
@@ -12891,8 +12985,8 @@ const productsData = [
                         "detail": "Costo: $26.000 ➔ $20.000"
                     }
                 ],
-                "views": 11,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "4I",

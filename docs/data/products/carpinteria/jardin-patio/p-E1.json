@@ -21,7 +21,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -39,7 +38,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -57,7 +55,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -86,7 +83,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -104,7 +100,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -117,7 +112,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         }
@@ -141,7 +135,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -159,7 +152,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -172,7 +164,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         }

@@ -217,6 +217,17 @@
 
             if (!response.ok) throw new Error('Error al guardar en el servidor');
             window.cajonesConfig = updatedConfig;
+            if (window.CajonesAdminMaterials) {
+                window.CajonesAdminMaterials.setMaterials(updatedConfig.materiales);
+                window.CajonesAdminMaterials.renderUI();
+            }
+            if (window.CajonesAdminRules) {
+                window.CajonesAdminRules.setReglas(updatedConfig.reglas_construccion);
+                window.CajonesAdminRules.renderUI();
+            }
+            if (window.CajonesAdminSimulator) {
+                window.CajonesAdminSimulator.run();
+            }
 
             if (typeof window.showToast === 'function') {
                 window.showToast('✅ Configuración de Cajones CrossFit guardada exitosamente.', 'success');

@@ -94,7 +94,7 @@
     </noscript>
     <!-- CSS Base + Capas aisladas por dispositivo (Móvil vs Escritorio) -->
     <link rel="stylesheet" href="css/style.css?v=69">
-    <link rel="stylesheet" href="css/mobile.css?v=7" media="(max-width: 899.98px)">
+    <link rel="stylesheet" href="css/mobile.css?v=8" media="(max-width: 899.98px)">
     <link rel="stylesheet" href="css/desktop.css?v=16" media="(min-width: 900px)">
     <link rel="stylesheet" href="css/god-mode.css?v=1">
     
@@ -142,7 +142,7 @@
     <script src="js/ui/splash.js"></script>
 
     <!-- Cargador dinámico de fragmentos HTML (Partials) -->
-    <script src="js/modules/partials-loader.js?v=20"></script>
+    <script src="js/modules/partials-loader.js?v=21"></script>
 
     <!-- Banner de Modo Vacaciones -->
     <div id="vacation-top-banner" class="vacation-top-banner" style="display: none;">
@@ -294,8 +294,12 @@
                 <a href="#" class="desktop-nav-link" data-target="view-about" onclick="event.preventDefault(); window.navigationHistory = []; if(window.navigateToView) window.navigateToView('view-about');">Nosotros</a>
             </div>
 
-            <!-- 3. Mis Compras, Notificaciones y Carrito -->
+            <!-- 3. Publicar Web (Superadmin local), Mis Compras, Notificaciones y Carrito -->
             <div class="desktop-subnav-account">
+                <button type="button" id="btn-desktop-publish-github" title="Compilar y subir cambios al servidor de GitHub (Solo Superadmin local)" style="display: none; align-items: center; gap: 5px; background: #0f172a; color: #ffffff; border: 1px solid #334155; border-radius: 999px; padding: 5px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; width: auto; max-width: none; min-height: 0; margin: 0; line-height: 1.2; transition: all 0.15s ease; white-space: nowrap;" onclick="if(window.DesktopHeader) window.DesktopHeader.triggerQuickPublishGithub();">
+                    <span class="material-symbols-outlined" style="font-size: 16px; color: #4ade80;">cloud_upload</span>
+                    <span>Subir a GitHub</span>
+                </button>
                 <a href="#" class="desktop-account-link" data-target="view-my-orders" onclick="event.preventDefault(); window.navigationHistory = []; if(window.navigateToView) window.navigateToView('view-my-orders');">Mis compras</a>
                 <button type="button" id="btn-god-mode-trigger" class="god-mode-trigger-btn" title="Activar Modo Dios (Live Visual In-Place Editor)" style="display: none;" onclick="if(window.GodMode) window.GodMode.toggle();">
                     <span class="material-symbols-outlined god-bolt-icon">bolt</span>
@@ -360,9 +364,14 @@
             <div id="product-publication-card" class="product-publication-card">
                 <!-- Bloque Superior Destacado (2 columnas en Desktop) -->
                 <div class="detail-main-grid">
-                    <!-- 1 & 2. Header Info: Título y Categoría Sobria -->
+                    <!-- 1 & 2. Header Info: Título (+ Lápiz Edición Admin) y Categoría Sobria -->
                     <div id="detail-header-info" style="padding: 1.25rem 1.25rem 0.5rem; text-align: left;">
-                        <h2 id="detail-title" style="margin: 0 0 0.25rem 0; font-size: 1.45rem; font-weight: 900; color: var(--text-main); line-height: 1.25; font-family: var(--font-main);"></h2>
+                        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;">
+                            <h2 id="detail-title" style="margin: 0 0 0.25rem 0; font-size: 1.45rem; font-weight: 900; color: var(--text-main); line-height: 1.25; font-family: var(--font-main); flex: 1; min-width: 0;"></h2>
+                            <button type="button" id="btn-detail-admin-edit" title="Editar esta publicación (Solo Admins)" aria-label="Editar publicación" style="display: none; align-items: center; justify-content: center; width: 36px; max-width: 36px; height: 36px; min-height: 0; margin: 0; padding: 0; border-radius: 10px; background: #f8fafc; color: #334155; border: 1.5px solid #cbd5e1; cursor: pointer; flex-shrink: 0; box-shadow: none; transition: all 0.15s ease;">
+                                <span class="material-symbols-outlined" style="font-size: 19px;">edit</span>
+                            </button>
+                        </div>
                         <span id="detail-category" style="font-size: 0.8rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px;"></span>
                     </div>
 
@@ -892,16 +901,16 @@
     <script src="js/admin/god-mode.js?v=3" defer></script>
     <script src="js/ui/ui-navigation.js?v=18" defer></script>
     <script src="js/modules/notifications.js?v=6" defer></script>
-    <script src="js/ui/desktop-header.js?v=12" defer></script>
-    <script src="js/ui/ui-offers.js?v=25" defer></script>
+    <script src="js/ui/desktop-header.js?v=13" defer></script>
+    <script src="js/ui/ui-offers.js?v=29" defer></script>
     <script src="js/ui/catalog/catalog-utils.js?v=6" defer></script>
-    <script src="js/ui/ui-search-feed.js?v=10" defer></script>
+    <script src="js/ui/ui-search-feed.js?v=12" defer></script>
     <script src="js/modules/home-infinite-catalog.js?v=4" defer></script>
     <script src="js/ui/ui-home.js?v=9" defer></script>
-    <script src="js/ui/catalog/catalog-shipping-calc.js?v=4" defer></script>
-    <script src="js/ui/catalog/catalog-actions.js?v=6" defer></script>
+    <script src="js/ui/catalog/catalog-shipping-calc.js?v=5" defer></script>
+    <script src="js/ui/catalog/catalog-actions.js?v=7" defer></script>
     <script src="js/ui/catalog/catalog-gallery.js?v=2" defer></script>
-    <script src="js/ui/ui-catalog.js?v=31" defer></script>
+    <script src="js/ui/ui-catalog.js?v=33" defer></script>
     <script src="js/ui/ui-blocks.js?v=2" defer></script>
     <script src="js/ui/global-footer.js?v=4" defer></script>
     <script src="js/ui/cart-drawer.js?v=8" defer></script>
