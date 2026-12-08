@@ -446,6 +446,78 @@
         return offer;
     };
 
+    function getOfferTransferDiscountPercent(product = null) {
+        if (product && product.paymentConfig && product.paymentConfig.transferEnabled === false) {
+            return 0;
+        }
+        try {
+            const raw = localStorage.getItem('sessionPaymentConfig');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.transfer) {
+                    if (parsed.transfer.enabled === false) return 0;
+                    const p = parseFloat(parsed.transfer.discountPercent);
+                    if (!isNaN(p) && p > 0) return p;
+                }
+            }
+        } catch (_) {}
+        if (window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
+            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
+            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+            if (!isNaN(p) && p > 0) return p;
+        }
+        return 0;
+    }
+
+    function computeProductOfferTransferPricing(product) {
+        const basePrice = extractProductLivePrice(product) || 0;
+        let defaultVariant = null;
+        if (product && Array.isArray(product.acabados_groups) && product.acabados_groups.length > 0) {
+            const g = product.acabados_groups[0];
+            if (g && Array.isArray(g.medidas_variants) && g.medidas_variants.length > 0) {
+                defaultVariant = g.medidas_variants.find(m => m.default && m.hidden !== true) ||
+                                 g.medidas_variants.find(m => m.hidden !== true) ||
+                                 g.medidas_variants[0];
+            }
+        }
+
+        let afterProductDiscount = basePrice;
+        if (basePrice > 0) {
+            const rule = (typeof window.getBestDiscountRule === 'function')
+                ? window.getBestDiscountRule(product, 1, defaultVariant)
+                : null;
+            if (rule) {
+                if (rule.discountPercent !== undefined && Number(rule.discountPercent) > 0) {
+                    afterProductDiscount = Math.round(basePrice * (1 - Number(rule.discountPercent) / 100));
+                } else if (rule.discountValue !== undefined && Number(rule.discountValue) > 0) {
+                    const minU = rule.minQty !== undefined ? rule.minQty : (rule.minUnits || 1);
+                    if (minU <= 1) {
+                        afterProductDiscount = Math.max(0, basePrice - Number(rule.discountValue));
+                    }
+                }
+            } else if (product && product.discountPercent && Number(product.discountPercent) > 0) {
+                afterProductDiscount = Math.round(basePrice * (1 - Number(product.discountPercent) / 100));
+            }
+        }
+
+        const transferPct = getOfferTransferDiscountPercent(product);
+        const finalTransferPrice = (afterProductDiscount > 0 && transferPct > 0)
+            ? Math.round(afterProductDiscount * (1 - transferPct / 100))
+            : afterProductDiscount;
+
+        const hasDiscount = basePrice > 0 && finalTransferPrice > 0 && finalTransferPrice < basePrice;
+        const totalOffPct = hasDiscount ? Math.round((1 - finalTransferPrice / basePrice) * 100) : 0;
+
+        return {
+            basePrice,
+            afterProductDiscount,
+            finalTransferPrice,
+            transferPct,
+            totalOffPct,
+            hasDiscount
+        };
+    }
+
     window.createFreeShippingProductCardElement = function(item) {
         let { product, catName, isDirectFree, minUnits, isCortes, promoLabel, discountLabel } = item;
         
@@ -460,8 +532,10 @@
         card.style.cssText = 'position: relative; cursor: pointer; border-radius: 16px; overflow: hidden; background: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.06); transition: transform 0.2s ease, box-shadow 0.2s ease; border: 1px solid rgba(212, 175, 55, 0.25); display: flex; flex-direction: column; justify-content: space-between;';
 
         const productCover = Array.isArray(product.image) ? product.image[0] : (product.image || 'img/logo_provisional.png');
-        const priceVal = extractProductLivePrice(product);
-        const formattedPrice = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 }).format(priceVal || 0);
+        const fmtARS = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 });
+        const pricing = computeProductOfferTransferPricing(product);
+        const formattedBasePrice = fmtARS.format(pricing.basePrice || 0);
+        const formattedFinalPrice = fmtARS.format(pricing.finalTransferPrice || 0);
 
         // Evaluar si el CP validado en la sección Ofertas califica para envío gratis local
         let cpQualified = null; // null = no verificado aun
@@ -517,7 +591,31 @@
         const cardSubdesc = product.subtitle || product.description || 'Producto destacado con beneficio de envío.';
         const promoTagBottom = isCortes
             ? (discountLabel ? `⚡ ${discountLabel}` : '🪵 Corte en Taller')
-            : '⚡ Precio Promocional';
+            : (pricing.transferPct > 0 ? '🏦 Precio final por transferencia' : '⚡ Precio Promocional');
+
+        const priceBoxHTML = pricing.hasDiscount ? `
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
+                <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
+                    <span style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedBasePrice}</span>
+                    ${pricing.totalOffPct > 0 ? `<span style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${pricing.totalOffPct}% OFF</span>` : ''}
+                </div>
+                <div style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">
+                    ${formattedFinalPrice}
+                </div>
+                <div style="margin-top: 3px; font-size: 0.74rem; color: #166534; font-weight: 700;">
+                    ${promoTagBottom}
+                </div>
+            </div>
+        ` : `
+            <div style="background: #fafafa; border: 1px solid #f0f0f0; border-radius: 10px; padding: 0.6rem 0.8rem;">
+                <div style="display: flex; align-items: baseline; justify-content: flex-end; gap: 6px;">
+                    <span style="font-size: 1.35rem; font-weight: 900; color: #dc2626;">${formattedFinalPrice}</span>
+                </div>
+                <div style="margin-top: 2px; font-size: 0.76rem; color: #16a34a; font-weight: 800; text-align: right;">
+                    ${promoTagBottom}
+                </div>
+            </div>
+        `;
 
         card.innerHTML = `
             <div class="offer-photo-wrapper" style="position: relative; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; background: #1a1a1a;">
@@ -533,15 +631,7 @@
                     <p style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${cardSubdesc}</p>
                 </div>
 
-                <div style="background: #fafafa; border: 1px solid #f0f0f0; border-radius: 10px; padding: 0.6rem 0.8rem;">
-                    <div style="display: flex; align-items: baseline; justify-content: flex-end; gap: 6px;">
-                        <span style="font-size: 1.25rem; font-weight: 900; color: #dc2626;">${formattedPrice}</span>
-                    </div>
-
-                    <div style="margin-top: 2px; font-size: 0.78rem; color: #16a34a; font-weight: 800; text-align: right;">
-                        ${promoTagBottom}
-                    </div>
-                </div>
+                ${priceBoxHTML}
             </div>
         `;
 
@@ -776,10 +866,20 @@
             coverHTML = `<img src="${defaultImg}" class="category-card-img loaded" alt="${offer.title}" loading="lazy">`;
         }
 
-        const formattedSubtotal = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 }).format(offer.subtotalPrice || 0);
-        const formattedOfferPrice = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 }).format(offer.offerPrice || 0);
-        const savings = Math.max(0, (offer.subtotalPrice || 0) - (offer.offerPrice || 0));
-        const formattedSavings = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 }).format(savings);
+        const fmtComboARS = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', minimumFractionDigits: 0 });
+        const transferPctCombo = getOfferTransferDiscountPercent(null);
+        const baseSubtotalCombo = offer.subtotalPrice || 0;
+        const rawOfferPriceCombo = offer.offerPrice || 0;
+        const finalComboTransferPrice = (rawOfferPriceCombo > 0 && transferPctCombo > 0)
+            ? Math.round(rawOfferPriceCombo * (1 - transferPctCombo / 100))
+            : rawOfferPriceCombo;
+        const formattedSubtotal = fmtComboARS.format(baseSubtotalCombo);
+        const formattedOfferPrice = fmtComboARS.format(finalComboTransferPrice);
+        const savings = Math.max(0, baseSubtotalCombo - finalComboTransferPrice);
+        const formattedSavings = fmtComboARS.format(savings);
+        const totalComboOffPct = (baseSubtotalCombo > 0 && finalComboTransferPrice < baseSubtotalCombo)
+            ? Math.round((1 - finalComboTransferPrice / baseSubtotalCombo) * 100)
+            : (offer.discountPercent || 0);
 
         if (isCarousel) {
             const card = document.createElement('div');
@@ -864,17 +964,17 @@
                     <p style="margin: 0 0 0.75rem 0; font-size: 0.82rem; color: var(--text-muted); line-clamp: 2; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35;">${offer.description || 'Combo exclusivo por tiempo limitado.'}</p>
                 </div>
 
-                <div style="background: #fafafa; border: 1px solid #f0f0f0; border-radius: 10px; padding: 0.6rem 0.8rem;">
-                    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 6px;">
-                        <span style="font-size: 0.8rem; text-decoration: line-through; color: #9ca3af; font-weight: 600;">${formattedSubtotal}</span>
-                        <span style="font-size: 1.25rem; font-weight: 900; color: #dc2626;">${formattedOfferPrice}</span>
+                <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.65rem 0.85rem; text-align: right;">
+                    <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-bottom: 2px;">
+                        <span style="font-size: 0.84rem; text-decoration: line-through; color: #94a3b8; font-weight: 600;">${formattedSubtotal}</span>
+                        ${totalComboOffPct > 0 ? `<span style="background: #dcfce7; color: #15803d; font-size: 0.7rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;">-${totalComboOffPct}% OFF</span>` : ''}
                     </div>
-
-                    ${savings > 0 ? `
-                        <div style="margin-top: 2px; font-size: 0.78rem; color: #16a34a; font-weight: 800; text-align: right;">
-                            💰 Ahorrás ${formattedSavings}
-                        </div>
-                    ` : ''}
+                    <div style="font-size: 1.45rem; font-weight: 900; color: #15803d; line-height: 1.15; letter-spacing: -0.02em;">
+                        ${formattedOfferPrice}
+                    </div>
+                    <div style="margin-top: 3px; font-size: 0.74rem; color: #166534; font-weight: 700;">
+                        ${transferPctCombo > 0 ? '🏦 Precio final por transferencia' : ''}${savings > 0 ? (transferPctCombo > 0 ? ` · Ahorrás ${formattedSavings}` : `💰 Ahorrás ${formattedSavings}`) : ''}
+                    </div>
                 </div>
 
                 ${offer.shippingType === 'free' ? `

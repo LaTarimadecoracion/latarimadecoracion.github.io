@@ -122,3 +122,243 @@ window.getDragAfterElement = function(container, y, selector = '.product-admin-r
         }
     }, { offset: Number.NEGATIVE_INFINITY }).element;
 };
+
+// =========================================================================
+// AUDITORÍA DINÁMICA DE PUBLICACIONES (Creación y Modificaciones)
+// =========================================================================
+(function () {
+    const MAX_AUDIT_MODIFICATIONS = 50;
+
+    function pad2(n) {
+        return String(n).padStart(2, '0');
+    }
+
+    function buildTimestampParts(ts) {
+        const ms = (typeof ts === 'number' && !isNaN(ts) && ts > 0) ? ts : Date.now();
+        const d = new Date(ms);
+        const day = d.getDate();
+        const month = d.getMonth() + 1;
+        const year = d.getFullYear();
+        const hours = d.getHours();
+        const minutes = d.getMinutes();
+        const seconds = d.getSeconds();
+        return {
+            timestamp: ms,
+            day,
+            month,
+            year,
+            hours,
+            minutes,
+            seconds,
+            date: `${pad2(day)}/${pad2(month)}/${year}`,
+            time: `${pad2(hours)}:${pad2(minutes)}:${pad2(seconds)}`
+        };
+    }
+
+    function getActor() {
+        try {
+            const u = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
+                ? window.AdminAuth.getCurrentUser()
+                : null;
+            if (u && (u.nombre || u.email)) {
+                return {
+                    nombre: String(u.nombre || u.email || 'Admin').trim(),
+                    email: String(u.email || '').trim(),
+                    role: String(u.role || 'admin').trim()
+                };
+            }
+        } catch (_) {}
+        return { nombre: 'Admin Local', email: '', role: 'admin' };
+    }
+
+    function escHtml(s) {
+        return String(s == null ? '' : s)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    function normalizeAudit(product) {
+        if (!product || typeof product !== 'object') return { created: null, modifications: [] };
+        const existing = (product.audit && typeof product.audit === 'object') ? product.audit : {};
+        let created = (existing.created && typeof existing.created === 'object') ? existing.created : null;
+        if (!created) {
+            const legacyTs = product.createdAt || product.created_at ||
+                (typeof window.getProductCreationTimestamp === 'function' ? window.getProductCreationTimestamp(product) : null);
+            if (legacyTs && legacyTs > 0) {
+                created = Object.assign(buildTimestampParts(legacyTs), {
+                    user: { nombre: 'Registro previo', email: '', role: '' },
+                    source: 'Histórico'
+                });
+            }
+        }
+        const modifications = Array.isArray(existing.modifications)
+            ? existing.modifications.filter(m => m && typeof m === 'object').slice(0, MAX_AUDIT_MODIFICATIONS)
+            : [];
+        return { created, modifications };
+    }
+
+    function stampCreated(product, source = 'Editor de Producto', explicitTs = null) {
+        if (!product || typeof product !== 'object') return product;
+        const ts = explicitTs || product.createdAt || Date.now();
+        product.createdAt = ts;
+        const parts = buildTimestampParts(ts);
+        const existingMods = (product.audit && Array.isArray(product.audit.modifications))
+            ? product.audit.modifications.slice(0, MAX_AUDIT_MODIFICATIONS)
+            : [];
+        product.audit = {
+            created: Object.assign(parts, {
+                user: getActor(),
+                source: String(source || 'Editor de Producto')
+            }),
+            modifications: existingMods
+        };
+        return product;
+    }
+
+    function safeJson(v) {
+        try { return JSON.stringify(v ?? null); } catch (_) { return ''; }
+    }
+
+    function computeDiffSummary(oldProd, newProd) {
+        if (!oldProd || !newProd) return ['Edición de publicación'];
+        const changes = [];
+        if ((oldProd.title || '').trim() !== (newProd.title || '').trim()) changes.push('Título');
+        if ((oldProd.description || '').trim() !== (newProd.description || '').trim()) changes.push('Descripción');
+        if ((oldProd.visible !== false) !== (newProd.visible !== false)) {
+            changes.push(newProd.visible === false ? 'Ocultado' : 'Publicado / Visible');
+        }
+        if ((oldProd.primaryCatId || '') !== (newProd.primaryCatId || '') || safeJson(oldProd.categories || []) !== safeJson(newProd.categories || [])) {
+            changes.push('Categorías');
+        }
+        if (safeJson(oldProd.acabados_groups || []) !== safeJson(newProd.acabados_groups || [])) {
+            // Distinguir si cambiaron precios/variantes o fotos/acabados
+            const oldGroups = Array.isArray(oldProd.acabados_groups) ? oldProd.acabados_groups : [];
+            const newGroups = Array.isArray(newProd.acabados_groups) ? newProd.acabados_groups : [];
+            const stripImgs = (gs) => gs.map(g => ({
+                n: g.acabado_name,
+                v: (g.medidas_variants || []).map(m => ({ m: m.medida, p: m.price, c: m.cost_price, h: m.hidden, sp: m.showPrice, l: m.link }))
+            }));
+            const onlyImgs = (gs) => gs.map(g => ({ cov: g.cover_image, list: g.images_list }));
+            if (safeJson(stripImgs(oldGroups)) !== safeJson(stripImgs(newGroups))) changes.push('Variantes / Precios');
+            if (safeJson(onlyImgs(oldGroups)) !== safeJson(onlyImgs(newGroups))) changes.push('Fotos / Imágenes');
+            if (!changes.includes('Variantes / Precios') && !changes.includes('Fotos / Imágenes')) changes.push('Acabados');
+        }
+        if (safeJson(oldProd.shippingConfig || {}) !== safeJson(newProd.shippingConfig || {})) changes.push('Envío');
+        if (safeJson(oldProd.paymentConfig || {}) !== safeJson(newProd.paymentConfig || {})) changes.push('Medios de pago');
+        if (safeJson(oldProd.quantityDiscounts || []) !== safeJson(newProd.quantityDiscounts || [])) changes.push('Descuentos por cantidad');
+        if (safeJson(oldProd.tags || []) !== safeJson(newProd.tags || [])) changes.push('Etiquetas');
+        if ((oldProd.video || '') !== (newProd.video || '')) changes.push('Video');
+        if ((oldProd.material || '') !== (newProd.material || '') ||
+            (oldProd.espesor || '') !== (newProd.espesor || '') ||
+            (oldProd.armado || '') !== (newProd.armado || '') ||
+            (oldProd.specs_extra || '') !== (newProd.specs_extra || '')) {
+            changes.push('Especificaciones técnicas');
+        }
+        if (safeJson(oldProd.optional_variant || null) !== safeJson(newProd.optional_variant || null)) changes.push('Variante opcional');
+        return changes.length > 0 ? changes : ['Edición general'];
+    }
+
+    function recordModification(product, opts = {}) {
+        if (!product || typeof product !== 'object') return product;
+        const audit = normalizeAudit(product);
+        const parts = buildTimestampParts(opts.timestamp || Date.now());
+        let changes = [];
+        if (Array.isArray(opts.summary) && opts.summary.length > 0) {
+            changes = opts.summary.map(s => String(s)).filter(Boolean);
+        } else if (typeof opts.summary === 'string' && opts.summary.trim()) {
+            changes = [opts.summary.trim()];
+        } else if (opts.oldProd) {
+            changes = computeDiffSummary(opts.oldProd, product);
+        } else {
+            changes = ['Edición general'];
+        }
+
+        const entry = Object.assign(parts, {
+            user: getActor(),
+            source: String(opts.source || 'Editor de Producto'),
+            changes
+        });
+
+        audit.modifications.unshift(entry);
+        if (audit.modifications.length > MAX_AUDIT_MODIFICATIONS) {
+            audit.modifications = audit.modifications.slice(0, MAX_AUDIT_MODIFICATIONS);
+        }
+        product.audit = audit;
+        product.last_modified = parts.timestamp;
+        return product;
+    }
+
+    function renderAuditPanelHtml(product) {
+        if (!product) {
+            return `
+                <div style="font-size: 0.8rem; color: #64748b; padding: 0.4rem 0.2rem;">
+                    Al guardar esta publicación nueva se registrará automáticamente la fecha exacta (día, mes, año, hora, minutos y segundos) y tu usuario como creador.
+                </div>
+            `;
+        }
+        const audit = normalizeAudit(product);
+        const c = audit.created;
+        const mods = audit.modifications || [];
+
+        const createdHtml = c ? `
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.65rem 0.8rem; margin-bottom: 0.75rem;">
+                <div style="font-size: 0.72rem; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 4px;">
+                    Creación de la publicación
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.8rem; color: #1e293b;">
+                    <span><strong>Fecha:</strong> ${escHtml(c.date || '—')}</span>
+                    <span><strong>Hora:</strong> ${escHtml(c.time || '—')}</span>
+                    <span><strong>Usuario:</strong> ${escHtml(c.user?.nombre || 'Sin dato')}${c.user?.role ? ` <span style="color:#64748b;font-size:0.74rem;">(${escHtml(c.user.role)})</span>` : ''}</span>
+                    ${c.source ? `<span><strong>Origen:</strong> ${escHtml(c.source)}</span>` : ''}
+                </div>
+            </div>
+        ` : `
+            <div style="background: #ffffff; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 0.6rem 0.8rem; margin-bottom: 0.75rem; font-size: 0.79rem; color: #64748b;">
+                Publicación creada antes del sistema de auditoría (sin registro de usuario creador).
+            </div>
+        `;
+
+        const modsHtml = mods.length === 0 ? `
+            <div style="font-size: 0.79rem; color: #64748b; padding: 0.35rem 0.2rem;">
+                Todavía no se registraron modificaciones en esta publicación.
+            </div>
+        ` : `
+            <div style="font-size: 0.72rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 6px;">
+                Historial de modificaciones (${mods.length})
+            </div>
+            <div style="max-height: 210px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding-right: 4px;">
+                ${mods.map(m => `
+                    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.55rem 0.75rem; font-size: 0.78rem;">
+                        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 4px;">
+                            <span style="font-weight: 700; color: #0f172a;">
+                                ${escHtml(m.user?.nombre || 'Admin')}${m.user?.role ? ` <span style="font-weight:500;color:#64748b;">(${escHtml(m.user.role)})</span>` : ''}
+                            </span>
+                            <span style="font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.74rem; color: #475569;">
+                                ${escHtml(m.date || '')} · ${escHtml(m.time || '')}
+                            </span>
+                        </div>
+                        <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 5px;">
+                            ${m.source ? `<span style="background: #f1f5f9; color: #475569; font-size: 0.7rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;">${escHtml(m.source)}</span>` : ''}
+                            ${(Array.isArray(m.changes) ? m.changes : []).map(ch => `<span style="background: #eff6ff; color: #1d4ed8; font-size: 0.7rem; font-weight: 600; padding: 2px 7px; border-radius: 999px;">${escHtml(ch)}</span>`).join('')}
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+
+        return createdHtml + modsHtml;
+    }
+
+    window.ProductAudit = {
+        MAX_MODIFICATIONS: MAX_AUDIT_MODIFICATIONS,
+        buildTimestampParts,
+        getActor,
+        normalizeAudit,
+        stampCreated,
+        computeDiffSummary,
+        recordModification,
+        renderAuditPanelHtml
+    };
+})();

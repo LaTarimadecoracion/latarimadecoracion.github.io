@@ -324,7 +324,10 @@
                 if (matched && matched.targetObj) {
                     const currentShow = matched.targetObj.showPrice !== false;
                     matched.targetObj.showPrice = !currentShow;
-                    if (matched.parentProd) matched.parentProd.last_modified = Date.now();
+                    if (matched.parentProd) {
+                        matched.parentProd.last_modified = Date.now();
+                        markBulkAuditChange(matched.prodId, 'Visibilidad de precio');
+                    }
                     renderBulkEditTable();
                 }
             });
@@ -338,6 +341,14 @@
         });
     };
 
+    const bulkDirtyAudit = new Map();
+    function markBulkAuditChange(prodId, label) {
+        const pid = String(prodId || '').trim();
+        if (!pid) return;
+        if (!bulkDirtyAudit.has(pid)) bulkDirtyAudit.set(pid, new Set());
+        bulkDirtyAudit.get(pid).add(label || 'Edición masiva');
+    }
+
     function updateRowObject(key, prop, value) {
         const rows = getBulkRowsData();
         const matched = rows.find(r => r.rowKey === key);
@@ -346,8 +357,10 @@
                 const numVal = Number(value) || 0;
                 matched.targetObj.price = numVal > 0 ? numVal : '';
                 matched.targetObj.showPrice = numVal > 0;
+                markBulkAuditChange(matched.prodId, 'Precio');
             } else {
                 matched.targetObj[prop] = value;
+                markBulkAuditChange(matched.prodId, prop === 'cost_price' ? 'Costo' : prop === 'weight' ? 'Peso' : prop === 'link' ? 'Link de compra' : prop);
             }
             if (matched.parentProd) {
                 matched.parentProd.last_modified = Date.now();
@@ -402,6 +415,7 @@
 
             r.targetObj.price = newP;
             r.targetObj.showPrice = newP > 0;
+            markBulkAuditChange(r.prodId, 'Ajuste masivo de precio');
             updatedCount++;
         });
 
@@ -452,7 +466,10 @@
             } else if (fieldKey === 'link') {
                 r.targetObj.link = trimmed;
             }
-            if (r.parentProd) r.parentProd.last_modified = Date.now();
+            if (r.parentProd) {
+                r.parentProd.last_modified = Date.now();
+                markBulkAuditChange(r.prodId, fieldKey === 'price' ? 'Precio' : fieldKey === 'weight' ? 'Peso' : 'Link de compra');
+            }
             count++;
         });
 
@@ -483,7 +500,10 @@
         targetRows.forEach(r => {
             if (r.targetObj) {
                 r.targetObj.showPrice = newVisState;
-                if (r.parentProd) r.parentProd.last_modified = Date.now();
+                if (r.parentProd) {
+                    r.parentProd.last_modified = Date.now();
+                    markBulkAuditChange(r.prodId, 'Visibilidad de precio');
+                }
                 count++;
             }
         });
@@ -526,6 +546,26 @@
                     }
                     return;
                 }
+            }
+
+            // Registrar auditoría en todos los productos efectivamente modificados en esta sesión
+            if (bulkDirtyAudit.size > 0 && window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                const auditNow = Date.now();
+                (window.sessionProducts || []).forEach(cat => {
+                    if (!cat || !Array.isArray(cat.products)) return;
+                    cat.products.forEach(p => {
+                        if (!p) return;
+                        const pid = String(p.id || '').trim();
+                        if (bulkDirtyAudit.has(pid)) {
+                            window.ProductAudit.recordModification(p, {
+                                source: 'Editor Masivo',
+                                summary: Array.from(bulkDirtyAudit.get(pid)),
+                                timestamp: auditNow
+                            });
+                        }
+                    });
+                });
+                bulkDirtyAudit.clear();
             }
 
             // 2. Guardar localmente en el navegador

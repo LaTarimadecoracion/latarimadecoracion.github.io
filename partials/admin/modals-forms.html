@@ -456,6 +456,21 @@
                                             </div>
                                         </div>
                                     </details>
+
+                                    <!-- 7. Historial y Auditoría (Creación y Modificaciones) -->
+                                    <details class="form-group" id="admin-product-audit-details" style="border: 1px solid #CBD5E1; border-radius: 8px; padding: 0.6rem 0.8rem; background: #F8FAFC; margin-bottom: 0.8rem; cursor: pointer; transition: all 0.2s ease;">
+                                        <summary style="display: flex; align-items: center; justify-content: space-between; font-weight: 600; color: var(--text-main); list-style: none; user-select: none; font-size: 0.85rem;">
+                                            <span style="display: flex; align-items: center; gap: 0.4rem;">
+                                                <span class="material-symbols-outlined" style="font-size:18px; color:#0f766e;">history</span>
+                                                Historial y auditoría
+                                                <span id="admin-product-audit-badge" style="display:none; background:#e2e8f0; color:#334155; font-size:0.7rem; font-weight:700; padding:1px 7px; border-radius:999px;">0</span>
+                                            </span>
+                                            <span class="material-symbols-outlined expand-arrow" style="font-size: 18px; transition: transform 0.2s;">expand_more</span>
+                                        </summary>
+                                        <div id="admin-product-audit-content" style="padding-top:0.65rem; margin-top:0.6rem; border-top:1px solid #CBD5E1; cursor: default;">
+                                            <!-- Renderizado dinámicamente por ProductAudit.renderAuditPanelHtml -->
+                                        </div>
+                                    </details>
                                 </div> <!-- /admin-form-col-left -->
 
                                 <div class="admin-form-col-right">

@@ -64,49 +64,61 @@
     let cpListenerAttached = false;
 
     function saveDetectedLocation(cp, localidad = '', provincia = '', isAuto = false) {
+        let resolvedCity = localidad || '';
+        let resolvedProv = provincia || '';
+        const cleanCp = (cp || '').toString().replace(/\D/g, '').slice(0, 4);
         try {
-            const cleanCp = (cp || '').toString().replace(/\D/g, '').slice(0, 4);
-            let finalCity = localidad || '';
-            let finalProv = provincia || '';
-
             if (cleanCp && typeof window.lookupPostalCode === 'function') {
                 const res = window.lookupPostalCode(cleanCp);
                 if (res && !res.error) {
-                    if (!finalCity) finalCity = res.localidad || res.partido || '';
-                    if (!finalProv) finalProv = res.provincia || '';
+                    if (!resolvedCity) resolvedCity = res.localidad || res.partido || res.departamento || '';
+                    if (!resolvedProv) resolvedProv = res.provincia || '';
                 }
             }
 
-            if (cleanCp || finalCity || finalProv) {
+            if (cleanCp || resolvedCity || resolvedProv) {
                 if (window.UserDataManager && typeof window.UserDataManager.get === 'function' && typeof window.UserDataManager.save === 'function') {
                     const existing = window.UserDataManager.get() || {};
+                    const existingZip = (existing.zipCode || '').trim();
+                    const cpChanged = Boolean(cleanCp && cleanCp !== existingZip);
                     window.UserDataManager.save({
-                        zipCode: cleanCp || existing.zipCode || '',
-                        locality: finalCity || existing.locality || '',
-                        province: finalProv || existing.province || ''
+                        zipCode: cleanCp || existingZip || '',
+                        locality: cpChanged ? resolvedCity : (resolvedCity || existing.locality || ''),
+                        province: cpChanged ? resolvedProv : (resolvedProv || existing.province || '')
                     });
                 } else {
                     const uRaw = localStorage.getItem('userData');
                     const existing = uRaw ? JSON.parse(uRaw) : {};
+                    const existingZip = (existing.zipCode || '').trim();
+                    const cpChanged = Boolean(cleanCp && cleanCp !== existingZip);
                     const updated = {
                         ...existing,
-                        zipCode: cleanCp || existing.zipCode || '',
-                        locality: finalCity || existing.locality || '',
-                        province: finalProv || existing.province || ''
+                        zipCode: cleanCp || existingZip || '',
+                        locality: cpChanged ? resolvedCity : (resolvedCity || existing.locality || ''),
+                        province: cpChanged ? resolvedProv : (resolvedProv || existing.province || '')
                     };
                     localStorage.setItem('userData', JSON.stringify(updated));
                     if (updated.zipCode) {
                         localStorage.setItem('user_offers_cp', updated.zipCode);
                     }
+                    window.dispatchEvent(new CustomEvent('latarima:cp-updated', {
+                        detail: {
+                            zipCode: updated.zipCode,
+                            locality: updated.locality || '',
+                            province: updated.province || '',
+                            userData: updated
+                        }
+                    }));
                 }
 
                 localStorage.setItem(GEO_META_KEY, JSON.stringify({
                     geoSource: isAuto ? 'auto' : 'manual',
-                    ipCity: finalCity || ''
+                    ipCity: resolvedCity || ''
                 }));
             }
         } catch (err) {}
         renderLocation();
+        return { cp: cleanCp, locality: resolvedCity, province: resolvedProv };
     }
 
     function renderLocation() {
@@ -120,8 +132,17 @@
                 const raw = localStorage.getItem('userData');
                 data = raw ? JSON.parse(raw) : {};
             }
-            const zip = (data.zipCode || '').trim();
+            const zip = (window.UserDataManager && typeof window.UserDataManager.getZipCode === 'function')
+                ? window.UserDataManager.getZipCode()
+                : (data.zipCode || '').trim();
             let locality = (data.locality || '').trim();
+
+            if (zip && !locality && typeof window.lookupPostalCode === 'function') {
+                const res = window.lookupPostalCode(zip);
+                if (res && !res.error) {
+                    locality = (res.localidad || res.partido || '').trim();
+                }
+            }
 
             if (!zip && !locality) {
                 try {
@@ -308,9 +329,9 @@
                     <span id="lbl-detect-gps">Detectar mi ubicación exacta (GPS)</span>
                 </button>
                 <div style="font-size:0.74rem;font-weight:700;color:#94a3b8;text-transform:uppercase;margin-bottom:6px;text-align:center;">o ingresá tu Código Postal</div>
-                <form id="form-desktop-cp" style="display:flex;gap:8px;">
-                    <input type="text" id="input-desktop-cp" value="${currentCp}" placeholder="Ej: 1686 o 1425" maxlength="8" required style="flex:1;padding:0.65rem 0.85rem;border:1.5px solid #cbd5e1;border-radius:10px;font-size:0.95rem;font-weight:600;outline:none;">
-                    <button type="submit" style="background:var(--primary-color,#A0715B);color:#fff;border:none;border-radius:10px;padding:0 1.15rem;font-weight:700;cursor:pointer;">Guardar</button>
+                <form id="form-desktop-cp" style="display:flex;gap:8px;align-items:stretch;">
+                    <input type="text" id="input-desktop-cp" value="${currentCp}" placeholder="Ej: 1686 o 1425" inputmode="numeric" maxlength="8" required style="flex:1;min-width:0;padding:0.65rem 0.85rem;border:1.5px solid #cbd5e1;border-radius:10px;font-size:0.95rem;font-weight:600;outline:none;">
+                    <button type="submit" id="btn-desktop-cp-submit" style="width:auto;max-width:none;flex-shrink:0;background:var(--primary-color,#A0715B);color:#fff;border:none;border-radius:10px;padding:0 1.15rem;font-weight:700;cursor:pointer;">Guardar</button>
                 </form>
                 <div id="desktop-cp-feedback" style="margin-top:0.65rem;font-size:0.8rem;color:#dc2626;display:none;"></div>
             </div>
@@ -338,10 +359,15 @@
             if (ok) close();
         });
 
-        document.getElementById('form-desktop-cp')?.addEventListener('submit', (e) => {
+        const cpInputEl = document.getElementById('input-desktop-cp');
+        if (cpInputEl) {
+            setTimeout(() => { cpInputEl.focus(); cpInputEl.select(); }, 30);
+        }
+
+        document.getElementById('form-desktop-cp')?.addEventListener('submit', async (e) => {
             e.preventDefault();
             const val = (document.getElementById('input-desktop-cp')?.value || '').trim();
-            const cleanCp = val.replace(/\D/g, '');
+            const cleanCp = val.replace(/\D/g, '').slice(0, 4);
             if (!cleanCp || cleanCp.length < 4) {
                 if (feedback) {
                     feedback.textContent = 'Ingresá un Código Postal numérico válido (4 dígitos).';
@@ -349,7 +375,21 @@
                 }
                 return;
             }
-            saveDetectedLocation(cleanCp, '', '', false);
+            const submitBtn = document.getElementById('btn-desktop-cp-submit');
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = '...';
+            }
+            try {
+                if (typeof window.lookupPostalCode !== 'function' && typeof window.ensurePostalLookupLoaded === 'function') {
+                    await window.ensurePostalLookupLoaded();
+                }
+            } catch (_) {}
+            const savedLoc = saveDetectedLocation(cleanCp, '', '', false);
+            if (window.showToast) {
+                const locLabel = savedLoc && savedLoc.locality ? ` (${savedLoc.locality})` : '';
+                window.showToast(`Ubicación actualizada: CP ${cleanCp}${locLabel}`);
+            }
             close();
         });
     }
@@ -615,5 +655,9 @@
         logout
     };
 
-    document.addEventListener('DOMContentLoaded', init);
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
 })();

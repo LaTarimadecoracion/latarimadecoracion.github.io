@@ -1074,6 +1074,21 @@ document.addEventListener('DOMContentLoaded', () => {
             const current = this.get();
             const updated = Object.assign({}, current, newData);
 
+            // Si se actualizó zipCode directamente (ej. desde cabecera, carrito o checkout) sin reemplazar addresses,
+            // mantener sincronizada la dirección predeterminada si es una dirección auto-generada/sin calle
+            if (newData.zipCode !== undefined && !Array.isArray(newData.addresses) && Array.isArray(updated.addresses) && updated.addresses.length > 0) {
+                const defIdx = updated.addresses.findIndex(a => a && a.isDefault);
+                const targetIdx = defIdx >= 0 ? defIdx : 0;
+                const defAddr = updated.addresses[targetIdx];
+                if (defAddr && (!(defAddr.street || '').trim() || defAddr.id === 'addr_default_init')) {
+                    updated.addresses = updated.addresses.map((a, idx) => idx === targetIdx ? Object.assign({}, a, {
+                        cp: (updated.zipCode || '').trim(),
+                        city: newData.locality !== undefined ? (newData.locality || '').trim() : (a.city || ''),
+                        province: newData.province !== undefined ? (newData.province || '').trim() : (a.province || '')
+                    }) : a);
+                }
+            }
+
             // Asegurar integridad de addresses (máximo 5)
             if (Array.isArray(updated.addresses)) {
                 if (updated.addresses.length > 5) {
@@ -1089,6 +1104,17 @@ document.addEventListener('DOMContentLoaded', () => {
                 localStorage.setItem('userData', JSON.stringify(updated));
                 if (updated.zipCode) {
                     localStorage.setItem('user_offers_cp', updated.zipCode);
+                }
+                // Sincronizar también el respaldo de checkout para que no pise el nuevo CP al abrir el checkout
+                if (newData.zipCode !== undefined) {
+                    try {
+                        const rawChk = localStorage.getItem('latarima_checkout_user_data');
+                        const chkData = rawChk ? JSON.parse(rawChk) : {};
+                        chkData.cp = (updated.zipCode || '').trim();
+                        if (newData.locality !== undefined) chkData.ciudad = (updated.locality || '').trim();
+                        if (newData.province !== undefined) chkData.provincia = (updated.province || '').trim();
+                        localStorage.setItem('latarima_checkout_user_data', JSON.stringify(chkData));
+                    } catch (_) {}
                 }
                 
                 // Disparar evento global para sincronizar interfaz en tiempo real
@@ -1120,13 +1146,17 @@ document.addEventListener('DOMContentLoaded', () => {
             return addrs.find(a => a.isDefault) || addrs[0] || null;
         },
 
-        // PRIORIDAD ABSOLUTA: El CP de la dirección de entrega activa manda sobre todo
+        // PRIORIDAD: El zipCode activo manda (las mutaciones de direcciones ya lo sincronizan al guardar/cambiar default)
         getZipCode: function() {
+            const d = this.get();
+            if (d && (d.zipCode || '').trim()) {
+                return (d.zipCode || '').trim();
+            }
             const def = this.getDefaultAddress();
             if (def && (def.cp || '').trim()) {
                 return (def.cp || '').trim();
             }
-            return (this.get().zipCode || '').trim();
+            return '';
         },
 
         // Guarda o actualiza una dirección (Máx 5 direcciones)

@@ -1358,6 +1358,23 @@ window.addEventListener('message', (event) => {
         }
 
         const isClon = existingProd && existingProd.id && existingProd.id.endsWith('-copia');
+        const auditContentEl = document.getElementById('admin-product-audit-content');
+        const auditBadgeEl = document.getElementById('admin-product-audit-badge');
+        if (auditContentEl && window.ProductAudit && typeof window.ProductAudit.renderAuditPanelHtml === 'function') {
+            const targetAuditProd = (existingProd && !isClon) ? existingProd : null;
+            auditContentEl.innerHTML = window.ProductAudit.renderAuditPanelHtml(targetAuditProd);
+            if (auditBadgeEl) {
+                const modCount = targetAuditProd && targetAuditProd.audit && Array.isArray(targetAuditProd.audit.modifications)
+                    ? targetAuditProd.audit.modifications.length
+                    : 0;
+                if (modCount > 0) {
+                    auditBadgeEl.textContent = `${modCount} mod.`;
+                    auditBadgeEl.style.display = 'inline-block';
+                } else {
+                    auditBadgeEl.style.display = 'none';
+                }
+            }
+        }
         let titleText = existingProd
             ? (isClon ? `📋 Clonando: ${existingProd.title}` : `Editando: ${existingProd.title}`)
             : `Nuevo Producto en ${cIdx !== null ? sessionProducts[cIdx].name : 'Catálogo General'}`;
@@ -1582,24 +1599,28 @@ window.addEventListener('message', (event) => {
                 creditEnabled: document.getElementById('product-pay-credit-enabled')?.checked ?? true
             };
 
-            // Preservar o generar shortId estático inmutable, external_ids y createdAt del producto
+            // Preservar o generar shortId estático inmutable, external_ids, createdAt y audit del producto
             let existingShortId = undefined;
             let existingProductExternalIds = undefined;
             let existingCreatedAt = undefined;
+            let existingProdSnapshot = null;
             const allCategoriesToSearch = [...(window.sessionProducts || [])];
-            for (const cat of allCategoriesToSearch) {
-                if (cat && Array.isArray(cat.products)) {
-                    const existingProd = cat.products.find(p => p.id === (editingProductId || idVal));
-                    if (existingProd) {
-                        if (!existingShortId && existingProd.shortId) existingShortId = existingProd.shortId;
-                        if (!existingCreatedAt) {
-                            existingCreatedAt = existingProd.createdAt || existingProd.created_at ||
-                                (typeof window.getProductCreationTimestamp === 'function' ? window.getProductCreationTimestamp(existingProd) : undefined);
+            if (editingProductId) {
+                for (const cat of allCategoriesToSearch) {
+                    if (cat && Array.isArray(cat.products)) {
+                        const existingProd = cat.products.find(p => p.id === (editingProductId || idVal));
+                        if (existingProd) {
+                            if (!existingProdSnapshot) existingProdSnapshot = existingProd;
+                            if (!existingShortId && existingProd.shortId) existingShortId = existingProd.shortId;
+                            if (!existingCreatedAt) {
+                                existingCreatedAt = existingProd.createdAt || existingProd.created_at ||
+                                    (typeof window.getProductCreationTimestamp === 'function' ? window.getProductCreationTimestamp(existingProd) : undefined);
+                            }
+                            if (!existingProductExternalIds && existingProd.external_ids && Object.keys(existingProd.external_ids).length > 0) {
+                                existingProductExternalIds = JSON.parse(JSON.stringify(existingProd.external_ids));
+                            }
+                            if (existingShortId && existingProductExternalIds && existingCreatedAt) break;
                         }
-                        if (!existingProductExternalIds && existingProd.external_ids && Object.keys(existingProd.external_ids).length > 0) {
-                            existingProductExternalIds = JSON.parse(JSON.stringify(existingProd.external_ids));
-                        }
-                        if (existingShortId && existingProductExternalIds && existingCreatedAt) break;
                     }
                 }
             }
@@ -1608,6 +1629,7 @@ window.addEventListener('message', (event) => {
                 existingShortId = flatCount.toString(36).toUpperCase();
             }
 
+            const nowTs = Date.now();
             const product = {
                 id:          idVal,
                 shortId:     existingShortId,
@@ -1622,8 +1644,8 @@ window.addEventListener('message', (event) => {
                 shippingConfig: shippingConfig,
                 paymentConfig: paymentConfig,
                 quantityDiscounts: quantityDiscounts,
-                createdAt:   existingCreatedAt || Date.now(),
-                last_modified: Date.now()
+                createdAt:   existingCreatedAt || nowTs,
+                last_modified: nowTs
             };
 
             const pMaterial = document.getElementById('admin-material')?.value?.trim() || '';
@@ -1636,6 +1658,22 @@ window.addEventListener('message', (event) => {
             if (pSpecsExtra) product.specs_extra = pSpecsExtra;
             if (optLabel && optOptions.length > 0) {
                 product.optional_variant = { label: optLabel, options: optOptions };
+            }
+
+            // Registrar auditoría de creación o modificación en la base del producto
+            if (window.ProductAudit) {
+                if (editingProductId && existingProdSnapshot) {
+                    if (existingProdSnapshot.audit) {
+                        product.audit = JSON.parse(JSON.stringify(existingProdSnapshot.audit));
+                    }
+                    window.ProductAudit.recordModification(product, {
+                        source: 'Editor de Producto',
+                        oldProd: existingProdSnapshot,
+                        timestamp: nowTs
+                    });
+                } else {
+                    window.ProductAudit.stampCreated(product, 'Editor de Producto', nowTs);
+                }
             }
 
 

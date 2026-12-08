@@ -1955,13 +1955,16 @@
                     ? window.UserDataManager.getDefaultAddress()
                     : null;
 
+                const activeZip = (window.UserDataManager && typeof window.UserDataManager.getZipCode === 'function')
+                    ? window.UserDataManager.getZipCode()
+                    : (uData.zipCode || '');
                 const merged = {
                     name: data.name || uData.name || '',
                     phone: data.phone || uData.phone || '',
                     dir: data.dir || (defaultAddr ? (defaultAddr.street + (defaultAddr.depto ? ' ' + defaultAddr.depto : '')) : '') || uData.address || '',
-                    cp: data.cp || (defaultAddr ? defaultAddr.cp : '') || uData.zipCode || '',
-                    ciudad: data.ciudad || (defaultAddr ? defaultAddr.city : '') || uData.locality || '',
-                    provincia: data.provincia || (defaultAddr ? defaultAddr.province : '') || uData.province || '',
+                    cp: activeZip || data.cp || (defaultAddr ? defaultAddr.cp : '') || '',
+                    ciudad: uData.locality || data.ciudad || (defaultAddr ? defaultAddr.city : '') || '',
+                    provincia: uData.province || data.provincia || (defaultAddr ? defaultAddr.province : '') || '',
                     email: data.email || uData.email || '',
                     razonSocial: data.razonSocial || uData.razonSocial || '',
                     cuit: data.cuit || uData.cuit || '',

@@ -973,6 +973,9 @@
                     }
                 ]
             };
+            if (window.ProductAudit && typeof window.ProductAudit.stampCreated === 'function') {
+                window.ProductAudit.stampCreated(newProd, 'Importador ML', newProd.createdAt);
+            }
 
             // 3. Insertar en todas las categorías elegidas de sessionProducts (principal, adicionales y -todos)
             productCategories.forEach(cid => {

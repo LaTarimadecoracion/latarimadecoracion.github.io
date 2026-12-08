@@ -1503,7 +1503,32 @@
                     const cleanProdId = String(id).trim();
                     if (field === 'price' || type === 'product-price') cloudModifiedProdIds.add(cleanProdId);
 
-                    const updateList = (arr) => {
+                    const recordGodAudit = (p, label, ts) => {
+                        if (window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                            window.ProductAudit.recordModification(p, { source: 'Modo Dios', summary: [label], timestamp: ts });
+                            return;
+                        }
+                        try {
+                            const d = new Date(ts);
+                            const pad = n => String(n).padStart(2, '0');
+                            const u = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function') ? window.AdminAuth.getCurrentUser() : null;
+                            if (!p.audit || typeof p.audit !== 'object') p.audit = { created: null, modifications: [] };
+                            if (!Array.isArray(p.audit.modifications)) p.audit.modifications = [];
+                            p.audit.modifications.unshift({
+                                timestamp: ts,
+                                day: d.getDate(), month: d.getMonth() + 1, year: d.getFullYear(),
+                                hours: d.getHours(), minutes: d.getMinutes(), seconds: d.getSeconds(),
+                                date: `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`,
+                                time: `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`,
+                                user: u ? { nombre: u.nombre || u.email || 'Admin', email: u.email || '', role: u.role || 'admin' } : { nombre: 'Admin Local', email: '', role: 'admin' },
+                                source: 'Modo Dios',
+                                changes: [label]
+                            });
+                            if (p.audit.modifications.length > 50) p.audit.modifications = p.audit.modifications.slice(0, 50);
+                        } catch (_) {}
+                    };
+
+                    const updateList = (arr, shouldAudit) => {
                         if (!Array.isArray(arr)) return;
                         const nowTs = Date.now();
                         arr.forEach(cat => {
@@ -1518,14 +1543,17 @@
                                             p.showPrice = numP > 0;
                                         }
                                         else if (field === 'description') p.description = newValue;
+                                        if (shouldAudit) {
+                                            recordGodAudit(p, field === 'title' ? 'Título' : field === 'price' ? 'Precio' : 'Descripción', nowTs);
+                                        }
                                     }
                                 });
                             }
                         });
                     };
 
-                    if (window.sessionProducts) updateList(window.sessionProducts);
-                    if (window.productsData) updateList(window.productsData);
+                    if (window.sessionProducts) updateList(window.sessionProducts, true);
+                    if (window.productsData) updateList(window.productsData, false);
                 }
 
                 // --- 2. PRODUCT IMAGE ---
@@ -1569,7 +1597,7 @@
                     const cleanProdId = String(id).trim();
                     cloudModifiedProdIds.add(cleanProdId);
 
-                    const updateList = (arr) => {
+                    const updateList = (arr, shouldAudit) => {
                         if (!Array.isArray(arr)) return;
                         const nowTs = Date.now();
                         arr.forEach(cat => {
@@ -1582,14 +1610,17 @@
                                             p.acabados_groups[gIdx].medidas_variants = JSON.parse(JSON.stringify(newValue));
                                         }
                                         p.medidas_variants = JSON.parse(JSON.stringify(newValue));
+                                        if (shouldAudit && window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                                            window.ProductAudit.recordModification(p, { source: 'Modo Dios', summary: ['Variantes / Precios'], timestamp: nowTs });
+                                        }
                                     }
                                 });
                             }
                         });
                     };
 
-                    if (window.sessionProducts) updateList(window.sessionProducts);
-                    if (window.productsData) updateList(window.productsData);
+                    if (window.sessionProducts) updateList(window.sessionProducts, true);
+                    if (window.productsData) updateList(window.productsData, false);
                 }
 
                 // --- 4. VARIANT ACABADO NAME ---

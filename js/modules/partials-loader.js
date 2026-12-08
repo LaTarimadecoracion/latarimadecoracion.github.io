@@ -153,7 +153,7 @@ window.ensureUserProfileModalLoaded = function() {
         return Promise.resolve();
     }
     if (_userProfileModalPromise) return _userProfileModalPromise;
-    _userProfileModalPromise = loadScriptOnDemand('js/ui/user-profile-modal.js?v=7');
+    _userProfileModalPromise = loadScriptOnDemand('js/ui/user-profile-modal.js?v=9');
     return _userProfileModalPromise;
 };
 

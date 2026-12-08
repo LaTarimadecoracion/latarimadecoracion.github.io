@@ -160,6 +160,13 @@ window.initProductsAdmin = function() {
                     cat.products.forEach(p => {
                         if (p && String(p.id).trim() === targetId) {
                             p.last_modified = now;
+                            if (window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                                window.ProductAudit.recordModification(p, {
+                                    source: 'Catálogo (Edición rápida)',
+                                    summary: [parsedPrice !== undefined ? 'Precio rápido' : 'Visibilidad de precio'],
+                                    timestamp: now
+                                });
+                            }
                             const vInfo = getProductMainVariantInfo(p);
                             if (vInfo && vInfo.variant) {
                                 const prevPriceNum = Number(vInfo.variant.price) || 0;
@@ -534,6 +541,13 @@ window.initProductsAdmin = function() {
                             if (p && String(p.id).trim() === targetIdStr) {
                                 p.visible = newVisibleState;
                                 p.last_modified = now;
+                                if (window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                                    window.ProductAudit.recordModification(p, {
+                                        source: 'Catálogo (Visibilidad)',
+                                        summary: [newVisibleState ? 'Publicado / Visible' : 'Ocultado'],
+                                        timestamp: now
+                                    });
+                                }
                             }
                         });
                     }

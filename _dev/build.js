@@ -110,8 +110,8 @@ async function build() {
         }
     }
 
-    // 1b. Sanitización de seguridad: eliminar costos privados (cost_price) de docs/data/products
-    console.log('🔒 Sanitizando archivos públicos en docs/ (eliminando cost_price)...');
+    // 1b. Sanitización de seguridad: eliminar costos privados (cost_price) y auditoría interna (audit) de docs/data/products
+    console.log('🔒 Sanitizando archivos públicos en docs/ (eliminando cost_price y audit)...');
     const sanitizePublicCosts = (dir) => {
         if (!fs.existsSync(dir)) return;
         const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -137,6 +137,10 @@ async function build() {
                     }
                     if (data.cost_price !== undefined) {
                         delete data.cost_price;
+                        modified = true;
+                    }
+                    if (data.audit !== undefined) {
+                        delete data.audit;
                         modified = true;
                     }
                     if (modified) {
@@ -216,8 +220,40 @@ async function build() {
             } else if (entry.name.endsWith('.js')) {
                 let content = fs.readFileSync(srcPath, 'utf8');
                 if (entry.name === 'products-data.js') {
-                    // Sanitizar cost_price en copias públicas de products-data.js
+                    // Sanitizar cost_price y audit (privados de admin) en copias públicas de products-data.js
                     content = content.replace(/"cost_price"\s*:\s*[^,\n\r}\]]+,?/g, '');
+                    // Eliminar bloques "audit": { ... } con balanceo de llaves seguro
+                    let out = '';
+                    let pos = 0;
+                    const keyRe = /"audit"\s*:\s*\{/g;
+                    let m;
+                    while ((m = keyRe.exec(content)) !== null) {
+                        out += content.slice(pos, m.index);
+                        let i = m.index + m[0].length - 1; // índice de '{'
+                        let depth = 0;
+                        let inStr = false;
+                        let esc = false;
+                        for (; i < content.length; i++) {
+                            const ch = content[i];
+                            if (inStr) {
+                                if (esc) { esc = false; }
+                                else if (ch === '\\') { esc = true; }
+                                else if (ch === '"') { inStr = false; }
+                            } else {
+                                if (ch === '"') inStr = true;
+                                else if (ch === '{') depth++;
+                                else if (ch === '}') {
+                                    depth--;
+                                    if (depth === 0) { i++; break; }
+                                }
+                            }
+                        }
+                        while (i < content.length && /[\s,]/.test(content[i])) i++;
+                        pos = i;
+                        keyRe.lastIndex = pos;
+                    }
+                    out += content.slice(pos);
+                    content = out.replace(/,(\s*[}\]])/g, '$1');
                 }
                 try {
                     const minified = await minify(content, {

@@ -643,14 +643,26 @@
             };
         }
 
-        // Listener para recalcular si el usuario actualiza su código postal
+        // Listener para recalcular si el usuario actualiza su código postal (siempre apunta al producto activo actual)
+        window._activeProductCpHandler = () => {
+            const detailView = document.getElementById('view-product-detail');
+            if (!detailView || !detailView.classList.contains('active')) return;
+            const activeGrupo = grupos[currentGroupIndex] || grupos[0];
+            let mName = '';
+            if (product.isCustomCutting === true || product.id === '69') {
+                mName = activeGrupo?.medidas_variants?.[0]?.medida || '';
+            } else {
+                const selMedida = divMedida ? divMedida.querySelector('select') : null;
+                mName = selMedida ? selMedida.value : '';
+            }
+            updateBuyButton(activeGrupo, mName);
+        };
         if (!window._cpUpdateListenerBound) {
             window._cpUpdateListenerBound = true;
             window.addEventListener('latarima:cp-updated', () => {
-                const activeGrupo = grupos[currentGroupIndex] || grupos[0];
-                const selMedida = divMedida ? divMedida.querySelector('select') : null;
-                const mName = selMedida ? selMedida.value : '';
-                updateBuyButton(activeGrupo, mName);
+                if (typeof window._activeProductCpHandler === 'function') {
+                    window._activeProductCpHandler();
+                }
             });
         }
 

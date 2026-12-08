@@ -1605,466 +1605,205 @@
     // =========================================================================
     // PÁGINA DEDICADA: MIS DIRECCIONES (#view-addresses / ?view=mis-direcciones)
     // =========================================================================
-    let pageEditingAddrId = null;
+    function closeAddressFormModal() {
+        const existing = document.getElementById('lt-addr-form-modal-overlay');
+        if (existing) existing.remove();
+        if (window._ltAddrModalEscHandler) {
+            document.removeEventListener('keydown', window._ltAddrModalEscHandler);
+            window._ltAddrModalEscHandler = null;
+        }
+    }
 
-    window.renderUserAddressesView = function(options = {}) {
-        const container = document.getElementById('addresses-view-content');
-        if (!container) return;
+    function openAddressFormModal(editId = null) {
+        closeAddressFormModal();
 
-        if (options && options.editId !== undefined) {
-            pageEditingAddrId = options.editId;
+        if (typeof window.lookupPostalCode !== 'function' && typeof window.ensurePostalLookupLoaded === 'function') {
+            window.ensurePostalLookupLoaded().catch(() => {});
         }
 
         const addrs = (window.UserDataManager && typeof window.UserDataManager.getAddresses === 'function')
             ? window.UserDataManager.getAddresses()
             : [];
+        const editingAddr = editId ? addrs.find(a => String(a.id) === String(editId)) : null;
 
-        const editingAddr = pageEditingAddrId
-            ? addrs.find(a => String(a.id) === String(pageEditingAddrId))
-            : null;
-        if (pageEditingAddrId && !editingAddr) {
-            pageEditingAddrId = null;
+        if (!editingAddr && addrs.length >= 5) {
+            if (typeof window.showToast === 'function') {
+                window.showToast('Alcanzaste el límite de 5 direcciones. Editá o eliminá una para agregar otra.');
+            }
+            return;
         }
 
-        const canShowForm = Boolean(editingAddr || addrs.length < 5);
-
-        container.innerHTML = `
-            <style>
-                .lt-addresses-page-wrap {
-                    max-width: 1120px;
-                    margin: 0 auto;
-                    padding: 1.35rem 1rem 3.5rem;
-                    box-sizing: border-box;
-                    font-family: var(--font-main, inherit);
-                }
-                .lt-addresses-page-grid {
-                    display: grid;
-                    grid-template-columns: 1.12fr 1fr;
-                    gap: 1.5rem;
-                    align-items: start;
-                }
-                .lt-addr-form-row-2 {
-                    display: grid;
-                    grid-template-columns: 1.6fr 1fr;
-                    gap: 12px;
-                }
-                .lt-addr-form-row-3 {
-                    display: grid;
-                    grid-template-columns: 0.9fr 1.2fr 1.1fr;
-                    gap: 12px;
-                }
-                .lt-addr-input {
-                    width: 100%;
-                    box-sizing: border-box;
-                    border: 1.5px solid #cbd5e1;
-                    border-radius: 12px;
-                    padding: 0.75rem 0.95rem;
-                    font-size: 0.94rem;
-                    color: #0f172a;
-                    background: #ffffff;
-                    font-family: inherit;
-                    outline: none;
-                    transition: border-color 0.2s, box-shadow 0.2s;
-                }
-                .lt-addr-input:focus {
-                    border-color: #16a34a;
-                    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
-                }
-                @media (max-width: 899px) {
-                    .lt-addresses-page-grid {
-                        grid-template-columns: 1fr;
-                    }
-                    .lt-addr-form-row-2,
-                    .lt-addr-form-row-3 {
-                        grid-template-columns: 1fr;
-                    }
-                }
-            </style>
-
-            <div class="lt-addresses-page-wrap">
-                <!-- Barra Superior de Navegación y Título -->
-                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 1.15rem 1.35rem; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);">
-                    <div style="display: flex; align-items: center; gap: 14px; min-width: 240px; flex: 1;">
-                        <div style="width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(135deg, #16a34a, #15803d); color: #ffffff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);">
-                            <span class="material-symbols-outlined" style="font-size: 26px;">location_on</span>
-                        </div>
-                        <div>
-                            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                                <h2 style="margin: 0; font-size: 1.4rem; font-weight: 900; color: #0f172a;">Mis Direcciones</h2>
-                                <span style="background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; font-size: 0.75rem; font-weight: 800; padding: 3px 10px; border-radius: 999px;">
-                                    ${addrs.length} de 5 guardadas
-                                </span>
-                            </div>
-                            <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: #64748b; line-height: 1.45;">
-                                Cargá hasta 5 domicilios de entrega. Tu dirección <strong>principal</strong> tiene prioridad para calcular el costo de envío en toda la tienda.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                        <button type="button" id="btn-page-addr-open-drawer" style="background: #f8fafc; color: #0f172a; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 0.6rem 1rem; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-family: inherit;">
-                            <span class="material-symbols-outlined" style="font-size: 18px;">account_circle</span>
-                            <span>Mi Cuenta</span>
-                        </button>
-                        <button type="button" id="btn-page-addr-back-store" style="background: #0f172a; color: #ffffff; border: none; border-radius: 10px; padding: 0.6rem 1.05rem; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-family: inherit;">
-                            <span class="material-symbols-outlined" style="font-size: 18px;">storefront</span>
-                            <span>Ir a la Tienda</span>
-                        </button>
-                    </div>
+        const overlay = document.createElement('div');
+        overlay.id = 'lt-addr-form-modal-overlay';
+        overlay.className = 'lt-addr-modal-overlay';
+        overlay.innerHTML = `
+            <div class="lt-addr-modal-box" role="dialog" aria-modal="true" aria-labelledby="lt-addr-modal-title">
+                <div class="lt-addr-modal-header">
+                    <h3 id="lt-addr-modal-title">${editingAddr ? 'Editar dirección' : 'Agregar nueva dirección'}</h3>
+                    <button type="button" id="btn-close-addr-modal" class="lt-addr-modal-close" aria-label="Cerrar">&times;</button>
                 </div>
 
-                <!-- Grilla Principal de 2 Columnas (Formulario Amplio + Tarjetas Guardadas) -->
-                <div class="lt-addresses-page-grid">
-
-                    <!-- COLUMNA 1: FORMULARIO CÓMODO DE CARGA / EDICIÓN -->
-                    <div id="lt-page-addr-form-card" style="background: #ffffff; border: 1.5px solid ${editingAddr ? '#16a34a' : '#e2e8f0'}; border-radius: 20px; padding: 1.5rem; box-shadow: ${editingAddr ? '0 10px 28px rgba(22, 163, 74, 0.12)' : '0 6px 20px rgba(15, 23, 42, 0.04)'}; display: flex; flex-direction: column; gap: 1.15rem;">
-                        ${canShowForm ? `
-                            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid #f1f5f9; padding-bottom: 0.85rem; flex-wrap: wrap;">
-                                <div style="display: flex; align-items: center; gap: 10px;">
-                                    <span class="material-symbols-outlined" style="font-size: 24px; color: #16a34a; background: #f0fdf4; padding: 8px; border-radius: 12px;">
-                                        ${editingAddr ? 'edit_location' : 'add_location_alt'}
-                                    </span>
-                                    <div>
-                                        <h3 style="margin: 0; font-size: 1.12rem; font-weight: 900; color: #0f172a;">
-                                            ${editingAddr ? `Editando: ${esc(editingAddr.alias || 'Dirección')}` : 'Agregar Nueva Dirección'}
-                                        </h3>
-                                        <span style="font-size: 0.78rem; color: #64748b;">
-                                            ${editingAddr ? 'Modificá los datos y guardá los cambios' : 'Completá los datos del domicilio donde querés recibir tu pedido'}
-                                        </span>
-                                    </div>
-                                </div>
-                                ${editingAddr ? `
-                                    <button type="button" id="btn-page-cancel-edit-top" style="background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; border-radius: 8px; padding: 6px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
-                                        Cancelar edición
-                                    </button>
-                                ` : ''}
-                            </div>
-
-                            <!-- 1. Alias / Identificador -->
-                            <div>
-                                <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                    1. Nombre o Alias para identificarla *
-                                </label>
-                                <div style="display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap;">
-                                    ${[
-                                        { label: 'Casa', icon: '🏠' },
-                                        { label: 'Trabajo', icon: '💼' },
-                                        { label: 'Obra', icon: '🏗️' },
-                                        { label: 'Taller', icon: '🔨' },
-                                        { label: 'Otro', icon: '📍' }
-                                    ].map(t => `
-                                        <button type="button" class="btn-page-addr-tag" data-tag="${t.label}" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 800; color: #0f172a; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s; font-family: inherit;">
-                                            <span>${t.icon}</span>
-                                            <span>${t.label}</span>
-                                        </button>
-                                    `).join('')}
-                                </div>
-                                <input type="text" id="page-addr-alias" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.alias : (addrs.length === 0 ? 'Casa' : ''))}" placeholder="Ej: Casa, Trabajo, Obra Hurlingham, Depósito...">
-                            </div>
-
-                            <!-- 2. Calle y Altura + Piso / Dpto -->
-                            <div class="lt-addr-form-row-2">
-                                <div>
-                                    <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                        2. Calle y Altura (Número) *
-                                    </label>
-                                    <input type="text" id="page-addr-street" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.street : '')}" placeholder="Ej: Av. Vergara 1234">
-                                </div>
-                                <div>
-                                    <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                        Piso / Dpto / Timbre / Lote
-                                    </label>
-                                    <input type="text" id="page-addr-depto" class="lt-addr-input" value="${esc(editingAddr ? (editingAddr.depto || '') : '')}" placeholder="Ej: Piso 2 B / Timbre blanco">
-                                </div>
-                            </div>
-
-                            <!-- 3. Código Postal, Ciudad y Provincia -->
-                            <div class="lt-addr-form-row-3">
-                                <div>
-                                    <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                        3. Código Postal *
-                                    </label>
-                                    <input type="text" id="page-addr-cp" class="lt-addr-input" inputmode="numeric" maxlength="8" value="${esc(editingAddr ? editingAddr.cp : '')}" placeholder="Ej: 1686">
-                                </div>
-                                <div>
-                                    <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                        Ciudad / Localidad *
-                                    </label>
-                                    <input type="text" id="page-addr-city" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.city : '')}" placeholder="Ej: Hurlingham">
-                                </div>
-                                <div>
-                                    <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                        Provincia *
-                                    </label>
-                                    <input type="text" id="page-addr-province" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.province : '')}" placeholder="Ej: Buenos Aires">
-                                </div>
-                            </div>
-
-                            <!-- Feedback en vivo del Código Postal -->
-                            <div id="page-addr-cp-feedback" style="display: none; font-size: 0.82rem; font-weight: 700; padding: 0.65rem 0.9rem; border-radius: 12px; border: 1px solid transparent;"></div>
-
-                            <!-- 4. Indicaciones para el repartidor -->
-                            <div>
-                                <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                    4. Entre calles / Indicaciones para el repartidor (Opcional)
-                                </label>
-                                <input type="text" id="page-addr-notes" class="lt-addr-input" value="${esc(editingAddr ? (editingAddr.notes || '') : '')}" placeholder="Ej: Entre Lavalle y Corrientes, casa de rejas negras, avisar por WhatsApp al llegar">
-                            </div>
-
-                            <!-- 5. Prioridad de Entrega -->
-                            <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer; background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 14px; padding: 0.9rem 1rem; user-select: none;">
-                                <input type="checkbox" id="page-addr-is-default" ${(editingAddr ? editingAddr.isDefault : (addrs.length === 0 || !addrs.some(a => a.isDefault))) ? 'checked' : ''} style="accent-color: #16a34a; width: 20px; height: 20px; margin-top: 2px; cursor: pointer; flex-shrink: 0;">
-                                <div>
-                                    <div style="font-size: 0.88rem; font-weight: 900; color: #14532d;">
-                                        ⭐ Establecer como mi dirección principal de entrega
-                                    </div>
-                                    <div style="font-size: 0.76rem; color: #166534; margin-top: 2px; line-height: 1.4;">
-                                        El sistema usará esta dirección con prioridad absoluta para calcular costos de envío en productos, carrito y checkout.
-                                    </div>
-                                </div>
-                            </label>
-
-                            <!-- Botones de Guardar -->
-                            <div style="display: flex; gap: 10px; margin-top: 4px; flex-wrap: wrap;">
-                                <button type="button" id="btn-page-save-address" style="flex: 1; min-width: 200px; background: #16a34a; color: #ffffff; border: none; border-radius: 12px; padding: 0.9rem 1.4rem; font-size: 0.95rem; font-weight: 900; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 6px 18px rgba(22, 163, 74, 0.28); font-family: inherit; transition: all 0.2s;">
-                                    <span class="material-symbols-outlined" style="font-size: 20px;">save</span>
-                                    <span>${editingAddr ? 'Guardar Cambios de la Dirección' : 'Guardar Dirección'}</span>
-                                </button>
-                                ${editingAddr ? `
-                                    <button type="button" id="btn-page-cancel-edit-bottom" style="background: #f1f5f9; color: #475569; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 0.9rem 1.25rem; font-size: 0.88rem; font-weight: 800; cursor: pointer; font-family: inherit;">
-                                        Cancelar
-                                    </button>
-                                ` : ''}
-                            </div>
-                        ` : `
-                            <div style="padding: 1.5rem 0.5rem; text-align: center;">
-                                <div style="width: 56px; height: 56px; border-radius: 50%; background: #fef3c7; color: #d97706; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 12px;">
-                                    <span class="material-symbols-outlined" style="font-size: 28px;">where_to_vote</span>
-                                </div>
-                                <h3 style="margin: 0 0 6px 0; font-size: 1.1rem; font-weight: 900; color: #0f172a;">
-                                    Tenés el máximo de 5 direcciones cargadas
-                                </h3>
-                                <p style="margin: 0; font-size: 0.86rem; color: #64748b; line-height: 1.5; max-width: 420px; margin-left: auto; margin-right: auto;">
-                                    Si necesitás modificar algún dato, presioná <strong>"Editar"</strong> en cualquiera de tus direcciones guardadas, o eliminá una para cargar otra nueva.
-                                </p>
-                            </div>
-                        `}
-                    </div>
-
-                    <!-- COLUMNA 2: LISTADO DE DIRECCIONES GUARDADAS -->
-                    <div style="display: flex; flex-direction: column; gap: 1rem;">
-                        <div style="display: flex; align-items: center; justify-content: space-between; padding: 0 4px;">
-                            <h3 style="margin: 0; font-size: 1.05rem; font-weight: 900; color: #0f172a; display: flex; align-items: center; gap: 8px;">
-                                <span class="material-symbols-outlined" style="color: #16a34a; font-size: 22px;">bookmark_manager</span>
-                                <span>Tus Direcciones Guardadas (${addrs.length}/5)</span>
-                            </h3>
+                <div class="lt-addr-modal-body">
+                    <div class="lt-addr-form-row-2 lt-addr-field">
+                        <div>
+                            <label class="lt-addr-label" for="page-addr-street">Calle y altura *</label>
+                            <input type="text" id="page-addr-street" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.street : '')}" placeholder="Ej: Calle Debussy 1663">
                         </div>
-
-                        ${addrs.length === 0 ? `
-                            <div style="background: #ffffff; border: 1.5px dashed #cbd5e1; border-radius: 20px; padding: 3rem 1.5rem; text-align: center; color: #64748b;">
-                                <span class="material-symbols-outlined" style="font-size: 48px; color: #cbd5e1; display: block; margin-bottom: 10px;">home_pin</span>
-                                <div style="font-size: 1rem; font-weight: 800; color: #0f172a;">Todavía no tenés direcciones guardadas</div>
-                                <div style="font-size: 0.84rem; color: #64748b; margin-top: 6px; max-width: 340px; margin-left: auto; margin-right: auto; line-height: 1.5;">
-                                    Completá el formulario para guardar tu primera dirección. Quedará marcada automáticamente como prioritaria para calcular tus envíos.
-                                </div>
-                            </div>
-                        ` : addrs.map((a, index) => {
-                            const isDef = Boolean(a.isDefault);
-                            const isBeingEdited = Boolean(editingAddr && String(editingAddr.id) === String(a.id));
-                            const aliasLower = (a.alias || '').toLowerCase();
-                            const aliasEmoji = aliasLower.includes('casa') ? '🏠' :
-                                               aliasLower.includes('trabajo') || aliasLower.includes('oficina') ? '💼' :
-                                               aliasLower.includes('obra') ? '🏗️' :
-                                               aliasLower.includes('taller') ? '🔨' : '📍';
-
-                            return `
-                                <div style="background: #ffffff; border: 2px solid ${isBeingEdited ? '#2563eb' : (isDef ? '#16a34a' : '#e2e8f0')}; border-radius: 18px; padding: 1.25rem; box-shadow: ${isDef ? '0 8px 24px rgba(22, 163, 74, 0.1)' : '0 2px 8px rgba(15, 23, 42, 0.03)'}; display: flex; flex-direction: column; gap: 10px; transition: all 0.2s;">
-                                    <!-- Cabecera de la tarjeta -->
-                                    <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
-                                        <div style="display: flex; align-items: center; gap: 8px;">
-                                            <span style="font-size: 1.2rem;">${aliasEmoji}</span>
-                                            <span style="font-size: 1.02rem; font-weight: 900; color: #0f172a;">${esc(a.alias || 'Dirección ' + (index + 1))}</span>
-                                        </div>
-                                        <div>
-                                            ${isDef ? `
-                                                <span style="background: #dcfce7; color: #15803d; border: 1px solid #86efac; font-size: 0.74rem; font-weight: 900; padding: 4px 10px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px;">
-                                                    <span class="material-symbols-outlined" style="font-size: 16px;">check_circle</span>
-                                                    <span>Principal / Prioritaria</span>
-                                                </span>
-                                            ` : `
-                                                <button type="button" class="btn-page-set-default-addr" data-id="${esc(a.id)}" style="background: #f8fafc; color: #334155; border: 1.5px solid #cbd5e1; font-size: 0.76rem; font-weight: 800; padding: 5px 10px; border-radius: 8px; cursor: pointer; transition: all 0.15s; font-family: inherit;" onmouseenter="this.style.borderColor='#16a34a'; this.style.color='#16a34a';" onmouseleave="this.style.borderColor='#cbd5e1'; this.style.color='#334155';">
-                                                    ⭐ Usar como principal
-                                                </button>
-                                            `}
-                                        </div>
-                                    </div>
-
-                                    <!-- Detalle de Calle y Localidad -->
-                                    <div style="font-size: 1.02rem; font-weight: 800; color: #0f172a;">
-                                        ${esc(a.street)} ${a.depto ? `<span style="font-weight: 600; color: #64748b;">(${esc(a.depto)})</span>` : ''}
-                                    </div>
-                                    <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.86rem; color: #475569;">
-                                        <span>${esc(a.city || '')}${a.province ? ', ' + esc(a.province) : ''}</span>
-                                        <span style="background: #f1f5f9; color: #0f172a; font-weight: 800; font-size: 0.78rem; padding: 2px 8px; border-radius: 6px; border: 1px solid #e2e8f0;">
-                                            CP ${esc(a.cp || '')}
-                                        </span>
-                                    </div>
-
-                                    ${a.notes ? `
-                                        <div style="font-size: 0.8rem; color: #475569; background: #f8fafc; padding: 8px 10px; border-radius: 10px; border: 1px solid #f1f5f9; display: flex; align-items: flex-start; gap: 6px;">
-                                            <span class="material-symbols-outlined" style="font-size: 16px; color: #64748b; margin-top: 1px;">notes</span>
-                                            <span>${esc(a.notes)}</span>
-                                        </div>
-                                    ` : ''}
-
-                                    <!-- Botones de Acción de la Tarjeta -->
-                                    <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 4px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-                                        <button type="button" class="btn-page-edit-addr" data-id="${esc(a.id)}" style="background: ${isBeingEdited ? '#eff6ff' : '#ffffff'}; border: 1.5px solid ${isBeingEdited ? '#3b82f6' : '#cbd5e1'}; color: ${isBeingEdited ? '#1d4ed8' : '#0f172a'}; font-size: 0.78rem; font-weight: 800; padding: 6px 12px; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; font-family: inherit;">
-                                            <span class="material-symbols-outlined" style="font-size: 16px;">edit</span>
-                                            <span>${isBeingEdited ? 'Editando...' : 'Editar'}</span>
-                                        </button>
-                                        <button type="button" class="btn-page-del-addr" data-id="${esc(a.id)}" style="background: #ffffff; border: 1.5px solid #fecaca; color: #dc2626; font-size: 0.78rem; font-weight: 800; padding: 6px 12px; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; font-family: inherit;">
-                                            <span class="material-symbols-outlined" style="font-size: 16px;">delete</span>
-                                            <span>Eliminar</span>
-                                        </button>
-                                    </div>
-                                </div>
-                            `;
-                        }).join('')}
+                        <div>
+                            <label class="lt-addr-label" for="page-addr-depto">Piso / Dpto</label>
+                            <input type="text" id="page-addr-depto" class="lt-addr-input" value="${esc(editingAddr ? (editingAddr.depto || '') : '')}" placeholder="Ej: Piso 2 B">
+                        </div>
                     </div>
 
+                    <div class="lt-addr-form-row-3 lt-addr-field">
+                        <div>
+                            <label class="lt-addr-label" for="page-addr-cp">Código Postal *</label>
+                            <input type="text" id="page-addr-cp" class="lt-addr-input" inputmode="numeric" maxlength="8" value="${esc(editingAddr ? editingAddr.cp : '')}" placeholder="Ej: 1686">
+                        </div>
+                        <div>
+                            <label class="lt-addr-label" for="page-addr-city">Localidad *</label>
+                            <input type="text" id="page-addr-city" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.city : '')}" placeholder="Ej: Hurlingham">
+                        </div>
+                        <div>
+                            <label class="lt-addr-label" for="page-addr-province">Provincia</label>
+                            <input type="text" id="page-addr-province" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.province : '')}" placeholder="Ej: Buenos Aires">
+                        </div>
+                    </div>
+
+                    <div id="page-addr-cp-feedback" style="display: none; font-size: 0.8rem; font-weight: 600; padding: 0.5rem 0.75rem; border-radius: 8px; border: 1px solid transparent; margin-bottom: 0.85rem;"></div>
+
+                    <div class="lt-addr-field">
+                        <label class="lt-addr-label" for="page-addr-alias">Etiqueta (opcional)</label>
+                        <div class="lt-addr-tags">
+                            ${['Casa', 'Trabajo', 'Obra', 'Otro'].map(label => `
+                                <button type="button" class="lt-addr-tag-btn btn-page-addr-tag${editingAddr && (editingAddr.alias || '').toLowerCase() === label.toLowerCase() ? ' active' : ''}" data-tag="${label}">${label}</button>
+                            `).join('')}
+                        </div>
+                        <input type="text" id="page-addr-alias" class="lt-addr-input" value="${esc(editingAddr ? editingAddr.alias : '')}" placeholder="Ej: Casa, Trabajo, Obra...">
+                    </div>
+
+                    <div class="lt-addr-field">
+                        <label class="lt-addr-label" for="page-addr-notes">Indicaciones (opcional)</label>
+                        <input type="text" id="page-addr-notes" class="lt-addr-input" value="${esc(editingAddr ? (editingAddr.notes || '') : '')}" placeholder="Entre calles, timbre o referencia">
+                    </div>
+
+                    <label class="lt-addr-check-row">
+                        <input type="checkbox" id="page-addr-is-default" ${(editingAddr ? editingAddr.isDefault : (addrs.length === 0 || !addrs.some(a => a.isDefault))) ? 'checked' : ''}>
+                        <span>Usar como dirección principal</span>
+                    </label>
+                </div>
+
+                <div class="lt-addr-modal-footer">
+                    <button type="button" id="btn-cancel-addr-modal" class="lt-addr-cancel-btn">Cancelar</button>
+                    <button type="button" id="btn-page-save-address" class="lt-addr-submit-btn">
+                        ${editingAddr ? 'Guardar cambios' : 'Guardar dirección'}
+                    </button>
                 </div>
             </div>
         `;
 
-        // Eventos de navegación superior
-        container.querySelector('#btn-page-addr-open-drawer')?.addEventListener('click', () => {
-            window.openUserProfileModal('menu');
-        });
-        container.querySelector('#btn-page-addr-back-store')?.addEventListener('click', () => {
-            if (window.navigateToView) window.navigateToView('view-home');
-        });
+        document.body.appendChild(overlay);
 
-        // Eventos del listado de tarjetas
-        container.querySelectorAll('.btn-page-set-default-addr').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = btn.getAttribute('data-id');
-                if (window.UserDataManager && typeof window.UserDataManager.setDefaultAddress === 'function') {
-                    window.UserDataManager.setDefaultAddress(id);
-                    if (typeof window.showToast === 'function') window.showToast('⭐ Dirección principal actualizada para tus envíos');
-                    window.renderUserAddressesView();
-                }
-            });
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) closeAddressFormModal();
         });
+        overlay.querySelector('#btn-close-addr-modal')?.addEventListener('click', closeAddressFormModal);
+        overlay.querySelector('#btn-cancel-addr-modal')?.addEventListener('click', closeAddressFormModal);
 
-        container.querySelectorAll('.btn-page-edit-addr').forEach(btn => {
-            btn.addEventListener('click', () => {
-                pageEditingAddrId = btn.getAttribute('data-id');
-                window.renderUserAddressesView();
-                const formCard = document.getElementById('lt-page-addr-form-card');
-                if (formCard) {
-                    formCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-
-        container.querySelectorAll('.btn-page-del-addr').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = btn.getAttribute('data-id');
-                if (confirm('¿Querés eliminar esta dirección de entrega?')) {
-                    if (window.UserDataManager && typeof window.UserDataManager.deleteAddress === 'function') {
-                        window.UserDataManager.deleteAddress(id);
-                        if (String(pageEditingAddrId) === String(id)) pageEditingAddrId = null;
-                        if (typeof window.showToast === 'function') window.showToast('🗑️ Dirección eliminada');
-                        window.renderUserAddressesView();
-                    }
-                }
-            });
-        });
-
-        // Eventos del formulario
-        const cancelEdit = () => {
-            pageEditingAddrId = null;
-            window.renderUserAddressesView();
+        window._ltAddrModalEscHandler = (e) => {
+            if (e.key === 'Escape') closeAddressFormModal();
         };
-        container.querySelector('#btn-page-cancel-edit-top')?.addEventListener('click', cancelEdit);
-        container.querySelector('#btn-page-cancel-edit-bottom')?.addEventListener('click', cancelEdit);
+        document.addEventListener('keydown', window._ltAddrModalEscHandler);
 
-        container.querySelectorAll('.btn-page-addr-tag').forEach(tagBtn => {
+        const streetInput = overlay.querySelector('#page-addr-street');
+        if (streetInput) setTimeout(() => streetInput.focus(), 40);
+
+        overlay.querySelectorAll('.btn-page-addr-tag').forEach(tagBtn => {
             tagBtn.addEventListener('click', () => {
                 const tagVal = tagBtn.getAttribute('data-tag');
-                const aliasInput = container.querySelector('#page-addr-alias');
-                if (aliasInput) {
-                    aliasInput.value = tagVal;
-                    aliasInput.focus();
-                }
+                const aliasInput = overlay.querySelector('#page-addr-alias');
+                overlay.querySelectorAll('.btn-page-addr-tag').forEach(b => b.classList.remove('active'));
+                tagBtn.classList.add('active');
+                if (aliasInput) aliasInput.value = tagVal;
             });
         });
 
-        const cpInput = container.querySelector('#page-addr-cp');
-        const feedbackEl = container.querySelector('#page-addr-cp-feedback');
-        const cityInput = container.querySelector('#page-addr-city');
-        const provInput = container.querySelector('#page-addr-province');
+        const cpInput = overlay.querySelector('#page-addr-cp');
+        const feedbackEl = overlay.querySelector('#page-addr-cp-feedback');
+        const cityInput = overlay.querySelector('#page-addr-city');
+        const provInput = overlay.querySelector('#page-addr-province');
 
-        const evalPageCP = () => {
-            const val = (cpInput?.value || '').trim();
-            if (!val || !feedbackEl) {
+        const evalPageCP = async () => {
+            const val = (cpInput?.value || '').trim().replace(/\D/g, '').slice(0, 4);
+            if (!val || val.length < 4 || !feedbackEl) {
                 if (feedbackEl) feedbackEl.style.display = 'none';
                 return;
+            }
+            if (typeof window.lookupPostalCode !== 'function' && typeof window.ensurePostalLookupLoaded === 'function') {
+                try { await window.ensurePostalLookupLoaded(); } catch (_) {}
             }
             if (typeof window.lookupPostalCode === 'function') {
                 const res = window.lookupPostalCode(val);
                 feedbackEl.style.display = 'block';
                 if (res && res.hasLocalMatch !== false) {
-                    feedbackEl.innerHTML = `✅ Cobertura local confirmada: <strong>${res.localidad} (${res.provincia})</strong>`;
+                    feedbackEl.textContent = `Cobertura local: ${res.localidad}${res.provincia ? ' (' + res.provincia + ')' : ''}`;
                     feedbackEl.style.color = '#15803d';
                     feedbackEl.style.background = '#f0fdf4';
-                    feedbackEl.style.borderColor = '#86efac';
-                    if (res.localidad && cityInput && !cityInput.value) cityInput.value = res.localidad;
-                    if (res.provincia && provInput && !provInput.value) provInput.value = res.provincia;
+                    feedbackEl.style.borderColor = '#bbf7d0';
+                    if (res.localidad && cityInput && (!cityInput.value || cityInput.dataset.autoFilled === '1')) {
+                        cityInput.value = res.localidad;
+                        cityInput.dataset.autoFilled = '1';
+                    }
+                    if (res.provincia && provInput && (!provInput.value || provInput.dataset.autoFilled === '1')) {
+                        provInput.value = res.provincia;
+                        provInput.dataset.autoFilled = '1';
+                    }
                 } else {
-                    feedbackEl.innerHTML = `📦 Envíos al interior vía Encomienda / Transporte`;
+                    feedbackEl.textContent = 'Envío al interior por encomienda / transporte';
                     feedbackEl.style.color = '#b45309';
                     feedbackEl.style.background = '#fffbeb';
-                    feedbackEl.style.borderColor = '#fcd34d';
+                    feedbackEl.style.borderColor = '#fde68a';
                 }
             }
         };
+
+        if (cityInput) cityInput.addEventListener('input', () => { cityInput.dataset.autoFilled = '0'; });
+        if (provInput) provInput.addEventListener('input', () => { provInput.dataset.autoFilled = '0'; });
 
         if (cpInput) {
             cpInput.oninput = evalPageCP;
             if (cpInput.value) evalPageCP();
         }
 
-        container.querySelector('#btn-page-save-address')?.addEventListener('click', () => {
-            const aliasVal = (container.querySelector('#page-addr-alias')?.value || '').trim() || 'Mi Dirección';
-            const streetVal = (container.querySelector('#page-addr-street')?.value || '').trim();
-            const deptoVal = (container.querySelector('#page-addr-depto')?.value || '').trim();
-            const cpVal = (container.querySelector('#page-addr-cp')?.value || '').trim();
-            const cityVal = (container.querySelector('#page-addr-city')?.value || '').trim();
-            const provVal = (container.querySelector('#page-addr-province')?.value || '').trim();
-            const notesVal = (container.querySelector('#page-addr-notes')?.value || '').trim();
-            const isDefVal = container.querySelector('#page-addr-is-default')?.checked || false;
+        overlay.querySelector('#btn-page-save-address')?.addEventListener('click', () => {
+            const aliasVal = (overlay.querySelector('#page-addr-alias')?.value || '').trim() || 'Principal';
+            const streetVal = (overlay.querySelector('#page-addr-street')?.value || '').trim();
+            const deptoVal = (overlay.querySelector('#page-addr-depto')?.value || '').trim();
+            const cpVal = (overlay.querySelector('#page-addr-cp')?.value || '').trim().replace(/\D/g, '').slice(0, 4);
+            const cityVal = (overlay.querySelector('#page-addr-city')?.value || '').trim();
+            const provVal = (overlay.querySelector('#page-addr-province')?.value || '').trim();
+            const notesVal = (overlay.querySelector('#page-addr-notes')?.value || '').trim();
+            const isDefVal = overlay.querySelector('#page-addr-is-default')?.checked || false;
 
             if (!streetVal) {
-                alert('Por favor ingresá la Calle y Altura (Número).');
-                container.querySelector('#page-addr-street')?.focus();
+                alert('Por favor ingresá la calle y altura.');
+                overlay.querySelector('#page-addr-street')?.focus();
                 return;
             }
-            if (!cpVal) {
-                alert('Por favor ingresá el Código Postal.');
-                container.querySelector('#page-addr-cp')?.focus();
+            if (!cpVal || cpVal.length < 4) {
+                alert('Por favor ingresá un Código Postal válido de 4 dígitos.');
+                overlay.querySelector('#page-addr-cp')?.focus();
                 return;
             }
             if (!cityVal) {
-                alert('Por favor ingresá la Ciudad o Localidad.');
-                container.querySelector('#page-addr-city')?.focus();
+                alert('Por favor ingresá la localidad.');
+                overlay.querySelector('#page-addr-city')?.focus();
                 return;
             }
 
             if (window.UserDataManager && typeof window.UserDataManager.saveAddress === 'function') {
                 const res = window.UserDataManager.saveAddress({
-                    id: pageEditingAddrId || undefined,
+                    id: editingAddr ? editingAddr.id : undefined,
                     alias: aliasVal,
                     street: streetVal,
                     depto: deptoVal,
@@ -2081,12 +1820,642 @@
                 }
             }
 
-            const wasEdit = Boolean(pageEditingAddrId);
-            pageEditingAddrId = null;
+            closeAddressFormModal();
             if (typeof window.showToast === 'function') {
-                window.showToast(wasEdit ? '✅ Dirección actualizada con éxito' : '✅ Dirección guardada con éxito');
+                window.showToast(editingAddr ? 'Dirección actualizada' : 'Dirección guardada');
             }
             window.renderUserAddressesView();
+        });
+    }
+
+    window.renderUserAddressesView = function(options = {}) {
+        const container = document.getElementById('addresses-view-content');
+        if (!container) return;
+
+        if (typeof window.lookupPostalCode !== 'function' && typeof window.ensurePostalLookupLoaded === 'function') {
+            window.ensurePostalLookupLoaded().catch(() => {});
+        }
+
+        const addrs = (window.UserDataManager && typeof window.UserDataManager.getAddresses === 'function')
+            ? window.UserDataManager.getAddresses()
+            : [];
+
+        const canAddMore = addrs.length < 5;
+
+        container.innerHTML = `
+            <style>
+                .lt-addresses-page-wrap {
+                    max-width: 680px;
+                    margin: 0 auto;
+                    padding: 1.25rem 1rem 3.5rem;
+                    box-sizing: border-box;
+                    font-family: var(--font-main, inherit);
+                    color: #0f172a;
+                }
+                .lt-addresses-page-wrap button,
+                .lt-addr-modal-overlay button {
+                    width: auto;
+                    max-width: none;
+                    min-height: 0;
+                    margin: 0;
+                    box-shadow: none;
+                    font-family: inherit;
+                }
+                .lt-addr-header {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    gap: 12px;
+                    margin-bottom: 1.15rem;
+                }
+                .lt-addr-header-left {
+                    display: flex;
+                    align-items: baseline;
+                    gap: 10px;
+                    flex-wrap: wrap;
+                }
+                .lt-addr-header-left h2 {
+                    margin: 0;
+                    font-size: 1.35rem;
+                    font-weight: 800;
+                    color: #0f172a;
+                }
+                .lt-addr-count {
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                    color: #64748b;
+                }
+                .lt-addr-header-actions {
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                }
+                .lt-addr-nav-btn {
+                    background: #ffffff;
+                    color: #334155;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 8px;
+                    padding: 6px 12px;
+                    font-size: 0.82rem;
+                    font-weight: 600;
+                    cursor: pointer;
+                    transition: background 0.15s, border-color 0.15s;
+                }
+                .lt-addr-nav-btn:hover {
+                    background: #f8fafc;
+                    border-color: #94a3b8;
+                }
+                .lt-addr-card {
+                    background: #ffffff;
+                    border: 1px solid #e2e8f0;
+                    border-radius: 12px;
+                    overflow: hidden;
+                }
+                .lt-addr-row {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 14px;
+                    padding: 16px 20px;
+                    border-bottom: 1px solid #e2e8f0;
+                    cursor: pointer;
+                    transition: background 0.15s;
+                }
+                .lt-addr-row:last-child {
+                    border-bottom: none;
+                }
+                .lt-addr-row:hover {
+                    background: #f8fafc;
+                }
+                .lt-addr-radio {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 50%;
+                    border: 2px solid #cbd5e1;
+                    background: #ffffff;
+                    flex-shrink: 0;
+                    margin-top: 2px;
+                    box-sizing: border-box;
+                    position: relative;
+                    transition: border-color 0.15s, background 0.15s;
+                }
+                .lt-addr-radio.is-checked {
+                    border-color: #3483fa;
+                    background: #3483fa;
+                }
+                .lt-addr-radio.is-checked::after {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    width: 7px;
+                    height: 7px;
+                    border-radius: 50%;
+                    background: #ffffff;
+                    transform: translate(-50%, -50%);
+                }
+                .lt-addr-row-body {
+                    flex: 1;
+                    min-width: 0;
+                }
+                .lt-addr-row-top {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 8px;
+                }
+                .lt-addr-street {
+                    font-size: 0.96rem;
+                    font-weight: 500;
+                    color: #0f172a;
+                    line-height: 1.35;
+                    word-break: break-word;
+                }
+                .lt-addr-alias-pill {
+                    display: inline-block;
+                    font-size: 0.7rem;
+                    font-weight: 600;
+                    color: #475569;
+                    background: #f1f5f9;
+                    padding: 2px 7px;
+                    border-radius: 4px;
+                    margin-left: 6px;
+                    vertical-align: middle;
+                }
+                .lt-addr-badge-rec {
+                    font-size: 0.72rem;
+                    font-weight: 700;
+                    color: #00a650;
+                    background: #e8f8ef;
+                    padding: 3px 9px;
+                    border-radius: 999px;
+                    white-space: nowrap;
+                    flex-shrink: 0;
+                }
+                .lt-addr-sub {
+                    font-size: 0.84rem;
+                    color: #64748b;
+                    margin-top: 3px;
+                    line-height: 1.35;
+                }
+                .lt-addr-notes {
+                    font-size: 0.78rem;
+                    color: #94a3b8;
+                    margin-top: 3px;
+                    line-height: 1.35;
+                }
+                .lt-addr-links {
+                    display: flex;
+                    align-items: center;
+                    gap: 16px;
+                    margin-top: 8px;
+                }
+                .lt-addr-link-edit {
+                    background: none;
+                    border: none;
+                    padding: 0;
+                    font-size: 0.84rem;
+                    font-weight: 600;
+                    color: #3483fa;
+                    cursor: pointer;
+                    text-decoration: underline;
+                    text-underline-offset: 2px;
+                }
+                .lt-addr-link-edit:hover {
+                    color: #1d68d8;
+                }
+                .lt-addr-link-del {
+                    background: none;
+                    border: none;
+                    padding: 0;
+                    font-size: 0.8rem;
+                    font-weight: 500;
+                    color: #94a3b8;
+                    cursor: pointer;
+                }
+                .lt-addr-link-del:hover {
+                    color: #dc2626;
+                    text-decoration: underline;
+                }
+                .lt-addr-empty {
+                    padding: 1.75rem 1.25rem;
+                    text-align: center;
+                    color: #64748b;
+                    font-size: 0.88rem;
+                }
+                .lt-addr-add-bar {
+                    margin-top: 1rem;
+                }
+                .lt-addr-add-btn {
+                    width: 100% !important;
+                    background: #3483fa;
+                    color: #ffffff;
+                    border: none;
+                    border-radius: 10px;
+                    padding: 0.82rem 1.25rem;
+                    font-size: 0.94rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                    transition: background 0.15s;
+                    display: block;
+                    text-align: center;
+                }
+                .lt-addr-add-btn:hover {
+                    background: #2968c8;
+                }
+                .lt-addr-limit-note {
+                    text-align: center;
+                    font-size: 0.83rem;
+                    color: #64748b;
+                    background: #f8fafc;
+                    border: 1px solid #e2e8f0;
+                    border-radius: 10px;
+                    padding: 0.75rem 1rem;
+                }
+                /* Modal de Formulario de Dirección */
+                .lt-addr-modal-overlay {
+                    position: fixed;
+                    inset: 0;
+                    background: rgba(15, 23, 42, 0.55);
+                    backdrop-filter: blur(3px);
+                    z-index: 100020;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 1rem;
+                    box-sizing: border-box;
+                    font-family: var(--font-main, inherit);
+                }
+                .lt-addr-modal-box {
+                    background: #ffffff;
+                    border-radius: 14px;
+                    width: 100%;
+                    max-width: 520px;
+                    max-height: 90vh;
+                    display: flex;
+                    flex-direction: column;
+                    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.25);
+                    overflow: hidden;
+                }
+                .lt-addr-modal-header {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 1rem 1.25rem;
+                    border-bottom: 1px solid #e2e8f0;
+                }
+                .lt-addr-modal-header h3 {
+                    margin: 0;
+                    font-size: 1.05rem;
+                    font-weight: 700;
+                    color: #0f172a;
+                }
+                .lt-addr-modal-close {
+                    background: none;
+                    border: none;
+                    font-size: 1.45rem;
+                    line-height: 1;
+                    color: #64748b;
+                    cursor: pointer;
+                    padding: 2px 6px;
+                }
+                .lt-addr-modal-close:hover {
+                    color: #0f172a;
+                }
+                .lt-addr-modal-body {
+                    padding: 1.15rem 1.25rem 0.5rem;
+                    overflow-y: auto;
+                    -webkit-overflow-scrolling: touch;
+                }
+                .lt-addr-modal-footer {
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-end;
+                    gap: 10px;
+                    padding: 0.9rem 1.25rem;
+                    border-top: 1px solid #e2e8f0;
+                    background: #f8fafc;
+                }
+                .lt-addr-field {
+                    margin-bottom: 0.85rem;
+                }
+                .lt-addr-label {
+                    display: block;
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                    color: #334155;
+                    margin-bottom: 5px;
+                }
+                .lt-addr-form-row-2 {
+                    display: grid;
+                    grid-template-columns: 1.55fr 1fr;
+                    gap: 10px;
+                }
+                .lt-addr-form-row-3 {
+                    display: grid;
+                    grid-template-columns: 0.85fr 1.2fr 1.1fr;
+                    gap: 10px;
+                }
+                .lt-addr-input {
+                    width: 100%;
+                    box-sizing: border-box;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 8px;
+                    padding: 0.62rem 0.8rem;
+                    font-size: 0.9rem;
+                    color: #0f172a;
+                    background: #ffffff;
+                    font-family: inherit;
+                    outline: none;
+                    transition: border-color 0.15s, box-shadow 0.15s;
+                }
+                .lt-addr-input:focus {
+                    border-color: #3483fa;
+                    box-shadow: 0 0 0 3px rgba(52, 131, 250, 0.14);
+                }
+                .lt-addr-tags {
+                    display: flex;
+                    gap: 6px;
+                    flex-wrap: wrap;
+                    margin-bottom: 8px;
+                }
+                .lt-addr-tag-btn {
+                    background: #f8fafc;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 999px;
+                    padding: 4px 11px;
+                    font-size: 0.78rem;
+                    font-weight: 600;
+                    color: #334155;
+                    cursor: pointer;
+                    transition: all 0.15s;
+                }
+                .lt-addr-tag-btn:hover,
+                .lt-addr-tag-btn.active {
+                    background: #eff6ff;
+                    border-color: #3483fa;
+                    color: #1d4ed8;
+                }
+                .lt-addr-check-row {
+                    display: flex;
+                    align-items: center;
+                    gap: 9px;
+                    cursor: pointer;
+                    font-size: 0.85rem;
+                    font-weight: 600;
+                    color: #334155;
+                    margin: 0.35rem 0 0.75rem;
+                    user-select: none;
+                }
+                .lt-addr-check-row input {
+                    width: 17px;
+                    height: 17px;
+                    accent-color: #3483fa;
+                    cursor: pointer;
+                    flex-shrink: 0;
+                    margin: 0;
+                }
+                .lt-addr-cancel-btn {
+                    background: #ffffff;
+                    color: #475569;
+                    border: 1px solid #cbd5e1;
+                    border-radius: 8px;
+                    padding: 0.65rem 1rem;
+                    font-size: 0.88rem;
+                    font-weight: 600;
+                    cursor: pointer;
+                }
+                .lt-addr-cancel-btn:hover {
+                    background: #f1f5f9;
+                }
+                .lt-addr-submit-btn {
+                    background: #3483fa;
+                    color: #ffffff;
+                    border: none;
+                    border-radius: 8px;
+                    padding: 0.65rem 1.25rem;
+                    font-size: 0.9rem;
+                    font-weight: 700;
+                    cursor: pointer;
+                    transition: background 0.15s;
+                }
+                .lt-addr-submit-btn:hover {
+                    background: #2968c8;
+                }
+                @media (max-width: 640px) {
+                    .lt-addr-form-row-2,
+                    .lt-addr-form-row-3 {
+                        grid-template-columns: 1fr;
+                    }
+                    .lt-addr-row {
+                        padding: 14px 16px;
+                    }
+                    .lt-addr-modal-footer {
+                        flex-direction: column-reverse;
+                    }
+                    .lt-addr-modal-footer button {
+                        width: 100% !important;
+                    }
+                }
+            </style>
+
+            <div class="lt-addresses-page-wrap">
+                <div class="lt-addr-header">
+                    <div class="lt-addr-header-left">
+                        <h2>Mis direcciones</h2>
+                        <span class="lt-addr-count">${addrs.length} de 5 guardadas</span>
+                    </div>
+                    <div class="lt-addr-header-actions">
+                        <button type="button" id="btn-page-addr-open-drawer" class="lt-addr-nav-btn">Mi cuenta</button>
+                        <button type="button" id="btn-page-addr-back-store" class="lt-addr-nav-btn">Volver a la tienda</button>
+                    </div>
+                </div>
+
+                <!-- Lista limpia de direcciones separadas -->
+                <div class="lt-addr-card">
+                    <!-- Opción GPS: Usar mi ubicación actual -->
+                    <div class="lt-addr-row" id="row-page-addr-gps" role="button" tabindex="0">
+                        <span class="lt-addr-radio" id="radio-page-addr-gps"></span>
+                        <div class="lt-addr-row-body">
+                            <div class="lt-addr-row-top">
+                                <span class="lt-addr-street" id="lbl-page-addr-gps">Usar mi ubicación actual</span>
+                                <span class="lt-addr-badge-rec">Recomendado</span>
+                            </div>
+                            <div class="lt-addr-sub" id="sub-page-addr-gps" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    ${addrs.length === 0 ? `
+                        <div class="lt-addr-empty">
+                            Todavía no tenés direcciones guardadas. Tocá el botón de abajo para cargar tu primera dirección.
+                        </div>
+                    ` : addrs.map((a) => {
+                        const isDef = Boolean(a.isDefault);
+                        const cleanAlias = (a.alias || '').trim();
+                        const showAlias = cleanAlias && !['principal', 'mi dirección', 'mi direccion'].includes(cleanAlias.toLowerCase());
+                        const streetLine = (a.street || '').trim() || (cleanAlias || 'Dirección sin calle');
+                        const cpCityParts = [];
+                        if (a.cp) cpCityParts.push('CP: ' + a.cp);
+                        const locParts = [a.city, a.province].filter(Boolean).join(', ');
+                        const subtitle = cpCityParts.length && locParts
+                            ? `${cpCityParts[0]} - ${locParts}`
+                            : (cpCityParts[0] || locParts || 'Sin código postal');
+
+                        return `
+                            <div class="lt-addr-row btn-page-select-addr-row" data-id="${esc(a.id)}" role="button" tabindex="0">
+                                <span class="lt-addr-radio ${isDef ? 'is-checked' : ''}"></span>
+                                <div class="lt-addr-row-body">
+                                    <div class="lt-addr-street">
+                                        ${esc(streetLine)}${a.depto ? `, ${esc(a.depto)}` : ''}${showAlias ? `<span class="lt-addr-alias-pill">${esc(cleanAlias)}</span>` : ''}
+                                    </div>
+                                    <div class="lt-addr-sub">${esc(subtitle)}</div>
+                                    ${a.notes ? `<div class="lt-addr-notes">${esc(a.notes)}</div>` : ''}
+                                    <div class="lt-addr-links">
+                                        <button type="button" class="lt-addr-link-edit btn-page-edit-addr" data-id="${esc(a.id)}">Editar</button>
+                                        <button type="button" class="lt-addr-link-del btn-page-del-addr" data-id="${esc(a.id)}">Eliminar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+
+                <!-- Botón inferior: Agregar nueva dirección -->
+                <div class="lt-addr-add-bar">
+                    ${canAddMore ? `
+                        <button type="button" id="btn-page-open-add-addr" class="lt-addr-add-btn">
+                            Agregar nueva dirección
+                        </button>
+                    ` : `
+                        <div class="lt-addr-limit-note">
+                            Alcanzaste el límite de 5 direcciones. Podés editar o eliminar una para cargar otra nueva.
+                        </div>
+                    `}
+                </div>
+            </div>
+        `;
+
+        // Eventos de navegación superior
+        container.querySelector('#btn-page-addr-open-drawer')?.addEventListener('click', () => {
+            window.openUserProfileModal('menu');
+        });
+        container.querySelector('#btn-page-addr-back-store')?.addEventListener('click', () => {
+            if (window.navigateToView) window.navigateToView('view-home');
+        });
+
+        // Botón inferior para abrir modal de nueva dirección
+        container.querySelector('#btn-page-open-add-addr')?.addEventListener('click', () => {
+            openAddressFormModal(null);
+        });
+
+        // Si se llamó con editId directo, abrir el modal de edición
+        if (options && options.editId) {
+            openAddressFormModal(options.editId);
+        }
+
+        // Evento: Usar mi ubicación actual (GPS)
+        const gpsRow = container.querySelector('#row-page-addr-gps');
+        if (gpsRow) {
+            gpsRow.addEventListener('click', async () => {
+                const lbl = container.querySelector('#lbl-page-addr-gps');
+                const sub = container.querySelector('#sub-page-addr-gps');
+                if (!('geolocation' in navigator)) {
+                    if (sub) {
+                        sub.textContent = 'Tu navegador no soporta geolocalización. Cargá tu dirección manualmente.';
+                        sub.style.display = 'block';
+                    }
+                    return;
+                }
+                if (lbl) lbl.textContent = 'Detectando tu ubicación...';
+                if (sub) sub.style.display = 'none';
+
+                navigator.geolocation.getCurrentPosition(
+                    async (pos) => {
+                        try {
+                            if (typeof window.lookupPostalCode !== 'function' && typeof window.ensurePostalLookupLoaded === 'function') {
+                                await window.ensurePostalLookupLoaded();
+                            }
+                            const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${encodeURIComponent(pos.coords.latitude)}&lon=${encodeURIComponent(pos.coords.longitude)}&zoom=16&addressdetails=1`, {
+                                headers: { 'Accept-Language': 'es' }
+                            });
+                            if (res.ok) {
+                                const data = await res.json();
+                                const addr = (data && data.address) || {};
+                                const cleanCp = (addr.postcode || '').replace(/\D/g, '').slice(0, 4);
+                                const lookup = (cleanCp && typeof window.lookupPostalCode === 'function') ? window.lookupPostalCode(cleanCp) : null;
+                                const city = (lookup && lookup.localidad) || addr.city || addr.town || addr.suburb || addr.municipality || '';
+                                const prov = (lookup && lookup.provincia) || addr.state || '';
+                                if (cleanCp && window.UserDataManager && typeof window.UserDataManager.save === 'function') {
+                                    window.UserDataManager.save({ zipCode: cleanCp, locality: city, province: prov });
+                                    if (lbl) lbl.textContent = 'Usar mi ubicación actual';
+                                    if (sub) {
+                                        sub.textContent = `CP: ${cleanCp}${city ? ' - ' + city : ''}${prov ? ', ' + prov : ''}`;
+                                        sub.style.display = 'block';
+                                    }
+                                    const radioGps = container.querySelector('#radio-page-addr-gps');
+                                    if (radioGps) {
+                                        container.querySelectorAll('.lt-addr-radio').forEach(r => r.classList.remove('is-checked'));
+                                        radioGps.classList.add('is-checked');
+                                    }
+                                    if (typeof window.showToast === 'function') {
+                                        window.showToast(`Ubicación actualizada: CP ${cleanCp}${city ? ' (' + city + ')' : ''}`);
+                                    }
+                                    return;
+                                }
+                            }
+                        } catch (_) {}
+                        if (lbl) lbl.textContent = 'Usar mi ubicación actual';
+                        if (sub) {
+                            sub.textContent = 'No pudimos obtener el código postal exacto. Agregá tu dirección abajo.';
+                            sub.style.display = 'block';
+                        }
+                    },
+                    (err) => {
+                        if (lbl) lbl.textContent = 'Usar mi ubicación actual';
+                        if (sub) {
+                            sub.textContent = err.code === 1
+                                ? 'Permiso de ubicación denegado. Podés elegir o agregar una dirección.'
+                                : 'No se pudo detectar el GPS. Elegí o agregá una dirección.';
+                            sub.style.display = 'block';
+                        }
+                    },
+                    { enableHighAccuracy: false, timeout: 8000, maximumAge: 600000 }
+                );
+            });
+        }
+
+        // Selección de dirección principal tocando toda la fila
+        container.querySelectorAll('.btn-page-select-addr-row').forEach(row => {
+            row.addEventListener('click', (e) => {
+                if (e.target.closest('button')) return;
+                const id = row.getAttribute('data-id');
+                if (window.UserDataManager && typeof window.UserDataManager.setDefaultAddress === 'function') {
+                    window.UserDataManager.setDefaultAddress(id);
+                    if (typeof window.showToast === 'function') window.showToast('Dirección principal actualizada para tus envíos');
+                    window.renderUserAddressesView();
+                }
+            });
+        });
+
+        container.querySelectorAll('.btn-page-edit-addr').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openAddressFormModal(btn.getAttribute('data-id'));
+            });
+        });
+
+        container.querySelectorAll('.btn-page-del-addr').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const id = btn.getAttribute('data-id');
+                if (confirm('¿Querés eliminar esta dirección de entrega?')) {
+                    if (window.UserDataManager && typeof window.UserDataManager.deleteAddress === 'function') {
+                        window.UserDataManager.deleteAddress(id);
+                        if (typeof window.showToast === 'function') window.showToast('Dirección eliminada');
+                        window.renderUserAddressesView();
+                    }
+                }
+            });
         });
     };
 
