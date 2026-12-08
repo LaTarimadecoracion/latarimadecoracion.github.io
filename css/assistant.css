@@ -2,7 +2,7 @@
 /* Premium Assistant Chatbot Styles */
 
 .assistant-fab {
-    position: fixed;
+    position: fixed !important;
     bottom: 24px;
     right: 24px;
     width: 60px;

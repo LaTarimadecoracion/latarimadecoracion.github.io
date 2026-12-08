@@ -2637,7 +2637,7 @@
                         } catch(e) {}
                     }
                     modalContent.innerHTML = `
-                        <div style="padding: 2.25rem 1.5rem; text-align: center; font-family: inherit;">
+                        <div style="padding: 2rem 1.25rem; text-align: center; font-family: inherit; flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; box-sizing: border-box;">
                             <div style="width: 72px; height: 72px; background: #dcfce7; color: #16a34a; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1rem; box-shadow: 0 4px 16px rgba(22, 163, 74, 0.25);">
                                 <span class="material-symbols-outlined" style="font-size: 42px;">check_circle</span>
                             </div>

@@ -951,14 +951,6 @@
                 acabado: acabado,
                 imageOverride: image
             });
-            card.addEventListener('click', () => {
-                if (window.showProductDetail) {
-                    window.showProductDetail(product, cat ? cat.name : '', acabado);
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                    const appContainer = document.getElementById('app-container');
-                    if (appContainer) appContainer.scrollTop = 0;
-                }
-            });
             searchResultsContainer.appendChild(card);
         });
     }
@@ -1081,9 +1073,6 @@
                 const card = createFeedProductCard(product, {
                     catName: cat.name,
                     acabado: defaultAcabado
-                });
-                card.addEventListener('click', () => {
-                    showProductDetail(product, cat.name);
                 });
                 categoryFeedList.appendChild(card);
             });

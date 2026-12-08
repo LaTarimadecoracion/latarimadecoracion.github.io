@@ -1599,6 +1599,10 @@
                             left: 0;
                             width: 100vw;
                             height: 100vh;
+                            height: 100dvh;
+                            overflow-y: auto;
+                            padding: 12px 0;
+                            box-sizing: border-box;
                             background: rgba(15, 23, 42, 0.6);
                             z-index: 99999;
                             display: flex;
@@ -1607,7 +1611,7 @@
                             backdrop-filter: blur(4px);
                         `;
                         formOverlay.innerHTML = `
-                            <div style="background: white; width: 90%; max-width: 400px; padding: 1.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); display: flex; flex-direction: column; gap: 1rem; box-sizing: border-box; font-family: var(--font-main);">
+                            <div style="background: white; width: 92%; max-width: 400px; max-height: 90dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 1.25rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); display: flex; flex-direction: column; gap: 1rem; box-sizing: border-box; font-family: var(--font-main);">
                                 <h3 style="margin: 0; font-size: 1.1rem; font-weight: 700; color: #1e293b; display: flex; align-items: center; gap: 6px;">
                                     <span class="material-symbols-outlined" style="color: var(--primary-color, #c0510a);">local_shipping</span>
                                     Datos de Envío

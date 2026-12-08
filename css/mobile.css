@@ -139,10 +139,10 @@
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
 }
 
-/* Catálogo: Barra de herramientas en 1 sola fila estricta (sin partirse en dos renglones) */
+/* Catálogo: Barra de herramientas responsive */
 .catalog-toolbar {
     display: flex !important;
-    flex-wrap: nowrap !important;
+    flex-wrap: wrap !important;
     align-items: center !important;
     justify-content: space-between !important;
     gap: 6px !important;
@@ -191,6 +191,8 @@
 
 .catalog-view-btn {
     padding: 3px 6px !important;
+    width: auto !important;
+    max-width: none !important;
 }
 
 .catalog-view-btn span.material-symbols-outlined {
@@ -299,13 +301,48 @@
         z-index: 1020 !important;
     }
 
-    /* Botón Seguimiento de Pedidos: apilado ordenadamente arriba del asistente */
+    /* Botón Seguimiento de Pedidos: apilado ordenadamente arriba del asistente (respetando drag) */
     .tracking-fab {
-        bottom: calc(124px + env(safe-area-inset-bottom, 0px)) !important;
-        right: 14px !important;
+        position: fixed !important;
         width: 48px !important;
         height: 48px !important;
         z-index: 1015 !important;
+    }
+
+    /* Banner PWA arriba de la barra inferior móvil */
+    #lt-pwa-banner {
+        bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    /* Reset seguro para chips, iconos y botones inline que no deben estirarse a 100%/300px */
+    .catalog-subcat-chip,
+    .chip,
+    #btn-catalog-banner-clear,
+    #btn-clear-search,
+    #btn-close-trust-bar,
+    .btn-sticky-buy,
+    #btn-detail-cp-trigger,
+    .btn-addr-quick-tag,
+    .btn-page-addr-tag,
+    .cart-drawer-close-btn,
+    .cart-drawer-stepper-btn,
+    .qty-btn,
+    .cart-item-del-btn,
+    #btn-pay-info-tooltip,
+    #btn-edit-cart-shipping,
+    #btn-clear-cart-all,
+    .novedades-rubro-pill {
+        width: auto !important;
+        max-width: none !important;
+    }
+
+    /* Botones CTA full-width que no deben quedar limitados a 300px */
+    .cart-btn-buy,
+    .cart-btn-consult,
+    #btn-toggle-product-specs,
+    .catalog-empty-clear-btn,
+    .offers-cp-action-btn {
+        max-width: none !important;
     }
 
     /* Botón de Accesibilidad / Parlante */

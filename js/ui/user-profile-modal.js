@@ -766,8 +766,8 @@
                                     </div>
                                 </div>
                                 <label class="relative inline-flex items-center cursor-pointer" style="margin: 0;">
-                                    <input type="checkbox" id="prof-factura-a-toggle" ${hasBilling ? 'checked' : ''} class="sr-only peer">
-                                    <div class="w-11 h-6 bg-zinc-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-600"></div>
+                                    <input type="checkbox" id="prof-factura-a-toggle" ${hasBilling ? 'checked' : ''} style="width: 22px; height: 22px; accent-color: #16a34a; cursor: pointer;">
+                                    <!-- Switch nativo estilizado sin Tailwind -->
                                 </label>
                             </div>
 
