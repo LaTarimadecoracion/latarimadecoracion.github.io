@@ -598,4 +598,62 @@
         padding: 0.9rem 1rem !important;
         margin-top: 1.25rem !important;
     }
+
+    /* =========================================================================
+       TARJETAS DE PRODUCTO (.feed-card) EN MÓVIL (Catálogo, Categorías, Home)
+       Evita recorte del badge "20% OFF" y del precio final en 2 columnas
+       ========================================================================= */
+    .feed-card-floating-badges-col {
+        top: 6px !important;
+        left: 6px !important;
+        max-width: calc(100% - 46px) !important;
+    }
+
+    .feed-card-floating-badge {
+        font-size: 0.64rem !important;
+        padding: 0.22rem 0.52rem !important;
+        max-width: 100% !important;
+        gap: 3px !important;
+    }
+
+    .feed-card-info {
+        padding: 0.55rem 0.65rem 0.65rem !important;
+    }
+
+    .feed-card-title {
+        font-size: 0.84rem !important;
+        line-height: 1.25 !important;
+        white-space: normal !important;
+        display: -webkit-box !important;
+        -webkit-line-clamp: 2 !important;
+        line-clamp: 2 !important;
+        -webkit-box-orient: vertical !important;
+        overflow: hidden !important;
+    }
+
+    .feed-card-price-row {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1px !important;
+        margin-top: 4px !important;
+        white-space: normal !important;
+        overflow: visible !important;
+    }
+
+    .feed-card-price-old {
+        font-size: 0.74rem !important;
+        line-height: 1.15 !important;
+        margin-right: 0 !important;
+        display: block !important;
+    }
+
+    .feed-card-price-current {
+        font-size: 1.08rem !important;
+        line-height: 1.15 !important;
+    }
+
+    .feed-card-price-prefix {
+        font-size: 0.7rem !important;
+        margin-right: 3px !important;
+    }
 }
