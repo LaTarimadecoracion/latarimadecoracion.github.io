@@ -45,6 +45,7 @@
         shipping: 'shipping',
         users: 'users',
         settings: 'settings',
+        'audit-log': 'settings',
         maintenance: 'settings'
     };
 

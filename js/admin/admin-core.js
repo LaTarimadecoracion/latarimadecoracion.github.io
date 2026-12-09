@@ -107,7 +107,8 @@ const ADMIN_MASTER_AREAS = {
             { key: 'settings', label: 'General & Taller', icon: 'tune' },
             { key: 'payments', label: 'Métodos de Pago', icon: 'payments' },
             { key: 'shipping', label: 'Envíos & Zonas', icon: 'local_shipping' },
-            { key: 'users', label: 'Usuarios & Permisos', icon: 'group' }
+            { key: 'users', label: 'Usuarios & Permisos', icon: 'group' },
+            { key: 'audit-log', label: 'Historial & Log', icon: 'history' }
         ]
     }
 };
@@ -129,6 +130,7 @@ const ADMIN_TAB_TO_MASTER = {
     payments: 'settings',
     shipping: 'settings',
     users: 'settings',
+    'audit-log': 'settings',
     dashboard: 'sales',
     maintenance: 'settings',
     'inventory-v3': 'catalog'
@@ -715,6 +717,7 @@ function renderAdminUX() {
             orders: 'admin-orders-view',
             quotes: 'admin-quotes-view',
             users: 'admin-users-view',
+            'audit-log': 'admin-audit-log-view',
             'inventory-v3': 'admin-inventory-v3-view'
         };
 
@@ -767,6 +770,10 @@ function renderAdminUX() {
         } else if (currentAdminTab === 'users') {
             if (typeof window.renderAdminUsers === 'function') {
                 window.renderAdminUsers();
+            }
+        } else if (currentAdminTab === 'audit-log') {
+            if (typeof window.renderAdminAuditLog === 'function') {
+                window.renderAdminAuditLog();
             }
         } else if (currentAdminTab === 'inventory-v3') {
             if (typeof window.renderAdminInventoryV3 === 'function') {

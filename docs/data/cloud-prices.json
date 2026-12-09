@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796761843319,
+  "updatedAt": 1796776679618,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -3275,7 +3275,7 @@
       }
     },
     "1792887338350": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1796776678440,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
@@ -3283,31 +3283,31 @@
       "showPrice": true,
       "variants": {
         "Wengue::Algarrobo": {
-          "price": 25000,
+          "price": 30000,
           "cost_price": 25000,
           "showPrice": true,
           "hidden": false
         },
         "Algarrobo": {
-          "price": 25000,
+          "price": 30000,
           "cost_price": 25000,
           "showPrice": true,
           "hidden": false
         },
         "Vivaro::Algarrobo": {
-          "price": 25000,
+          "price": 30000,
           "cost_price": 25000,
           "showPrice": true,
           "hidden": false
         },
         "Algarrobo::Algarrobo": {
-          "price": 25000,
+          "price": 30000,
           "cost_price": 25000,
           "showPrice": true,
           "hidden": false
         },
         "Pitiribi::Algarrobo": {
-          "price": 25000,
+          "price": 30000,
           "cost_price": 25000,
           "showPrice": true,
           "hidden": false
@@ -3701,7 +3701,7 @@
       }
     },
     "G3": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1796774845249,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
@@ -3709,13 +3709,13 @@
       "showPrice": true,
       "variants": {
         "Algarrobo::Mate": {
-          "price": 9000,
+          "price": 15000,
           "cost_price": 4500,
           "showPrice": true,
           "hidden": false
         },
         "Mate": {
-          "price": 9000,
+          "price": 15000,
           "cost_price": 4500,
           "showPrice": true,
           "hidden": false

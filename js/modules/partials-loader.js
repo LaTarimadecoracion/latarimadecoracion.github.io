@@ -239,9 +239,9 @@ function ensureAdminCore() {
 
         // 4. Scripts del Núcleo del Admin
         await loadScriptsSequential([
-            'js/admin/admin-utils.js?v=2',
+            'js/admin/admin-utils.js?v=4',
             'js/admin/admin-settings.js?v=4',
-            'js/admin/admin-core.js?v=9'
+            'js/admin/admin-core.js?v=10'
         ]);
 
         // Cargar librerías CDN en segundo plano sin bloquear el renderizado visual
@@ -285,7 +285,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'js/admin/admin-categories.js?v=3',
                 'js/admin/admin-categories-form.js?v=3',
                 'js/admin/admin-products.js?v=8',
-                'js/admin/admin-products-form.js?v=10',
+                'js/admin/admin-products-form.js?v=11',
                 'js/admin/importer/admin-ml-importer.js?v=6',
                 'js/admin/admin-id-registry.js?v=2',
                 'js/admin/admin-tnube.js?v=2',
@@ -351,12 +351,14 @@ window.ensureAdminAreaLoaded = function(masterKey) {
             await window.ensurePostalLookupLoaded();
             await Promise.all([
                 loadPartial('partials/admin/view-settings.html?v=2', '#admin-main-container', 'beforeend'),
-                loadPartial('partials/admin/view-shipping.html', '#admin-main-container', 'beforeend')
+                loadPartial('partials/admin/view-shipping.html', '#admin-main-container', 'beforeend'),
+                loadPartial('partials/admin/view-audit-log.html', '#admin-main-container', 'beforeend')
             ]);
             await loadScriptsSequential([
                 'js/admin/admin-payments.js?v=6',
                 'js/admin/admin-shipping.js?v=3',
-                'js/admin/admin-users.js?v=3'
+                'js/admin/admin-users.js?v=3',
+                'js/admin/admin-audit-log.js?v=1'
             ]);
             if (typeof window.initSettingsAdmin === 'function') window.initSettingsAdmin();
         }

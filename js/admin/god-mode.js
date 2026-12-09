@@ -1541,6 +1541,8 @@
                                             const numP = parseFloat(newValue) || 0;
                                             p.price = numP > 0 ? numP : '';
                                             p.showPrice = numP > 0;
+                                            p.lastPublicChangeAt = nowTs;
+                                            p.lastPublicChangeType = 'precio';
                                         }
                                         else if (field === 'description') p.description = newValue;
                                         if (shouldAudit) {
@@ -1581,6 +1583,8 @@
                                         } else {
                                             p.image = newValue;
                                         }
+                                        p.lastPublicChangeAt = Date.now();
+                                        p.lastPublicChangeType = 'fotos';
                                     }
                                 });
                             }
@@ -1610,6 +1614,8 @@
                                             p.acabados_groups[gIdx].medidas_variants = JSON.parse(JSON.stringify(newValue));
                                         }
                                         p.medidas_variants = JSON.parse(JSON.stringify(newValue));
+                                        p.lastPublicChangeAt = nowTs;
+                                        p.lastPublicChangeType = 'precio';
                                         if (shouldAudit && window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
                                             window.ProductAudit.recordModification(p, { source: 'Modo Dios', summary: ['Variantes / Precios'], timestamp: nowTs });
                                         }

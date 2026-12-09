@@ -1474,6 +1474,81 @@ app.post('/api/save-cajones-config', (req, res) => {
     }
 });
 
+// API Endpoints: Registro Global de Actividad / Auditoría Admin (solo local, excluido de docs/)
+const AUDIT_LOG_PATH = path.join(ROOT_DIR, 'data', 'admin-audit-log.json');
+const MAX_SERVER_AUDIT_ENTRIES = 1000;
+
+app.get('/api/audit-log', (req, res) => {
+    try {
+        if (!fs.existsSync(AUDIT_LOG_PATH)) {
+            return res.json({ success: true, entries: [] });
+        }
+        const raw = fs.readFileSync(AUDIT_LOG_PATH, 'utf8');
+        const entries = JSON.parse(raw || '[]');
+        res.json({ success: true, entries: Array.isArray(entries) ? entries : [] });
+    } catch (error) {
+        console.error('❌ Error leyendo admin-audit-log.json:', error);
+        res.status(500).json({ success: false, entries: [], message: 'Error leyendo el historial.' });
+    }
+});
+
+app.post('/api/audit-log', (req, res) => {
+    try {
+        const entry = req.body;
+        if (!entry || typeof entry !== 'object') {
+            return res.status(400).json({ success: false, message: 'Entrada de auditoría inválida.' });
+        }
+        const dataDir = path.join(ROOT_DIR, 'data');
+        if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+
+        let entries = [];
+        if (fs.existsSync(AUDIT_LOG_PATH)) {
+            try {
+                const parsed = JSON.parse(fs.readFileSync(AUDIT_LOG_PATH, 'utf8') || '[]');
+                if (Array.isArray(parsed)) entries = parsed;
+            } catch (_) {}
+        }
+
+        const safeEntry = {
+            id: String(entry.id || ('log_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6))),
+            timestamp: Number(entry.timestamp) || Date.now(),
+            date: String(entry.date || ''),
+            time: String(entry.time || ''),
+            module: String(entry.module || 'General'),
+            action: String(entry.action || 'Modificación'),
+            target: String(entry.target || ''),
+            details: Array.isArray(entry.details) ? entry.details.map(String).slice(0, 12) : (entry.details ? [String(entry.details)] : []),
+            user: {
+                nombre: String(entry.user?.nombre || 'Admin Local'),
+                email: String(entry.user?.email || ''),
+                role: String(entry.user?.role || 'admin')
+            }
+        };
+
+        entries.unshift(safeEntry);
+        if (entries.length > MAX_SERVER_AUDIT_ENTRIES) {
+            entries = entries.slice(0, MAX_SERVER_AUDIT_ENTRIES);
+        }
+
+        fs.writeFileSync(AUDIT_LOG_PATH, JSON.stringify(entries, null, 2), 'utf8');
+        res.json({ success: true, entry: safeEntry, total: entries.length });
+    } catch (error) {
+        console.error('❌ Error guardando admin-audit-log.json:', error);
+        res.status(500).json({ success: false, message: 'Error guardando el registro de actividad.' });
+    }
+});
+
+app.delete('/api/audit-log', (req, res) => {
+    try {
+        const dataDir = path.join(ROOT_DIR, 'data');
+        if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+        fs.writeFileSync(AUDIT_LOG_PATH, '[]', 'utf8');
+        res.json({ success: true, message: 'Historial limpiado.' });
+    } catch (error) {
+        res.status(500).json({ success: false, message: 'Error limpiando el historial.' });
+    }
+});
+
 // API Endpoint to save paymentConfig JSON
 app.post('/api/save-payment-config', (req, res) => {
     try {

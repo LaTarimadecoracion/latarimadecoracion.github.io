@@ -203,6 +203,8 @@ window.getDragAfterElement = function(container, y, selector = '.product-admin-r
         if (!product || typeof product !== 'object') return product;
         const ts = explicitTs || product.createdAt || Date.now();
         product.createdAt = ts;
+        product.lastPublicChangeAt = ts;
+        product.lastPublicChangeType = 'nuevo';
         const parts = buildTimestampParts(ts);
         const existingMods = (product.audit && Array.isArray(product.audit.modifications))
             ? product.audit.modifications.slice(0, MAX_AUDIT_MODIFICATIONS)
@@ -215,6 +217,16 @@ window.getDragAfterElement = function(container, y, selector = '.product-admin-r
             modifications: existingMods
         };
         return product;
+    }
+
+    function detectCarouselRelevantChangeType(changes = []) {
+        if (!Array.isArray(changes) || changes.length === 0) return null;
+        const joined = changes.join(' | ').toLowerCase();
+        if (/descuento|oferta/.test(joined)) return 'oferta';
+        if (/foto|im[aá]gen/.test(joined)) return 'fotos';
+        if (/env[ií]o/.test(joined)) return 'envio';
+        if (/precio|variantes/.test(joined)) return 'precio';
+        return null;
     }
 
     function safeJson(v) {
@@ -287,6 +299,11 @@ window.getDragAfterElement = function(container, y, selector = '.product-admin-r
         }
         product.audit = audit;
         product.last_modified = parts.timestamp;
+        const relevantType = detectCarouselRelevantChangeType(changes);
+        if (relevantType) {
+            product.lastPublicChangeAt = parts.timestamp;
+            product.lastPublicChangeType = relevantType;
+        }
         return product;
     }
 
@@ -356,9 +373,190 @@ window.getDragAfterElement = function(container, y, selector = '.product-admin-r
         buildTimestampParts,
         getActor,
         normalizeAudit,
-        stampCreated,
+        stampCreated: function(product, source = 'Editor de Producto', explicitTs = null) {
+            const res = stampCreated(product, source, explicitTs);
+            if (window.AdminAuditLog && typeof window.AdminAuditLog.log === 'function' && product) {
+                window.AdminAuditLog.log({
+                    module: 'Productos',
+                    action: 'Creación',
+                    target: product.title || product.id || 'Nueva publicación',
+                    details: [source || 'Editor de Producto'],
+                    timestamp: product.createdAt
+                });
+            }
+            return res;
+        },
         computeDiffSummary,
-        recordModification,
+        recordModification: function(product, opts = {}) {
+            const res = recordModification(product, opts);
+            if (window.AdminAuditLog && typeof window.AdminAuditLog.log === 'function' && product && product.audit?.modifications?.[0]) {
+                const latest = product.audit.modifications[0];
+                window.AdminAuditLog.log({
+                    module: 'Productos',
+                    action: opts.source || 'Modificación',
+                    target: product.title || product.id || 'Publicación',
+                    details: latest.changes || ['Edición general'],
+                    timestamp: latest.timestamp
+                });
+            }
+            return res;
+        },
         renderAuditPanelHtml
+    };
+
+    // =========================================================================
+    // LOG GLOBAL DE ACTIVIDAD DEL ADMIN (Configuraciones, Productos y Publicaciones)
+    // =========================================================================
+    const LOCAL_LOG_KEY = 'lt_admin_audit_log';
+    const MAX_LOCAL_LOG = 300;
+    let lastLogKey = '';
+    let lastLogAt = 0;
+
+    function isLocalServerHost() {
+        try {
+            const h = window.location.hostname || '';
+            return h === 'localhost' || h === '127.0.0.1' || h.startsWith('192.168.') || h.startsWith('10.');
+        } catch (_) { return false; }
+    }
+
+    function readLocalLog() {
+        try {
+            const raw = localStorage.getItem(LOCAL_LOG_KEY);
+            const arr = raw ? JSON.parse(raw) : [];
+            return Array.isArray(arr) ? arr : [];
+        } catch (_) { return []; }
+    }
+
+    function writeLocalLog(entries) {
+        try {
+            localStorage.setItem(LOCAL_LOG_KEY, JSON.stringify(entries.slice(0, MAX_LOCAL_LOG)));
+        } catch (_) {}
+    }
+
+    function logActivity(opts = {}) {
+        try {
+            const parts = buildTimestampParts(opts.timestamp || Date.now());
+            const actor = getActor();
+            const mod = String(opts.module || 'General');
+            const act = String(opts.action || 'Modificación');
+            const target = String(opts.target || '');
+            const details = Array.isArray(opts.details)
+                ? opts.details.map(String).filter(Boolean)
+                : (opts.details ? [String(opts.details)] : []);
+
+            // Deduplicación de eventos idénticos en menos de 1.5s
+            const dedupKey = `${mod}|${act}|${target}|${details.join(',')}`;
+            const now = Date.now();
+            if (dedupKey === lastLogKey && (now - lastLogAt) < 1500) {
+                return null;
+            }
+            lastLogKey = dedupKey;
+            lastLogAt = now;
+
+            const entry = {
+                id: 'log_' + parts.timestamp + '_' + Math.random().toString(36).slice(2, 6),
+                timestamp: parts.timestamp,
+                date: parts.date,
+                time: parts.time,
+                module: mod,
+                action: act,
+                target: target,
+                details: details,
+                user: actor
+            };
+
+            const localEntries = readLocalLog();
+            localEntries.unshift(entry);
+            writeLocalLog(localEntries);
+
+            if (isLocalServerHost() && typeof window.fetch === 'function') {
+                const rawFetch = window._ltNativeFetch || window.fetch;
+                rawFetch('/api/audit-log', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(entry)
+                }).catch(() => {});
+            }
+
+            window.dispatchEvent(new CustomEvent('latarima:audit-log-updated', { detail: entry }));
+            return entry;
+        } catch (_) {
+            return null;
+        }
+    }
+
+    async function fetchAllEntries() {
+        const localEntries = readLocalLog();
+        if (!isLocalServerHost() || typeof window.fetch !== 'function') {
+            return localEntries;
+        }
+        try {
+            const rawFetch = window._ltNativeFetch || window.fetch;
+            const res = await rawFetch('/api/audit-log?t=' + Date.now(), { cache: 'no-store' });
+            if (res.ok) {
+                const data = await res.json();
+                if (data && Array.isArray(data.entries)) {
+                    // Combinar sin duplicados por ID y ordenar más reciente arriba
+                    const map = new Map();
+                    data.entries.forEach(e => { if (e && e.id) map.set(e.id, e); });
+                    localEntries.forEach(e => { if (e && e.id && !map.has(e.id)) map.set(e.id, e); });
+                    const merged = Array.from(map.values()).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+                    writeLocalLog(merged);
+                    return merged;
+                }
+            }
+        } catch (_) {}
+        return localEntries;
+    }
+
+    async function clearAllEntries() {
+        writeLocalLog([]);
+        if (isLocalServerHost() && typeof window.fetch === 'function') {
+            try {
+                const rawFetch = window._ltNativeFetch || window.fetch;
+                await rawFetch('/api/audit-log', { method: 'DELETE' });
+            } catch (_) {}
+        }
+    }
+
+    // Interceptor automático de endpoints de guardado del Admin para capturar TODAS las configuraciones
+    const AUTO_AUDIT_ENDPOINTS = [
+        { match: '/api/save-payment-config', module: 'Pagos', action: 'Configuración de pagos guardada', target: 'Métodos de Pago' },
+        { match: '/api/save-shipping-config', module: 'Envíos', action: 'Configuración de envíos guardada', target: 'Envíos & Zonas' },
+        { match: '/api/save-cajones-config', module: 'Taller', action: 'Configuración de Cajones guardada', target: 'Cajones CrossFit' },
+        { match: '/api/save-cortes-config', module: 'Taller', action: 'Configuración de Cortes guardada', target: 'Cortes de Madera' },
+        { match: '/api/save-site-config', module: 'Diseño & Sitio', action: 'Configuración general / diseño guardada', target: 'Sitio Web' },
+        { match: '/api/save-offers', module: 'Ofertas', action: 'Ofertas y combos actualizados', target: 'Ofertas & Combos' },
+        { match: '/api/save-orders-config', module: 'Pedidos', action: 'Configuración de pedidos guardada', target: 'Pedidos' },
+        { match: '/api/publish-github', module: 'Publicación', action: 'Web compilada y subida a GitHub', target: 'GitHub Pages' }
+    ];
+
+    if (!window._ltAuditFetchHookInstalled && typeof window.fetch === 'function') {
+        window._ltAuditFetchHookInstalled = true;
+        const nativeFetch = window.fetch.bind(window);
+        window._ltNativeFetch = nativeFetch;
+        window.fetch = async function(input, init) {
+            const url = (typeof input === 'string') ? input : (input && input.url ? input.url : '');
+            const method = ((init && init.method) || 'GET').toUpperCase();
+            const response = await nativeFetch(input, init);
+            if (method === 'POST' && response && response.ok && url && !url.includes('/api/audit-log')) {
+                const matched = AUTO_AUDIT_ENDPOINTS.find(ep => url.includes(ep.match));
+                if (matched) {
+                    logActivity({
+                        module: matched.module,
+                        action: matched.action,
+                        target: matched.target,
+                        details: ['Guardado en servidor']
+                    });
+                }
+            }
+            return response;
+        };
+    }
+
+    window.AdminAuditLog = {
+        log: logActivity,
+        getAll: fetchAllEntries,
+        clear: clearAllEntries
     };
 })();

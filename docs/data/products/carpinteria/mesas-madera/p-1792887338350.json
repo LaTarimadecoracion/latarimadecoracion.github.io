@@ -21,7 +21,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
+          "price": 30000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -54,7 +54,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
+          "price": 30000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -87,7 +87,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
+          "price": 30000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -120,7 +120,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
+          "price": 30000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -164,8 +164,15 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "createdAt": 1792887338350,
+  "last_modified": 1796776678440,
+  "lastPublicChangeAt": 1796776678440,
+  "lastPublicChangeType": "precio",
   "primaryCatId": "Mesas-madera",
+  "categories": [
+    "carpinteria-todos",
+    "Mesas-madera"
+  ],
   "history": [
     {
       "type": "import_ml",
@@ -173,11 +180,6 @@
       "details": "Importado como borrador desde Mercado Libre (MLA3936801982)"
     }
   ],
-  "views": 23,
   "visible": true,
-  "categories": [
-    "carpinteria-todos",
-    "Mesas-madera"
-  ],
   "rubro": "carpinteria"
 }

@@ -25,10 +25,14 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 9000,
+          "price": 15000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLAU4305469806"
@@ -108,15 +112,15 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "createdAt": 1780708903622,
+  "last_modified": 1796774845249,
   "primaryCatId": "productos-algarrobo",
-  "history": [],
-  "views": 16,
-  "visible": true,
   "categories": [
     "carpinteria-todos",
     "productos-algarrobo",
     "bazar-cocina"
   ],
+  "history": [],
+  "visible": true,
   "rubro": "carpinteria"
 }

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "log_1796776678440_dpwu",
+    "timestamp": 1796776678440,
+    "date": "08/12/2026",
+    "time": "21:37:58",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Mesa Mesita Auxiliar Matera Plegable",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796774845249_by5i",
+    "timestamp": 1796774845249,
+    "date": "08/12/2026",
+    "time": "21:07:25",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Mate - Algarrobo - Criollo",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  }
+]

@@ -151,6 +151,10 @@ async function build() {
         }
     };
     sanitizePublicCosts(path.join(distDir, 'data', 'products'));
+    const publicAuditLogPath = path.join(distDir, 'data', 'admin-audit-log.json');
+    if (fs.existsSync(publicAuditLogPath)) {
+        fs.removeSync(publicAuditLogPath);
+    }
 
     // 2. Copiar archivos raíz sueltos (incluyendo verificación de Google Search Console google*.html)
     const googleVerifyFiles = fs.readdirSync(srcDir).filter(f => /^google[a-z0-9]+\.html$/i.test(f));

@@ -620,12 +620,27 @@
                                 });
 
                                 const limit = config.limit ? parseInt(config.limit, 10) : 10;
-                                const getTs = (typeof getProductCreationTimestamp === 'function')
+                                const getCreatedTs = (typeof getProductCreationTimestamp === 'function')
                                     ? getProductCreationTimestamp
-                                    : (window.getProductCreationTimestamp || ((p) => Number(p?.createdAt || p?.created_at || p?.last_modified || 0)));
+                                    : (window.getProductCreationTimestamp || ((p) => Number(p?.createdAt || p?.created_at || 0)));
+                                const isCarouselChange = (changes) => {
+                                    if (!Array.isArray(changes)) return false;
+                                    return /precio|variantes|foto|im[aá]gen|env[ií]o|descuento|oferta/i.test(changes.join(' | '));
+                                };
+                                const getActivityTs = (p) => {
+                                    if (!p) return 0;
+                                    const createdTs = Number(getCreatedTs(p) || 0);
+                                    const publicChangeTs = Number(p.lastPublicChangeAt || 0);
+                                    let auditRelevantTs = 0;
+                                    if (p.audit && Array.isArray(p.audit.modifications)) {
+                                        const matchMod = p.audit.modifications.find(m => m && isCarouselChange(m.changes));
+                                        if (matchMod) auditRelevantTs = Number(matchMod.timestamp || 0);
+                                    }
+                                    return Math.max(createdTs, publicChangeTs, auditRelevantTs);
+                                };
                                 
                                 const latestProducts = [...allProducts]
-                                    .sort((a, b) => getTs(b.product) - getTs(a.product))
+                                    .sort((a, b) => getActivityTs(b.product) - getActivityTs(a.product))
                                     .slice(0, limit);
 
                                 if (latestProducts.length === 0) {

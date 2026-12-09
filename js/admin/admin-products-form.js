@@ -1666,6 +1666,12 @@ window.addEventListener('message', (event) => {
                     if (existingProdSnapshot.audit) {
                         product.audit = JSON.parse(JSON.stringify(existingProdSnapshot.audit));
                     }
+                    if (existingProdSnapshot.lastPublicChangeAt) {
+                        product.lastPublicChangeAt = existingProdSnapshot.lastPublicChangeAt;
+                    }
+                    if (existingProdSnapshot.lastPublicChangeType) {
+                        product.lastPublicChangeType = existingProdSnapshot.lastPublicChangeType;
+                    }
                     window.ProductAudit.recordModification(product, {
                         source: 'Editor de Producto',
                         oldProd: existingProdSnapshot,

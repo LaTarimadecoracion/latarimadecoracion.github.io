@@ -3136,7 +3136,7 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 9000,
+    "price": 15000,
     "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
     "tags": [
       "mate",
@@ -3191,7 +3191,7 @@
       "madera cepillada"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1796774845249,
     "file": "data/products/carpinteria/productos-algarrobo/p-G3.json"
   },
   {
@@ -4089,7 +4089,7 @@
       "Mesas-madera"
     ],
     "subcategoria": "",
-    "price": 25000,
+    "price": 30000,
     "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
     "tags": [
       "borrador",
@@ -4102,7 +4102,7 @@
       "plegable"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1796776678440,
     "file": "data/products/carpinteria/mesas-madera/p-1792887338350.json"
   },
   {

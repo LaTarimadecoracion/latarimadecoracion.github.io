@@ -7141,11 +7141,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
+                                "price": 15000,
                                 "cost_price": 4500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4305469806"
@@ -7225,11 +7229,59 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1780708903622,
+                "last_modified": 1796774845249,
+                "audit": {
+                    "created": {
+                        "timestamp": 1780708903622,
+                        "day": 5,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 22,
+                        "minutes": 21,
+                        "seconds": 43,
+                        "date": "05/06/2026",
+                        "time": "22:21:43",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796774845249,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 21,
+                            "minutes": 7,
+                            "seconds": 25,
+                            "date": "08/12/2026",
+                            "time": "21:07:25",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "productos-algarrobo",
+                "categories": [
+                    "carpinteria-todos",
+                    "productos-algarrobo",
+                    "bazar-cocina"
+                ],
                 "history": [],
-                "views": 16,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "4I",
@@ -9548,7 +9600,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -9582,7 +9634,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -9616,7 +9668,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -9650,7 +9702,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -9695,8 +9747,57 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1792887338350,
+                "last_modified": 1796776678440,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338350,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796776678440,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 21,
+                            "minutes": 37,
+                            "seconds": 58,
+                            "date": "08/12/2026",
+                            "time": "21:37:58",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796776678440,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "Mesas-madera",
+                "categories": [
+                    "carpinteria-todos",
+                    "Mesas-madera"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -9704,8 +9805,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3936801982)"
                     }
                 ],
-                "views": 23,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338348",
@@ -26644,7 +26745,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -26657,8 +26758,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26679,7 +26779,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -26692,8 +26792,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26714,7 +26813,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -26727,8 +26826,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26749,7 +26847,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 30000,
                                 "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
@@ -26762,8 +26860,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU5168740588"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26795,8 +26892,57 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1792887338350,
+                "last_modified": 1796776678440,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338350,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796776678440,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 21,
+                            "minutes": 37,
+                            "seconds": 58,
+                            "date": "08/12/2026",
+                            "time": "21:37:58",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796776678440,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "Mesas-madera",
+                "categories": [
+                    "carpinteria-todos",
+                    "Mesas-madera"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -26804,8 +26950,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3936801982)"
                     }
                 ],
-                "views": 23,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -28491,17 +28637,20 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
+                                "price": 15000,
                                 "cost_price": 4500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4305469806"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -28576,11 +28725,59 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1780708903622,
+                "last_modified": 1796774845249,
+                "audit": {
+                    "created": {
+                        "timestamp": 1780708903622,
+                        "day": 5,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 22,
+                        "minutes": 21,
+                        "seconds": 43,
+                        "date": "05/06/2026",
+                        "time": "22:21:43",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796774845249,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 21,
+                            "minutes": 7,
+                            "seconds": 25,
+                            "date": "08/12/2026",
+                            "time": "21:07:25",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "productos-algarrobo",
+                "categories": [
+                    "carpinteria-todos",
+                    "productos-algarrobo",
+                    "bazar-cocina"
+                ],
                 "history": [],
-                "views": 16,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338352",
@@ -29654,11 +29851,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
+                                "price": 15000,
                                 "cost_price": 4500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4305469806"
@@ -29738,11 +29939,59 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1780708903622,
+                "last_modified": 1796774845249,
+                "audit": {
+                    "created": {
+                        "timestamp": 1780708903622,
+                        "day": 5,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 22,
+                        "minutes": 21,
+                        "seconds": 43,
+                        "date": "05/06/2026",
+                        "time": "22:21:43",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796774845249,
+                            "day": 8,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 21,
+                            "minutes": 7,
+                            "seconds": 25,
+                            "date": "08/12/2026",
+                            "time": "21:07:25",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "productos-algarrobo",
+                "categories": [
+                    "carpinteria-todos",
+                    "productos-algarrobo",
+                    "bazar-cocina"
+                ],
                 "history": [],
-                "views": 16,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "25",
