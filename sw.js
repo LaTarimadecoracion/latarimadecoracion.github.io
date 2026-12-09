@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tarima-cache-v59-1796787744951';
+const CACHE_NAME = 'tarima-cache-v60-1796792997738';
 // Solo pre-cacheamos el esqueleto mínimo en la instalación para NO competir
 // con el ancho de banda del usuario cuando entra por primera vez a la web.
 const STATIC_ASSETS = [
@@ -30,7 +30,7 @@ self.addEventListener('activate', (event) => {
                     return caches.delete(key);
                 }
             }));
-        })
+        }).then(() => self.clients.claim())
     );
 });
 
@@ -72,7 +72,7 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // 3. Archivos dinámicos de datos/configuración e HTML principal -> Network First rápido (2s) con respaldo en caché
+    // 3. Archivos dinámicos de datos/configuración e HTML principal -> Network First (6s, sin caché HTTP viejo) con respaldo offline
     const isDynamicDataOrHtml =
         event.request.mode === 'navigate' ||
         url.pathname.endsWith('/') ||
@@ -86,8 +86,8 @@ self.addEventListener('fetch', (event) => {
             (async () => {
                 try {
                     const controller = new AbortController();
-                    const timeoutId = setTimeout(() => controller.abort(), 2500);
-                    const networkResponse = await fetch(event.request, { signal: controller.signal });
+                    const timeoutId = setTimeout(() => controller.abort(), 6000);
+                    const networkResponse = await fetch(event.request, { cache: 'no-cache', signal: controller.signal });
                     clearTimeout(timeoutId);
 
                     if (networkResponse && networkResponse.status === 200) {
@@ -112,11 +112,16 @@ self.addEventListener('fetch', (event) => {
         return;
     }
 
-    // 4. Código estático de interfaz (CSS y JS de UI/Módulos) -> Stale-While-Revalidate
-    // Si ya está en caché (misma versión ?v=...), responde en 0ms al instante y actualiza en segundo plano.
+    // 4. Código estático de interfaz (CSS y JS de UI/Módulos) -> Network First rápido (3.5s) con respaldo offline
+    // Garantiza que los usuarios registrados/recurrentes vean los cambios en la primera carga.
     event.respondWith(
-        caches.match(event.request).then((cachedResponse) => {
-            const fetchPromise = fetch(event.request).then((networkResponse) => {
+        (async () => {
+            try {
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 3500);
+                const networkResponse = await fetch(event.request, { cache: 'no-cache', signal: controller.signal });
+                clearTimeout(timeoutId);
+
                 if (networkResponse && networkResponse.status === 200) {
                     const responseToCache = networkResponse.clone();
                     caches.open(CACHE_NAME).then((cache) => {
@@ -124,10 +129,11 @@ self.addEventListener('fetch', (event) => {
                     });
                 }
                 return networkResponse;
-            }).catch(() => cachedResponse || new Response('', { status: 200, headers: { 'Content-Type': 'application/javascript' } }));
-
-            return cachedResponse || fetchPromise;
-        })
+            } catch (err) {
+                const cachedResponse = await caches.match(event.request);
+                return cachedResponse || new Response('', { status: 200, headers: { 'Content-Type': 'application/javascript' } });
+            }
+        })()
     );
 });
 

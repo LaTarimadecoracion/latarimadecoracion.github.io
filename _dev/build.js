@@ -157,14 +157,18 @@ async function build() {
     }
 
     // 2. Copiar archivos raíz sueltos (incluyendo verificación de Google Search Console google*.html)
+    const BUILD_VERSION = Date.now();
+    const NEW_SW_CACHE = `tarima-cache-v60-${BUILD_VERSION}`;
     const googleVerifyFiles = fs.readdirSync(srcDir).filter(f => /^google[a-z0-9]+\.html$/i.test(f));
     const rootFiles = ['favicon.ico', 'favicon-48.png', 'favicon-192.png', 'favicon-512.png', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js', ...googleVerifyFiles];
     for (const file of rootFiles) {
         const fileSrc = path.join(srcDir, file);
         if (fs.existsSync(fileSrc)) {
             if (file === 'sw.js') {
-                console.log('⚙️ Minificando sw.js...');
-                const content = fs.readFileSync(fileSrc, 'utf8');
+                console.log(`⚙️ Actualizando versión (${NEW_SW_CACHE}) y minificando sw.js...`);
+                let content = fs.readFileSync(fileSrc, 'utf8');
+                content = content.replace(/const\s+CACHE_NAME\s*=\s*['"][^'"]+['"];?/, `const CACHE_NAME = '${NEW_SW_CACHE}';`);
+                safeWriteFileSync(fileSrc, content);
                 const minified = await minify(content, { mangle: false });
                 safeWriteFileSync(path.join(distDir, file), minified.code);
             } else {
@@ -174,14 +178,20 @@ async function build() {
         }
     }
 
-    // 3. Minificar HTMLs raíz (index.html, 404.html)
+    // 3. Minificar HTMLs raíz (index.html, 404.html) y estampar ?v=<BUILD_VERSION> en JS/CSS locales
     const rootHtmlFiles = ['index.html', '404.html'];
     for (const html of rootHtmlFiles) {
         const htmlSrc = path.join(srcDir, html);
         if (fs.existsSync(htmlSrc)) {
-            console.log(`📄 Copiando y limpiando comentarios en ${html}...`);
+            console.log(`📄 Copiando y actualizando caché de assets en ${html}...`);
             let content = fs.readFileSync(htmlSrc, 'utf8');
             content = content.replace(/<!--[\s\S]*?-->/g, '');
+            if (html === 'index.html') {
+                content = content.replace(
+                    /((?:src|href)=["'])((?:js|css)\/[^"'?]+)(?:\?[^"']*)?(["'])/gi,
+                    `$1$2?v=${BUILD_VERSION}$3`
+                );
+            }
             safeWriteFileSync(path.join(distDir, html), content);
         }
     }

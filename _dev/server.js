@@ -66,7 +66,7 @@ function bumpServiceWorkerVersion() {
         swPaths.forEach(swPath => {
             if (fs.existsSync(swPath)) {
                 let content = fs.readFileSync(swPath, 'utf8');
-                content = content.replace(/const CACHE_NAME = ['"][^'"]+['"];/, `const CACHE_NAME = '${newVersion}';`);
+                content = content.replace(/const\s+CACHE_NAME\s*=\s*['"][^'"]+['"];?/, `const CACHE_NAME = '${newVersion}';`);
                 fs.writeFileSync(swPath, content, 'utf8');
             }
         });
