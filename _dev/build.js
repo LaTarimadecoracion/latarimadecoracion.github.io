@@ -185,13 +185,16 @@ async function build() {
         if (fs.existsSync(htmlSrc)) {
             console.log(`📄 Copiando y actualizando caché de assets en ${html}...`);
             let content = fs.readFileSync(htmlSrc, 'utf8');
-            content = content.replace(/<!--[\s\S]*?-->/g, '');
             if (html === 'index.html') {
-                content = content.replace(
+                // Actualizar ?v=<BUILD_VERSION> también en el index.html raíz (GitHub Pages sirve desde /)
+                const stampedRoot = content.replace(
                     /((?:src|href)=["'])((?:js|css)\/[^"'?]+)(?:\?[^"']*)?(["'])/gi,
                     `$1$2?v=${BUILD_VERSION}$3`
                 );
+                safeWriteFileSync(htmlSrc, stampedRoot);
+                content = stampedRoot;
             }
+            content = content.replace(/<!--[\s\S]*?-->/g, '');
             safeWriteFileSync(path.join(distDir, html), content);
         }
     }

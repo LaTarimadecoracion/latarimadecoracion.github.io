@@ -405,10 +405,6 @@
             });
         }
         if (minImgTs < Infinity) return minImgTs;
-        if (product.last_modified) {
-            const ts = Number(product.last_modified);
-            if (!isNaN(ts)) return ts;
-        }
         return 0;
     }
 

@@ -275,6 +275,7 @@
         if (!live) return product;
 
         // Respetar timestamp: no pisar un producto más nuevo con un delta viejo de la nube
+        const perProductTs = Number(live.updatedAt || 0);
         const liveTs = Number(live.updatedAt || state.updatedAt || 0);
         const prodTs = Number(product.last_modified || 0);
         if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) {
@@ -333,8 +334,10 @@
             });
         }
 
-        if (liveTs > prodTs) {
-            product.last_modified = liveTs;
+        // Solo actualizar last_modified si el producto tiene su propio updatedAt en la nube
+        // (evita contaminar productos viejos con el updatedAt global del KV).
+        if (perProductTs > prodTs) {
+            product.last_modified = perProductTs;
         }
 
         return product;
