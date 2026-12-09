@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796788786915,
+  "updatedAt": 1796790156319,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -4005,6 +4005,28 @@
         "500 un": {
           "price": 9000,
           "cost_price": 17000,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1796788368243": {
+      "updatedAt": 1796790155087,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 32999,
+          "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 32999,
+          "cost_price": 16500,
           "showPrice": true,
           "hidden": false
         }

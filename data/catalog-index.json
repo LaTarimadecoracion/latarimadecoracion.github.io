@@ -5639,5 +5639,24 @@
     "visible": true,
     "last_modified": 1796697430858,
     "file": "data/products/herrajes/tornillos/p-N1.json"
+  },
+  {
+    "id": "1796788368243",
+    "shortId": "3Q",
+    "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+    "rubro": "carpinteria",
+    "primaryCatId": "camas-madera-pino",
+    "categories": [
+      "carpinteria-todos",
+      "camas-madera-pino",
+      "Mesas-madera"
+    ],
+    "subcategoria": "",
+    "price": 32999,
+    "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796790155087,
+    "file": "data/products/carpinteria/camas-madera-pino/p-1796788368243.json"
   }
 ]

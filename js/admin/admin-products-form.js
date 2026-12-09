@@ -158,6 +158,7 @@ window.addEventListener('message', (event) => {
 
         return row;
     }
+    window.createDiscountTierRow = createDiscountTierRow;
 
     // Listener para el botón "+ Agregar Escala de Descuento"
     document.addEventListener('click', (e) => {

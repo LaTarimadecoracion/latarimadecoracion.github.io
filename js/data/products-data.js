@@ -12356,6 +12356,144 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true
+            },
+            {
+                "id": "1796788368243",
+                "shortId": "3Q",
+                "external_ids": {
+                    "ml": [
+                        "MLAU5925618433"
+                    ]
+                },
+                "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+                "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
+                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "images_list": [
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925618433"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796788368243,
+                "last_modified": 1796790155087,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796788368243,
+                        "day": 9,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 52,
+                        "seconds": 48,
+                        "date": "09/12/2026",
+                        "time": "00:52:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796790155087,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 22,
+                            "seconds": 35,
+                            "date": "09/12/2026",
+                            "time": "01:22:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Envío",
+                                "Medios de pago",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796790155087,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino",
+                    "Mesas-madera"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -24304,6 +24442,144 @@ const productsData = [
                 "rubro": "carpinteria",
                 "category": "camas-madera-pino",
                 "order": 8
+            },
+            {
+                "id": "1796788368243",
+                "shortId": "3Q",
+                "external_ids": {
+                    "ml": [
+                        "MLAU5925618433"
+                    ]
+                },
+                "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+                "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
+                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "images_list": [
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925618433"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796788368243,
+                "last_modified": 1796790155087,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796788368243,
+                        "day": 9,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 52,
+                        "seconds": 48,
+                        "date": "09/12/2026",
+                        "time": "00:52:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796790155087,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 22,
+                            "seconds": 35,
+                            "date": "09/12/2026",
+                            "time": "01:22:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Envío",
+                                "Medios de pago",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796790155087,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino",
+                    "Mesas-madera"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -27638,6 +27914,144 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "views": 26
+            },
+            {
+                "id": "1796788368243",
+                "shortId": "3Q",
+                "external_ids": {
+                    "ml": [
+                        "MLAU5925618433"
+                    ]
+                },
+                "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+                "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
+                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "images_list": [
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
+                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925618433"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796788368243,
+                "last_modified": 1796790155087,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796788368243,
+                        "day": 9,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 52,
+                        "seconds": 48,
+                        "date": "09/12/2026",
+                        "time": "00:52:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796790155087,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 22,
+                            "seconds": 35,
+                            "date": "09/12/2026",
+                            "time": "01:22:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Envío",
+                                "Medios de pago",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796790155087,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino",
+                    "Mesas-madera"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },

@@ -842,7 +842,116 @@
         };
     }
 
-    // Resetear formulario (mantiene categoría principal y subcategorías mientras trabajás, salvo que resetCategories=true)
+    // ── Opciones rápidas de publicación (Envíos, Oferta directa y Ofertas por cantidad) ──
+    window.addMlDiscountTierRow = function(minUnits, discountPercent, shippingDiscountPercent) {
+        const container = document.getElementById('ml-qty-discounts-container');
+        if (!container) return;
+
+        const existingCount = container.querySelectorAll('.ml-discount-tier-row').length;
+        const defMin = (minUnits !== undefined && minUnits !== null)
+            ? minUnits
+            : (existingCount === 0 ? 3 : (existingCount === 1 ? 6 : (existingCount * 3 + 3)));
+        const defDisc = (discountPercent !== undefined && discountPercent !== null)
+            ? discountPercent
+            : (existingCount === 0 ? 10 : (existingCount === 1 ? 15 : 20));
+        const defShip = (shippingDiscountPercent !== undefined && shippingDiscountPercent !== null)
+            ? shippingDiscountPercent
+            : 0;
+
+        const row = document.createElement('div');
+        row.className = 'ml-discount-tier-row';
+        row.style.cssText = 'display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 6px; align-items: center; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 7px; padding: 6px 8px; font-size: 0.76rem;';
+        row.innerHTML = `
+            <div>
+                <label style="display: block; font-size: 0.66rem; color: #64748B; font-weight: 600;">Desde (uds)</label>
+                <input type="number" class="ml-tier-units" min="1" value="${defMin}" style="width: 100%; box-sizing: border-box; padding: 3px 5px; border: 1px solid #CBD5E1; border-radius: 5px; font-size: 0.78rem; font-weight: 700;">
+            </div>
+            <div>
+                <label style="display: block; font-size: 0.66rem; color: #DC2626; font-weight: 600;">% OFF prod.</label>
+                <input type="number" class="ml-tier-percent" min="0" max="90" value="${defDisc}" style="width: 100%; box-sizing: border-box; padding: 3px 5px; border: 1px solid #CBD5E1; border-radius: 5px; font-size: 0.78rem; font-weight: 700; color: #DC2626;">
+            </div>
+            <div>
+                <label style="display: block; font-size: 0.66rem; color: #0284C7; font-weight: 600;">% OFF envío</label>
+                <input type="number" class="ml-tier-ship-percent" min="0" max="100" value="${defShip}" style="width: 100%; box-sizing: border-box; padding: 3px 5px; border: 1px solid #CBD5E1; border-radius: 5px; font-size: 0.78rem; font-weight: 700; color: #0284C7;">
+            </div>
+            <button type="button" class="ml-tier-remove" title="Eliminar escala" style="background: none; border: none; color: #EF4444; font-size: 1.15rem; cursor: pointer; padding: 0 4px; line-height: 1; margin-top: 10px;">&times;</button>
+        `;
+        row.querySelector('.ml-tier-remove')?.addEventListener('click', () => row.remove());
+        container.appendChild(row);
+    };
+
+    function collectMlPublicationOptions() {
+        const isFreeShipping = !!document.getElementById('ml-ship-is-free')?.checked;
+        const logEnabledEl = document.getElementById('ml-ship-log-enabled');
+        const logisticaEnabled = logEnabledEl ? !!logEnabledEl.checked : true;
+        const logFreeMin = parseInt(document.getElementById('ml-ship-log-free-min')?.value, 10);
+        const logMaxUnits = parseInt(document.getElementById('ml-ship-log-max-units')?.value, 10);
+
+        const fleteEnabledEl = document.getElementById('ml-ship-flete-enabled');
+        const fleteEnabled = fleteEnabledEl ? !!fleteEnabledEl.checked : true;
+        const fleteFreeMin = parseInt(document.getElementById('ml-ship-flete-free-min')?.value, 10);
+
+        const shippingConfig = {
+            logisticaEnabled,
+            logisticaCost: 0,
+            logisticaMaxUnits: (!isNaN(logMaxUnits) && logMaxUnits > 0) ? logMaxUnits : undefined,
+            logisticaFreeMinUnits: (!isNaN(logFreeMin) && logFreeMin > 0) ? logFreeMin : undefined,
+            fleteEnabled,
+            fleteCost: 0,
+            fleteFreeMinUnits: (!isNaN(fleteFreeMin) && fleteFreeMin > 0) ? fleteFreeMin : undefined,
+            otroEnabled: false,
+            otroLabel: 'A convenir',
+            otroCost: 0,
+            isFreeShipping
+        };
+
+        const directOfferPct = Math.max(0, Math.min(90, parseFloat(document.getElementById('ml-offer-discount-pct')?.value) || 0));
+
+        const rows = [...(document.getElementById('ml-qty-discounts-container')?.querySelectorAll('.ml-discount-tier-row') || [])];
+        const quantityDiscounts = rows.map(r => {
+            const minUnits = parseInt(r.querySelector('.ml-tier-units')?.value, 10) || 0;
+            const discountPercent = parseFloat(r.querySelector('.ml-tier-percent')?.value) || 0;
+            const shippingDiscountPercent = parseFloat(r.querySelector('.ml-tier-ship-percent')?.value) || 0;
+            return { minUnits, discountPercent, shippingDiscountPercent };
+        }).filter(d => d.minUnits >= 1 && (d.discountPercent > 0 || d.shippingDiscountPercent > 0));
+
+        if (directOfferPct > 0 && !quantityDiscounts.some(d => d.minUnits === 1)) {
+            quantityDiscounts.unshift({
+                minUnits: 1,
+                discountPercent: directOfferPct,
+                shippingDiscountPercent: 0
+            });
+        }
+        quantityDiscounts.sort((a, b) => a.minUnits - b.minUnits);
+
+        return {
+            shippingConfig,
+            directOfferPct,
+            quantityDiscounts
+        };
+    }
+
+    function resetMlQuickPubOptions() {
+        const isFree = document.getElementById('ml-ship-is-free');
+        const logEn = document.getElementById('ml-ship-log-enabled');
+        const logFreeMin = document.getElementById('ml-ship-log-free-min');
+        const logMaxU = document.getElementById('ml-ship-log-max-units');
+        const fltEn = document.getElementById('ml-ship-flete-enabled');
+        const fltFreeMin = document.getElementById('ml-ship-flete-free-min');
+        const offerPct = document.getElementById('ml-offer-discount-pct');
+        const qtyCont = document.getElementById('ml-qty-discounts-container');
+
+        if (isFree) isFree.checked = false;
+        if (logEn) logEn.checked = true;
+        if (logFreeMin) logFreeMin.value = '';
+        if (logMaxU) logMaxU.value = '';
+        if (fltEn) fltEn.checked = true;
+        if (fltFreeMin) fltFreeMin.value = '';
+        if (offerPct) offerPct.value = '';
+        if (qtyCont) qtyCont.innerHTML = '';
+    }
+
+    // Resetear formulario (mantiene categoría principal, subcategorías y opciones rápidas mientras trabajás, salvo que resetCategories=true)
     window.resetMlImporterView = function(resetCategories = false, options = {}) {
         currentImportData = null;
         const htmlInput = document.getElementById('ml-view-input-html');
@@ -880,6 +989,7 @@
 
         if (resetCategories === true) {
             window.resetMlWorkingCategories();
+            resetMlQuickPubOptions();
         }
         if (!options.keepStatus) {
             setStatus('');
@@ -899,6 +1009,7 @@
         const titleVal = document.getElementById('ml-view-prev-title-input')?.value.trim() || currentImportData.title;
         const priceVal = parseFloat(document.getElementById('ml-view-prev-price-input')?.value) || currentImportData.price || 0;
         const descVal = document.getElementById('ml-view-prev-desc')?.value.trim() || currentImportData.description || '';
+        const pubOpts = collectMlPublicationOptions();
 
         const btnSave = document.getElementById('btn-ml-save-direct');
         if (btnSave) {
@@ -947,8 +1058,13 @@
                 primaryCatId: targetCatId,
                 categories: productCategories,
                 external_ids: extIdsObj,
+                shippingConfig: pubOpts.shippingConfig,
+                ...(pubOpts.directOfferPct > 0 ? { discountPercent: pubOpts.directOfferPct } : {}),
+                ...(pubOpts.quantityDiscounts.length > 0 ? { quantityDiscounts: pubOpts.quantityDiscounts } : {}),
                 createdAt: Date.now(),
                 last_modified: Date.now(),
+                lastPublicChangeAt: Date.now(),
+                lastPublicChangeType: 'created',
                 acabados_groups: [
                     {
                         acabado_name: 'Estándar',
@@ -1038,6 +1154,7 @@
         const titleVal = document.getElementById('ml-view-prev-title-input')?.value.trim() || currentImportData.title;
         const priceVal = parseFloat(document.getElementById('ml-view-prev-price-input')?.value) || currentImportData.price || 0;
         const descVal = document.getElementById('ml-view-prev-desc')?.value.trim() || currentImportData.description || '';
+        const pubOpts = collectMlPublicationOptions();
 
         const { targetCatId, extraIds, productCategories } = collectWorkingProductCategories();
         let catIdx = 0;
@@ -1102,6 +1219,36 @@
                             hidden: false
                         }
                     ]
+                });
+            }
+
+            // Transferir opciones rápidas de Envíos y Ofertas al Editor de Producto Completo
+            const sc = pubOpts.shippingConfig;
+            const setCheck = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.checked = !!val;
+            };
+            const setVal = (id, val) => {
+                const el = document.getElementById(id);
+                if (el) el.value = (val !== undefined && val !== null) ? val : '';
+            };
+            setCheck('product-ship-is-free', sc.isFreeShipping);
+            setCheck('product-ship-logistica-enabled', sc.logisticaEnabled);
+            setVal('product-ship-logistica-free-min-units', sc.logisticaFreeMinUnits);
+            setVal('product-ship-logistica-max-units', sc.logisticaMaxUnits);
+            const logGrp = document.getElementById('product-ship-logistica-group');
+            if (logGrp) logGrp.style.display = sc.logisticaEnabled ? 'grid' : 'none';
+
+            setCheck('product-ship-flete-enabled', sc.fleteEnabled);
+            setVal('product-ship-flete-free-min-units', sc.fleteFreeMinUnits);
+            const fltGrp = document.getElementById('product-ship-flete-group');
+            if (fltGrp) fltGrp.style.display = sc.fleteEnabled ? 'grid' : 'none';
+
+            const discCont = document.getElementById('product-discounts-container');
+            if (discCont && typeof window.createDiscountTierRow === 'function' && pubOpts.quantityDiscounts.length > 0) {
+                discCont.innerHTML = '';
+                pubOpts.quantityDiscounts.forEach(d => {
+                    discCont.appendChild(window.createDiscountTierRow(d.minUnits, d.discountPercent, d.shippingDiscountPercent));
                 });
             }
 

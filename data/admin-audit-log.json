@@ -1,5 +1,26 @@
 [
   {
+    "id": "log_1796790155087_iqmm",
+    "timestamp": 1796790155087,
+    "date": "09/12/2026",
+    "time": "01:22:35",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+    "details": [
+      "Categorías",
+      "Acabados",
+      "Envío",
+      "Medios de pago",
+      "Descuentos por cantidad"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1796788785637_709i",
     "timestamp": 1796788785637,
     "date": "09/12/2026",
