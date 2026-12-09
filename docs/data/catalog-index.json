@@ -1191,7 +1191,7 @@
     ],
     "subcategoria": "",
     "price": 13000,
-    "image": "img/organizadores/estantes-montessori/1.webp",
+    "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1227,7 +1227,7 @@
       "organizador pared"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1796786045331,
     "file": "data/products/carpinteria/estantes/p-4E.json"
   },
   {
@@ -1304,7 +1304,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/estantes/librero/librero.webp",
+    "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1332,7 +1332,7 @@
       "estanteria madera"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1796787853381,
     "file": "data/products/carpinteria/estantes/p-63.json"
   },
   {
@@ -4090,7 +4090,7 @@
     ],
     "subcategoria": "",
     "price": 30000,
-    "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+    "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4102,7 +4102,7 @@
       "plegable"
     ],
     "visible": true,
-    "last_modified": 1796776678440,
+    "last_modified": 1796785776266,
     "file": "data/products/carpinteria/mesas-madera/p-1792887338350.json"
   },
   {
@@ -4446,6 +4446,70 @@
     "file": "data/products/carpinteria/barandas/p-53.json"
   },
   {
+    "id": "56",
+    "shortId": "3K",
+    "title": "Baranda: Desmontable con bulones - Especial",
+    "rubro": "carpinteria",
+    "primaryCatId": "Barandas",
+    "categories": [
+      "carpinteria-todos",
+      "Barandas"
+    ],
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+    "tags": [
+      "baranda",
+      "barandas",
+      "baranda reforzada",
+      "baranda geriatricos",
+      "baranda adultos",
+      "baranda ancianos",
+      "seguridad",
+      "anticaida",
+      "madera",
+      "pino",
+      "cama ortopedica",
+      "reforzado",
+      "clinica",
+      "hospital",
+      "barrera",
+      "varanda",
+      "varandas",
+      "barada",
+      "baradas",
+      "baranda de seguridad adultos",
+      "barrera adultos",
+      "protector adultos",
+      "reja para cuna",
+      "barandilla adultos",
+      "baranda ortopedica",
+      "baranda reforzada pino",
+      "baranda reforzada madera"
+    ],
+    "visible": true,
+    "last_modified": 1796788060102,
+    "file": "data/products/carpinteria/barandas/p-56.json"
+  },
+  {
+    "id": "1794021715927",
+    "shortId": "3O",
+    "title": "Organizador  Estante De Baño/cocina Pino",
+    "rubro": "carpinteria",
+    "primaryCatId": "Organizadores",
+    "categories": [
+      "carpinteria-todos",
+      "Organizadores"
+    ],
+    "subcategoria": "",
+    "price": 33000,
+    "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796788817888,
+    "file": "data/products/carpinteria/organizadores/p-1794021715927.json"
+  },
+  {
     "id": "24",
     "shortId": "2Z",
     "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
@@ -4575,51 +4639,6 @@
     "visible": true,
     "last_modified": 1796697430857,
     "file": "data/products/carpinteria/barandas/p-54.json"
-  },
-  {
-    "id": "56",
-    "shortId": "3K",
-    "title": "Baranda: Desmontable con bulones - Especial",
-    "rubro": "carpinteria",
-    "primaryCatId": "Barandas",
-    "categories": [
-      "Barandas"
-    ],
-    "subcategoria": "",
-    "price": 0,
-    "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-    "tags": [
-      "baranda",
-      "barandas",
-      "baranda reforzada",
-      "baranda geriatricos",
-      "baranda adultos",
-      "baranda ancianos",
-      "seguridad",
-      "anticaida",
-      "madera",
-      "pino",
-      "cama ortopedica",
-      "reforzado",
-      "clinica",
-      "hospital",
-      "barrera",
-      "varanda",
-      "varandas",
-      "barada",
-      "baradas",
-      "baranda de seguridad adultos",
-      "barrera adultos",
-      "protector adultos",
-      "reja para cuna",
-      "barandilla adultos",
-      "baranda ortopedica",
-      "baranda reforzada pino",
-      "baranda reforzada madera"
-    ],
-    "visible": true,
-    "last_modified": 1796697430857,
-    "file": "data/products/carpinteria/barandas/p-56.json"
   },
   {
     "id": "1792123134173",
@@ -4919,23 +4938,6 @@
     "visible": true,
     "last_modified": 1795719905445,
     "file": "data/products/carpinteria/fitness-steps/p-J8.json"
-  },
-  {
-    "id": "1794021715927",
-    "shortId": "3O",
-    "title": "Organizador  Estante De Baño/cocina Pino",
-    "rubro": "carpinteria",
-    "primaryCatId": "Organizadores",
-    "categories": [
-      "Organizadores"
-    ],
-    "subcategoria": "",
-    "price": 33000,
-    "image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796697430858,
-    "file": "data/products/carpinteria/organizadores/p-1794021715927.json"
   },
   {
     "id": "45",

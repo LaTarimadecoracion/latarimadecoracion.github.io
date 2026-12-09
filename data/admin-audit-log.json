@@ -1,5 +1,130 @@
 [
   {
+    "id": "log_1796788785637_709i",
+    "timestamp": 1796788785637,
+    "date": "09/12/2026",
+    "time": "00:59:45",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Organizador  Estante De Baño/cocina Pino",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796788368243_eyxt",
+    "timestamp": 1796788368243,
+    "date": "09/12/2026",
+    "time": "00:52:48",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796788327360_v7ks",
+    "timestamp": 1796788327360,
+    "date": "09/12/2026",
+    "time": "00:52:07",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796788060102_ehw9",
+    "timestamp": 1796788060102,
+    "date": "09/12/2026",
+    "time": "00:47:40",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Desmontable con bulones - Especial",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796787853381_7enk",
+    "timestamp": 1796787853381,
+    "date": "09/12/2026",
+    "time": "00:44:13",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Estante Librero Especiero",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796786045331_525g",
+    "timestamp": 1796786045331,
+    "date": "09/12/2026",
+    "time": "00:14:05",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Estante Librero Condimentero",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796785776266_dmwf",
+    "timestamp": 1796785776266,
+    "date": "09/12/2026",
+    "time": "00:09:36",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Mesa Mesita Auxiliar Matera Plegable",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1796776712422_tnsb",
     "timestamp": 1796776712422,
     "date": "08/12/2026",

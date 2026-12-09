@@ -143,8 +143,82 @@
                         <label style="display: block; font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 4px;">
                             Descripción del Producto:
                         </label>
-                        <textarea id="ml-view-prev-desc" rows="5" placeholder="Descripción..." style="width: 100%; box-sizing: border-box; padding: 0.6rem; border-radius: 8px; border: 1px solid #CBD5E1; font-size: 0.82rem; font-family: inherit; resize: vertical; outline: none; background: #FFFFFF;"></textarea>
+                        <textarea id="ml-view-prev-desc" rows="4" placeholder="Descripción..." style="width: 100%; box-sizing: border-box; padding: 0.6rem; border-radius: 8px; border: 1px solid #CBD5E1; font-size: 0.82rem; font-family: inherit; resize: vertical; outline: none; background: #FFFFFF;"></textarea>
                     </div>
+                </div>
+
+                <!-- Opciones Rápidas de Publicación: Envíos, Ofertas y Ofertas por Cantidad -->
+                <div id="ml-quick-pub-options" style="display: flex; flex-direction: column; gap: 8px;">
+                    <!-- 1. Envíos -->
+                    <details style="border: 1px solid #CBD5E1; border-radius: 10px; padding: 0.55rem 0.8rem; background: #F8FAFC;">
+                        <summary style="display: flex; align-items: center; justify-content: space-between; font-weight: 700; color: #0F172A; font-size: 0.83rem; cursor: pointer; list-style: none; user-select: none;">
+                            <span style="display: flex; align-items: center; gap: 6px;">
+                                <span class="material-symbols-outlined" style="font-size: 18px; color: #0284C7;">local_shipping</span>
+                                <span>Envíos</span>
+                            </span>
+                            <span class="material-symbols-outlined" style="font-size: 18px; color: #64748B;">expand_more</span>
+                        </summary>
+                        <div style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 8px; font-size: 0.8rem;">
+                            <label style="display: flex; align-items: center; gap: 8px; font-weight: 700; color: #15803D; cursor: pointer; margin: 0;">
+                                <input type="checkbox" id="ml-ship-is-free" style="width: 16px; height: 16px; accent-color: #16A34A; cursor: pointer;">
+                                <span>Envío Gratis directo (en zona local)</span>
+                            </label>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: center; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 0.5rem 0.65rem;">
+                                <label style="display: flex; align-items: center; gap: 6px; font-weight: 700; color: #0F172A; cursor: pointer; margin: 0; grid-column: 1 / -1;">
+                                    <input type="checkbox" id="ml-ship-log-enabled" checked style="width: 15px; height: 15px; accent-color: #0284C7; cursor: pointer;">
+                                    <span>Logística Flex / Courier</span>
+                                </label>
+                                <div>
+                                    <label style="display: block; font-size: 0.7rem; color: #64748B; font-weight: 600; margin-bottom: 2px;">Gratis desde (uds)</label>
+                                    <input type="number" id="ml-ship-log-free-min" min="0" placeholder="0 = no" style="width: 100%; box-sizing: border-box; padding: 4px 6px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.8rem;">
+                                </div>
+                                <div>
+                                    <label style="display: block; font-size: 0.7rem; color: #64748B; font-weight: 600; margin-bottom: 2px;">Máx. uds / paquete</label>
+                                    <input type="number" id="ml-ship-log-max-units" min="0" placeholder="Ej: 4" style="width: 100%; box-sizing: border-box; padding: 4px 6px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.8rem;">
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 0.5rem 0.65rem;">
+                                <label style="display: flex; align-items: center; gap: 6px; font-weight: 700; color: #0F172A; cursor: pointer; margin: 0;">
+                                    <input type="checkbox" id="ml-ship-flete-enabled" checked style="width: 15px; height: 15px; accent-color: #0284C7; cursor: pointer;">
+                                    <span>Flete Particular</span>
+                                </label>
+                                <div style="display: flex; align-items: center; gap: 5px;">
+                                    <span style="font-size: 0.7rem; color: #64748B; font-weight: 600;">Gratis desde:</span>
+                                    <input type="number" id="ml-ship-flete-free-min" min="0" placeholder="0" style="width: 68px; padding: 4px 6px; border: 1px solid #CBD5E1; border-radius: 6px; font-size: 0.8rem;">
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 2. Oferta Directa (% OFF) -->
+                    <div style="border: 1px solid #CBD5E1; border-radius: 10px; padding: 0.55rem 0.8rem; background: #F8FAFC; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+                        <label for="ml-offer-discount-pct" style="display: flex; align-items: center; gap: 6px; font-weight: 700; color: #0F172A; font-size: 0.83rem; margin: 0;">
+                            <span class="material-symbols-outlined" style="font-size: 18px; color: #DC2626;">local_offer</span>
+                            <span>Oferta directa (% OFF)</span>
+                        </label>
+                        <div style="display: flex; align-items: center; gap: 6px;">
+                            <input type="number" id="ml-offer-discount-pct" min="0" max="90" placeholder="0" style="width: 72px; padding: 4px 8px; border: 1.5px solid #CBD5E1; border-radius: 7px; font-size: 0.85rem; font-weight: 800; color: #DC2626; background: #FFFFFF; text-align: center;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: #64748B;">% OFF</span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Ofertas por Cantidad / Volumen -->
+                    <details style="border: 1px solid #CBD5E1; border-radius: 10px; padding: 0.55rem 0.8rem; background: #F8FAFC;">
+                        <summary style="display: flex; align-items: center; justify-content: space-between; font-weight: 700; color: #0F172A; font-size: 0.83rem; cursor: pointer; list-style: none; user-select: none;">
+                            <span style="display: flex; align-items: center; gap: 6px;">
+                                <span class="material-symbols-outlined" style="font-size: 18px; color: #D97706;">sell</span>
+                                <span>Ofertas por cantidad</span>
+                            </span>
+                            <span class="material-symbols-outlined" style="font-size: 18px; color: #64748B;">expand_more</span>
+                        </summary>
+                        <div style="margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 6px;">
+                            <div id="ml-qty-discounts-container" style="display: flex; flex-direction: column; gap: 6px;"></div>
+                            <button type="button" id="btn-ml-add-discount-tier" onclick="window.addMlDiscountTierRow()" class="btn-outline" style="width: 100%; max-width: none; padding: 0.42rem; font-size: 0.78rem; font-weight: 700; border-style: dashed; border-radius: 7px; display: flex; align-items: center; justify-content: center; gap: 4px; cursor: pointer;">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">add</span>
+                                <span>Agregar escala de descuento</span>
+                            </button>
+                        </div>
+                    </details>
                 </div>
 
                 <!-- Botones de Acción -->

@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796776679618,
+  "updatedAt": 1796788786915,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -1429,7 +1429,7 @@
       }
     },
     "63": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1796787853381,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
@@ -2427,7 +2427,7 @@
       }
     },
     "1794021715927": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1796788785637,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
@@ -2581,7 +2581,7 @@
       }
     },
     "4E": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1796786045331,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
@@ -2597,42 +2597,6 @@
         "10 x 10 x 60 (1 Unidad)": {
           "price": 13000,
           "cost_price": 13000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "60 CM::10 x 10 x 60 (Combo x2)": {
-          "price": 25000,
-          "cost_price": 25000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "10 x 10 x 60 (Combo x2)": {
-          "price": 25000,
-          "cost_price": 25000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "60 CM::10 x 10 x 60 (Combo x3)": {
-          "price": 35000,
-          "cost_price": 35000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "10 x 10 x 60 (Combo x3)": {
-          "price": 35000,
-          "cost_price": 35000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "60 CM::Combo x3 (60, 80, 100cm)": {
-          "price": 33000,
-          "cost_price": 33000,
-          "showPrice": true,
-          "hidden": false
-        },
-        "Combo x3 (60, 80, 100cm)": {
-          "price": 33000,
-          "cost_price": 33000,
           "showPrice": true,
           "hidden": false
         },
@@ -3275,7 +3239,7 @@
       }
     },
     "1792887338350": {
-      "updatedAt": 1796776678440,
+      "updatedAt": 1796785776266,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,

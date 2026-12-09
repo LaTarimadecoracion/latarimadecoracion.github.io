@@ -3,14 +3,14 @@
   "shortId": "3O",
   "title": "Mesa Mesita Auxiliar Matera Plegable",
   "description": "",
-  "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+  "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Wengue",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp"
+        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -169,7 +169,7 @@
   },
   "quantityDiscounts": [],
   "createdAt": 1792887338350,
-  "last_modified": 1796776678440,
+  "last_modified": 1796785776266,
   "audit": {
     "created": {
       "timestamp": 1792887338350,
@@ -189,6 +189,27 @@
       "source": "Histórico"
     },
     "modifications": [
+      {
+        "timestamp": 1796785776266,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 9,
+        "seconds": 36,
+        "date": "09/12/2026",
+        "time": "00:09:36",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
       {
         "timestamp": 1796776678440,
         "day": 8,
@@ -212,8 +233,8 @@
       }
     ]
   },
-  "lastPublicChangeAt": 1796776678440,
-  "lastPublicChangeType": "precio",
+  "lastPublicChangeAt": 1796785776266,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Mesas-madera",
   "categories": [
     "carpinteria-todos",
@@ -227,5 +248,6 @@
     }
   ],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "views": 26
 }

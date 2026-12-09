@@ -58,7 +58,7 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 0
+                "views": 1
             },
             {
                 "id": "1794021665338",
@@ -783,7 +783,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
-                "views": 9,
+                "views": 12,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -2075,16 +2075,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/organizadores/estantes-montessori/1.webp",
+                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2100,66 +2100,13 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1493678535"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x2)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-879117338-repisa-estante-montessori-infantil-x-2un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 25000,
-                                "cost_price": 25000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA879117338"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x3)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1507820713-repisa-estante-montessori-infantil-x-3un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 35000,
-                                "cost_price": 35000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1507820713"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "Combo x3 (60, 80, 100cm)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2151722386-set-3-repisas-estantes-montessori-infantil-x-3un-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 33000,
-                                "cost_price": 33000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2151722386"
                                     ]
                                 }
                             }
@@ -2189,6 +2136,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422364710"
@@ -2208,6 +2159,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399578"
@@ -2227,6 +2182,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151042000"
@@ -2246,6 +2205,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
@@ -2278,6 +2241,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422199184"
@@ -2297,6 +2264,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149386462"
@@ -2316,6 +2287,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399932"
@@ -2335,6 +2310,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
@@ -2396,12 +2375,63 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1796697430858,
+                "last_modified": 1796786045331,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796697430858,
+                        "day": 7,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 37,
+                        "seconds": 10,
+                        "date": "07/12/2026",
+                        "time": "23:37:10",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796786045331,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 14,
+                            "seconds": 5,
+                            "date": "09/12/2026",
+                            "time": "00:14:05",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796786045331,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Estantes",
+                "categories": [
+                    "carpinteria-todos",
+                    "Estantes",
+                    "Juguetes"
+                ],
                 "history": [],
-                "order": 5,
-                "views": 8,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 15
             },
             {
                 "id": "4H",
@@ -2556,14 +2586,15 @@ const productsData = [
                 "shortId": "3N",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/librero/librero.webp",
+                "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/librero/librero.webp",
+                        "cover_image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes/librero/librero.webp"
+                            "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2579,6 +2610,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546524765"
@@ -2597,7 +2632,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "100 (Combo x3)",
@@ -2611,7 +2650,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "80 (1 Unidad)",
@@ -2626,6 +2669,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546434559"
@@ -2644,7 +2691,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "80 (Combo x3)",
@@ -2658,7 +2709,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "60 (1 Unidad)",
@@ -2673,6 +2728,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2066246148"
@@ -2691,7 +2750,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "60 (Combo x3)",
@@ -2705,7 +2768,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -2754,11 +2821,61 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1796697430858,
+                "last_modified": 1796787853381,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796697430858,
+                        "day": 7,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 37,
+                        "seconds": 10,
+                        "date": "07/12/2026",
+                        "time": "23:37:10",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796787853381,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 44,
+                            "seconds": 13,
+                            "date": "09/12/2026",
+                            "time": "00:44:13",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796787853381,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Estantes",
+                "categories": [
+                    "carpinteria-todos",
+                    "Estantes"
+                ],
                 "history": [],
-                "views": 1,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 3
             },
             {
                 "id": "64",
@@ -4813,7 +4930,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22,
+                "views": 29,
                 "visible": true
             },
             {
@@ -5564,7 +5681,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 15
             },
             {
                 "id": "33",
@@ -6008,7 +6126,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
-                "views": 6,
+                "views": 7,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -7281,7 +7399,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 18
             },
             {
                 "id": "4I",
@@ -8030,7 +8149,7 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 150,
+                "views": 152,
                 "visible": true
             },
             {
@@ -8171,7 +8290,7 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 28,
+                "views": 29,
                 "visible": true
             },
             {
@@ -8312,7 +8431,7 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 8,
+                "views": 9,
                 "visible": true
             },
             {
@@ -9175,7 +9294,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 83
+                "views": 87
             },
             {
                 "id": "1792887338328",
@@ -9582,14 +9701,14 @@ const productsData = [
                 "shortId": "3O",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
-                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Wengue",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp"
+                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9748,7 +9867,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1792887338350,
-                "last_modified": 1796776678440,
+                "last_modified": 1796785776266,
                 "audit": {
                     "created": {
                         "timestamp": 1792887338350,
@@ -9768,6 +9887,27 @@ const productsData = [
                         "source": "Histórico"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1796785776266,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 9,
+                            "seconds": 36,
+                            "date": "09/12/2026",
+                            "time": "00:09:36",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
                         {
                             "timestamp": 1796776678440,
                             "day": 8,
@@ -9791,8 +9931,8 @@ const productsData = [
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1796776678440,
-                "lastPublicChangeType": "precio",
+                "lastPublicChangeAt": 1796785776266,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Mesas-madera",
                 "categories": [
                     "carpinteria-todos",
@@ -9806,7 +9946,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 26
             },
             {
                 "id": "1792887338348",
@@ -10814,7 +10955,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 107
+                "views": 108
             },
             {
                 "id": "52",
@@ -11473,7 +11614,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 3
+                "views": 4
             },
             {
                 "id": "EG",
@@ -11652,7 +11793,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 1
+                "views": 2
             },
             {
                 "id": "53",
@@ -11933,6 +12074,288 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "views": 8
+            },
+            {
+                "id": "56",
+                "shortId": "3K",
+                "title": "Baranda: Desmontable con bulones - Especial",
+                "description": "",
+                "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "",
+                        "cover_image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                        "images_list": [
+                            "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
+                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
+                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
+                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399631066-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "170 x 55 cm",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": "",
+                                "cost_price": 10000,
+                                "legend": "",
+                                "showPrice": false,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "baranda",
+                    "barandas",
+                    "baranda reforzada",
+                    "baranda geriatricos",
+                    "baranda adultos",
+                    "baranda ancianos",
+                    "seguridad",
+                    "anticaida",
+                    "madera",
+                    "pino",
+                    "cama ortopedica",
+                    "reforzado",
+                    "clinica",
+                    "hospital",
+                    "barrera",
+                    "varanda",
+                    "varandas",
+                    "barada",
+                    "baradas",
+                    "baranda de seguridad adultos",
+                    "barrera adultos",
+                    "protector adultos",
+                    "reja para cuna",
+                    "barandilla adultos",
+                    "baranda ortopedica",
+                    "baranda reforzada pino",
+                    "baranda reforzada madera"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1782399630546,
+                "last_modified": 1796788060102,
+                "audit": {
+                    "created": {
+                        "timestamp": 1782399630546,
+                        "day": 25,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 12,
+                        "minutes": 0,
+                        "seconds": 30,
+                        "date": "25/06/2026",
+                        "time": "12:00:30",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796788060102,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 47,
+                            "seconds": 40,
+                            "date": "09/12/2026",
+                            "time": "00:47:40",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796788060102,
+                "lastPublicChangeType": "fotos",
+                "primaryCatId": "Barandas",
+                "categories": [
+                    "carpinteria-todos",
+                    "Barandas"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 5
+            },
+            {
+                "id": "1794021715927",
+                "shortId": "3O",
+                "title": "Organizador  Estante De Baño/cocina Pino",
+                "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
+                "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                        "images_list": [
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788817626-imagenwebp.webp",
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952792-edit_1794021950818webp.webp",
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952801-edit_1794021944292webp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 14000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5835370576"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "fleteMaxUnits": 10,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1794021715927,
+                "last_modified": 1796788817888,
+                "audit": {
+                    "created": {
+                        "timestamp": 1794021715927,
+                        "day": 7,
+                        "month": 11,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 21,
+                        "seconds": 55,
+                        "date": "07/11/2026",
+                        "time": "00:21:55",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796788817888,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 0,
+                            "seconds": 17,
+                            "date": "09/12/2026",
+                            "time": "01:00:17",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1796788785637,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 59,
+                            "seconds": 45,
+                            "date": "09/12/2026",
+                            "time": "00:59:45",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796788817888,
+                "lastPublicChangeType": "fotos",
+                "primaryCatId": "Organizadores",
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores"
+                ],
+                "history": [],
+                "visible": true
             }
         ]
     },
@@ -12053,7 +12476,7 @@ const productsData = [
                         "detail": "Costo: $25.000 ➔ $30.000"
                     }
                 ],
-                "views": 150,
+                "views": 152,
                 "visible": true
             },
             {
@@ -12195,7 +12618,7 @@ const productsData = [
                         "detail": "Costo: $35.000 ➔ $27.000"
                     }
                 ],
-                "views": 28,
+                "views": 29,
                 "visible": true
             },
             {
@@ -12337,7 +12760,7 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 8,
+                "views": 9,
                 "visible": true
             },
             {
@@ -12479,7 +12902,7 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 23,
+                "views": 25,
                 "visible": true
             },
             {
@@ -13087,7 +13510,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 15
             },
             {
                 "id": "4I",
@@ -14940,7 +15364,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 107
+                "views": 108
             },
             {
                 "id": "52",
@@ -16625,13 +17049,14 @@ const productsData = [
                 "shortId": "3K",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
-                "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
+                "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
+                        "cover_image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                         "images_list": [
+                            "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                             "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
                             "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
                             "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
@@ -16654,8 +17079,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -16707,13 +17131,61 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1782399630546,
+                "last_modified": 1796788060102,
+                "audit": {
+                    "created": {
+                        "timestamp": 1782399630546,
+                        "day": 25,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 12,
+                        "minutes": 0,
+                        "seconds": 30,
+                        "date": "25/06/2026",
+                        "time": "12:00:30",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796788060102,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 47,
+                            "seconds": 40,
+                            "date": "09/12/2026",
+                            "time": "00:47:40",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796788060102,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Barandas",
+                "categories": [
+                    "carpinteria-todos",
+                    "Barandas"
+                ],
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "price": 0,
-                "views": 3
+                "views": 4
             },
             {
                 "id": "57",
@@ -17071,7 +17543,7 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 0
+                "views": 1
             },
             {
                 "id": "1792123134173",
@@ -17564,7 +18036,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 83
+                "views": 87
             },
             {
                 "id": "A1",
@@ -18086,7 +18558,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "rubro": "carpinteria",
-                "views": 4,
+                "views": 5,
                 "visible": true
             },
             {
@@ -18486,7 +18958,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 6
+                "views": 7
             }
         ]
     },
@@ -18664,15 +19136,15 @@ const productsData = [
                 "shortId": "3O",
                 "title": "Organizador  Estante De Baño/cocina Pino",
                 "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
-                "image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
+                "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
+                        "cover_image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
                         "images_list": [
-                            "img/organizador-estante-de-bano-cocina-pino/1794021714967-1-imagen.webp",
-                            "img/organizador-estante-de-bano-cocina-pino/1794021715184-3-imagen.webp",
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788817626-imagenwebp.webp",
                             "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952792-edit_1794021950818webp.webp",
                             "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952801-edit_1794021944292webp.webp"
                         ],
@@ -18698,8 +19170,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU5835370576"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -18724,13 +19195,80 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1794021715927,
+                "last_modified": 1796788817888,
+                "audit": {
+                    "created": {
+                        "timestamp": 1794021715927,
+                        "day": 7,
+                        "month": 11,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 21,
+                        "seconds": 55,
+                        "date": "07/11/2026",
+                        "time": "00:21:55",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796788817888,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 0,
+                            "seconds": 17,
+                            "date": "09/12/2026",
+                            "time": "01:00:17",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1796788785637,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 59,
+                            "seconds": 45,
+                            "date": "09/12/2026",
+                            "time": "00:59:45",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796788817888,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Organizadores",
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores"
+                ],
                 "history": [],
-                "visible": true,
-                "rubro": "carpinteria",
-                "price": 0,
-                "views": 0
+                "visible": true
             },
             {
                 "id": "45",
@@ -19234,7 +19772,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
-                "views": 9,
+                "views": 12,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -19581,7 +20119,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22,
+                "views": 28,
                 "visible": true
             },
             {
@@ -20504,16 +21042,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/organizadores/estantes-montessori/1.webp",
+                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20529,72 +21067,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1493678535"
                                     ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x2)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-879117338-repisa-estante-montessori-infantil-x-2un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 25000,
-                                "cost_price": 25000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA879117338"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x3)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1507820713-repisa-estante-montessori-infantil-x-3un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 35000,
-                                "cost_price": 35000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1507820713"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "Combo x3 (60, 80, 100cm)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2151722386-set-3-repisas-estantes-montessori-infantil-x-3un-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 33000,
-                                "cost_price": 33000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2151722386"
-                                    ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -20622,12 +21103,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422364710"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "10 x 10 x 80 (Combo x2)",
@@ -20642,12 +21126,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399578"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "10 x 10 x 80 (Combo x3)",
@@ -20662,12 +21149,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151042000"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "Combo x3 (60, 80, 100cm)",
@@ -20682,12 +21172,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -20715,12 +21208,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422199184"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "10 x 10 x 100 (Combo x2)",
@@ -20735,12 +21231,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149386462"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "10 x 10 x 100 (Combo x3)",
@@ -20755,12 +21254,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399932"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "Combo x3 (60, 80, 100cm)",
@@ -20775,12 +21277,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -20837,26 +21342,78 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1796697430858,
+                "last_modified": 1796786045331,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796697430858,
+                        "day": 7,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 37,
+                        "seconds": 10,
+                        "date": "07/12/2026",
+                        "time": "23:37:10",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796786045331,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 14,
+                            "seconds": 5,
+                            "date": "09/12/2026",
+                            "time": "00:14:05",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796786045331,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Estantes",
+                "categories": [
+                    "carpinteria-todos",
+                    "Estantes",
+                    "Juguetes"
+                ],
                 "history": [],
-                "order": 5,
-                "views": 8,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 15
             },
             {
                 "id": "63",
                 "shortId": "3N",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/librero/librero.webp",
+                "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/librero/librero.webp",
+                        "cover_image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes/librero/librero.webp"
+                            "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20872,12 +21429,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546524765"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "100 (Combo x2)",
@@ -20892,7 +21452,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "100 (Combo x3)",
@@ -20907,7 +21470,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "80 (1 Unidad)",
@@ -20922,12 +21488,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1546434559"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "80 (Combo x2)",
@@ -20942,7 +21511,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "80 (Combo x3)",
@@ -20957,7 +21529,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "60 (1 Unidad)",
@@ -20972,12 +21547,15 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2066246148"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "60 (Combo x2)",
@@ -20992,7 +21570,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             },
                             {
                                 "medida": "60 (Combo x3)",
@@ -21007,7 +21588,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": false,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -21056,11 +21640,61 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1796697430858,
+                "last_modified": 1796787853381,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796697430858,
+                        "day": 7,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 37,
+                        "seconds": 10,
+                        "date": "07/12/2026",
+                        "time": "23:37:10",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796787853381,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 44,
+                            "seconds": 13,
+                            "date": "09/12/2026",
+                            "time": "00:44:13",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796787853381,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Estantes",
+                "categories": [
+                    "carpinteria-todos",
+                    "Estantes"
+                ],
                 "history": [],
-                "views": 1,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 3
             },
             {
                 "id": "62",
@@ -21528,7 +22162,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 22,
+                "views": 28,
                 "visible": true
             },
             {
@@ -23301,7 +23935,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
-                "views": 9,
+                "views": 12,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -24533,16 +25167,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/organizadores/estantes-montessori/1.webp",
+                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24558,66 +25192,13 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1493678535"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x2)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-879117338-repisa-estante-montessori-infantil-x-2un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 25000,
-                                "cost_price": 25000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA879117338"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "10 x 10 x 60 (Combo x3)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1507820713-repisa-estante-montessori-infantil-x-3un-60-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 35000,
-                                "cost_price": 35000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1507820713"
-                                    ]
-                                }
-                            },
-                            {
-                                "medida": "Combo x3 (60, 80, 100cm)",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2151722386-set-3-repisas-estantes-montessori-infantil-x-3un-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 33000,
-                                "cost_price": 33000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2151722386"
                                     ]
                                 }
                             }
@@ -24647,6 +25228,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422364710"
@@ -24666,6 +25251,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399578"
@@ -24685,6 +25274,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151042000"
@@ -24704,6 +25297,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
@@ -24736,6 +25333,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1422199184"
@@ -24755,6 +25356,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149386462"
@@ -24774,6 +25379,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2149399932"
@@ -24793,6 +25402,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA2151722386"
@@ -24854,12 +25467,63 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1796697430858,
+                "last_modified": 1796786045331,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796697430858,
+                        "day": 7,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 37,
+                        "seconds": 10,
+                        "date": "07/12/2026",
+                        "time": "23:37:10",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796786045331,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 14,
+                            "seconds": 5,
+                            "date": "09/12/2026",
+                            "time": "00:14:05",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796786045331,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Estantes",
+                "categories": [
+                    "carpinteria-todos",
+                    "Estantes",
+                    "Juguetes"
+                ],
                 "history": [],
-                "order": 5,
-                "views": 8,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 15
             },
             {
                 "id": "4H",
@@ -25706,7 +26370,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 3
+                "views": 4
             },
             {
                 "id": "EG",
@@ -25887,7 +26551,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 1
+                "views": 2
             }
         ]
     },
@@ -26230,7 +26894,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 3
+                "views": 4
             }
         ]
     },
@@ -26727,14 +27391,14 @@ const productsData = [
                 "shortId": "3O",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
-                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Wengue",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp"
+                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26893,7 +27557,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1792887338350,
-                "last_modified": 1796776678440,
+                "last_modified": 1796785776266,
                 "audit": {
                     "created": {
                         "timestamp": 1792887338350,
@@ -26913,6 +27577,27 @@ const productsData = [
                         "source": "Histórico"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1796785776266,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 0,
+                            "minutes": 9,
+                            "seconds": 36,
+                            "date": "09/12/2026",
+                            "time": "00:09:36",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
                         {
                             "timestamp": 1796776678440,
                             "day": 8,
@@ -26936,8 +27621,8 @@ const productsData = [
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1796776678440,
-                "lastPublicChangeType": "precio",
+                "lastPublicChangeAt": 1796785776266,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Mesas-madera",
                 "categories": [
                     "carpinteria-todos",
@@ -26951,7 +27636,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 26
             }
         ]
     },
@@ -28777,7 +29463,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 18
             },
             {
                 "id": "1792887338352",
@@ -29991,7 +30678,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 18
             },
             {
                 "id": "25",
@@ -30189,7 +30877,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cajones-madera",
-                "views": 9,
+                "views": 12,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,

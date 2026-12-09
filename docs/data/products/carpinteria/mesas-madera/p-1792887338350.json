@@ -3,14 +3,14 @@
   "shortId": "3O",
   "title": "Mesa Mesita Auxiliar Matera Plegable",
   "description": "",
-  "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+  "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Wengue",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp",
+      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1794718723401-edit_1794718721768webp.webp"
+        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -165,9 +165,9 @@
   },
   "quantityDiscounts": [],
   "createdAt": 1792887338350,
-  "last_modified": 1796776678440,
-  "lastPublicChangeAt": 1796776678440,
-  "lastPublicChangeType": "precio",
+  "last_modified": 1796785776266,
+  "lastPublicChangeAt": 1796785776266,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Mesas-madera",
   "categories": [
     "carpinteria-todos",
@@ -181,5 +181,6 @@
     }
   ],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "views": 26
 }

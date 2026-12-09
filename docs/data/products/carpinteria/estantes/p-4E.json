@@ -4,16 +4,16 @@
   "title": "Estante Librero Condimentero",
   "description": "Organización creativa y estilo para tus paredes.",
   "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-  "image": "img/organizadores/estantes-montessori/1.webp",
+  "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "60 CM",
       "description": "",
-      "cover_image": "img/organizadores/estantes-montessori/1.webp",
+      "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
       "images_list": [
-        "img/organizadores/estantes-montessori/1.webp",
-        "img/organizadores/estantes-montessori/2.webp",
-        "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+        "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+        "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+        "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -28,63 +28,13 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1493678535"
-            ]
-          }
-        },
-        {
-          "medida": "10 x 10 x 60 (Combo x2)",
-          "link": "https://articulo.mercadolibre.com.ar/MLA-879117338-repisa-estante-montessori-infantil-x-2un-60-cm-_JM",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 25000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "external_ids": {
-            "ml": [
-              "MLA879117338"
-            ]
-          }
-        },
-        {
-          "medida": "10 x 10 x 60 (Combo x3)",
-          "link": "https://articulo.mercadolibre.com.ar/MLA-1507820713-repisa-estante-montessori-infantil-x-3un-60-cm-_JM",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 35000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "external_ids": {
-            "ml": [
-              "MLA1507820713"
-            ]
-          }
-        },
-        {
-          "medida": "Combo x3 (60, 80, 100cm)",
-          "link": "https://articulo.mercadolibre.com.ar/MLA-2151722386-set-3-repisas-estantes-montessori-infantil-x-3un-_JM",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 33000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "external_ids": {
-            "ml": [
-              "MLA2151722386"
             ]
           }
         }
@@ -113,6 +63,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1422364710"
@@ -131,6 +85,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2149399578"
@@ -149,6 +107,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2151042000"
@@ -167,6 +129,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2151722386"
@@ -198,6 +164,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1422199184"
@@ -216,6 +186,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2149386462"
@@ -234,6 +208,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2149399932"
@@ -252,6 +230,10 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2151722386"
@@ -313,16 +295,18 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "createdAt": 1796697430858,
+  "last_modified": 1796786045331,
+  "lastPublicChangeAt": 1796786045331,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Estantes",
-  "history": [],
-  "order": 5,
-  "views": 8,
-  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Estantes",
     "Juguetes"
   ],
-  "rubro": "carpinteria"
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria",
+  "views": 15
 }

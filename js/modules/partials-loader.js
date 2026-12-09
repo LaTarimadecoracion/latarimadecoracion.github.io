@@ -271,7 +271,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'partials/admin/view-catalog.html',
                 'partials/admin/view-bulk-edit.html',
                 'partials/admin/view-offers.html',
-                'partials/admin/view-ml-importer.html?v=2',
+                'partials/admin/view-ml-importer.html?v=3',
                 'partials/admin/view-id-registry.html?v=2',
                 'partials/admin/view-tnube.html'
             ];
@@ -286,7 +286,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'js/admin/admin-categories-form.js?v=3',
                 'js/admin/admin-products.js?v=8',
                 'js/admin/admin-products-form.js?v=11',
-                'js/admin/importer/admin-ml-importer.js?v=6',
+                'js/admin/importer/admin-ml-importer.js?v=7',
                 'js/admin/admin-id-registry.js?v=2',
                 'js/admin/admin-tnube.js?v=2',
                 'js/admin/admin-bulk-edit.js?v=3',

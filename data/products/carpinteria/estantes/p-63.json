@@ -3,14 +3,15 @@
   "shortId": "3N",
   "title": "Estante Librero Especiero",
   "description": "Organización creativa y estilo para tus paredes.",
-  "image": "img/estantes/librero/librero.webp",
+  "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/estantes/librero/librero.webp",
+      "cover_image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
       "images_list": [
-        "img/estantes/librero/librero.webp"
+        "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+        "img/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -26,6 +27,10 @@
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1546524765"
@@ -44,7 +49,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         },
         {
           "medida": "100 (Combo x3)",
@@ -58,7 +67,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         },
         {
           "medida": "80 (1 Unidad)",
@@ -73,6 +86,10 @@
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1546434559"
@@ -91,7 +108,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         },
         {
           "medida": "80 (Combo x3)",
@@ -105,7 +126,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         },
         {
           "medida": "60 (1 Unidad)",
@@ -120,6 +145,10 @@
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA2066246148"
@@ -138,7 +167,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         },
         {
           "medida": "60 (Combo x3)",
@@ -152,7 +185,11 @@
           "cost_price": 0,
           "legend": "",
           "showPrice": false,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
         }
       ],
       "hidden": false
@@ -201,14 +238,59 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "createdAt": 1796697430858,
+  "last_modified": 1796787853381,
+  "audit": {
+    "created": {
+      "timestamp": 1796697430858,
+      "day": 7,
+      "month": 12,
+      "year": 2026,
+      "hours": 23,
+      "minutes": 37,
+      "seconds": 10,
+      "date": "07/12/2026",
+      "time": "23:37:10",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796787853381,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 44,
+        "seconds": 13,
+        "date": "09/12/2026",
+        "time": "00:44:13",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1796787853381,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Estantes",
-  "history": [],
-  "views": 1,
-  "visible": true,
   "categories": [
     "carpinteria-todos",
     "Estantes"
   ],
-  "rubro": "carpinteria"
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria",
+  "views": 3
 }

@@ -1885,19 +1885,16 @@ app.post('/api/upload-image', upload.single('image'), async (req, res) => {
             return res.status(400).json({ success: false, message: 'No se subió ningún archivo.' });
         }
 
-        // Estandarizar la imagen subida en caliente (1200x791 px, relleno #F5F2EE)
+        // Optimizar la imagen subida en caliente sin agregar márgenes blancos (respeta 3:2 -> 1200x800 exacto)
         try {
-            const TARGET_WIDTH = 1200;
-            const TARGET_HEIGHT = 791;
-            const BACKGROUND_COLOR = { r: 255, g: 255, b: 255, alpha: 1 };
-
             const inputBuffer = fs.readFileSync(req.file.path);
             const processedBuffer = await sharp(inputBuffer)
+                .rotate()
                 .resize({
-                    width: TARGET_WIDTH,
-                    height: TARGET_HEIGHT,
-                    fit: 'contain',
-                    background: BACKGROUND_COLOR
+                    width: 1200,
+                    height: 1200,
+                    fit: 'inside',
+                    withoutEnlargement: true
                 })
                 .webp({ quality: 85 })
                 .toBuffer();
@@ -1905,11 +1902,11 @@ app.post('/api/upload-image', upload.single('image'), async (req, res) => {
             fs.writeFileSync(req.file.path, processedBuffer);
             try {
                 const { generateThumbForFile } = require('./generate-thumbs');
-                await generateThumbForFile(req.file.path);
+                await generateThumbForFile(req.file.path, true);
             } catch (e) {}
-            console.log(`✨ Imagen subida estandarizada con éxito (1200x791, WebP + miniatura): ${req.file.path}`);
+            console.log(`✨ Imagen subida optimizada sin márgenes blancos (WebP + miniatura): ${req.file.path}`);
         } catch (sharpError) {
-            console.error('⚠️ Error al estandarizar la imagen con Sharp:', sharpError.message);
+            console.error('⚠️ Error al optimizar la imagen con Sharp:', sharpError.message);
         }
 
         const rubroFolder = req.body.rubro && req.body.rubro !== 'carpinteria' ? sanitizeFolderName(req.body.rubro) : '';
@@ -1963,27 +1960,24 @@ app.post('/api/categories/edit', upload.single('image'), async (req, res) => {
 
         // CASO 2: Si el usuario SÍ subió una nueva foto de portada
         if (req.file) {
-            // Estandarizar la portada de la categoría en caliente (1200x791 px, relleno #F5F2EE)
+            // Optimizar la portada de la categoría sin agregar márgenes blancos
             try {
-                const TARGET_WIDTH = 1200;
-                const TARGET_HEIGHT = 791;
-                const BACKGROUND_COLOR = { r: 255, g: 255, b: 255, alpha: 1 };
-
                 const inputBuffer = fs.readFileSync(req.file.path);
                 const processedBuffer = await sharp(inputBuffer)
+                    .rotate()
                     .resize({
-                        width: TARGET_WIDTH,
-                        height: TARGET_HEIGHT,
-                        fit: 'contain',
-                        background: BACKGROUND_COLOR
+                        width: 1200,
+                        height: 1200,
+                        fit: 'inside',
+                        withoutEnlargement: true
                     })
                     .webp({ quality: 85 })
                     .toBuffer();
                 
                 fs.writeFileSync(req.file.path, processedBuffer);
-                console.log(`✨ Portada de categoría estandarizada con éxito (1200x791, WebP): ${req.file.path}`);
+                console.log(`✨ Portada de categoría optimizada sin márgenes blancos (WebP): ${req.file.path}`);
             } catch (sharpError) {
-                console.error('⚠️ Error al estandarizar portada de categoría con Sharp:', sharpError.message);
+                console.error('⚠️ Error al optimizar portada de categoría con Sharp:', sharpError.message);
             }
 
             const finalImgName = `portada-${Date.now()}-${req.file.originalname.replace(/\s+/g, '_')}`;

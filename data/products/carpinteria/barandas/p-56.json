@@ -3,13 +3,14 @@
   "shortId": "3K",
   "title": "Baranda: Desmontable con bulones - Especial",
   "description": "",
-  "image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
+  "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
+      "cover_image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
       "images_list": [
+        "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
         "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
         "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
         "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
@@ -32,8 +33,7 @@
           "material": "",
           "espesor": "",
           "armado": "",
-          "extra": "",
-          "weight": 3
+          "extra": ""
         }
       ],
       "hidden": false
@@ -85,14 +85,59 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430857,
+  "createdAt": 1782399630546,
+  "last_modified": 1796788060102,
+  "audit": {
+    "created": {
+      "timestamp": 1782399630546,
+      "day": 25,
+      "month": 6,
+      "year": 2026,
+      "hours": 12,
+      "minutes": 0,
+      "seconds": 30,
+      "date": "25/06/2026",
+      "time": "12:00:30",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796788060102,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 47,
+        "seconds": 40,
+        "date": "09/12/2026",
+        "time": "00:47:40",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1796788060102,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Barandas",
+  "categories": [
+    "carpinteria-todos",
+    "Barandas"
+  ],
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "price": 0,
-  "views": 3,
-  "categories": [
-    "Barandas"
-  ]
+  "views": 5
 }
