@@ -1,5 +1,22 @@
 [
   {
+    "id": "log_1796827388825_d34o",
+    "timestamp": 1796827388825,
+    "date": "09/12/2026",
+    "time": "11:43:08",
+    "module": "Diseño & Sitio",
+    "action": "Configuración general / diseño guardada",
+    "target": "Sitio Web",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1796790155087_iqmm",
     "timestamp": 1796790155087,
     "date": "09/12/2026",

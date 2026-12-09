@@ -3,7 +3,7 @@
 // Overwritten automatically by the Node server. DO NOT EDIT MANUALLY.
 
 window.siteConfig = {
-    "activeTheme": "sobrio",
+    "activeTheme": "navidad",
     "appConfig": {
         "home": {
             "title": "La Tarima",
@@ -832,19 +832,12 @@ window.siteConfig = {
     "notificationsConfig": null,
     "footerConfig": {
         "enabled": true,
+        "showLogo": true,
+        "logoUrl": "img/logo_provisional.png",
         "brandName": "LA TARIMA",
         "tagline": "Carpintería & Decoración · Fabricantes directos",
         "description": "Muebles infantiles y de diseño en madera hechos a medida en nuestro taller. Envíos a todo el país.",
-        "phoneDisplay": "+54 9 11 6700-7723",
-        "email": "latarimadecoracion@gmail.com",
-        "hours": "Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs",
-        "locationText": "Hurlingham, Buenos Aires, Argentina",
-        "addressDetail": "Retiro por taller con coordinación previa",
-        "mapsUrl": "",
         "showSocialLinks": true,
-        "copyrightText": "© 2026 La Tarima Decoración · Todos los derechos reservados.",
-        "showLogo": true,
-        "logoUrl": "img/logo_provisional.png",
         "socialHeading": "Seguinos en redes",
         "visibleSocials": {
             "instagram": true,
@@ -856,6 +849,9 @@ window.siteConfig = {
         },
         "showContactCol": true,
         "contactTitle": "Contacto",
+        "phoneDisplay": "+54 9 11 6700-7723",
+        "email": "latarimadecoracion@gmail.com",
+        "hours": "Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs",
         "quickLinks": [
             {
                 "label": "Catálogo",
@@ -875,8 +871,12 @@ window.siteConfig = {
         ],
         "showLocationCol": true,
         "locationTitle": "Dónde estamos",
+        "locationText": "Hurlingham, Buenos Aires, Argentina",
+        "addressDetail": "Retiro por taller con coordinación previa",
         "shippingNote": "Envíos a todo el país",
+        "mapsUrl": "",
         "mapsButtonText": "Ver en Google Maps",
+        "copyrightText": "© 2026 La Tarima Decoración · Todos los derechos reservados.",
         "showBadge": true,
         "badgeText": "🏆 MercadoLíder Platinum · Directo de Fábrica",
         "badgeUrl": "",
@@ -890,6 +890,7 @@ window.siteConfig = {
             "accentColor": "#eab308",
             "badgeBg": "#0c2738",
             "badgeTextColor": "#7dd3fc"
-        }
+        },
+        "updatedAt": 1796827388628
     }
 };
