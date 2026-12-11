@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796790157447,
+  "updatedAt": 1796990504459,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -4142,6 +4142,28 @@
         "Estándar": {
           "price": 32999,
           "cost_price": 16500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "JK": {
+      "updatedAt": 1796990502940,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 25000,
+          "cost_price": 12500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 25000,
+          "cost_price": 12500,
           "showPrice": true,
           "hidden": false
         }

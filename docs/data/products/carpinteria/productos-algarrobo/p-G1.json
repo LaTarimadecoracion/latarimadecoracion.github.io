@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 9000,
+          "cost_price": 4500,
           "legend": "",
           "showPrice": true,
           "stock": 2,
@@ -109,5 +110,11 @@
     "bazar-cocina"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "5A",
+  "external_ids": {
+    "ml": [
+      "MLA3608096788"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "7C",
-  "shortId": "3K",
+  "shortId": "6M",
   "title": "Repisa-estante de pared con toallero",
   "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
   "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 20000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -85,5 +86,10 @@
   "views": 3,
   "categories": [
     "Estantes"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2073887919"
+    ]
+  }
 }

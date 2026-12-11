@@ -1,6 +1,6 @@
 {
   "id": "9K",
-  "shortId": "3E",
+  "shortId": "6I",
   "title": "Exhibidor Organizador 4 Estantes De Madera",
   "description": "",
   "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
@@ -83,5 +83,10 @@
   "visible": true,
   "categories": [
     "Organizadores"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA3941252298"
+    ]
+  }
 }

@@ -21,6 +21,7 @@ const productsData = [
                 ],
                 "external_ids": {
                     "ml": [
+                        "MLA2138418381",
                         "MLAU5309079417"
                     ]
                 },
@@ -58,7 +59,8 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 1
+                "views": 1,
+                "shortId": "3W"
             },
             {
                 "id": "1794021665338",
@@ -113,7 +115,13 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1796697430858
+                "last_modified": 1796697430858,
+                "shortId": "3X",
+                "external_ids": {
+                    "ml": [
+                        "MLA2268632069"
+                    ]
+                }
             },
             {
                 "id": "1794021585691",
@@ -166,7 +174,13 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1796697430858
+                "last_modified": 1796697430858,
+                "shortId": "3Y",
+                "external_ids": {
+                    "ml": [
+                        "MLA2268489155"
+                    ]
+                }
             },
             {
                 "id": "57",
@@ -262,7 +276,14 @@ const productsData = [
                     "Barandas"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "3Z",
+                "external_ids": {
+                    "ml": [
+                        "MLA1241768126",
+                        "MLA1127872608"
+                    ]
+                }
             },
             {
                 "id": "58",
@@ -458,11 +479,12 @@ const productsData = [
                     "Barandas"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "40"
             },
             {
                 "id": "42",
-                "shortId": "3Q",
+                "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
                 "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
@@ -615,7 +637,12 @@ const productsData = [
                 ],
                 "views": 11,
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1511558959"
+                    ]
+                }
             },
             {
                 "id": "4A",
@@ -705,7 +732,13 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "42",
+                "external_ids": {
+                    "ml": [
+                        "MLA1590370469"
+                    ]
+                }
             },
             {
                 "id": "41",
@@ -802,7 +835,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "43"
             },
             {
                 "id": "J1",
@@ -899,7 +933,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "44"
             },
             {
                 "id": "J2",
@@ -995,7 +1030,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "45"
             },
             {
                 "id": "81",
@@ -1034,7 +1070,8 @@ const productsData = [
                     "camas-madera-pino",
                     "Juguetes"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "46"
             },
             {
                 "id": "71",
@@ -1128,7 +1165,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "47"
             },
             {
                 "id": "72",
@@ -1223,7 +1261,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "48"
             },
             {
                 "id": "73",
@@ -1331,7 +1370,13 @@ const productsData = [
                     "cunas-madera-pino"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "49",
+                "external_ids": {
+                    "ml": [
+                        "MLA4000621786"
+                    ]
+                }
             },
             {
                 "id": "74",
@@ -1434,7 +1479,8 @@ const productsData = [
                     "cunas-madera-pino"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4A"
             },
             {
                 "id": "75",
@@ -1528,7 +1574,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4B"
             },
             {
                 "id": "76",
@@ -1622,7 +1669,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4C"
             },
             {
                 "id": "77",
@@ -1716,7 +1764,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4D"
             },
             {
                 "id": "78",
@@ -1810,7 +1859,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4E"
             },
             {
                 "id": "4D",
@@ -1869,7 +1919,13 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4F",
+                "external_ids": {
+                    "ml": [
+                        "MLA2174908960"
+                    ]
+                }
             },
             {
                 "id": "91",
@@ -2000,7 +2056,8 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4G"
             },
             {
                 "id": "92",
@@ -2067,7 +2124,8 @@ const productsData = [
                 ],
                 "primaryCatId": "muebles",
                 "rubro": "carpinteria",
-                "last_modified": 1795719905445
+                "last_modified": 1795719905445,
+                "shortId": "4H"
             },
             {
                 "id": "4E",
@@ -2431,7 +2489,21 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA1493678535",
+                        "MLA1422364710",
+                        "MLA2149399578",
+                        "MLA2151042000",
+                        "MLA2151722386",
+                        "MLA1422199184",
+                        "MLA2149386462",
+                        "MLA2149399932",
+                        "MLA879117338",
+                        "MLA1507820713"
+                    ]
+                }
             },
             {
                 "id": "4H",
@@ -2492,11 +2564,17 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2036647219"
+                    ]
+                }
             },
             {
                 "id": "62",
-                "shortId": "3N",
+                "shortId": "4J",
                 "title": "Estantes x3 Hexagonales",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes/hexagonales/hexagonales.webp",
@@ -2583,7 +2661,7 @@ const productsData = [
             },
             {
                 "id": "63",
-                "shortId": "3N",
+                "shortId": "4K",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
@@ -2969,7 +3047,7 @@ const productsData = [
             },
             {
                 "id": "65",
-                "shortId": "3N",
+                "shortId": "4L",
                 "title": "Estante Cuadrado Combo X3un",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
@@ -3123,11 +3201,16 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3951482074"
+                    ]
+                }
             },
             {
                 "id": "A4",
-                "shortId": "3Q",
+                "shortId": "4M",
                 "title": "Steps / Cajones (50cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
@@ -3443,7 +3526,13 @@ const productsData = [
                     "camas-madera-pino"
                 ],
                 "rubro": "carpinteria",
-                "category": "camas-madera-pino"
+                "category": "camas-madera-pino",
+                "shortId": "4N",
+                "external_ids": {
+                    "ml": [
+                        "MLA3799590602"
+                    ]
+                }
             },
             {
                 "id": "F2",
@@ -3482,7 +3571,8 @@ const productsData = [
                     "camas-madera-pino",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4O"
             },
             {
                 "id": "G8",
@@ -3614,7 +3704,15 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4P",
+                "external_ids": {
+                    "ml": [
+                        "MLA3927660378",
+                        "MLA2073267325",
+                        "MLA3927660894"
+                    ]
+                }
             },
             {
                 "id": "G9",
@@ -3695,7 +3793,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "shortId": "4Q",
+                "external_ids": {
+                    "ml": [
+                        "MLA3926974000"
+                    ]
+                }
             },
             {
                 "id": "E1",
@@ -3959,7 +4063,16 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4R",
+                "external_ids": {
+                    "ml": [
+                        "MLA2413115814",
+                        "MLA2416052694",
+                        "MLA2416026574",
+                        "MLA2813675242"
+                    ]
+                }
             },
             {
                 "id": "E2",
@@ -4289,7 +4402,21 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4S",
+                "external_ids": {
+                    "ml": [
+                        "MLA1483178333",
+                        "MLA2415999608",
+                        "MLA2169149306",
+                        "MLA2308177372",
+                        "MLA2416155916",
+                        "MLA2416156026",
+                        "MLA2399572790",
+                        "MLA2416155670",
+                        "MLA2415986866"
+                    ]
+                }
             },
             {
                 "id": "E5",
@@ -4398,7 +4525,8 @@ const productsData = [
                     "jardin-patio"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4T"
             },
             {
                 "id": "D2",
@@ -4449,7 +4577,8 @@ const productsData = [
                     "jardin-patio",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4U"
             },
             {
                 "id": "D3",
@@ -4499,7 +4628,13 @@ const productsData = [
                     "jardin-patio",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4V",
+                "external_ids": {
+                    "ml": [
+                        "MLA2083657243"
+                    ]
+                }
             },
             {
                 "id": "D4",
@@ -4760,7 +4895,8 @@ const productsData = [
                     "Juguetes",
                     "Mesas-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4W"
             },
             {
                 "id": "D6",
@@ -4801,7 +4937,8 @@ const productsData = [
                     "Mesas-madera",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4X"
             },
             {
                 "id": "48",
@@ -5167,7 +5304,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Estantes",
-                "visible": true
+                "visible": true,
+                "shortId": "4Y"
             },
             {
                 "id": "4C",
@@ -5325,7 +5463,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Estantes",
-                "visible": true
+                "visible": true,
+                "shortId": "4Z"
             },
             {
                 "id": "31",
@@ -5480,11 +5619,17 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 21
+                "views": 21,
+                "external_ids": {
+                    "ml": [
+                        "MLA2015388606",
+                        "MLA3799637824"
+                    ]
+                }
             },
             {
                 "id": "32",
-                "shortId": "3O",
+                "shortId": "50",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
                 "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
@@ -5682,11 +5827,16 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA2015388606"
+                    ]
+                }
             },
             {
                 "id": "33",
-                "shortId": "3O",
+                "shortId": "51",
                 "title": "Perchero 5 - Rustico",
                 "description": "Medidas:\n63 x 13 cm",
                 "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
@@ -5831,11 +5981,16 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA3651570004"
+                    ]
+                }
             },
             {
                 "id": "34",
-                "shortId": "3O",
+                "shortId": "52",
                 "title": "Perchero 3 - Rustico",
                 "description": "Medidas:\n50 x 13 cm",
                 "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
@@ -5977,7 +6132,12 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569406"
+                    ]
+                }
             },
             {
                 "id": "35",
@@ -6145,11 +6305,17 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 30000,
-                "visible": true
+                "visible": true,
+                "shortId": "53",
+                "external_ids": {
+                    "ml": [
+                        "MLA3613104286"
+                    ]
+                }
             },
             {
                 "id": "36",
-                "shortId": "3O",
+                "shortId": "54",
                 "title": "Perchero nórdico de pared x3",
                 "description": "",
                 "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
@@ -6330,7 +6496,13 @@ const productsData = [
                 "history": [],
                 "price": 24000,
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3613103496",
+                        "MLA1508779537"
+                    ]
+                }
             },
             {
                 "id": "37",
@@ -6453,7 +6625,13 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 23000
+                "price": 23000,
+                "shortId": "55",
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569262"
+                    ]
+                }
             },
             {
                 "id": "38",
@@ -6582,11 +6760,17 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 24000
+                "price": 24000,
+                "shortId": "56",
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569076"
+                    ]
+                }
             },
             {
                 "id": "39",
-                "shortId": "3O",
+                "shortId": "57",
                 "title": "Perchero de pared",
                 "description": "Medidas:\n3 ganchos:\n5 Ganchos:\n7 Ganchos:",
                 "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
@@ -6911,7 +7095,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 450000,
-                "visible": true
+                "visible": true,
+                "shortId": "58",
+                "external_ids": {
+                    "ml": [
+                        "MLA3246798562"
+                    ]
+                }
             },
             {
                 "id": "H2",
@@ -7023,7 +7213,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 300000,
-                "visible": true
+                "visible": true,
+                "shortId": "59"
             },
             {
                 "id": "G1",
@@ -7137,7 +7328,13 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "5A",
+                "external_ids": {
+                    "ml": [
+                        "MLA3608096788"
+                    ]
+                }
             },
             {
                 "id": "G2",
@@ -7230,11 +7427,12 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "5B"
             },
             {
                 "id": "G3",
-                "shortId": "3M",
+                "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
                 "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
@@ -7400,11 +7598,16 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18
+                "views": 18,
+                "external_ids": {
+                    "ml": [
+                        "MLA3596352192"
+                    ]
+                }
             },
             {
                 "id": "4I",
-                "shortId": "3O",
+                "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
                 "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
@@ -7481,7 +7684,12 @@ const productsData = [
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2073891131"
+                    ]
+                }
             },
             {
                 "id": "B1",
@@ -7574,11 +7782,12 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 18000,
-                "visible": true
+                "visible": true,
+                "shortId": "5E"
             },
             {
                 "id": "B4",
-                "shortId": "3N",
+                "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
                 "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
@@ -7638,7 +7847,12 @@ const productsData = [
                 "history": [],
                 "order": 1,
                 "views": 11,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1998800625"
+                    ]
+                }
             },
             {
                 "id": "B5",
@@ -7690,7 +7904,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "5G"
             },
             {
                 "id": "B6",
@@ -7742,7 +7957,8 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "5H"
             },
             {
                 "id": "C1",
@@ -7815,7 +8031,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 35000,
-                "visible": true
+                "visible": true,
+                "shortId": "5I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2278051678"
+                    ]
+                }
             },
             {
                 "id": "C2",
@@ -8047,11 +8269,17 @@ const productsData = [
                     "sillas-sillones"
                 ],
                 "rubro": "carpinteria",
-                "category": "Juguetes"
+                "category": "Juguetes",
+                "shortId": "5J",
+                "external_ids": {
+                    "ml": [
+                        "MLA3596352006"
+                    ]
+                }
             },
             {
                 "id": "21",
-                "shortId": "37",
+                "shortId": "5K",
                 "title": "Vinoteca Cava Bodega Madera Mueble 5 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
@@ -8154,7 +8382,7 @@ const productsData = [
             },
             {
                 "id": "22",
-                "shortId": "3O",
+                "shortId": "5L",
                 "title": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
@@ -8291,11 +8519,16 @@ const productsData = [
                     }
                 ],
                 "views": 29,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1786260171"
+                    ]
+                }
             },
             {
                 "id": "23",
-                "shortId": "3O",
+                "shortId": "5M",
                 "title": "Vinoteca Cava Bodega Madera Mueble 13 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
@@ -8542,7 +8775,8 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "price": 25000
+                "price": 25000,
+                "shortId": "5N"
             },
             {
                 "id": "26",
@@ -8603,7 +8837,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Vinotecas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "5O"
             },
             {
                 "id": "27",
@@ -8669,7 +8904,8 @@ const productsData = [
                     "Vinotecas"
                 ],
                 "rubro": "carpinteria",
-                "price": 35000
+                "price": 35000,
+                "shortId": "5P"
             },
             {
                 "id": "67",
@@ -8809,7 +9045,7 @@ const productsData = [
             },
             {
                 "id": "68",
-                "shortId": "31",
+                "shortId": "5Q",
                 "title": "Escritorios y Mesas",
                 "description": "Tableros de pino macizo de gran formato, cepillados y pulidos a mano. Ideales para armar escritorios, mesas de comedor, mesadas o escritorios home office.",
                 "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
@@ -8918,7 +9154,7 @@ const productsData = [
             },
             {
                 "id": "93",
-                "shortId": "31",
+                "shortId": "5R",
                 "title": "Placa de Pino Alistonada 124 × 244 cm (18 mm)",
                 "description": "Tablero entero de pino macizo alistonado de primera calidad, secado a horno, cepillado y calibrado. Dimensiones estándar de 124 × 244 cm en 18 mm de espesor. Ideal para carpintería general, tapas de mesas, frentes de placard, estanterías y muebles a medida. Venta por placa cerrada.",
                 "image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
@@ -8987,7 +9223,7 @@ const productsData = [
             },
             {
                 "id": "94",
-                "shortId": "31",
+                "shortId": "5S",
                 "title": "Placa Fenólico Industrial 124 × 244 cm (1 Cara Buena / Pino 18 mm)",
                 "description": "Tablero fenólico multilaminado industrial con 1 cara buena en madera de pino, espesor 18 mm y medidas estándar de 124 × 244 cm. Gran resistencia estructural, estabilidad dimensional y excelente terminación para encofrados vistos, entrepisos, mobiliario rústico, obradores o revestimientos. Venta por placa cerrada.",
                 "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
@@ -9350,11 +9586,16 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1248080101)"
                     }
                 ],
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA1248080101"
+                    ]
+                }
             },
             {
                 "id": "1792887338330",
-                "shortId": "3S",
+                "shortId": "5T",
                 "title": "Mensula De Madera -  La Tarima (30 X 30 Cm) Nordico",
                 "description": "Publicación importada desde Mercado Libre (MLA1377475740).",
                 "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
@@ -9404,11 +9645,17 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1377475740)"
                     }
                 ],
-                "views": 0
+                "views": 0,
+                "external_ids": {
+                    "ml": [
+                        "MLA1377475740",
+                        "MLA907849303"
+                    ]
+                }
             },
             {
                 "id": "1792887338340",
-                "shortId": "3S",
+                "shortId": "5U",
                 "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
                 "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
@@ -9460,11 +9707,16 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3345915146)"
                     }
                 ],
-                "views": 0
+                "views": 0,
+                "external_ids": {
+                    "ml": [
+                        "MLA3345915146"
+                    ]
+                }
             },
             {
                 "id": "1792887338351",
-                "shortId": "3Q",
+                "shortId": "5V",
                 "title": "Mesa De Madera Plegable Jardín Camping",
                 "description": "Publicación importada desde Mercado Libre (MLA3946285696).",
                 "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
@@ -9542,7 +9794,7 @@ const productsData = [
             },
             {
                 "id": "1792887338335",
-                "shortId": "3Q",
+                "shortId": "5W",
                 "title": "Fanal Madera Pino Por Tres Unidades",
                 "description": "Publicación importada desde Mercado Libre (MLA2164674452).",
                 "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
@@ -9616,11 +9868,17 @@ const productsData = [
                     }
                 ],
                 "views": 4,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2164674452",
+                        "MLA1515072551"
+                    ]
+                }
             },
             {
                 "id": "1792887338342",
-                "shortId": "3Q",
+                "shortId": "5X",
                 "title": "Mesa  Plegable Playera Jardín (2 Modelos)",
                 "description": "Publicación importada desde Mercado Libre (MLA1475679709).",
                 "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
@@ -9698,7 +9956,7 @@ const productsData = [
             },
             {
                 "id": "1792887338350",
-                "shortId": "3O",
+                "shortId": "5Y",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
                 "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
@@ -9947,11 +10205,19 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 26
+                "views": 26,
+                "external_ids": {
+                    "ml": [
+                        "MLA3936801982",
+                        "MLA2073922617",
+                        "MLA3936714566",
+                        "MLA2074250953"
+                    ]
+                }
             },
             {
                 "id": "1792887338348",
-                "shortId": "3O",
+                "shortId": "5Z",
                 "title": "Mesa Plegable Madera Pino Redonda",
                 "description": "Publicación importada desde Mercado Libre (MLA2083657243).",
                 "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
@@ -10320,7 +10586,7 @@ const productsData = [
             },
             {
                 "id": "51",
-                "shortId": "3Q",
+                "shortId": "60",
                 "title": "Baranda: Desmontable Clásica",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
                 "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
@@ -10955,11 +11221,88 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 108
+                "views": 108,
+                "external_ids": {
+                    "ml": [
+                        "MLA2102398740",
+                        "MLA932165982",
+                        "MLA1370369419",
+                        "MLA1140300239",
+                        "MLA1166496084",
+                        "MLA1511557955",
+                        "MLA1372978437",
+                        "MLA2013955994",
+                        "MLA2371339468",
+                        "MLA2371261458",
+                        "MLA2371326668",
+                        "MLA2371404684",
+                        "MLA2371249088",
+                        "MLA1389743400",
+                        "MLA2192912120",
+                        "MLA1410733170",
+                        "MLA3061034236",
+                        "MLA1145502854",
+                        "MLA3305880432",
+                        "MLA2228633190",
+                        "MLA2397613594",
+                        "MLA1835285435",
+                        "MLA2200208226",
+                        "MLA3305880228",
+                        "MLA3306236906",
+                        "MLA3305879938",
+                        "MLA1835272555",
+                        "MLA1835042817",
+                        "MLA3305854502",
+                        "MLA3305981250",
+                        "MLA3306237220",
+                        "MLA1835030023",
+                        "MLA3305880430",
+                        "MLA1420462902",
+                        "MLA1407396288",
+                        "MLA1378663411",
+                        "MLA1137924749",
+                        "MLA2200182514",
+                        "MLA1533251263",
+                        "MLA1533263937",
+                        "MLA3305980340",
+                        "MLA1835042815",
+                        "MLA3306236696",
+                        "MLA1835042813",
+                        "MLA3306237222",
+                        "MLA1835259765",
+                        "MLA3306236904",
+                        "MLA1835068555",
+                        "MLA1835068557",
+                        "MLA1835272557",
+                        "MLA3305855058",
+                        "MLA3305880776",
+                        "MLA3305880778",
+                        "MLA1835068553",
+                        "MLA1835285425",
+                        "MLA1835285433",
+                        "MLA1508659715",
+                        "MLA1835272559",
+                        "MLA1835285429",
+                        "MLA1835311115",
+                        "MLA1835068559",
+                        "MLA1835259759",
+                        "MLA1835259761",
+                        "MLA1835259763",
+                        "MLA1835272561",
+                        "MLA1835272563",
+                        "MLA1835285427",
+                        "MLA1835285431",
+                        "MLA1835285437",
+                        "MLA1835311113",
+                        "MLA1835311117",
+                        "MLA1835311119",
+                        "MLA1341356822"
+                    ]
+                }
             },
             {
                 "id": "52",
-                "shortId": "3S",
+                "shortId": "61",
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
                 "image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
@@ -11524,7 +11867,17 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 19
+                "views": 19,
+                "external_ids": {
+                    "ml": [
+                        "MLA1539322017",
+                        "MLA1467804894",
+                        "MLA2200131528",
+                        "MLA1178907107",
+                        "MLA2382115140",
+                        "MLA1539346903"
+                    ]
+                }
             },
             {
                 "id": "28",
@@ -11618,7 +11971,7 @@ const productsData = [
             },
             {
                 "id": "EG",
-                "shortId": "3L",
+                "shortId": "62",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
                 "image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
@@ -11708,7 +12061,7 @@ const productsData = [
             },
             {
                 "id": "EH",
-                "shortId": "3M",
+                "shortId": "63",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
                 "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
@@ -11797,7 +12150,7 @@ const productsData = [
             },
             {
                 "id": "53",
-                "shortId": "3K",
+                "shortId": "64",
                 "title": "Baranda: Desmontable Clásica - Triple",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.",
                 "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
@@ -12073,11 +12426,19 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "views": 8
+                "views": 8,
+                "external_ids": {
+                    "ml": [
+                        "MLA2639109142",
+                        "MLA1393165069",
+                        "MLA1168350423",
+                        "MLA1741233007"
+                    ]
+                }
             },
             {
                 "id": "56",
-                "shortId": "3K",
+                "shortId": "65",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
                 "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
@@ -12220,7 +12581,7 @@ const productsData = [
             },
             {
                 "id": "1794021715927",
-                "shortId": "3O",
+                "shortId": "66",
                 "title": "Organizador  Estante De Baño/cocina Pino",
                 "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
                 "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
@@ -12355,13 +12716,19 @@ const productsData = [
                     "Organizadores"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA4171037596"
+                    ]
+                }
             },
             {
                 "id": "1796788368243",
-                "shortId": "3Q",
+                "shortId": "67",
                 "external_ids": {
                     "ml": [
+                        "MLA4219494356",
                         "MLAU5925618433"
                     ]
                 },
@@ -12494,6 +12861,853 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria"
+            },
+            {
+                "id": "1796989835645",
+                "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+                "description": "MESA BANDEJA DE MADERA CON PATAS PLEGABLES\n\nPráctica mesa bandeja de madera natural, ideal para desayunar, merendar, trabajar o disfrutar de una comida cómodamente desde la cama o el sillón.\n\nFabricada en madera de pino, con bordes elevados para evitar que los objetos se deslicen y patas plegables que facilitan su guardado cuando no está en uso.\n\nSu diseño funcional y versátil la convierte en un accesorio ideal para el hogar.\n\nMEDIDAS:\n\nLargo: 50 cm.\n\nAncho: 30 cm.\n\nAlto total : 25 cm.\n\nAlto de los bordes: 7 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera, las vetas y tonalidades pueden presentar variaciones naturales.\n\nSin garantía",
+                "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2282184587",
+                        "MLAU5834336379"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989835645,
+                "last_modified": 1796989835645,
+                "lastPublicChangeAt": 1796989835645,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                        "images_list": [
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835104-2-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835295-3-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835515-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 20000,
+                                "cost_price": 10000,
+                                "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5834336379"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989835645,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 50,
+                        "seconds": 35,
+                        "date": "11/12/2026",
+                        "time": "08:50:35",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796989923006",
+                "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
+                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2201713179",
+                        "MLAU5570386362"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989923006,
+                "last_modified": 1796989923006,
+                "lastPublicChangeAt": 1796989923006,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "images_list": [
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 60000,
+                                "cost_price": 30000,
+                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5570386362"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989923006,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 52,
+                        "seconds": 3,
+                        "date": "11/12/2026",
+                        "time": "08:52:03",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990094746",
+                "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
+                "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
+                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Vinotecas",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA4219627174",
+                        "MLAU5925462297"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990094746,
+                "last_modified": 1796990094746,
+                "lastPublicChangeAt": 1796990094746,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "images_list": [
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 25000,
+                                "cost_price": 12500,
+                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925462297"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990094746,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 54,
+                        "seconds": 54,
+                        "date": "11/12/2026",
+                        "time": "08:54:54",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990330998",
+                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Organizadores",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2107005005"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1796990330998,
+                "last_modified": 1796990330998,
+                "lastPublicChangeAt": 1796990330998,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "images_list": [
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990330998,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 58,
+                        "seconds": 50,
+                        "date": "11/12/2026",
+                        "time": "08:58:50",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990408982",
+                "title": "Tabla De Asado Con 4 Platos Con Accesorios",
+                "description": "Tabla de asado 50cm x 27cm\n4 platos redondos de 21 cm de diametro.\nPala y atizador 57 cm.\n\nGarantía del vendedor: 30 días",
+                "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2591666548"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1796990408982,
+                "last_modified": 1796990408982,
+                "lastPublicChangeAt": 1796990408982,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                        "images_list": [
+                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2591666548-tabla-de-asado-con-4-platos-con-accesorios-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2591666548"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990408982,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 0,
+                        "seconds": 8,
+                        "date": "11/12/2026",
+                        "time": "09:00:08",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990445275",
+                "title": "Canasto Ramillero/paragüero De Mimbre Madera",
+                "description": "",
+                "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA4081253210"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990445275,
+                "last_modified": 1796990445275,
+                "lastPublicChangeAt": 1796990445275,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                        "images_list": [
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 60000,
+                                "cost_price": 30000,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4081253210-canasto-ramilleroparaguero-de-mimbre-madera-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4081253210"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990445275,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 0,
+                        "seconds": 45,
+                        "date": "11/12/2026",
+                        "time": "09:00:45",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "JK",
+                "shortId": "6Z",
+                "title": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
+                "description": "",
+                "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                        "images_list": [
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_903149-MLA119598020382_112026-F.webp",
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_662221-MLA119596991400_112026-F.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4189066460-tabla-bandeja-madera-asado-combo-6-platos-picada-marron-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 25000,
+                                "cost_price": 12500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4189066460"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 5,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990502940,
+                "last_modified": 1796990502940,
+                "lastPublicChangeAt": 1796990502940,
+                "lastPublicChangeType": "nuevo",
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990502940,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 1,
+                        "seconds": 42,
+                        "date": "11/12/2026",
+                        "time": "09:01:42",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": []
+                },
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990573326",
+                "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
+                "description": "ORGANIZADOR EXHIBIDOR DE MADERA – 4 ESTANTES\n\nPráctico y funcional organizador de madera de pino natural, ideal para exhibir y mantener ordenadas frutas, verduras, plantas, productos de almacén y artículos de uso cotidiano.\n\nSu diseño tipo escalera permite aprovechar los espacios verticales y mantener los productos visibles y al alcance de la mano. Ideal para verdulerías, comercios, cocinas, patios y espacios de guardado.\n\nCARACTERÍSTICAS Y MEDIDAS\n\nMaterial: madera de pino natural.\n\nAltura total: 120 cm.\n\nAncho: 44 cm.\n\nProfundidad de los estantes: 13, 20, 28, 38 y 40 cm, según nivel.\n\nSeparación entre estantes: 25 cm.\n\nBorde interior: 4,5 cm.\n\nBorde exterior delantero: 5 cm.\n\nVENTAJAS\n\nDiseño práctico y decorativo.\n\nEstantes con bordes para contener los productos.\n\nEstructura de madera natural.\n\nIdeal para uso comercial o doméstico.\n\nPermite organizar y exhibir productos de manera ordenada.\n\nFACTURACIÓN\n\nRealizamos factura A.\n\nIMPORTANTE: Las imágenes ambientadas son ilustrativas. El producto se entrega sin frutas, verduras ni elementos decorativos. Al ser madera natural, puede presentar variaciones propias de sus vetas y tonalidades.\n\nGarantía del vendedor: 30 días",
+                "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2282264075"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990573326,
+                "last_modified": 1796990573326,
+                "lastPublicChangeAt": 1796990573326,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                        "images_list": [
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572266-2-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572597-3-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572903-4-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990573163-5-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 45000,
+                                "cost_price": 22500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2282264075"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990573326,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 2,
+                        "seconds": 53,
+                        "date": "11/12/2026",
+                        "time": "09:02:53",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990609673",
+                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2107005005"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990609673,
+                "last_modified": 1796990609673,
+                "lastPublicChangeAt": 1796990609673,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                        "images_list": [
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609029-2-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609287-3-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609507-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 45000,
+                                "cost_price": 22500,
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990609673,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 3,
+                        "seconds": 29,
+                        "date": "11/12/2026",
+                        "time": "09:03:29",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -12515,7 +13729,7 @@ const productsData = [
         "products": [
             {
                 "id": "21",
-                "shortId": "37",
+                "shortId": "5K",
                 "title": "Vinoteca Cava Bodega Madera Mueble 5 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
@@ -12619,7 +13833,7 @@ const productsData = [
             },
             {
                 "id": "22",
-                "shortId": "3O",
+                "shortId": "5L",
                 "title": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
@@ -12757,11 +13971,16 @@ const productsData = [
                     }
                 ],
                 "views": 29,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1786260171"
+                    ]
+                }
             },
             {
                 "id": "23",
-                "shortId": "3O",
+                "shortId": "5M",
                 "title": "Vinoteca Cava Bodega Madera Mueble 13 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
@@ -12903,7 +14122,7 @@ const productsData = [
             },
             {
                 "id": "24",
-                "shortId": "2Z",
+                "shortId": "68",
                 "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
                 "image": "img/vinotecas-bodegas/17-vinos/1783741906853-imagen.webp",
@@ -13152,7 +14371,8 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "price": 25000
+                "price": 25000,
+                "shortId": "5N"
             },
             {
                 "id": "26",
@@ -13214,7 +14434,8 @@ const productsData = [
                     "carpinteria-todos",
                     "Vinotecas"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "5O"
             },
             {
                 "id": "27",
@@ -13281,7 +14502,103 @@ const productsData = [
                     "Vinotecas"
                 ],
                 "rubro": "carpinteria",
-                "price": 35000
+                "price": 35000,
+                "shortId": "5P"
+            },
+            {
+                "id": "1796990094746",
+                "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
+                "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
+                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Vinotecas",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA4219627174",
+                        "MLAU5925462297"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990094746,
+                "last_modified": 1796990094746,
+                "lastPublicChangeAt": 1796990094746,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "images_list": [
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 25000,
+                                "cost_price": 12500,
+                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925462297"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990094746,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 54,
+                        "seconds": 54,
+                        "date": "11/12/2026",
+                        "time": "08:54:54",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -13447,11 +14764,17 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 21
+                "views": 21,
+                "external_ids": {
+                    "ml": [
+                        "MLA2015388606",
+                        "MLA3799637824"
+                    ]
+                }
             },
             {
                 "id": "32",
-                "shortId": "3O",
+                "shortId": "50",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
                 "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
@@ -13649,11 +14972,16 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA2015388606"
+                    ]
+                }
             },
             {
                 "id": "4I",
-                "shortId": "3O",
+                "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
                 "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
@@ -13731,11 +15059,16 @@ const productsData = [
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2073891131"
+                    ]
+                }
             },
             {
                 "id": "33",
-                "shortId": "3O",
+                "shortId": "51",
                 "title": "Perchero 5 - Rustico",
                 "description": "Medidas:\n63 x 13 cm",
                 "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
@@ -13881,11 +15214,16 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA3651570004"
+                    ]
+                }
             },
             {
                 "id": "34",
-                "shortId": "3O",
+                "shortId": "52",
                 "title": "Perchero 3 - Rustico",
                 "description": "Medidas:\n50 x 13 cm",
                 "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
@@ -14028,7 +15366,12 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569406"
+                    ]
+                }
             },
             {
                 "id": "35",
@@ -14197,11 +15540,17 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 30000,
-                "visible": true
+                "visible": true,
+                "shortId": "53",
+                "external_ids": {
+                    "ml": [
+                        "MLA3613104286"
+                    ]
+                }
             },
             {
                 "id": "36",
-                "shortId": "3O",
+                "shortId": "54",
                 "title": "Perchero nórdico de pared x3",
                 "description": "",
                 "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
@@ -14383,7 +15732,13 @@ const productsData = [
                 "history": [],
                 "price": 24000,
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3613103496",
+                        "MLA1508779537"
+                    ]
+                }
             },
             {
                 "id": "37",
@@ -14507,7 +15862,13 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 23000
+                "price": 23000,
+                "shortId": "55",
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569262"
+                    ]
+                }
             },
             {
                 "id": "38",
@@ -14637,11 +15998,17 @@ const productsData = [
                     "Percheros"
                 ],
                 "rubro": "carpinteria",
-                "price": 24000
+                "price": 24000,
+                "shortId": "56",
+                "external_ids": {
+                    "ml": [
+                        "MLA3651569076"
+                    ]
+                }
             },
             {
                 "id": "39",
-                "shortId": "3O",
+                "shortId": "57",
                 "title": "Perchero de pared",
                 "description": "Medidas:\n3 ganchos:\n5 Ganchos:\n7 Ganchos:",
                 "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
@@ -14846,7 +16213,7 @@ const productsData = [
         "products": [
             {
                 "id": "51",
-                "shortId": "3Q",
+                "shortId": "60",
                 "title": "Baranda: Desmontable Clásica",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
                 "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
@@ -15502,11 +16869,88 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 108
+                "views": 108,
+                "external_ids": {
+                    "ml": [
+                        "MLA2102398740",
+                        "MLA932165982",
+                        "MLA1370369419",
+                        "MLA1140300239",
+                        "MLA1166496084",
+                        "MLA1511557955",
+                        "MLA1372978437",
+                        "MLA2013955994",
+                        "MLA2371339468",
+                        "MLA2371261458",
+                        "MLA2371326668",
+                        "MLA2371404684",
+                        "MLA2371249088",
+                        "MLA1389743400",
+                        "MLA2192912120",
+                        "MLA1410733170",
+                        "MLA3061034236",
+                        "MLA1145502854",
+                        "MLA3305880432",
+                        "MLA2228633190",
+                        "MLA2397613594",
+                        "MLA1835285435",
+                        "MLA2200208226",
+                        "MLA3305880228",
+                        "MLA3306236906",
+                        "MLA3305879938",
+                        "MLA1835272555",
+                        "MLA1835042817",
+                        "MLA3305854502",
+                        "MLA3305981250",
+                        "MLA3306237220",
+                        "MLA1835030023",
+                        "MLA3305880430",
+                        "MLA1420462902",
+                        "MLA1407396288",
+                        "MLA1378663411",
+                        "MLA1137924749",
+                        "MLA2200182514",
+                        "MLA1533251263",
+                        "MLA1533263937",
+                        "MLA3305980340",
+                        "MLA1835042815",
+                        "MLA3306236696",
+                        "MLA1835042813",
+                        "MLA3306237222",
+                        "MLA1835259765",
+                        "MLA3306236904",
+                        "MLA1835068555",
+                        "MLA1835068557",
+                        "MLA1835272557",
+                        "MLA3305855058",
+                        "MLA3305880776",
+                        "MLA3305880778",
+                        "MLA1835068553",
+                        "MLA1835285425",
+                        "MLA1835285433",
+                        "MLA1508659715",
+                        "MLA1835272559",
+                        "MLA1835285429",
+                        "MLA1835311115",
+                        "MLA1835068559",
+                        "MLA1835259759",
+                        "MLA1835259761",
+                        "MLA1835259763",
+                        "MLA1835272561",
+                        "MLA1835272563",
+                        "MLA1835285427",
+                        "MLA1835285431",
+                        "MLA1835285437",
+                        "MLA1835311113",
+                        "MLA1835311117",
+                        "MLA1835311119",
+                        "MLA1341356822"
+                    ]
+                }
             },
             {
                 "id": "52",
-                "shortId": "3S",
+                "shortId": "61",
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
                 "image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
@@ -16092,11 +17536,21 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "visible": true,
-                "views": 19
+                "views": 19,
+                "external_ids": {
+                    "ml": [
+                        "MLA1539322017",
+                        "MLA1467804894",
+                        "MLA2200131528",
+                        "MLA1178907107",
+                        "MLA2382115140",
+                        "MLA1539346903"
+                    ]
+                }
             },
             {
                 "id": "53",
-                "shortId": "3K",
+                "shortId": "64",
                 "title": "Baranda: Desmontable Clásica - Triple",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.",
                 "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
@@ -16379,11 +17833,19 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "views": 8
+                "views": 8,
+                "external_ids": {
+                    "ml": [
+                        "MLA2639109142",
+                        "MLA1393165069",
+                        "MLA1168350423",
+                        "MLA1741233007"
+                    ]
+                }
             },
             {
                 "id": "54",
-                "shortId": "3L",
+                "shortId": "69",
                 "title": "Baranda: Para camas Sommier",
                 "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
                 "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
@@ -16880,7 +18342,22 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1545790215",
+                        "MLA1230906965",
+                        "MLA1508195513",
+                        "MLA1184758938",
+                        "MLA2277798420",
+                        "MLA2225815826",
+                        "MLA2277988838",
+                        "MLA2277798442",
+                        "MLA2277685204",
+                        "MLA1516468901",
+                        "MLA2792477832"
+                    ]
+                }
             },
             {
                 "id": "55",
@@ -17184,7 +18661,7 @@ const productsData = [
             },
             {
                 "id": "56",
-                "shortId": "3K",
+                "shortId": "65",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
                 "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
@@ -17420,7 +18897,14 @@ const productsData = [
                     "Barandas"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "3Z",
+                "external_ids": {
+                    "ml": [
+                        "MLA1241768126",
+                        "MLA1127872608"
+                    ]
+                }
             },
             {
                 "id": "58",
@@ -17618,7 +19102,8 @@ const productsData = [
                     "Barandas"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "40"
             }
         ]
     },
@@ -17643,6 +19128,7 @@ const productsData = [
                 ],
                 "external_ids": {
                     "ml": [
+                        "MLA2138418381",
                         "MLAU5309079417"
                     ]
                 },
@@ -17681,11 +19167,12 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 1
+                "views": 1,
+                "shortId": "3W"
             },
             {
                 "id": "1792123134173",
-                "shortId": "3K",
+                "shortId": "6A",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
                 "description": "PIZARRA  DE MADERA – 100 x 45 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\n\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 100 cm\nAncho: 45 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nLas imagenes son ilustrativas.\n\nSin garantía",
                 "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
@@ -17758,7 +19245,12 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "price": 31000,
-                "views": 6
+                "views": 6,
+                "external_ids": {
+                    "ml": [
+                        "MLA2088113837"
+                    ]
+                }
             },
             {
                 "id": "1792154576619",
@@ -17831,7 +19323,12 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "price": 28000,
-                "views": 3
+                "views": 3,
+                "external_ids": {
+                    "ml": [
+                        "MLA4081617266"
+                    ]
+                }
             },
             {
                 "id": "S3",
@@ -17906,11 +19403,16 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 25000,
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA4081522126"
+                    ]
+                }
             },
             {
                 "id": "1792887338334",
-                "shortId": "3R",
+                "shortId": "6B",
                 "title": "Pizarra Pizarron Para Colgar X3",
                 "description": "Publicación importada desde Mercado Libre (MLA3946726502).",
                 "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
@@ -17987,7 +19489,12 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 23000,
                 "views": 4,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3946726502"
+                    ]
+                }
             }
         ]
     },
@@ -18178,7 +19685,7 @@ const productsData = [
             },
             {
                 "id": "A1",
-                "shortId": "3Q",
+                "shortId": "6C",
                 "title": "Steps / Cajones / Profesionales",
                 "description": "Escalón de madera multiusos para ejercicios y más",
                 "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
@@ -18304,11 +19811,18 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "views": 10,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2642214640",
+                        "MLA1726571267",
+                        "MLA3118878616"
+                    ]
+                }
             },
             {
                 "id": "A2",
-                "shortId": "3Q",
+                "shortId": "6D",
                 "title": "Steps / Cajones (30 cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
@@ -18487,7 +20001,7 @@ const productsData = [
             },
             {
                 "id": "A3",
-                "shortId": "3Q",
+                "shortId": "6E",
                 "title": "Steps / Cajones (40 cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
@@ -18697,11 +20211,19 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2188770122",
+                        "MLA1512989387",
+                        "MLA1512885451",
+                        "MLA1539760471"
+                    ]
+                }
             },
             {
                 "id": "A4",
-                "shortId": "3Q",
+                "shortId": "4M",
                 "title": "Steps / Cajones (50cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
@@ -18982,7 +20504,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "subcategoria": "fitness",
-                "visible": true
+                "visible": true,
+                "shortId": "6F"
             },
             {
                 "id": "1792887338332",
@@ -19054,7 +20577,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "subcategoria": "fitness",
-                "visible": true
+                "visible": true,
+                "shortId": "6G"
             },
             {
                 "id": "J8",
@@ -19109,7 +20633,7 @@ const productsData = [
         "products": [
             {
                 "id": "42",
-                "shortId": "3Q",
+                "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
                 "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
@@ -19267,11 +20791,16 @@ const productsData = [
                 "views": 11,
                 "order": 0,
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1511558959"
+                    ]
+                }
             },
             {
                 "id": "1794021715927",
-                "shortId": "3O",
+                "shortId": "66",
                 "title": "Organizador  Estante De Baño/cocina Pino",
                 "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
                 "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
@@ -19406,11 +20935,16 @@ const productsData = [
                     "Organizadores"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA4171037596"
+                    ]
+                }
             },
             {
                 "id": "45",
-                "shortId": "3E",
+                "shortId": "6H",
                 "title": "Exhibidor Organizador 3 Estantes De Madera",
                 "description": "",
                 "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
@@ -19528,11 +21062,16 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2124213415"
+                    ]
+                }
             },
             {
                 "id": "9K",
-                "shortId": "3E",
+                "shortId": "6I",
                 "title": "Exhibidor Organizador 4 Estantes De Madera",
                 "description": "",
                 "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
@@ -19612,11 +21151,16 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 26,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3941252298"
+                    ]
+                }
             },
             {
                 "id": "49",
-                "shortId": "3K",
+                "shortId": "6J",
                 "title": "Organizador Tribuna X3",
                 "description": "Fanales, bandejas y complementos artesanales únicos.",
                 "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
@@ -19733,7 +21277,7 @@ const productsData = [
             },
             {
                 "id": "1792887338354",
-                "shortId": "3O",
+                "shortId": "6K",
                 "title": "4 Maceteros Canasta Organizadores En Junco",
                 "description": "Publicación importada desde Mercado Libre (MLA4087248102).",
                 "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
@@ -19930,7 +21474,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 10,
-                "visible": true
+                "visible": true,
+                "shortId": "43"
             },
             {
                 "id": "J1",
@@ -20029,7 +21574,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 11,
-                "visible": true
+                "visible": true,
+                "shortId": "44"
             },
             {
                 "id": "J2",
@@ -20127,7 +21673,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 12,
-                "visible": true
+                "visible": true,
+                "shortId": "45"
             },
             {
                 "id": "48",
@@ -20262,7 +21809,7 @@ const productsData = [
             },
             {
                 "id": "46",
-                "shortId": "3K",
+                "shortId": "6L",
                 "title": "Mueble Multifunción - Estilo Nórdico",
                 "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
                 "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
@@ -20383,7 +21930,99 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2461129114"
+                    ]
+                }
+            },
+            {
+                "id": "1796990330998",
+                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Organizadores",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2107005005"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1796990330998,
+                "last_modified": 1796990330998,
+                "lastPublicChangeAt": 1796990330998,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "images_list": [
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990330998,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 58,
+                        "seconds": 50,
+                        "date": "11/12/2026",
+                        "time": "08:58:50",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -20608,7 +22247,7 @@ const productsData = [
             },
             {
                 "id": "68",
-                "shortId": "31",
+                "shortId": "5Q",
                 "title": "Escritorios y Mesas",
                 "description": "Tableros de pino macizo de gran formato, cepillados y pulidos a mano. Ideales para armar escritorios, mesas de comedor, mesadas o escritorios home office.",
                 "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
@@ -20721,7 +22360,7 @@ const productsData = [
             },
             {
                 "id": "93",
-                "shortId": "31",
+                "shortId": "5R",
                 "title": "Placa de Pino Alistonada 124 × 244 cm (18 mm)",
                 "description": "Tablero entero de pino macizo alistonado de primera calidad, secado a horno, cepillado y calibrado. Dimensiones estándar de 124 × 244 cm en 18 mm de espesor. Ideal para carpintería general, tapas de mesas, frentes de placard, estanterías y muebles a medida. Venta por placa cerrada.",
                 "image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
@@ -20791,7 +22430,7 @@ const productsData = [
             },
             {
                 "id": "94",
-                "shortId": "31",
+                "shortId": "5S",
                 "title": "Placa Fenólico Industrial 124 × 244 cm (1 Cara Buena / Pino 18 mm)",
                 "description": "Tablero fenólico multilaminado industrial con 1 cara buena en madera de pino, espesor 18 mm y medidas estándar de 124 × 244 cm. Gran resistencia estructural, estabilidad dimensional y excelente terminación para encofrados vistos, entrepisos, mobiliario rústico, obradores o revestimientos. Venta por placa cerrada.",
                 "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
@@ -20928,11 +22567,17 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2036647219"
+                    ]
+                }
             },
             {
                 "id": "42",
-                "shortId": "3Q",
+                "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
                 "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
@@ -21085,11 +22730,16 @@ const productsData = [
                 ],
                 "views": 11,
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1511558959"
+                    ]
+                }
             },
             {
                 "id": "7C",
-                "shortId": "3K",
+                "shortId": "6M",
                 "title": "Repisa-estante de pared con toallero",
                 "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
                 "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
@@ -21172,7 +22822,12 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 3
+                "views": 3,
+                "external_ids": {
+                    "ml": [
+                        "MLA2073887919"
+                    ]
+                }
             },
             {
                 "id": "4E",
@@ -21536,11 +23191,25 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA1493678535",
+                        "MLA1422364710",
+                        "MLA2149399578",
+                        "MLA2151042000",
+                        "MLA2151722386",
+                        "MLA1422199184",
+                        "MLA2149386462",
+                        "MLA2149399932",
+                        "MLA879117338",
+                        "MLA1507820713"
+                    ]
+                }
             },
             {
                 "id": "63",
-                "shortId": "3N",
+                "shortId": "4K",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
@@ -21836,7 +23505,7 @@ const productsData = [
             },
             {
                 "id": "62",
-                "shortId": "3N",
+                "shortId": "4J",
                 "title": "Estantes x3 Hexagonales",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes/hexagonales/hexagonales.webp",
@@ -22015,7 +23684,7 @@ const productsData = [
             },
             {
                 "id": "65",
-                "shortId": "3N",
+                "shortId": "4L",
                 "title": "Estante Cuadrado Combo X3un",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
@@ -22171,7 +23840,12 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3951482074"
+                    ]
+                }
             },
             {
                 "id": "48",
@@ -22357,11 +24031,16 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1248080101)"
                     }
                 ],
-                "views": 1
+                "views": 1,
+                "external_ids": {
+                    "ml": [
+                        "MLA1248080101"
+                    ]
+                }
             },
             {
                 "id": "1792887338330",
-                "shortId": "3S",
+                "shortId": "5T",
                 "title": "Mensula De Madera -  La Tarima (30 X 30 Cm) Nordico",
                 "description": "Publicación importada desde Mercado Libre (MLA1377475740).",
                 "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
@@ -22411,11 +24090,17 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1377475740)"
                     }
                 ],
-                "views": 0
+                "views": 0,
+                "external_ids": {
+                    "ml": [
+                        "MLA1377475740",
+                        "MLA907849303"
+                    ]
+                }
             },
             {
                 "id": "1792887338340",
-                "shortId": "3S",
+                "shortId": "5U",
                 "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
                 "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
@@ -22467,7 +24152,12 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA3345915146)"
                     }
                 ],
-                "views": 0
+                "views": 0,
+                "external_ids": {
+                    "ml": [
+                        "MLA3345915146"
+                    ]
+                }
             },
             {
                 "id": "4B",
@@ -22715,7 +24405,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Estantes",
-                "visible": true
+                "visible": true,
+                "shortId": "4Y"
             },
             {
                 "id": "4C",
@@ -22879,7 +24570,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Estantes",
-                "visible": true
+                "visible": true,
+                "shortId": "4Z"
             }
         ]
     },
@@ -22983,7 +24675,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "47"
             },
             {
                 "id": "72",
@@ -23078,7 +24771,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "48"
             },
             {
                 "id": "73",
@@ -23187,7 +24881,13 @@ const productsData = [
                     "cunas-madera-pino"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "49",
+                "external_ids": {
+                    "ml": [
+                        "MLA4000621786"
+                    ]
+                }
             },
             {
                 "id": "74",
@@ -23291,7 +24991,8 @@ const productsData = [
                     "cunas-madera-pino"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4A"
             },
             {
                 "id": "75",
@@ -23385,7 +25086,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4B"
             },
             {
                 "id": "76",
@@ -23479,7 +25181,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4C"
             },
             {
                 "id": "77",
@@ -23573,7 +25276,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4D"
             },
             {
                 "id": "78",
@@ -23667,7 +25371,8 @@ const productsData = [
                     "carpinteria-todos",
                     "cunas-madera-pino"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4E"
             }
         ]
     },
@@ -23747,11 +25452,16 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 21,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2126240401"
+                    ]
+                }
             },
             {
                 "id": "1793239693996",
-                "shortId": "3O",
+                "shortId": "6N",
                 "title": "Mesa Mesita De Luz Alta  Economica Pino 2 Cajones",
                 "description": "MESA AUXILIAR DE MADERA – IDEAL PARA LIVING O DORMITORIO\n\nPráctica y funcional mesa auxiliar de madera, ideal para colocar junto al sillón o la cama. Su diseño combina cajones frontales y un espacio de guardado inferior abierto, ofreciendo una solución práctica para organizar tus objetos y aprovechar mejor los espacios.\n\nSu estilo natural permite combinarla con diferentes ambientes y estilos de decoración.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural.\n\nDiseño con cajones frontales y estante inferior abierto.\n\nIdeal para living, dormitorio o espacios reducidos.\n\nTerminación en madera natural.\n\nMEDIDAS\n\nAlto: 75 cm.\n\nAncho: 30 cm.\n\nProfundidad: 23 cm.\n\n\nRealizamos factura A.\n\nIMPORTANTE\n\nLas imágenes son ilustrativas y tienen como finalidad mostrar el producto en un ambiente decorado. Al tratarse de madera natural, las vetas, los nudos y las tonalidades pueden variar de una pieza a otra.\n\nAntes de realizar la compra, verificá las medidas para asegurarte de que el producto se adapte al espacio donde querés colocarlo.\n\nSin garantía",
                 "image": "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
@@ -23817,7 +25527,12 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA4132591668"
+                    ]
+                }
             },
             {
                 "id": "F2",
@@ -23857,7 +25572,8 @@ const productsData = [
                     "Hogar"
                 ],
                 "rubro": "carpinteria",
-                "order": 2
+                "order": 2,
+                "shortId": "4O"
             },
             {
                 "id": "91",
@@ -23995,7 +25711,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 3,
-                "visible": true
+                "visible": true,
+                "shortId": "4G"
             },
             {
                 "id": "41",
@@ -24093,7 +25810,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 4,
-                "visible": true
+                "visible": true,
+                "shortId": "43"
             },
             {
                 "id": "J1",
@@ -24191,7 +25909,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 5,
-                "visible": true
+                "visible": true,
+                "shortId": "44"
             },
             {
                 "id": "J2",
@@ -24288,7 +26007,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 6,
-                "visible": true
+                "visible": true,
+                "shortId": "45"
             },
             {
                 "id": "81",
@@ -24328,7 +26048,8 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "order": 7
+                "order": 7,
+                "shortId": "46"
             },
             {
                 "id": "79",
@@ -24441,13 +26162,20 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "camas-madera-pino",
-                "order": 8
+                "order": 8,
+                "shortId": "4N",
+                "external_ids": {
+                    "ml": [
+                        "MLA3799590602"
+                    ]
+                }
             },
             {
                 "id": "1796788368243",
-                "shortId": "3Q",
+                "shortId": "67",
                 "external_ids": {
                     "ml": [
+                        "MLA4219494356",
                         "MLAU5925618433"
                     ]
                 },
@@ -24579,6 +26307,102 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796989923006",
+                "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
+                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2201713179",
+                        "MLAU5570386362"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989923006,
+                "last_modified": 1796989923006,
+                "lastPublicChangeAt": 1796989923006,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "images_list": [
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 60000,
+                                "cost_price": 30000,
+                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5570386362"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989923006,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 52,
+                        "seconds": 3,
+                        "date": "11/12/2026",
+                        "time": "08:52:03",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
                 "rubro": "carpinteria"
             }
         ]
@@ -24719,7 +26543,8 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4G"
             },
             {
                 "id": "92",
@@ -24786,7 +26611,8 @@ const productsData = [
                 ],
                 "primaryCatId": "muebles",
                 "rubro": "carpinteria",
-                "last_modified": 1795719905445
+                "last_modified": 1795719905445,
+                "shortId": "4H"
             },
             {
                 "id": "4D",
@@ -24846,11 +26672,17 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4F",
+                "external_ids": {
+                    "ml": [
+                        "MLA2174908960"
+                    ]
+                }
             },
             {
                 "id": "4G",
-                "shortId": "3Q",
+                "shortId": "6O",
                 "title": "Banco Banquito Escalera Niños Infantil",
                 "description": "Altura máxima: 20 cm\nProfundidad: 30 cm\nDiámetro: 24 cm\nAncho: 23 cm",
                 "image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
@@ -24917,11 +26749,16 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2174447176"
+                    ]
+                }
             },
             {
                 "id": "1793485821041",
-                "shortId": "3R",
+                "shortId": "6P",
                 "title": "Banco Banquito Escalera",
                 "description": "Banquito Escalera Infantil de 2 Escalones – Madera de Pino\n\nPráctico banquito escalera fabricado en madera de pino, ideal para ayudar a los niños a alcanzar el lavamanos, mesadas y otros lugares de uso cotidiano.\n\nSu diseño de 2 escalones brinda una mayor altura de apoyo y es ideal para acompañar a los más pequeños en sus actividades diarias.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n2 escalones.\nAltura total: 29 cm.\nAncho: 35 cm.\nProfundidad: 32 cm.\nAltura del escalón inferior: 15 cm.\nDiseño firme y práctico.\nTerminación en madera natural.\n\nEl producto se entrega en madera de pino natural, tal como se indica en la publicación.\n\nIdeal para baño, cocina, dormitorio y otros espacios del hogar.\n\nLink del mismo modelo pero mas chico : https://www.mercadolibre.com.ar/banco-banquito-escalera-ninos-infantil/up/MLAU3294874194?pdp_filters=item_id:MLA2174447176\n\nGarantía del vendedor: 30 días",
                 "image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
@@ -24989,7 +26826,12 @@ const productsData = [
                 "visible": true,
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 5
+                "views": 5,
+                "external_ids": {
+                    "ml": [
+                        "MLA4005819732"
+                    ]
+                }
             }
         ]
     },
@@ -25073,7 +26915,13 @@ const productsData = [
                 "rubro": "carpinteria",
                 "order": 0,
                 "price": 35000,
-                "visible": true
+                "visible": true,
+                "shortId": "5I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2278051678"
+                    ]
+                }
             },
             {
                 "id": "C2",
@@ -25200,7 +27048,7 @@ const productsData = [
             },
             {
                 "id": "B4",
-                "shortId": "3N",
+                "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
                 "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
@@ -25261,11 +27109,16 @@ const productsData = [
                 "history": [],
                 "order": 2,
                 "views": 11,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1998800625"
+                    ]
+                }
             },
             {
                 "id": "4I",
-                "shortId": "3O",
+                "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
                 "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
@@ -25342,7 +27195,12 @@ const productsData = [
                 "primaryCatId": "Juguetes",
                 "history": [],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2073891131"
+                    ]
+                }
             },
             {
                 "id": "4A",
@@ -25435,7 +27293,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 4,
-                "visible": true
+                "visible": true,
+                "shortId": "42",
+                "external_ids": {
+                    "ml": [
+                        "MLA1590370469"
+                    ]
+                }
             },
             {
                 "id": "4E",
@@ -25799,7 +27663,21 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15
+                "views": 15,
+                "external_ids": {
+                    "ml": [
+                        "MLA1493678535",
+                        "MLA1422364710",
+                        "MLA2149399578",
+                        "MLA2151042000",
+                        "MLA2151722386",
+                        "MLA1422199184",
+                        "MLA2149386462",
+                        "MLA2149399932",
+                        "MLA879117338",
+                        "MLA1507820713"
+                    ]
+                }
             },
             {
                 "id": "4H",
@@ -25861,7 +27739,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 6,
-                "visible": true
+                "visible": true,
+                "shortId": "4I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2036647219"
+                    ]
+                }
             },
             {
                 "id": "7D",
@@ -25929,7 +27813,12 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 7,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3951482074"
+                    ]
+                }
             },
             {
                 "id": "B5",
@@ -25983,7 +27872,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 8,
-                "visible": true
+                "visible": true,
+                "shortId": "5G"
             },
             {
                 "id": "B1",
@@ -26078,7 +27968,8 @@ const productsData = [
                 "rubro": "carpinteria",
                 "order": 9,
                 "price": 18000,
-                "visible": true
+                "visible": true,
+                "shortId": "5E"
             },
             {
                 "id": "81",
@@ -26118,7 +28009,8 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "order": 10
+                "order": 10,
+                "shortId": "46"
             },
             {
                 "id": "D4",
@@ -26388,7 +28280,8 @@ const productsData = [
                     "Mesas-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 11
+                "order": 11,
+                "shortId": "4W"
             },
             {
                 "id": "B6",
@@ -26442,7 +28335,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 12,
-                "visible": true
+                "visible": true,
+                "shortId": "5H"
             },
             {
                 "id": "C3",
@@ -26555,7 +28449,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "category": "Juguetes",
-                "order": 13
+                "order": 13,
+                "shortId": "5J",
+                "external_ids": {
+                    "ml": [
+                        "MLA3596352006"
+                    ]
+                }
             },
             {
                 "id": "28",
@@ -26650,7 +28550,7 @@ const productsData = [
             },
             {
                 "id": "EG",
-                "shortId": "3L",
+                "shortId": "62",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Azul",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
                 "image": "https://http2.mlstatic.com/D_NQ_NP_2X_856066-MLA121313462337_112026-F.webp",
@@ -26741,7 +28641,7 @@ const productsData = [
             },
             {
                 "id": "EH",
-                "shortId": "3M",
+                "shortId": "63",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
                 "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
@@ -26910,11 +28810,17 @@ const productsData = [
                 "rubro": "carpinteria",
                 "order": 0,
                 "price": 35000,
-                "visible": true
+                "visible": true,
+                "shortId": "5I",
+                "external_ids": {
+                    "ml": [
+                        "MLA2278051678"
+                    ]
+                }
             },
             {
                 "id": "B4",
-                "shortId": "3N",
+                "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
                 "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
@@ -26974,7 +28880,12 @@ const productsData = [
                 "history": [],
                 "order": 1,
                 "views": 11,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1998800625"
+                    ]
+                }
             },
             {
                 "id": "B5",
@@ -27027,7 +28938,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 2,
-                "visible": true
+                "visible": true,
+                "shortId": "5G"
             },
             {
                 "id": "B6",
@@ -27080,7 +28992,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 3,
-                "visible": true
+                "visible": true,
+                "shortId": "5H"
             },
             {
                 "id": "28",
@@ -27230,7 +29143,8 @@ const productsData = [
                     "jardin-patio",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4U"
             },
             {
                 "id": "D3",
@@ -27280,7 +29194,13 @@ const productsData = [
                     "jardin-patio",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4V",
+                "external_ids": {
+                    "ml": [
+                        "MLA2083657243"
+                    ]
+                }
             },
             {
                 "id": "D4",
@@ -27541,7 +29461,8 @@ const productsData = [
                     "Juguetes",
                     "Mesas-madera"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4W"
             },
             {
                 "id": "D6",
@@ -27582,11 +29503,12 @@ const productsData = [
                     "Mesas-madera",
                     "Hogar"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "4X"
             },
             {
                 "id": "1792887338348",
-                "shortId": "3O",
+                "shortId": "5Z",
                 "title": "Mesa Plegable Madera Pino Redonda",
                 "description": "Publicación importada desde Mercado Libre (MLA2083657243).",
                 "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
@@ -27664,7 +29586,7 @@ const productsData = [
             },
             {
                 "id": "1792887338350",
-                "shortId": "3O",
+                "shortId": "5Y",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
                 "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
@@ -27913,13 +29835,22 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 26
+                "views": 26,
+                "external_ids": {
+                    "ml": [
+                        "MLA3936801982",
+                        "MLA2073922617",
+                        "MLA3936714566",
+                        "MLA2074250953"
+                    ]
+                }
             },
             {
                 "id": "1796788368243",
-                "shortId": "3Q",
+                "shortId": "67",
                 "external_ids": {
                     "ml": [
+                        "MLA4219494356",
                         "MLAU5925618433"
                     ]
                 },
@@ -28064,7 +29995,7 @@ const productsData = [
         "products": [
             {
                 "id": "E3",
-                "shortId": "3L",
+                "shortId": "6Q",
                 "title": "Macetas colgante de eucalipto",
                 "description": "Porta maceta colgante de madera. Funciona y decora cualquier ambiente de tu casa.\n\nCalidad Artesanal: Hechos a mano con dedicación y cuidado en cada detalle, asegurando un producto firme y diseñado para durar.\n\nMedidas: Externas: 26 x 26 x 11 cm\n\nInternas: 17 x 17 cm (ideal para macetas de esa medida)\n\nMaterial: Madera eucalipto de primera (ya está seco).",
                 "image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
@@ -28186,11 +30117,16 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "views": 13,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1791659295"
+                    ]
+                }
             },
             {
                 "id": "1792887338335",
-                "shortId": "3Q",
+                "shortId": "5W",
                 "title": "Fanal Madera Pino Por Tres Unidades",
                 "description": "Publicación importada desde Mercado Libre (MLA2164674452).",
                 "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
@@ -28266,7 +30202,13 @@ const productsData = [
                 ],
                 "views": 4,
                 "order": 1,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA2164674452",
+                        "MLA1515072551"
+                    ]
+                }
             },
             {
                 "id": "D2",
@@ -28318,11 +30260,12 @@ const productsData = [
                     "Hogar"
                 ],
                 "rubro": "carpinteria",
-                "order": 2
+                "order": 2,
+                "shortId": "4U"
             },
             {
                 "id": "1792887338351",
-                "shortId": "3Q",
+                "shortId": "5V",
                 "title": "Mesa De Madera Plegable Jardín Camping",
                 "description": "Publicación importada desde Mercado Libre (MLA3946285696).",
                 "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
@@ -28402,7 +30345,7 @@ const productsData = [
             },
             {
                 "id": "1792887338342",
-                "shortId": "3Q",
+                "shortId": "5X",
                 "title": "Mesa  Plegable Playera Jardín (2 Modelos)",
                 "description": "Publicación importada desde Mercado Libre (MLA1475679709).",
                 "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
@@ -28529,7 +30472,13 @@ const productsData = [
                     "Hogar"
                 ],
                 "rubro": "carpinteria",
-                "order": 5
+                "order": 5,
+                "shortId": "4V",
+                "external_ids": {
+                    "ml": [
+                        "MLA2083657243"
+                    ]
+                }
             },
             {
                 "id": "E5",
@@ -28641,7 +30590,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 6,
-                "visible": true
+                "visible": true,
+                "shortId": "4T"
             },
             {
                 "id": "E1",
@@ -28915,7 +30865,16 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 7,
-                "visible": true
+                "visible": true,
+                "shortId": "4R",
+                "external_ids": {
+                    "ml": [
+                        "MLA2413115814",
+                        "MLA2416052694",
+                        "MLA2416026574",
+                        "MLA2813675242"
+                    ]
+                }
             },
             {
                 "id": "E2",
@@ -29258,7 +31217,21 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 8,
-                "visible": true
+                "visible": true,
+                "shortId": "4S",
+                "external_ids": {
+                    "ml": [
+                        "MLA1483178333",
+                        "MLA2415999608",
+                        "MLA2169149306",
+                        "MLA2308177372",
+                        "MLA2416155916",
+                        "MLA2416156026",
+                        "MLA2399572790",
+                        "MLA2416155670",
+                        "MLA2415986866"
+                    ]
+                }
             },
             {
                 "id": "1792887338333",
@@ -29329,11 +31302,12 @@ const productsData = [
                 "rubro": "carpinteria",
                 "subcategoria": "decks-macetas",
                 "order": 9,
-                "visible": true
+                "visible": true,
+                "shortId": "6R"
             },
             {
                 "id": "1792887338338",
-                "shortId": "3L",
+                "shortId": "6S",
                 "title": "Deck Base Macetas Madera (50 X 20 Cm)",
                 "description": "Publicación importada desde Mercado Libre (MLA2149413391).",
                 "image": "img/jardn-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
@@ -29414,7 +31388,7 @@ const productsData = [
             },
             {
                 "id": "1792887338345",
-                "shortId": "3L",
+                "shortId": "6T",
                 "title": "Deck Base Macetas Madera (80 X 40 Cm)",
                 "description": "Publicación importada desde Mercado Libre (MLA3941452422).",
                 "image": "img/jardn-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
@@ -29615,7 +31589,13 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "5A",
+                "external_ids": {
+                    "ml": [
+                        "MLA3608096788"
+                    ]
+                }
             },
             {
                 "id": "G2",
@@ -29708,11 +31688,12 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "5B"
             },
             {
                 "id": "G3",
-                "shortId": "3M",
+                "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
                 "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
@@ -29878,7 +31859,12 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18
+                "views": 18,
+                "external_ids": {
+                    "ml": [
+                        "MLA3596352192"
+                    ]
+                }
             },
             {
                 "id": "1792887338352",
@@ -29951,7 +31937,8 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "subcategoria": "platos-asado",
-                "visible": true
+                "visible": true,
+                "shortId": "6U"
             }
         ]
     },
@@ -30017,7 +32004,13 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1796697430858
+                "last_modified": 1796697430858,
+                "shortId": "3X",
+                "external_ids": {
+                    "ml": [
+                        "MLA2268632069"
+                    ]
+                }
             },
             {
                 "id": "1794021585691",
@@ -30071,11 +32064,17 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1796697430858
+                "last_modified": 1796697430858,
+                "shortId": "3Y",
+                "external_ids": {
+                    "ml": [
+                        "MLA2268489155"
+                    ]
+                }
             },
             {
                 "id": "42",
-                "shortId": "3Q",
+                "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
                 "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
@@ -30228,11 +32227,16 @@ const productsData = [
                 ],
                 "views": 11,
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA1511558959"
+                    ]
+                }
             },
             {
                 "id": "44",
-                "shortId": "3N",
+                "shortId": "6V",
                 "title": "Organizador Verdulero Frutero Pino 2 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
                 "image": "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
@@ -30428,11 +32432,17 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "42",
+                "external_ids": {
+                    "ml": [
+                        "MLA1590370469"
+                    ]
+                }
             },
             {
                 "id": "JC",
-                "shortId": "3D",
+                "shortId": "6W",
                 "title": "Porta Rollo De Cocina Con Base Madera",
                 "description": "Lo que tenés que saber de este producto\nLa base mide 12cm.\nHecho de: pino.",
                 "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
@@ -30499,7 +32509,12 @@ const productsData = [
                 "rubro": "carpinteria",
                 "price": 0,
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "external_ids": {
+                    "ml": [
+                        "MLA3995248568"
+                    ]
+                }
             },
             {
                 "id": "G8",
@@ -30634,7 +32649,15 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "4P",
+                "external_ids": {
+                    "ml": [
+                        "MLA3927660378",
+                        "MLA2073267325",
+                        "MLA3927660894"
+                    ]
+                }
             },
             {
                 "id": "G9",
@@ -30716,7 +32739,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 17500,
-                "visible": true
+                "visible": true,
+                "shortId": "4Q",
+                "external_ids": {
+                    "ml": [
+                        "MLA3926974000"
+                    ]
+                }
             },
             {
                 "id": "G1",
@@ -30830,7 +32859,13 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "5A",
+                "external_ids": {
+                    "ml": [
+                        "MLA3608096788"
+                    ]
+                }
             },
             {
                 "id": "G2",
@@ -30923,11 +32958,12 @@ const productsData = [
                     "productos-algarrobo",
                     "bazar-cocina"
                 ],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "5B"
             },
             {
                 "id": "G3",
-                "shortId": "3M",
+                "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
                 "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
@@ -31093,7 +33129,12 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18
+                "views": 18,
+                "external_ids": {
+                    "ml": [
+                        "MLA3596352192"
+                    ]
+                }
             },
             {
                 "id": "25",
@@ -31203,7 +33244,855 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "rubro": "carpinteria",
-                "price": 25000
+                "price": 25000,
+                "shortId": "5N"
+            },
+            {
+                "id": "1796989835645",
+                "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+                "description": "MESA BANDEJA DE MADERA CON PATAS PLEGABLES\n\nPráctica mesa bandeja de madera natural, ideal para desayunar, merendar, trabajar o disfrutar de una comida cómodamente desde la cama o el sillón.\n\nFabricada en madera de pino, con bordes elevados para evitar que los objetos se deslicen y patas plegables que facilitan su guardado cuando no está en uso.\n\nSu diseño funcional y versátil la convierte en un accesorio ideal para el hogar.\n\nMEDIDAS:\n\nLargo: 50 cm.\n\nAncho: 30 cm.\n\nAlto total : 25 cm.\n\nAlto de los bordes: 7 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera, las vetas y tonalidades pueden presentar variaciones naturales.\n\nSin garantía",
+                "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2282184587",
+                        "MLAU5834336379"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989835645,
+                "last_modified": 1796989835645,
+                "lastPublicChangeAt": 1796989835645,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                        "images_list": [
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835104-2-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835295-3-imagen.webp",
+                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835515-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 20000,
+                                "cost_price": 10000,
+                                "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5834336379"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989835645,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 50,
+                        "seconds": 35,
+                        "date": "11/12/2026",
+                        "time": "08:50:35",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796989923006",
+                "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
+                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2201713179",
+                        "MLAU5570386362"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989923006,
+                "last_modified": 1796989923006,
+                "lastPublicChangeAt": 1796989923006,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "images_list": [
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 60000,
+                                "cost_price": 30000,
+                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5570386362"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989923006,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 52,
+                        "seconds": 3,
+                        "date": "11/12/2026",
+                        "time": "08:52:03",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990094746",
+                "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
+                "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
+                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Vinotecas",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA4219627174",
+                        "MLAU5925462297"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990094746,
+                "last_modified": 1796990094746,
+                "lastPublicChangeAt": 1796990094746,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "images_list": [
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 25000,
+                                "cost_price": 12500,
+                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU5925462297"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990094746,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 54,
+                        "seconds": 54,
+                        "date": "11/12/2026",
+                        "time": "08:54:54",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990330998",
+                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "Organizadores",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2107005005"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1796990330998,
+                "last_modified": 1796990330998,
+                "lastPublicChangeAt": 1796990330998,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "images_list": [
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 32999,
+                                "cost_price": 16500,
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990330998,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 58,
+                        "seconds": 50,
+                        "date": "11/12/2026",
+                        "time": "08:58:50",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990408982",
+                "title": "Tabla De Asado Con 4 Platos Con Accesorios",
+                "description": "Tabla de asado 50cm x 27cm\n4 platos redondos de 21 cm de diametro.\nPala y atizador 57 cm.\n\nGarantía del vendedor: 30 días",
+                "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2591666548"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1796990408982,
+                "last_modified": 1796990408982,
+                "lastPublicChangeAt": 1796990408982,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                        "images_list": [
+                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2591666548-tabla-de-asado-con-4-platos-con-accesorios-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2591666548"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990408982,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 0,
+                        "seconds": 8,
+                        "date": "11/12/2026",
+                        "time": "09:00:08",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990445275",
+                "title": "Canasto Ramillero/paragüero De Mimbre Madera",
+                "description": "",
+                "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA4081253210"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 5,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990445275,
+                "last_modified": 1796990445275,
+                "lastPublicChangeAt": 1796990445275,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                        "images_list": [
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 60000,
+                                "cost_price": 30000,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4081253210-canasto-ramilleroparaguero-de-mimbre-madera-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4081253210"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990445275,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 0,
+                        "seconds": 45,
+                        "date": "11/12/2026",
+                        "time": "09:00:45",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "JK",
+                "shortId": "6Z",
+                "title": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
+                "description": "",
+                "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                        "images_list": [
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_903149-MLA119598020382_112026-F.webp",
+                            "https://http2.mlstatic.com/D_NQ_NP_2X_662221-MLA119596991400_112026-F.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4189066460-tabla-bandeja-madera-asado-combo-6-platos-picada-marron-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 25000,
+                                "cost_price": 12500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4189066460"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 5,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 5,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990502940,
+                "last_modified": 1796990502940,
+                "lastPublicChangeAt": 1796990502940,
+                "lastPublicChangeType": "nuevo",
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990502940,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 1,
+                        "seconds": 42,
+                        "date": "11/12/2026",
+                        "time": "09:01:42",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": []
+                },
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990573326",
+                "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
+                "description": "ORGANIZADOR EXHIBIDOR DE MADERA – 4 ESTANTES\n\nPráctico y funcional organizador de madera de pino natural, ideal para exhibir y mantener ordenadas frutas, verduras, plantas, productos de almacén y artículos de uso cotidiano.\n\nSu diseño tipo escalera permite aprovechar los espacios verticales y mantener los productos visibles y al alcance de la mano. Ideal para verdulerías, comercios, cocinas, patios y espacios de guardado.\n\nCARACTERÍSTICAS Y MEDIDAS\n\nMaterial: madera de pino natural.\n\nAltura total: 120 cm.\n\nAncho: 44 cm.\n\nProfundidad de los estantes: 13, 20, 28, 38 y 40 cm, según nivel.\n\nSeparación entre estantes: 25 cm.\n\nBorde interior: 4,5 cm.\n\nBorde exterior delantero: 5 cm.\n\nVENTAJAS\n\nDiseño práctico y decorativo.\n\nEstantes con bordes para contener los productos.\n\nEstructura de madera natural.\n\nIdeal para uso comercial o doméstico.\n\nPermite organizar y exhibir productos de manera ordenada.\n\nFACTURACIÓN\n\nRealizamos factura A.\n\nIMPORTANTE: Las imágenes ambientadas son ilustrativas. El producto se entrega sin frutas, verduras ni elementos decorativos. Al ser madera natural, puede presentar variaciones propias de sus vetas y tonalidades.\n\nGarantía del vendedor: 30 días",
+                "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2282264075"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990573326,
+                "last_modified": 1796990573326,
+                "lastPublicChangeAt": 1796990573326,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                        "images_list": [
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572266-2-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572597-3-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572903-4-imagen.webp",
+                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990573163-5-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 45000,
+                                "cost_price": 22500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2282264075"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990573326,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 2,
+                        "seconds": 53,
+                        "date": "11/12/2026",
+                        "time": "09:02:53",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1796990609673",
+                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2107005005"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796990609673,
+                "last_modified": 1796990609673,
+                "lastPublicChangeAt": 1796990609673,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                        "images_list": [
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609029-2-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609287-3-imagen.webp",
+                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609507-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 45000,
+                                "cost_price": 22500,
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1796990609673,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 3,
+                        "seconds": 29,
+                        "date": "11/12/2026",
+                        "time": "09:03:29",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -31310,7 +34199,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "43"
             },
             {
                 "id": "J1",
@@ -31407,7 +34297,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "44"
             },
             {
                 "id": "J2",
@@ -31503,7 +34394,8 @@ const productsData = [
                     "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "visible": true
+                "visible": true,
+                "shortId": "45"
             }
         ]
     },
@@ -31649,7 +34541,13 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 450000,
-                "visible": true
+                "visible": true,
+                "shortId": "58",
+                "external_ids": {
+                    "ml": [
+                        "MLA3246798562"
+                    ]
+                }
             },
             {
                 "id": "H2",
@@ -31762,11 +34660,12 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "price": 300000,
-                "visible": true
+                "visible": true,
+                "shortId": "59"
             },
             {
                 "id": "H3",
-                "shortId": "3K",
+                "shortId": "6X",
                 "title": "Podios individuales",
                 "description": "Podios modulares resistentes para eventos y premiaciones.",
                 "image": "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
@@ -31956,7 +34855,7 @@ const productsData = [
         "products": [
             {
                 "id": "L1",
-                "shortId": "38",
+                "shortId": "6Y",
                 "title": "Kit Instalación Electrica Domiciliario Termica Y Diyuntor",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 x Caño corrugado blanco 3/4\" (ignífugo) - Rollo x 25 mts.\n1 x Caja de embutir para térmica y disyuntor\n1 x Térmica Sica bipolar (2 x 32A.)\n1 x Disyuntor Sica bipolar (2 x 40A.)\n10 x Caja rectangular metálica 10x5\n3 x Caja octogonal metálica\n3 x Portalámparas\n3 x Lámpara LED 9W (luz día)\n25 x Conector 3/4\" PVC\n1 x Cinta aisladora Tacsa x 10 mts.\n1 x Buscapolo Sica\n8 x Tapa TAAD armada (2 módulos tomas)\n1 x Tapa TAAD armada (1 tecla + 1 toma)\n1 x Tapa TAAD armada (2 teclas)\n\nLA TARIMA\n\nComercializamos una selección de artículos de marcas líderes para ofrecerte soluciones prácticas y confiables.\nCalidad garantizada: Todos los productos con los que trabajamos son normalizados y cumplen con los más altos estándares de seguridad y calidad del mercado.\nEnvíos: Realizamos Envíos a todo el país.\n\nGarantía de fábrica: 3 meses",
                 "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
@@ -32218,7 +35117,7 @@ const productsData = [
         "products": [
             {
                 "id": "L1",
-                "shortId": "38",
+                "shortId": "6Y",
                 "title": "Kit Instalación Electrica Domiciliario Termica Y Diyuntor",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 x Caño corrugado blanco 3/4\" (ignífugo) - Rollo x 25 mts.\n1 x Caja de embutir para térmica y disyuntor\n1 x Térmica Sica bipolar (2 x 32A.)\n1 x Disyuntor Sica bipolar (2 x 40A.)\n10 x Caja rectangular metálica 10x5\n3 x Caja octogonal metálica\n3 x Portalámparas\n3 x Lámpara LED 9W (luz día)\n25 x Conector 3/4\" PVC\n1 x Cinta aisladora Tacsa x 10 mts.\n1 x Buscapolo Sica\n8 x Tapa TAAD armada (2 módulos tomas)\n1 x Tapa TAAD armada (1 tecla + 1 toma)\n1 x Tapa TAAD armada (2 teclas)\n\nLA TARIMA\n\nComercializamos una selección de artículos de marcas líderes para ofrecerte soluciones prácticas y confiables.\nCalidad garantizada: Todos los productos con los que trabajamos son normalizados y cumplen con los más altos estándares de seguridad y calidad del mercado.\nEnvíos: Realizamos Envíos a todo el país.\n\nGarantía de fábrica: 3 meses",
                 "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",

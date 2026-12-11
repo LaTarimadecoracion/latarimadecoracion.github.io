@@ -25,6 +25,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 13000,
+          "cost_price": 13000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -60,6 +61,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 14000,
+          "cost_price": 14000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -82,6 +84,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 26000,
+          "cost_price": 26000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -104,6 +107,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 35998,
+          "cost_price": 35998,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -126,6 +130,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 33000,
+          "cost_price": 33000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -161,6 +166,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 15000,
+          "cost_price": 15000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -183,6 +189,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 28000,
+          "cost_price": 28000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -205,6 +212,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 40000,
+          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -227,6 +235,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 33000,
+          "cost_price": 33000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -297,6 +306,49 @@
   "quantityDiscounts": [],
   "createdAt": 1796697430858,
   "last_modified": 1796786045331,
+  "audit": {
+    "created": {
+      "timestamp": 1796697430858,
+      "day": 7,
+      "month": 12,
+      "year": 2026,
+      "hours": 23,
+      "minutes": 37,
+      "seconds": 10,
+      "date": "07/12/2026",
+      "time": "23:37:10",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796786045331,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 14,
+        "seconds": 5,
+        "date": "09/12/2026",
+        "time": "00:14:05",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796786045331,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Estantes",
@@ -308,5 +360,19 @@
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 15
+  "views": 15,
+  "external_ids": {
+    "ml": [
+      "MLA1493678535",
+      "MLA1422364710",
+      "MLA2149399578",
+      "MLA2151042000",
+      "MLA2151722386",
+      "MLA1422199184",
+      "MLA2149386462",
+      "MLA2149399932",
+      "MLA879117338",
+      "MLA1507820713"
+    ]
+  }
 }

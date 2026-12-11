@@ -1,6 +1,6 @@
 {
   "id": "32",
-  "shortId": "3O",
+  "shortId": "50",
   "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
   "description": "Funcionalidad y elegancia para organizar tu entrada.",
   "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
+          "cost_price": 20000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -52,6 +53,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 39000,
+          "cost_price": 20000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -134,6 +136,49 @@
   ],
   "createdAt": 1786839928203,
   "last_modified": 1796761841895,
+  "audit": {
+    "created": {
+      "timestamp": 1786839928203,
+      "day": 15,
+      "month": 8,
+      "year": 2026,
+      "hours": 21,
+      "minutes": 25,
+      "seconds": 28,
+      "date": "15/08/2026",
+      "time": "21:25:28",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796761841895,
+        "day": 8,
+        "month": 12,
+        "year": 2026,
+        "hours": 17,
+        "minutes": 30,
+        "seconds": 41,
+        "date": "08/12/2026",
+        "time": "17:30:41",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Acabados",
+          "Descuentos por cantidad"
+        ]
+      }
+    ]
+  },
   "primaryCatId": "Percheros",
   "categories": [
     "carpinteria-todos",
@@ -153,5 +198,10 @@
   ],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 15
+  "views": 15,
+  "external_ids": {
+    "ml": [
+      "MLA2015388606"
+    ]
+  }
 }

@@ -128,5 +128,13 @@
     "bazar-cocina"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4P",
+  "external_ids": {
+    "ml": [
+      "MLA3927660378",
+      "MLA2073267325",
+      "MLA3927660894"
+    ]
+  }
 }

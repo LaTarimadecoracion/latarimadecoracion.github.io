@@ -1,6 +1,6 @@
 {
   "id": "1792887338334",
-  "shortId": "3R",
+  "shortId": "6B",
   "title": "Pizarra Pizarron Para Colgar X3",
   "description": "Publicación importada desde Mercado Libre (MLA3946726502).",
   "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 23000,
+          "cost_price": 20500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -79,5 +80,10 @@
   "visible": true,
   "categories": [
     "cat-28-mvay9cq6"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA3946726502"
+    ]
+  }
 }

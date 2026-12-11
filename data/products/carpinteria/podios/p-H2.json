@@ -108,5 +108,6 @@
   ],
   "rubro": "carpinteria",
   "price": 300000,
-  "visible": true
+  "visible": true,
+  "shortId": "59"
 }

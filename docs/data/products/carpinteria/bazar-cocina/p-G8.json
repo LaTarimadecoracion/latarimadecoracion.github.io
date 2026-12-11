@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 10000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -47,6 +48,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 9000,
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -72,6 +74,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 12000,
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -125,5 +128,13 @@
     "bazar-cocina"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4P",
+  "external_ids": {
+    "ml": [
+      "MLA3927660378",
+      "MLA2073267325",
+      "MLA3927660894"
+    ]
+  }
 }

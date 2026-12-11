@@ -23,6 +23,7 @@
           },
           "weight": 3,
           "showPrice": true,
+          "cost_price": 0,
           "hidden": false
         }
       ]
@@ -65,5 +66,6 @@
   "rubro": "carpinteria",
   "subcategoria": "decks-macetas",
   "order": 9,
-  "visible": true
+  "visible": true,
+  "shortId": "6R"
 }

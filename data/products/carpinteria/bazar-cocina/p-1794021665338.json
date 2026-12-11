@@ -56,5 +56,11 @@
     "carpinteria-todos",
     "bazar-cocina"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "3X",
+  "external_ids": {
+    "ml": [
+      "MLA2268632069"
+    ]
+  }
 }

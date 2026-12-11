@@ -1,6 +1,6 @@
 {
   "id": "EH",
-  "shortId": "3M",
+  "shortId": "63",
   "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
   "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
   "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 47000,
+          "cost_price": 23500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,

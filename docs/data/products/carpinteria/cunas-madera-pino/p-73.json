@@ -20,6 +20,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 75000,
+          "cost_price": 50000,
           "legend": "",
           "showPrice": true
         }
@@ -103,5 +104,11 @@
     "cunas-madera-pino"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "49",
+  "external_ids": {
+    "ml": [
+      "MLA4000621786"
+    ]
+  }
 }

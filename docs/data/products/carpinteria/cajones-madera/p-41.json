@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 68000,
+          "cost_price": 34000,
           "legend": "",
           "showPrice": true,
           "stock": 1
@@ -92,5 +93,6 @@
     "cajones-madera"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "43"
 }

@@ -360,5 +360,19 @@
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 15
+  "views": 15,
+  "external_ids": {
+    "ml": [
+      "MLA1493678535",
+      "MLA1422364710",
+      "MLA2149399578",
+      "MLA2151042000",
+      "MLA2151722386",
+      "MLA1422199184",
+      "MLA2149386462",
+      "MLA2149399932",
+      "MLA879117338",
+      "MLA1507820713"
+    ]
+  }
 }

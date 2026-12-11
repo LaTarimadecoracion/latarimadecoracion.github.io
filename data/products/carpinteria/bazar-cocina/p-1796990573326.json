@@ -1,0 +1,95 @@
+{
+  "id": "1796990573326",
+  "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
+  "description": "ORGANIZADOR EXHIBIDOR DE MADERA – 4 ESTANTES\n\nPráctico y funcional organizador de madera de pino natural, ideal para exhibir y mantener ordenadas frutas, verduras, plantas, productos de almacén y artículos de uso cotidiano.\n\nSu diseño tipo escalera permite aprovechar los espacios verticales y mantener los productos visibles y al alcance de la mano. Ideal para verdulerías, comercios, cocinas, patios y espacios de guardado.\n\nCARACTERÍSTICAS Y MEDIDAS\n\nMaterial: madera de pino natural.\n\nAltura total: 120 cm.\n\nAncho: 44 cm.\n\nProfundidad de los estantes: 13, 20, 28, 38 y 40 cm, según nivel.\n\nSeparación entre estantes: 25 cm.\n\nBorde interior: 4,5 cm.\n\nBorde exterior delantero: 5 cm.\n\nVENTAJAS\n\nDiseño práctico y decorativo.\n\nEstantes con bordes para contener los productos.\n\nEstructura de madera natural.\n\nIdeal para uso comercial o doméstico.\n\nPermite organizar y exhibir productos de manera ordenada.\n\nFACTURACIÓN\n\nRealizamos factura A.\n\nIMPORTANTE: Las imágenes ambientadas son ilustrativas. El producto se entrega sin frutas, verduras ni elementos decorativos. Al ser madera natural, puede presentar variaciones propias de sus vetas y tonalidades.\n\nGarantía del vendedor: 30 días",
+  "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "bazar-cocina",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2282264075"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "discountPercent": 10,
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 10,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1796990573326,
+  "last_modified": 1796990573326,
+  "lastPublicChangeAt": 1796990573326,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+      "images_list": [
+        "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+        "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572266-2-imagen.webp",
+        "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572597-3-imagen.webp",
+        "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572903-4-imagen.webp",
+        "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990573163-5-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 45000,
+          "cost_price": 22500,
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLA2282264075"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990573326,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 2,
+      "seconds": 53,
+      "date": "11/12/2026",
+      "time": "09:02:53",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
+  "rubro": "carpinteria"
+}

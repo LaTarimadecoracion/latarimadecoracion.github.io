@@ -21,6 +21,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 5000,
           "legend": "",
           "showPrice": true
         }
@@ -56,5 +57,6 @@
     "carpinteria-todos",
     "Vinotecas"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "5O"
 }

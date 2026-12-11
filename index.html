@@ -93,10 +93,10 @@
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" />
     </noscript>
     <!-- CSS Base + Capas aisladas por dispositivo (Móvil vs Escritorio) -->
-    <link rel="stylesheet" href="css/style.css?v=1796834270884">
-    <link rel="stylesheet" href="css/mobile.css?v=1796834270884" media="(max-width: 899.98px)">
-    <link rel="stylesheet" href="css/desktop.css?v=1796834270884" media="(min-width: 900px)">
-    <link rel="stylesheet" href="css/god-mode.css?v=1796834270884">
+    <link rel="stylesheet" href="css/style.css?v=1796990668431">
+    <link rel="stylesheet" href="css/mobile.css?v=1796990668431" media="(max-width: 899.98px)">
+    <link rel="stylesheet" href="css/desktop.css?v=1796990668431" media="(min-width: 900px)">
+    <link rel="stylesheet" href="css/god-mode.css?v=1796990668431">
     
     
 
@@ -108,8 +108,8 @@
     
     
 
-    <script src="js/data/site-config.js?v=1796834270884"></script>
-    <script src="js/data/payment-config.js?v=1796834270884"></script>
+    <script src="js/data/site-config.js?v=1796990668431"></script>
+    <script src="js/data/payment-config.js?v=1796990668431"></script>
 
 </head>
 <body>
@@ -139,10 +139,10 @@
         </div>
     </div>
     <!-- Generación dinámica del engranaje sierra del Splash Screen -->
-    <script src="js/ui/splash.js?v=1796834270884"></script>
+    <script src="js/ui/splash.js?v=1796990668431"></script>
 
     <!-- Cargador dinámico de fragmentos HTML (Partials) -->
-    <script src="js/modules/partials-loader.js?v=1796834270884"></script>
+    <script src="js/modules/partials-loader.js?v=1796990668431"></script>
 
     <!-- Banner de Modo Vacaciones -->
     <div id="vacation-top-banner" class="vacation-top-banner" style="display: none;">
@@ -294,17 +294,19 @@
                 <a href="#" class="desktop-nav-link" data-target="view-about" onclick="event.preventDefault(); window.navigationHistory = []; if(window.navigateToView) window.navigateToView('view-about');">Nosotros</a>
             </div>
 
-            <!-- 3. Publicar Web (Superadmin local), Mis Compras, Notificaciones y Carrito -->
+            <!-- 3. Vista Cliente, Modo Dios, Subir a GitHub (Admin), Vender, Mis Compras, Notificaciones y Carrito -->
             <div class="desktop-subnav-account">
-                <button type="button" id="btn-desktop-publish-github" title="Compilar y subir cambios al servidor de GitHub (Solo Superadmin local)" style="display: none; align-items: center; gap: 5px; background: #0f172a; color: #ffffff; border: 1px solid #334155; border-radius: 999px; padding: 5px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; width: auto; max-width: none; min-height: 0; margin: 0; line-height: 1.2; transition: all 0.15s ease; white-space: nowrap;" onclick="if(window.DesktopHeader) window.DesktopHeader.triggerQuickPublishGithub();">
-                    <span class="material-symbols-outlined" style="font-size: 16px; color: #4ade80;">cloud_upload</span>
-                    <span>Subir a GitHub</span>
+                <button type="button" id="btn-desktop-client-preview" title="Ver la web como cliente" aria-label="Vista Cliente" style="display: none; align-items: center; justify-content: center; background: #f1f5f9; color: #334155; border: 1.5px solid #cbd5e1; border-radius: 50%; width: 32px; height: 32px; padding: 0; cursor: pointer; min-height: 0; margin: 0; transition: all 0.2s ease; flex-shrink: 0;" onclick="if(window.DesktopHeader && window.DesktopHeader.toggleClientPreview) window.DesktopHeader.toggleClientPreview();">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">person</span>
                 </button>
-                <a href="#" class="desktop-account-link" data-target="view-my-orders" onclick="event.preventDefault(); window.navigationHistory = []; if(window.navigateToView) window.navigateToView('view-my-orders');">Mis compras</a>
-                <button type="button" id="btn-god-mode-trigger" class="god-mode-trigger-btn" title="Activar Modo Dios (Live Visual In-Place Editor)" style="display: none;" onclick="if(window.GodMode) window.GodMode.toggle();">
+                <button type="button" id="btn-god-mode-trigger" class="god-mode-trigger-btn" title="Activar Modo Dios (Editor Visual en Vivo)" aria-label="Modo Dios" style="display: none;" onclick="if(window.GodMode) window.GodMode.toggle();">
                     <span class="material-symbols-outlined god-bolt-icon">bolt</span>
-                    <span class="god-trigger-text">Modo Dios</span>
                 </button>
+                <button type="button" id="btn-desktop-publish-github" title="Compilar y subir cambios al servidor de GitHub (Solo Superadmin local)" aria-label="Subir a GitHub" style="display: none; align-items: center; justify-content: center; background: #0f172a; color: #ffffff; border: 1px solid #334155; border-radius: 50%; width: 32px; height: 32px; padding: 0; cursor: pointer; min-height: 0; margin: 0; transition: all 0.15s ease; flex-shrink: 0;" onclick="if(window.DesktopHeader) window.DesktopHeader.triggerQuickPublishGithub();">
+                    <span class="material-symbols-outlined" style="font-size: 18px; color: #4ade80;">cloud_upload</span>
+                </button>
+                <a href="#" id="btn-desktop-vender" class="desktop-account-link" data-target="view-vender" onclick="event.preventDefault(); if(window.DesktopHeader && window.DesktopHeader.triggerVenderAction) window.DesktopHeader.triggerVenderAction();">Vender</a>
+                <a href="#" class="desktop-account-link" data-target="view-my-orders" onclick="event.preventDefault(); window.navigationHistory = []; if(window.navigateToView) window.navigateToView('view-my-orders');">Mis compras</a>
                 <div class="desktop-notif-wrapper" id="desktop-notif-wrapper">
                     <button type="button" class="desktop-icon-btn desktop-notif-btn" id="desktop-notif-btn" aria-haspopup="true" aria-expanded="false" aria-label="Notificaciones" title="Notificaciones">
                         <span class="material-symbols-outlined">notifications</span>
@@ -778,6 +780,67 @@
             </div>
         </template>
 
+        <!-- View: Vender (Boceto "En construcción" para clientes; los admins abren el modal de nueva publicación) -->
+        <section id="view-vender" class="view">
+            <div style="max-width: 680px; margin: 2.2rem auto 3rem auto; padding: 0 1rem; box-sizing: border-box;">
+                <div style="background: #fffdf8; border: 2px dashed #cbd5e1; border-radius: 22px; overflow: hidden; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06); text-align: center;">
+                    <!-- Franja superior de obra / hombres trabajando -->
+                    <div style="height: 12px; background: repeating-linear-gradient(-45deg, #f59e0b, #f59e0b 14px, #1e293b 14px, #1e293b 28px);"></div>
+
+                    <div style="padding: 2.4rem 1.75rem 2.2rem 1.75rem; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+                        <span style="display: inline-flex; align-items: center; gap: 6px; background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 999px; padding: 5px 14px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;">
+                            <span class="material-symbols-outlined" style="font-size: 16px;">construction</span>
+                            <span>Hombres trabajando</span>
+                        </span>
+
+                        <!-- Ilustración boceto "Hombres trabajando" -->
+                        <div style="width: 150px; height: 120px; display: flex; align-items: center; justify-content: center; margin: 0.25rem 0;">
+                            <svg viewBox="0 0 180 140" width="150" height="120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <!-- Sombra suelo -->
+                                <ellipse cx="90" cy="126" rx="70" ry="8" fill="#e2e8f0"/>
+                                <!-- Valla de obra -->
+                                <rect x="36" y="76" width="108" height="22" rx="4" fill="#fbbf24" stroke="#1e293b" stroke-width="2.5"/>
+                                <path d="M50 76 L38 98 M72 76 L60 98 M94 76 L82 98 M116 76 L104 98 M138 76 L126 98" stroke="#1e293b" stroke-width="4"/>
+                                <rect x="46" y="98" width="7" height="26" rx="2" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+                                <rect x="127" y="98" width="7" height="26" rx="2" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+                                <!-- Casco de obra arriba -->
+                                <path d="M62 56 C62 34, 118 34, 118 56 Z" fill="#f59e0b" stroke="#1e293b" stroke-width="2.5"/>
+                                <rect x="54" y="54" width="72" height="8" rx="4" fill="#fbbf24" stroke="#1e293b" stroke-width="2.5"/>
+                                <rect x="85" y="34" width="10" height="20" rx="3" fill="#fef3c7" stroke="#1e293b" stroke-width="2"/>
+                                <!-- Cono naranja izquierda -->
+                                <path d="M22 124 L30 96 L38 124 Z" fill="#f97316" stroke="#1e293b" stroke-width="2"/>
+                                <path d="M26 112 L34 112" stroke="#ffffff" stroke-width="3"/>
+                                <rect x="18" y="122" width="24" height="4" rx="2" fill="#1e293b"/>
+                                <!-- Cono naranja derecha -->
+                                <path d="M142 124 L150 96 L158 124 Z" fill="#f97316" stroke="#1e293b" stroke-width="2"/>
+                                <path d="M146 112 L154 112" stroke="#ffffff" stroke-width="3"/>
+                                <rect x="138" y="122" width="24" height="4" rx="2" fill="#1e293b"/>
+                                <!-- Chispitas de boceto -->
+                                <path d="M40 34 L44 26 M140 34 L136 26 M90 20 L90 12" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <h2 style="margin: 0; font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 900; color: #0f172a; line-height: 1.2; max-width: 520px;">
+                            Estamos trabajando en una nueva plataforma de ventas online
+                        </h2>
+
+                        <p style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #475569;">
+                            Próximamente disponible
+                        </p>
+
+                        <div style="margin-top: 0.4rem; padding: 0.85rem 1.25rem; background: #f8fafc; border: 1px dashed #94a3b8; border-radius: 12px; color: #334155; font-size: 0.92rem; font-style: italic; font-weight: 600;">
+                            (guiño guiño... olvidate de las comisiones abusivas 😉)
+                        </div>
+
+                        <button type="button" onclick="if(window.navigateToView) window.navigateToView('view-home');" class="btn-outline" style="margin-top: 0.6rem; padding: 0.65rem 1.4rem; border-radius: 999px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; width: auto; max-width: none;">
+                            <span class="material-symbols-outlined" style="font-size: 18px;">arrow_back</span>
+                            <span>Volver al inicio</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- View 6: Admin Panel (Cargado dinámicamente desde partials/view-admin.html) -->
         <section id="view-admin" class="view admin-view"></section>
 
@@ -882,42 +945,42 @@
     </div>
 
     <!-- Scripts Core Cliente (Admin, Widgets, Checkout, Seguimiento y Catálogo se cargan bajo demanda en partials-loader.js) -->
-    <script src="js/ui/confetti-arg.js?v=1796834270884" defer></script>
-    <script src="js/ui/header-deco-arg.js?v=1796834270884" defer></script>
-    <script src="js/data/products-data.js?v=1796834270884" defer></script>
-    <script src="js/data/offers-data.js?v=1796834270884" defer></script>
-    <script src="js/data/shipping-config.js?v=1796834270884" defer></script>
-    <script src="js/data/data.js?v=1796834270884" defer></script>
-    <script src="js/modules/shortener.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-dom.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-utils.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-core.js?v=1796834270884" defer></script>
+    <script src="js/ui/confetti-arg.js?v=1796990668431" defer></script>
+    <script src="js/ui/header-deco-arg.js?v=1796990668431" defer></script>
+    <script src="js/data/products-data.js?v=1796990668431" defer></script>
+    <script src="js/data/offers-data.js?v=1796990668431" defer></script>
+    <script src="js/data/shipping-config.js?v=1796990668431" defer></script>
+    <script src="js/data/data.js?v=1796990668431" defer></script>
+    <script src="js/modules/shortener.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-dom.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-utils.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-core.js?v=1796990668431" defer></script>
     <!-- Firebase Authentication SDK (Compat) -->
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js" defer></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js" defer></script>
-    <script src="js/admin/admin-auth.js?v=1796834270884" defer></script>
-    <script src="js/modules/cost-guard.js?v=1796834270884" defer></script>
-    <script src="js/modules/price-overlay.js?v=1796834270884" defer></script>
-    <script src="js/admin/god-mode.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-navigation.js?v=1796834270884" defer></script>
-    <script src="js/modules/notifications.js?v=1796834270884" defer></script>
-    <script src="js/ui/desktop-header.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-offers.js?v=1796834270884" defer></script>
-    <script src="js/ui/catalog/catalog-utils.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-search-feed.js?v=1796834270884" defer></script>
-    <script src="js/modules/home-infinite-catalog.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-home.js?v=1796834270884" defer></script>
-    <script src="js/ui/catalog/catalog-shipping-calc.js?v=1796834270884" defer></script>
-    <script src="js/ui/catalog/catalog-actions.js?v=1796834270884" defer></script>
-    <script src="js/ui/catalog/catalog-gallery.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-catalog.js?v=1796834270884" defer></script>
-    <script src="js/ui/ui-blocks.js?v=1796834270884" defer></script>
-    <script src="js/ui/global-footer.js?v=1796834270884" defer></script>
-    <script src="js/ui/cart-drawer.js?v=1796834270884" defer></script>
-    <script src="js/modules/carrito.js?v=1796834270884" defer></script>
-    <script src="js/modules/main.js?v=1796834270884" defer></script>
-    <script src="js/modules/categorias.js?v=1796834270884" defer></script>
-    <script src="js/ui/pwa-banner.js?v=1796834270884" defer></script>
+    <script src="js/admin/admin-auth.js?v=1796990668431" defer></script>
+    <script src="js/modules/cost-guard.js?v=1796990668431" defer></script>
+    <script src="js/modules/price-overlay.js?v=1796990668431" defer></script>
+    <script src="js/admin/god-mode.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-navigation.js?v=1796990668431" defer></script>
+    <script src="js/modules/notifications.js?v=1796990668431" defer></script>
+    <script src="js/ui/desktop-header.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-offers.js?v=1796990668431" defer></script>
+    <script src="js/ui/catalog/catalog-utils.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-search-feed.js?v=1796990668431" defer></script>
+    <script src="js/modules/home-infinite-catalog.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-home.js?v=1796990668431" defer></script>
+    <script src="js/ui/catalog/catalog-shipping-calc.js?v=1796990668431" defer></script>
+    <script src="js/ui/catalog/catalog-actions.js?v=1796990668431" defer></script>
+    <script src="js/ui/catalog/catalog-gallery.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-catalog.js?v=1796990668431" defer></script>
+    <script src="js/ui/ui-blocks.js?v=1796990668431" defer></script>
+    <script src="js/ui/global-footer.js?v=1796990668431" defer></script>
+    <script src="js/ui/cart-drawer.js?v=1796990668431" defer></script>
+    <script src="js/modules/carrito.js?v=1796990668431" defer></script>
+    <script src="js/modules/main.js?v=1796990668431" defer></script>
+    <script src="js/modules/categorias.js?v=1796990668431" defer></script>
+    <script src="js/ui/pwa-banner.js?v=1796990668431" defer></script>
     <script>
         // Lógica del cintillo de confianza: Rotativo, Cierre manual y Auto-ocultado (Punto 5 UX)
         (function() {
@@ -1093,7 +1156,7 @@
         }
     </script>
     <!-- Lógica de arrastre del botón flotante (FAB) de Seguimiento -->
-    <script src="js/ui/fab-draggable.js?v=1796834270884" defer></script>
+    <script src="js/ui/fab-draggable.js?v=1796990668431" defer></script>
 </body>
 </html>
 

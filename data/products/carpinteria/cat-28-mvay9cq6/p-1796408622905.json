@@ -12,6 +12,7 @@
   ],
   "external_ids": {
     "ml": [
+      "MLA2138418381",
       "MLAU5309079417"
     ]
   },
@@ -50,5 +51,6 @@
   ],
   "price": 33000,
   "views": 1,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "3W"
 }

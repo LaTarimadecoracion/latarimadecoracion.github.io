@@ -1,6 +1,6 @@
 {
   "id": "4G",
-  "shortId": "3Q",
+  "shortId": "6O",
   "title": "Banco Banquito Escalera Niños Infantil",
   "description": "Altura máxima: 20 cm\nProfundidad: 30 cm\nDiámetro: 24 cm\nAncho: 23 cm",
   "image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
@@ -70,5 +70,10 @@
   "visible": true,
   "categories": [
     "muebles"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2174447176"
+    ]
+  }
 }

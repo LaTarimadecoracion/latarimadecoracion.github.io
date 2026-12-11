@@ -20,6 +20,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
+          "cost_price": 40000,
           "legend": "",
           "showPrice": true
         }
@@ -47,5 +48,6 @@
     "sillas-sillones"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "5H"
 }

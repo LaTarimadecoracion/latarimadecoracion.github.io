@@ -1,6 +1,6 @@
 {
   "id": "53",
-  "shortId": "3K",
+  "shortId": "64",
   "title": "Baranda: Desmontable Clásica - Triple",
   "description": "Seguridad y comodidad superior para la cama de los más chicos.",
   "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
+          "cost_price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -39,6 +40,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
+          "cost_price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -56,6 +58,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
+          "cost_price": 60000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -78,6 +81,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 45000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -100,6 +104,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 35000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -136,6 +141,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -158,6 +164,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 55000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -270,5 +277,13 @@
   "history": [],
   "visible": true,
   "views": 8,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA2639109142",
+      "MLA1393165069",
+      "MLA1168350423",
+      "MLA1741233007"
+    ]
+  }
 }

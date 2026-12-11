@@ -1697,6 +1697,178 @@ app.post('/api/mercadopago/preference', async (req, res) => {
     }
 });
 
+// =============================================================================
+// API Provisoria: Vinculador Visual La Tarima <-> Mercado Libre (/apps/ml-matcher.html)
+// =============================================================================
+app.get('/api/ml-matcher/data', (req, res) => {
+    try {
+        const mlCachePath = path.join(__dirname, 'ml-excel-cache.json');
+        const mlItems = fs.existsSync(mlCachePath)
+            ? JSON.parse(fs.readFileSync(mlCachePath, 'utf8'))
+            : [];
+
+        const prodJsPath = path.join(ROOT_DIR, 'js', 'data', 'products-data.js');
+        const rawJs = fs.readFileSync(prodJsPath, 'utf8');
+        const cats = (new Function(rawJs + '; return productsData;'))();
+
+        const seen = new Map();
+        cats.forEach(cat => {
+            if (!cat || !Array.isArray(cat.products)) return;
+            const catLabel = cat.name || cat.id || '';
+            cat.products.forEach(p => {
+                if (!p || !p.id || seen.has(String(p.id))) return;
+                const mlIds = new Set();
+                if (p.external_ids && Array.isArray(p.external_ids.ml)) {
+                    p.external_ids.ml.forEach(x => x && mlIds.add(String(x).trim().toUpperCase()));
+                }
+                let minPrice = Infinity;
+                (p.acabados_groups || []).forEach(g => (g.medidas_variants || []).forEach(v => {
+                    if (v.external_ids && Array.isArray(v.external_ids.ml)) {
+                        v.external_ids.ml.forEach(x => x && mlIds.add(String(x).trim().toUpperCase()));
+                    }
+                    const n = Number(v.price);
+                    if (n > 0 && n < minPrice) minPrice = n;
+                }));
+                if (minPrice === Infinity && Number(p.price) > 0) minPrice = Number(p.price);
+
+                seen.set(String(p.id), {
+                    id: String(p.id),
+                    shortId: p.shortId || '',
+                    title: p.title || '',
+                    category: p.primaryCatId || catLabel,
+                    image: typeof p.image === 'string' ? p.image : (Array.isArray(p.image) ? p.image[0] : 'img/logo_provisional.png'),
+                    price: minPrice === Infinity ? 0 : minPrice,
+                    mlIds: [...mlIds]
+                });
+            });
+        });
+
+        res.json({
+            success: true,
+            webProducts: [...seen.values()],
+            mlItems
+        });
+    } catch (e) {
+        console.error('❌ Error en /api/ml-matcher/data:', e);
+        res.status(500).json({ success: false, error: e.message });
+    }
+});
+
+async function writeFileWithRetry(filePath, content, maxAttempts = 6) {
+    let lastErr;
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        try {
+            fs.writeFileSync(filePath, content, 'utf8');
+            return;
+        } catch (err) {
+            lastErr = err;
+            const code = err && err.code;
+            if (attempt < maxAttempts && (code === 'UNKNOWN' || code === 'EBUSY' || code === 'EPERM' || code === 'EACCES')) {
+                await new Promise(r => setTimeout(r, 120 * attempt));
+                continue;
+            }
+            // Último intento por archivo temporal + reemplazo si Windows mantiene bloqueo directo
+            try {
+                const tmpPath = `${filePath}.tmp-${Date.now()}`;
+                fs.writeFileSync(tmpPath, content, 'utf8');
+                fs.renameSync(tmpPath, filePath);
+                return;
+            } catch (tmpErr) {
+                throw lastErr;
+            }
+        }
+    }
+    throw lastErr;
+}
+
+app.post('/api/ml-matcher/save', async (req, res) => {
+    try {
+        const linksByWebId = (req.body && req.body.linksByWebId) || {};
+        const prodJsPath = path.join(ROOT_DIR, 'js', 'data', 'products-data.js');
+        const rawJs = fs.readFileSync(prodJsPath, 'utf8');
+        const cats = (new Function(rawJs + '; return productsData;'))();
+
+        const updatedIds = new Set();
+        cats.forEach(cat => {
+            if (!cat || !Array.isArray(cat.products)) return;
+            cat.products.forEach(p => {
+                if (!p || !p.id) return;
+                const pid = String(p.id);
+                if (!Object.prototype.hasOwnProperty.call(linksByWebId, pid)) return;
+                const newMlas = Array.isArray(linksByWebId[pid])
+                    ? [...new Set(linksByWebId[pid].map(x => String(x || '').trim().toUpperCase()).filter(Boolean))]
+                    : [];
+                // Preservar los MLAU... que ya existían, reemplazar los MLA... por la selección exacta del usuario
+                const existingMlau = (p.external_ids && Array.isArray(p.external_ids.ml))
+                    ? p.external_ids.ml.filter(x => /^MLAU/i.test(String(x)))
+                    : [];
+                if (!p.external_ids) p.external_ids = {};
+                p.external_ids.ml = [...new Set([...newMlas, ...existingMlau])];
+                updatedIds.add(pid);
+            });
+        });
+
+        await writeFileWithRetry(prodJsPath, 'const productsData = ' + JSON.stringify(cats, null, 4) + ';\n');
+
+        // Sincronizar también en data/products/**/*.json
+        let jsonUpdated = 0;
+        const walkProducts = (dir) => {
+            if (!fs.existsSync(dir)) return;
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) walkProducts(full);
+                else if (entry.name.endsWith('.json')) {
+                    try {
+                        const d = JSON.parse(fs.readFileSync(full, 'utf8'));
+                        if (d && d.id && Object.prototype.hasOwnProperty.call(linksByWebId, String(d.id))) {
+                            const newMlas = Array.isArray(linksByWebId[String(d.id)])
+                                ? [...new Set(linksByWebId[String(d.id)].map(x => String(x || '').trim().toUpperCase()).filter(Boolean))]
+                                : [];
+                            const existingMlau = (d.external_ids && Array.isArray(d.external_ids.ml))
+                                ? d.external_ids.ml.filter(x => /^MLAU/i.test(String(x)))
+                                : [];
+                            if (!d.external_ids) d.external_ids = {};
+                            d.external_ids.ml = [...new Set([...newMlas, ...existingMlau])];
+                            fs.writeFileSync(full, JSON.stringify(d, null, 2), 'utf8');
+                            jsonUpdated++;
+                        }
+                    } catch (_) {}
+                }
+            }
+        };
+        walkProducts(path.join(ROOT_DIR, 'data', 'products'));
+
+        console.log(`🔗 [ML Matcher] Guardadas vinculaciones para ${updatedIds.size} productos (${jsonUpdated} fichas JSON).`);
+        res.json({ success: true, updatedProducts: updatedIds.size, jsonUpdated });
+    } catch (e) {
+        console.error('❌ Error en /api/ml-matcher/save:', e);
+        res.status(500).json({ success: false, error: e.message });
+    }
+});
+
+app.post('/api/ml-matcher/delete-ml', (req, res) => {
+    try {
+        const rawIds = (req.body && Array.isArray(req.body.itemIds)) ? req.body.itemIds : [];
+        const toDelete = new Set(rawIds.map(x => String(x || '').trim().toUpperCase()).filter(Boolean));
+        if (toDelete.size === 0) {
+            return res.json({ success: true, removedCount: 0 });
+        }
+        const mlCachePath = path.join(__dirname, 'ml-excel-cache.json');
+        const mlItems = fs.existsSync(mlCachePath)
+            ? JSON.parse(fs.readFileSync(mlCachePath, 'utf8'))
+            : [];
+        const before = mlItems.length;
+        const filtered = mlItems.filter(m => !toDelete.has(String(m.item_id || '').trim().toUpperCase()));
+        fs.writeFileSync(mlCachePath, JSON.stringify(filtered, null, 2), 'utf8');
+        const removedCount = before - filtered.length;
+        console.log(`🗑️ [ML Matcher] Eliminadas ${removedCount} publicaciones del listado ML (quedan ${filtered.length}).`);
+        res.json({ success: true, removedCount, remaining: filtered.length });
+    } catch (e) {
+        console.error('❌ Error en /api/ml-matcher/delete-ml:', e);
+        res.status(500).json({ success: false, error: e.message });
+    }
+});
+
 // API Endpoint to build and publish to GitHub Pages
 app.post('/api/publish-github', async (req, res) => {
     // Verificar que la petición provenga de la PC local (localhost) o de la red local (LAN)

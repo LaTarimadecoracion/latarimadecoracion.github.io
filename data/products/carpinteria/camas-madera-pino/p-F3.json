@@ -70,5 +70,10 @@
   "visible": true,
   "categories": [
     "camas-madera-pino"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2126240401"
+    ]
+  }
 }

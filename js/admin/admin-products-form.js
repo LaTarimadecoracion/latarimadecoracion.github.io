@@ -1626,8 +1626,21 @@ window.addEventListener('message', (event) => {
                 }
             }
             if (!existingShortId) {
-                let flatCount = (typeof window.TarimaShortener?.getAllProductsFlat === 'function' ? window.TarimaShortener.getAllProductsFlat().length : 50) + 1;
-                existingShortId = flatCount.toString(36).toUpperCase();
+                const usedShortIds = new Set();
+                allCategoriesToSearch.forEach(cat => {
+                    if (cat && Array.isArray(cat.products)) {
+                        cat.products.forEach(p => {
+                            if (p && p.shortId) usedShortIds.add(String(p.shortId).trim().toUpperCase());
+                        });
+                    }
+                });
+                let seq = Math.max(usedShortIds.size + 1, 140);
+                let candidate = seq.toString(36).toUpperCase();
+                while (usedShortIds.has(candidate)) {
+                    seq++;
+                    candidate = seq.toString(36).toUpperCase();
+                }
+                existingShortId = candidate;
             }
 
             const nowTs = Date.now();

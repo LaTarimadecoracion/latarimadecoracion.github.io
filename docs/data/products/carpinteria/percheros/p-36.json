@@ -1,6 +1,6 @@
 {
   "id": "36",
-  "shortId": "3O",
+  "shortId": "54",
   "title": "Perchero nórdico de pared x3",
   "description": "",
   "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 24000,
+          "cost_price": 7500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -185,5 +186,11 @@
     "carpinteria-todos",
     "Percheros"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA3613103496",
+      "MLA1508779537"
+    ]
+  }
 }

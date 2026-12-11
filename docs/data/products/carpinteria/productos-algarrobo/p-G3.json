@@ -1,6 +1,6 @@
 {
   "id": "G3",
-  "shortId": "3M",
+  "shortId": "5C",
   "title": "Mate - Algarrobo - Criollo",
   "description": "",
   "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 15000,
+          "cost_price": 4500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -114,6 +115,48 @@
   "quantityDiscounts": [],
   "createdAt": 1780708903622,
   "last_modified": 1796774845249,
+  "audit": {
+    "created": {
+      "timestamp": 1780708903622,
+      "day": 5,
+      "month": 6,
+      "year": 2026,
+      "hours": 22,
+      "minutes": 21,
+      "seconds": 43,
+      "date": "05/06/2026",
+      "time": "22:21:43",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796774845249,
+        "day": 8,
+        "month": 12,
+        "year": 2026,
+        "hours": 21,
+        "minutes": 7,
+        "seconds": 25,
+        "date": "08/12/2026",
+        "time": "21:07:25",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios"
+        ]
+      }
+    ]
+  },
   "primaryCatId": "productos-algarrobo",
   "categories": [
     "carpinteria-todos",
@@ -123,5 +166,10 @@
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 18
+  "views": 18,
+  "external_ids": {
+    "ml": [
+      "MLA3596352192"
+    ]
+  }
 }

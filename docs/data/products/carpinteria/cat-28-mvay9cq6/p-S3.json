@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -73,5 +74,10 @@
   "visible": true,
   "categories": [
     "cat-28-mvay9cq6"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA4081522126"
+    ]
+  }
 }

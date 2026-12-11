@@ -174,6 +174,25 @@ window.siteConfig = {
     ],
     "sessionAvisos": [
         {
+            "title": "¡Nuevo Ingreso: Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón!",
+            "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón!",
+            "mediaType": "image",
+            "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+            "videoUrl": "",
+            "mapQuery": "",
+            "links": [
+                {
+                    "text": "Ver Producto",
+                    "url": "?view=view-product-detail&prod=JK",
+                    "newTab": false
+                }
+            ],
+            "linkUrl": "?view=view-product-detail&prod=JK",
+            "linkText": "Ver Producto",
+            "linkNewTab": false,
+            "timestamp": 1796990502952
+        },
+        {
             "title": "¡Nuevo Ingreso: Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
             "mediaType": "image",

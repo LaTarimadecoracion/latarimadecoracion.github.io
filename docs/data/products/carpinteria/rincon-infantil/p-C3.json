@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 36000,
+          "cost_price": 18000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -105,5 +106,11 @@
     "Juguetes"
   ],
   "rubro": "carpinteria",
-  "category": "Juguetes"
+  "category": "Juguetes",
+  "shortId": "5J",
+  "external_ids": {
+    "ml": [
+      "MLA3596352006"
+    ]
+  }
 }

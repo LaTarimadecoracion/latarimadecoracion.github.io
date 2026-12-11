@@ -1,6 +1,6 @@
 {
   "id": "54",
-  "shortId": "3L",
+  "shortId": "69",
   "title": "Baranda: Para camas Sommier",
   "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
   "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
@@ -500,5 +500,20 @@
   "visible": true,
   "categories": [
     "Barandas"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA1545790215",
+      "MLA1230906965",
+      "MLA1508195513",
+      "MLA1184758938",
+      "MLA2277798420",
+      "MLA2225815826",
+      "MLA2277988838",
+      "MLA2277798442",
+      "MLA2277685204",
+      "MLA1516468901",
+      "MLA2792477832"
+    ]
+  }
 }

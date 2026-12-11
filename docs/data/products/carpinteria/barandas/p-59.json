@@ -27,7 +27,8 @@
             "ml": [
               "MLA1380333706"
             ]
-          }
+          },
+          "cost_price": 0
         }
       ],
       "hidden": false
@@ -90,5 +91,6 @@
     "Barandas"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "40"
 }

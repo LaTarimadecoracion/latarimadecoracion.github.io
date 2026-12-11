@@ -21,6 +21,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -38,6 +39,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -55,6 +57,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -83,6 +86,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -100,6 +104,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -112,6 +117,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false
         }
@@ -135,6 +141,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -152,6 +159,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -164,6 +172,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false
         }
@@ -251,5 +260,14 @@
     "jardin-patio"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4R",
+  "external_ids": {
+    "ml": [
+      "MLA2413115814",
+      "MLA2416052694",
+      "MLA2416026574",
+      "MLA2813675242"
+    ]
+  }
 }

@@ -57,5 +57,10 @@
     "carpinteria-todos",
     "Estantes"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA1248080101"
+    ]
+  }
 }

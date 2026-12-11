@@ -1,6 +1,6 @@
 {
   "id": "22",
-  "shortId": "3O",
+  "shortId": "5L",
   "title": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rustica Campo",
   "description": "Cavas y bodegas rústicas de madera.",
   "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 135000,
+          "cost_price": 27000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -141,5 +142,10 @@
     "carpinteria-todos",
     "Vinotecas"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA1786260171"
+    ]
+  }
 }

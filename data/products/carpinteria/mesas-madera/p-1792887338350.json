@@ -1,6 +1,6 @@
 {
   "id": "1792887338350",
-  "shortId": "3O",
+  "shortId": "5Y",
   "title": "Mesa Mesita Auxiliar Matera Plegable",
   "description": "",
   "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
@@ -249,5 +249,13 @@
   ],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 26
+  "views": 26,
+  "external_ids": {
+    "ml": [
+      "MLA3936801982",
+      "MLA2073922617",
+      "MLA3936714566",
+      "MLA2074250953"
+    ]
+  }
 }

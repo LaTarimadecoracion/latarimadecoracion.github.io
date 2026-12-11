@@ -1,0 +1,94 @@
+{
+  "id": "1796990445275",
+  "title": "Canasto Ramillero/paragüero De Mimbre Madera",
+  "description": "",
+  "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "bazar-cocina",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA4081253210"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "discountPercent": 5,
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 5,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1796990445275,
+  "last_modified": 1796990445275,
+  "lastPublicChangeAt": 1796990445275,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+      "images_list": [
+        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 60000,
+          "cost_price": 30000,
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4081253210-canasto-ramilleroparaguero-de-mimbre-madera-_JM",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLA4081253210"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990445275,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 0,
+      "seconds": 45,
+      "date": "11/12/2026",
+      "time": "09:00:45",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
+  "rubro": "carpinteria"
+}

@@ -1,6 +1,6 @@
 {
   "id": "JC",
-  "shortId": "3D",
+  "shortId": "6W",
   "title": "Porta Rollo De Cocina Con Base Madera",
   "description": "Lo que tenés que saber de este producto\nLa base mide 12cm.\nHecho de: pino.",
   "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
@@ -70,5 +70,10 @@
   "visible": true,
   "categories": [
     "bazar-cocina"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA3995248568"
+    ]
+  }
 }

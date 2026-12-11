@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 37000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -56,5 +57,11 @@
     "Juguetes"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4I",
+  "external_ids": {
+    "ml": [
+      "MLA2036647219"
+    ]
+  }
 }

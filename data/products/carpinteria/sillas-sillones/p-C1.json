@@ -69,5 +69,11 @@
   ],
   "rubro": "carpinteria",
   "price": 35000,
-  "visible": true
+  "visible": true,
+  "shortId": "5I",
+  "external_ids": {
+    "ml": [
+      "MLA2278051678"
+    ]
+  }
 }

@@ -1,0 +1,87 @@
+{
+  "id": "1796990330998",
+  "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+  "description": "",
+  "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "bazar-cocina",
+    "Organizadores",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2107005005"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "createdAt": 1796990330998,
+  "last_modified": 1796990330998,
+  "lastPublicChangeAt": 1796990330998,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+      "images_list": [
+        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
+        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
+        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 32999,
+          "cost_price": 16500,
+          "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLA2107005005"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990330998,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 8,
+      "minutes": 58,
+      "seconds": 50,
+      "date": "11/12/2026",
+      "time": "08:58:50",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
+  "rubro": "carpinteria"
+}

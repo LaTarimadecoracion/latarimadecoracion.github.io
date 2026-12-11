@@ -1,6 +1,6 @@
 {
   "id": "1792887338354",
-  "shortId": "3O",
+  "shortId": "6K",
   "title": "4 Maceteros Canasta Organizadores En Junco",
   "description": "Publicación importada desde Mercado Libre (MLA4087248102).",
   "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
@@ -27,6 +27,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 88000,
+          "cost_price": 88000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,

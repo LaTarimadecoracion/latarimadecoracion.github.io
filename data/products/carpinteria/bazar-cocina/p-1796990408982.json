@@ -1,0 +1,84 @@
+{
+  "id": "1796990408982",
+  "title": "Tabla De Asado Con 4 Platos Con Accesorios",
+  "description": "Tabla de asado 50cm x 27cm\n4 platos redondos de 21 cm de diametro.\nPala y atizador 57 cm.\n\nGarantía del vendedor: 30 días",
+  "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "bazar-cocina",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2591666548"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "createdAt": 1796990408982,
+  "last_modified": 1796990408982,
+  "lastPublicChangeAt": 1796990408982,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+      "images_list": [
+        "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+        "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 33000,
+          "cost_price": 16500,
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2591666548-tabla-de-asado-con-4-platos-con-accesorios-_JM",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLA2591666548"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990408982,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 0,
+      "seconds": 8,
+      "date": "11/12/2026",
+      "time": "09:00:08",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
+  "rubro": "carpinteria"
+}

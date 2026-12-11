@@ -1,5 +1,175 @@
 [
   {
+    "id": "log_1796990609673_99rj",
+    "timestamp": 1796990609673,
+    "date": "11/12/2026",
+    "time": "09:03:29",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990573326_tvv6",
+    "timestamp": 1796990573326,
+    "date": "11/12/2026",
+    "time": "09:02:53",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990502968_v0nm",
+    "timestamp": 1796990502968,
+    "date": "11/12/2026",
+    "time": "09:01:42",
+    "module": "Diseño & Sitio",
+    "action": "Configuración general / diseño guardada",
+    "target": "Sitio Web",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990502940_hyqz",
+    "timestamp": 1796990502940,
+    "date": "11/12/2026",
+    "time": "09:01:42",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
+    "details": [
+      "Editor de Producto"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990445275_9bwu",
+    "timestamp": 1796990445275,
+    "date": "11/12/2026",
+    "time": "09:00:45",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Canasto Ramillero/paragüero De Mimbre Madera",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990408982_rxxs",
+    "timestamp": 1796990408982,
+    "date": "11/12/2026",
+    "time": "09:00:08",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Tabla De Asado Con 4 Platos Con Accesorios",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990330998_ye9i",
+    "timestamp": 1796990330998,
+    "date": "11/12/2026",
+    "time": "08:58:50",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796990094746_bg28",
+    "timestamp": 1796990094746,
+    "date": "11/12/2026",
+    "time": "08:54:54",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796989923006_nnp7",
+    "timestamp": 1796989923006,
+    "date": "11/12/2026",
+    "time": "08:52:03",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Canasta Cesta Organizador De Mimbre Con Tapa",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1796989835645_8ym6",
+    "timestamp": 1796989835645,
+    "date": "11/12/2026",
+    "time": "08:50:35",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1796827388825_d34o",
     "timestamp": 1796827388825,
     "date": "09/12/2026",

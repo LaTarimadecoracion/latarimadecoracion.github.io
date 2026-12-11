@@ -1,6 +1,6 @@
 {
   "id": "46",
-  "shortId": "3K",
+  "shortId": "6L",
   "title": "Mueble Multifunción - Estilo Nórdico",
   "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
   "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 6500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -123,5 +124,10 @@
   "visible": true,
   "categories": [
     "Organizadores"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2461129114"
+    ]
+  }
 }

@@ -1,0 +1,74 @@
+{
+  "id": "1796989835645",
+  "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+  "description": "MESA BANDEJA DE MADERA CON PATAS PLEGABLES\n\nPráctica mesa bandeja de madera natural, ideal para desayunar, merendar, trabajar o disfrutar de una comida cómodamente desde la cama o el sillón.\n\nFabricada en madera de pino, con bordes elevados para evitar que los objetos se deslicen y patas plegables que facilitan su guardado cuando no está en uso.\n\nSu diseño funcional y versátil la convierte en un accesorio ideal para el hogar.\n\nMEDIDAS:\n\nLargo: 50 cm.\n\nAncho: 30 cm.\n\nAlto total : 25 cm.\n\nAlto de los bordes: 7 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera, las vetas y tonalidades pueden presentar variaciones naturales.\n\nSin garantía",
+  "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "bazar-cocina",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2282184587",
+      "MLAU5834336379"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "discountPercent": 5,
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 5,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1796989835645,
+  "last_modified": 1796989835645,
+  "lastPublicChangeAt": 1796989835645,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+      "images_list": [
+        "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+        "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835104-2-imagen.webp",
+        "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835295-3-imagen.webp",
+        "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835515-4-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 20000,
+          "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLAU5834336379"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "rubro": "carpinteria"
+}

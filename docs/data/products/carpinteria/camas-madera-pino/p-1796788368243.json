@@ -1,8 +1,9 @@
 {
   "id": "1796788368243",
-  "shortId": "3Q",
+  "shortId": "67",
   "external_ids": {
     "ml": [
+      "MLA4219494356",
       "MLAU5925618433"
     ]
   },
@@ -29,6 +30,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 32999,
+          "cost_price": 16500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -78,6 +80,51 @@
   ],
   "createdAt": 1796788368243,
   "last_modified": 1796790155087,
+  "audit": {
+    "created": {
+      "timestamp": 1796788368243,
+      "day": 9,
+      "month": 12,
+      "year": 2026,
+      "hours": 0,
+      "minutes": 52,
+      "seconds": 48,
+      "date": "09/12/2026",
+      "time": "00:52:48",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796790155087,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 1,
+        "minutes": 22,
+        "seconds": 35,
+        "date": "09/12/2026",
+        "time": "01:22:35",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Acabados",
+          "Envío",
+          "Medios de pago",
+          "Descuentos por cantidad"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796790155087,
   "lastPublicChangeType": "oferta",
   "primaryCatId": "camas-madera-pino",

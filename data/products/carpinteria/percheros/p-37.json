@@ -119,5 +119,11 @@
     "Percheros"
   ],
   "rubro": "carpinteria",
-  "price": 23000
+  "price": 23000,
+  "shortId": "55",
+  "external_ids": {
+    "ml": [
+      "MLA3651569262"
+    ]
+  }
 }

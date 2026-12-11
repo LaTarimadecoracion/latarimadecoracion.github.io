@@ -1,6 +1,6 @@
 {
   "id": "E3",
-  "shortId": "3L",
+  "shortId": "6Q",
   "title": "Macetas colgante de eucalipto",
   "description": "Porta maceta colgante de madera. Funciona y decora cualquier ambiente de tu casa.\n\nCalidad Artesanal: Hechos a mano con dedicación y cuidado en cada detalle, asegurando un producto firme y diseñado para durar.\n\nMedidas: Externas: 26 x 26 x 11 cm\n\nInternas: 17 x 17 cm (ideal para macetas de esa medida)\n\nMaterial: Madera eucalipto de primera (ya está seco).",
   "image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
@@ -28,6 +28,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 20000,
+          "cost_price": 9000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -124,5 +125,10 @@
   "visible": true,
   "categories": [
     "jardin-patio"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA1791659295"
+    ]
+  }
 }

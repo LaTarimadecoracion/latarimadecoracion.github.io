@@ -23,6 +23,7 @@
           },
           "weight": 3,
           "showPrice": true,
+          "cost_price": 0,
           "hidden": false
         }
       ]
@@ -67,5 +68,6 @@
   ],
   "rubro": "carpinteria",
   "subcategoria": "platos-asado",
-  "visible": true
+  "visible": true,
+  "shortId": "6U"
 }

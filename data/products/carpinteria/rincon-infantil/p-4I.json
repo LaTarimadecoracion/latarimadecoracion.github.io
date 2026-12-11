@@ -1,6 +1,6 @@
 {
   "id": "4I",
-  "shortId": "3O",
+  "shortId": "5D",
   "title": "Perchero De Pie Torneado 8 Ganchos Niños",
   "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
   "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
@@ -83,5 +83,10 @@
     "Percheros",
     "Juguetes"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA2073891131"
+    ]
+  }
 }

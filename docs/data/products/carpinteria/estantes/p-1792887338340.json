@@ -1,6 +1,6 @@
 {
   "id": "1792887338340",
-  "shortId": "3S",
+  "shortId": "5U",
   "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
   "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
   "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
@@ -57,5 +57,10 @@
     "carpinteria-todos",
     "Estantes"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA3345915146"
+    ]
+  }
 }

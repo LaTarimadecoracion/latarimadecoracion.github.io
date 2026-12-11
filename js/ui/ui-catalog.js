@@ -169,7 +169,8 @@
             const user = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
                 ? window.AdminAuth.getCurrentUser()
                 : null;
-            const isAdminStaff = Boolean(
+            const isClientPreview = typeof window.isClientPreviewActive === 'function' && window.isClientPreviewActive();
+            const isAdminStaff = !isClientPreview && Boolean(
                 window.AdminAuth && (
                     (user && (user.role === 'superadmin' || user.role === 'colaborador')) ||
                     (typeof window.AdminAuth.hasPermission === 'function' && window.AdminAuth.hasPermission('catalog')) ||

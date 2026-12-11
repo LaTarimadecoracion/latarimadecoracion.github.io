@@ -28,3 +28,7 @@ _archivo_local/
 _dev/mp-secret.json
 js/products-data.js
 docs/js/products-data.js
+
+# Archivos locales marcados para ignorar en GitHub
+*-IGNORE GITHUB*
+_dev/ml-excel-cache.json

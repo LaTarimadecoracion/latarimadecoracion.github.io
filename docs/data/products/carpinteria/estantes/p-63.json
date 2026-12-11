@@ -1,6 +1,6 @@
 {
   "id": "63",
-  "shortId": "3N",
+  "shortId": "4K",
   "title": "Estante Librero Especiero",
   "description": "Organización creativa y estilo para tus paredes.",
   "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -45,6 +46,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -62,6 +64,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -79,6 +82,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -101,6 +105,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -118,6 +123,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -135,6 +141,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -157,6 +164,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -174,6 +182,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -231,6 +240,48 @@
   "quantityDiscounts": [],
   "createdAt": 1796697430858,
   "last_modified": 1796787853381,
+  "audit": {
+    "created": {
+      "timestamp": 1796697430858,
+      "day": 7,
+      "month": 12,
+      "year": 2026,
+      "hours": 23,
+      "minutes": 37,
+      "seconds": 10,
+      "date": "07/12/2026",
+      "time": "23:37:10",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796787853381,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 44,
+        "seconds": 13,
+        "date": "09/12/2026",
+        "time": "00:44:13",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796787853381,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Estantes",

@@ -1,6 +1,6 @@
 {
   "id": "53",
-  "shortId": "3K",
+  "shortId": "64",
   "title": "Baranda: Desmontable Clásica - Triple",
   "description": "Seguridad y comodidad superior para la cama de los más chicos.",
   "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
@@ -277,5 +277,13 @@
   "history": [],
   "visible": true,
   "views": 8,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA2639109142",
+      "MLA1393165069",
+      "MLA1168350423",
+      "MLA1741233007"
+    ]
+  }
 }

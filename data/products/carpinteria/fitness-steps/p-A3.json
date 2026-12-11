@@ -1,6 +1,6 @@
 {
   "id": "A3",
-  "shortId": "3Q",
+  "shortId": "6E",
   "title": "Steps / Cajones (40 cm)",
   "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
   "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
@@ -213,5 +213,13 @@
   "visible": true,
   "categories": [
     "Steps"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2188770122",
+      "MLA1512989387",
+      "MLA1512885451",
+      "MLA1539760471"
+    ]
+  }
 }

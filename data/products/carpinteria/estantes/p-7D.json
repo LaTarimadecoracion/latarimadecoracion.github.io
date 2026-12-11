@@ -63,5 +63,10 @@
     "Juguetes"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "external_ids": {
+    "ml": [
+      "MLA3951482074"
+    ]
+  }
 }

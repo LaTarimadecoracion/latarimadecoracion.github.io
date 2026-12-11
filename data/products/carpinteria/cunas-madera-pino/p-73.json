@@ -104,5 +104,11 @@
     "cunas-madera-pino"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "49",
+  "external_ids": {
+    "ml": [
+      "MLA4000621786"
+    ]
+  }
 }

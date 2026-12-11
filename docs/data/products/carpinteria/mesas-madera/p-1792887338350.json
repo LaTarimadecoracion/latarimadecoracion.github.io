@@ -1,6 +1,6 @@
 {
   "id": "1792887338350",
-  "shortId": "3O",
+  "shortId": "5Y",
   "title": "Mesa Mesita Auxiliar Matera Plegable",
   "description": "",
   "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -55,6 +56,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -88,6 +90,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -121,6 +124,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -166,6 +170,69 @@
   "quantityDiscounts": [],
   "createdAt": 1792887338350,
   "last_modified": 1796785776266,
+  "audit": {
+    "created": {
+      "timestamp": 1792887338350,
+      "day": 24,
+      "month": 10,
+      "year": 2026,
+      "hours": 21,
+      "minutes": 15,
+      "seconds": 38,
+      "date": "24/10/2026",
+      "time": "21:15:38",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796785776266,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 9,
+        "seconds": 36,
+        "date": "09/12/2026",
+        "time": "00:09:36",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
+      {
+        "timestamp": 1796776678440,
+        "day": 8,
+        "month": 12,
+        "year": 2026,
+        "hours": 21,
+        "minutes": 37,
+        "seconds": 58,
+        "date": "08/12/2026",
+        "time": "21:37:58",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796785776266,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Mesas-madera",
@@ -182,5 +249,13 @@
   ],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 26
+  "views": 26,
+  "external_ids": {
+    "ml": [
+      "MLA3936801982",
+      "MLA2073922617",
+      "MLA3936714566",
+      "MLA2074250953"
+    ]
+  }
 }

@@ -45,5 +45,11 @@
     "Mesas-madera",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "4V",
+  "external_ids": {
+    "ml": [
+      "MLA2083657243"
+    ]
+  }
 }

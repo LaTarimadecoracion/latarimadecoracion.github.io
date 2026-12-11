@@ -1,6 +1,6 @@
 {
   "id": "42",
-  "shortId": "3Q",
+  "shortId": "41",
   "title": "Especiero Condimentero para Frascos",
   "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
   "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
@@ -160,5 +160,10 @@
     "Estantes",
     "bazar-cocina"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA1511558959"
+    ]
+  }
 }

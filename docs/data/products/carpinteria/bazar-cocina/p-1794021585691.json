@@ -25,6 +25,7 @@
         {
           "medida": "Estándar",
           "price": 7500,
+          "cost_price": 3750,
           "link": "https://www.mercadolibre.com.ar/tabla-de-madera-picada-sushi/up/MLAU5782447121",
           "linkLabel": "Ver en Mercado Libre",
           "iconType": "local_shipping",
@@ -53,5 +54,11 @@
     "carpinteria-todos",
     "bazar-cocina"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "3Y",
+  "external_ids": {
+    "ml": [
+      "MLA2268489155"
+    ]
+  }
 }

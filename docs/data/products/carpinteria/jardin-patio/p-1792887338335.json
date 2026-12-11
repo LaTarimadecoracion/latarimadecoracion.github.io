@@ -1,6 +1,6 @@
 {
   "id": "1792887338335",
-  "shortId": "3Q",
+  "shortId": "5W",
   "title": "Fanal Madera Pino Por Tres Unidades",
   "description": "Publicación importada desde Mercado Libre (MLA2164674452).",
   "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 20000,
+          "cost_price": 24500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -78,5 +79,11 @@
     "carpinteria-todos",
     "jardin-patio"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA2164674452",
+      "MLA1515072551"
+    ]
+  }
 }

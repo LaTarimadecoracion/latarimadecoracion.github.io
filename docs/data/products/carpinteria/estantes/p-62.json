@@ -1,6 +1,6 @@
 {
   "id": "62",
-  "shortId": "3N",
+  "shortId": "4J",
   "title": "Estantes x3 Hexagonales",
   "description": "Organización creativa y estilo para tus paredes.",
   "image": "img/estantes/hexagonales/hexagonales.webp",
@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 22000,
+          "cost_price": 11000,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,

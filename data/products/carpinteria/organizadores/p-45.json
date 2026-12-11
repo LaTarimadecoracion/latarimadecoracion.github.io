@@ -1,6 +1,6 @@
 {
   "id": "45",
-  "shortId": "3E",
+  "shortId": "6H",
   "title": "Exhibidor Organizador 3 Estantes De Madera",
   "description": "",
   "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
@@ -121,5 +121,10 @@
   "visible": true,
   "categories": [
     "Organizadores"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2124213415"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "34",
-  "shortId": "3O",
+  "shortId": "52",
   "title": "Perchero 3 - Rustico",
   "description": "Medidas:\n50 x 13 cm",
   "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
@@ -27,6 +27,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 10500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -146,5 +147,10 @@
     "carpinteria-todos",
     "Percheros"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA3651569406"
+    ]
+  }
 }

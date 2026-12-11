@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 9500,
           "legend": "",
           "showPrice": true,
           "stock": 0,
@@ -163,5 +164,11 @@
   ],
   "rubro": "carpinteria",
   "price": 30000,
-  "visible": true
+  "visible": true,
+  "shortId": "53",
+  "external_ids": {
+    "ml": [
+      "MLA3613104286"
+    ]
+  }
 }

@@ -156,5 +156,11 @@
     "carpinteria-todos",
     "Percheros"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA2015388606",
+      "MLA3799637824"
+    ]
+  }
 }

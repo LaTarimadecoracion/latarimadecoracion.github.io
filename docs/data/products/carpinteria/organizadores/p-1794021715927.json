@@ -1,6 +1,6 @@
 {
   "id": "1794021715927",
-  "shortId": "3O",
+  "shortId": "66",
   "title": "Organizador  Estante De Baño/cocina Pino",
   "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
   "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
@@ -25,6 +25,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 33000,
+          "cost_price": 14000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -63,6 +64,69 @@
   "quantityDiscounts": [],
   "createdAt": 1794021715927,
   "last_modified": 1796788817888,
+  "audit": {
+    "created": {
+      "timestamp": 1794021715927,
+      "day": 7,
+      "month": 11,
+      "year": 2026,
+      "hours": 0,
+      "minutes": 21,
+      "seconds": 55,
+      "date": "07/11/2026",
+      "time": "00:21:55",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1796788817888,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 1,
+        "minutes": 0,
+        "seconds": 17,
+        "date": "09/12/2026",
+        "time": "01:00:17",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
+      {
+        "timestamp": 1796788785637,
+        "day": 9,
+        "month": 12,
+        "year": 2026,
+        "hours": 0,
+        "minutes": 59,
+        "seconds": 45,
+        "date": "09/12/2026",
+        "time": "00:59:45",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796788817888,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Organizadores",
@@ -72,5 +136,10 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA4171037596"
+    ]
+  }
 }

@@ -451,6 +451,90 @@
 
     let isQuickPublishingGithub = false;
 
+    const CLIENT_PREVIEW_STORAGE_KEY = 'lt_client_preview_mode';
+
+    function isClientPreviewActive() {
+        try {
+            return sessionStorage.getItem(CLIENT_PREVIEW_STORAGE_KEY) === '1';
+        } catch (_) {
+            return false;
+        }
+    }
+    window.isClientPreviewActive = isClientPreviewActive;
+
+    function isRealAdminStaff() {
+        const currentUser = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
+            ? window.AdminAuth.getCurrentUser()
+            : ((window.AdminAuth && typeof window.AdminAuth.getPublicUser === 'function') ? window.AdminAuth.getPublicUser() : null);
+        return Boolean(
+            window.AdminAuth && (
+                (currentUser && (currentUser.role === 'superadmin' || currentUser.role === 'colaborador')) ||
+                (typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated())
+            )
+        );
+    }
+
+    function syncClientPreviewTrigger() {
+        const btn = document.getElementById('btn-desktop-client-preview');
+        const realAdmin = isRealAdminStaff();
+        const active = realAdmin && isClientPreviewActive();
+        if (document.body) {
+            document.body.classList.toggle('client-preview-mode', active);
+        }
+        if (!btn) return;
+        btn.style.display = realAdmin ? 'inline-flex' : 'none';
+        if (active) {
+            btn.style.background = '#2563eb';
+            btn.style.color = '#ffffff';
+            btn.style.borderColor = '#1d4ed8';
+            btn.style.boxShadow = '0 0 0 3px rgba(37, 99, 235, 0.25)';
+            btn.title = 'Vista Cliente ACTIVA — Clic para volver a modo Admin';
+            btn.setAttribute('aria-pressed', 'true');
+        } else {
+            btn.style.background = '#f1f5f9';
+            btn.style.color = '#334155';
+            btn.style.borderColor = '#cbd5e1';
+            btn.style.boxShadow = 'none';
+            btn.title = 'Ver la web como cliente';
+            btn.setAttribute('aria-pressed', 'false');
+        }
+    }
+
+    function toggleClientPreview() {
+        if (!isRealAdminStaff()) return;
+        const nextActive = !isClientPreviewActive();
+        try {
+            if (nextActive) {
+                sessionStorage.setItem(CLIENT_PREVIEW_STORAGE_KEY, '1');
+            } else {
+                sessionStorage.removeItem(CLIENT_PREVIEW_STORAGE_KEY);
+            }
+        } catch (_) {}
+
+        if (nextActive) {
+            if (window.GodMode && typeof window.GodMode.isEnabled === 'function' && window.GodMode.isEnabled()) {
+                window.GodMode.disable();
+            }
+            const adminView = document.getElementById('view-admin');
+            if (adminView && adminView.classList.contains('active') && window.navigateToView) {
+                window.navigateToView('view-home');
+            }
+        }
+
+        renderAccount();
+        window.dispatchEvent(new CustomEvent('latarima:client-preview-changed', { detail: { active: nextActive } }));
+        window.dispatchEvent(new CustomEvent('latarima:auth-changed', { detail: { clientPreview: nextActive } }));
+
+        if (typeof window.showToast === 'function') {
+            window.showToast(
+                nextActive
+                    ? '👤 Vista Cliente activada (ves la web como cualquier cliente)'
+                    : '🛡️ Vista Admin restaurada',
+                'info'
+            );
+        }
+    }
+
     function syncQuickPublishTrigger() {
         const btn = document.getElementById('btn-desktop-publish-github');
         if (!btn) return;
@@ -460,7 +544,7 @@
             ? window.AdminAuth.getCurrentUser()
             : ((window.AdminAuth && typeof window.AdminAuth.getPublicUser === 'function') ? window.AdminAuth.getPublicUser() : null);
         const isSuperAdmin = Boolean(currentUser && currentUser.role === 'superadmin');
-        btn.style.display = (isLocalServer && isSuperAdmin) ? 'inline-flex' : 'none';
+        btn.style.display = (isLocalServer && isSuperAdmin && !isClientPreviewActive()) ? 'inline-flex' : 'none';
     }
 
     async function triggerQuickPublishGithub() {
@@ -475,7 +559,7 @@
             btn.disabled = true;
             btn.style.opacity = '0.75';
             btn.style.pointerEvents = 'none';
-            btn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 16px; color: #fbbf24; animation: spin 1.2s linear infinite;">sync</span><span>Subiendo...</span>';
+            btn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 18px; color: #fbbf24; animation: spin 1.2s linear infinite;">sync</span>';
         }
         try {
             const res = await fetch('/api/publish-github', { method: 'POST' });
@@ -505,10 +589,11 @@
     }
 
     function syncGodModeTrigger() {
+        syncClientPreviewTrigger();
         syncQuickPublishTrigger();
         const btn = document.getElementById('btn-god-mode-trigger');
         if (!btn) return;
-        const canGodMode = Boolean(
+        const canGodMode = !isClientPreviewActive() && Boolean(
             window.AdminAuth && (
                 typeof window.AdminAuth.hasPermission === 'function'
                     ? window.AdminAuth.hasPermission('godmode')
@@ -542,7 +627,7 @@
 
         const firstName = (user.nombre || 'Usuario').split(' ')[0];
         const initial = firstName.charAt(0).toUpperCase();
-        const isStaff = user.role === 'superadmin' || user.role === 'colaborador';
+        const isStaff = !isClientPreviewActive() && (user.role === 'superadmin' || user.role === 'colaborador');
         const avatarHtml = user.picture
             ? `<img src="${user.picture}" alt="${firstName}" class="desktop-user-avatar-img" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=\\'desktop-user-avatar-initial\\'>${initial}</span>'">`
             : `<span class="desktop-user-avatar-initial">${initial}</span>`;
@@ -696,13 +781,64 @@
         }
     }
 
+    async function triggerVenderAction() {
+        const user = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
+            ? window.AdminAuth.getCurrentUser()
+            : null;
+        const isAdminStaff = !isClientPreviewActive() && Boolean(
+            window.AdminAuth && (
+                (user && (user.role === 'superadmin' || user.role === 'colaborador')) ||
+                (typeof window.AdminAuth.hasPermission === 'function' && window.AdminAuth.hasPermission('catalog')) ||
+                (typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated())
+            )
+        );
+
+        if (isAdminStaff) {
+            const btn = document.getElementById('btn-desktop-vender');
+            const origText = btn ? btn.textContent : 'Vender';
+            if (btn) btn.textContent = 'Abriendo...';
+            try {
+                if (typeof window.openProductForm !== 'function' && typeof window.ensureAdminAreaLoaded === 'function') {
+                    await window.ensureAdminAreaLoaded('catalog');
+                }
+                if (!Array.isArray(window.sessionProducts) || window.sessionProducts.length === 0) {
+                    if (Array.isArray(window.productsData)) {
+                        window.sessionProducts = JSON.parse(JSON.stringify(window.productsData));
+                    }
+                }
+                if (typeof window.openProductForm === 'function') {
+                    const cats = Array.isArray(window.sessionProducts) ? window.sessionProducts : [];
+                    const firstRealCatIdx = cats.findIndex(c => c && c.id && c.id !== 'Borrador' && !String(c.id).endsWith('-todos'));
+                    window.openProductForm(firstRealCatIdx >= 0 ? firstRealCatIdx : 0, null);
+                } else if (window.navigateToView) {
+                    window.navigateToView('view-admin', { tab: 'catalog' });
+                }
+            } catch (err) {
+                console.error('[DesktopHeader] Error abriendo nueva publicación:', err);
+                if (window.navigateToView) window.navigateToView('view-admin', { tab: 'catalog' });
+            } finally {
+                if (btn) btn.textContent = origText;
+            }
+            return;
+        }
+
+        window.navigationHistory = [];
+        if (window.navigateToView) {
+            window.navigateToView('view-vender');
+        }
+    }
+
     window.DesktopHeader = {
         syncActive,
         syncCartBadge,
         syncNotifBadge,
         syncGodModeTrigger,
         syncQuickPublishTrigger,
+        syncClientPreviewTrigger,
+        toggleClientPreview,
+        isClientPreviewActive,
         triggerQuickPublishGithub,
+        triggerVenderAction,
         renderLocation,
         openLocationModal,
         renderAccount,

@@ -257,7 +257,8 @@
             } catch (e) {}
             const cartCountText = cartCount > 0 ? `${cartCount} ${cartCount === 1 ? 'producto' : 'productos'}` : 'Vacío';
 
-            const isStaff = (publicUser && (publicUser.role === 'superadmin' || publicUser.role === 'colaborador')) || !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
+            const isClientPreview = typeof window.isClientPreviewActive === 'function' && window.isClientPreviewActive();
+            const isStaff = !isClientPreview && ((publicUser && (publicUser.role === 'superadmin' || publicUser.role === 'colaborador')) || !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated()));
             const roleBadgeText = publicUser
                 ? (publicUser.role === 'superadmin'
                     ? 'SuperAdmin'

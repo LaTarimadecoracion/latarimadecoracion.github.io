@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
+          "cost_price": 18000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -69,5 +70,10 @@
   "visible": true,
   "categories": [
     "camas-madera-pino"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2126240401"
+    ]
+  }
 }

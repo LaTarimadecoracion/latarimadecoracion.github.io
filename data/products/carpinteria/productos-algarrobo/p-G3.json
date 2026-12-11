@@ -1,6 +1,6 @@
 {
   "id": "G3",
-  "shortId": "3M",
+  "shortId": "5C",
   "title": "Mate - Algarrobo - Criollo",
   "description": "",
   "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
@@ -166,5 +166,10 @@
   "history": [],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 18
+  "views": 18,
+  "external_ids": {
+    "ml": [
+      "MLA3596352192"
+    ]
+  }
 }

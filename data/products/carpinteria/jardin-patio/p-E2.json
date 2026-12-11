@@ -326,5 +326,19 @@
     "jardin-patio"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4S",
+  "external_ids": {
+    "ml": [
+      "MLA1483178333",
+      "MLA2415999608",
+      "MLA2169149306",
+      "MLA2308177372",
+      "MLA2416155916",
+      "MLA2416156026",
+      "MLA2399572790",
+      "MLA2416155670",
+      "MLA2415986866"
+    ]
+  }
 }

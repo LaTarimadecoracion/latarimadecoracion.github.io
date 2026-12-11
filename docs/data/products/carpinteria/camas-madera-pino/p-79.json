@@ -20,6 +20,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
+          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
           "stock": 0,
@@ -106,5 +107,11 @@
     "camas-madera-pino"
   ],
   "rubro": "carpinteria",
-  "category": "camas-madera-pino"
+  "category": "camas-madera-pino",
+  "shortId": "4N",
+  "external_ids": {
+    "ml": [
+      "MLA3799590602"
+    ]
+  }
 }

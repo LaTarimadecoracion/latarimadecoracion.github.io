@@ -1,6 +1,6 @@
 {
   "id": "33",
-  "shortId": "3O",
+  "shortId": "51",
   "title": "Perchero 5 - Rustico",
   "description": "Medidas:\n63 x 13 cm",
   "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
@@ -30,6 +30,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 35000,
+          "cost_price": 12500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -149,5 +150,10 @@
     "carpinteria-todos",
     "Percheros"
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "external_ids": {
+    "ml": [
+      "MLA3651570004"
+    ]
+  }
 }

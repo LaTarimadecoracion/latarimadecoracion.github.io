@@ -1,0 +1,107 @@
+{
+  "id": "JK",
+  "shortId": "6Z",
+  "title": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
+  "description": "",
+  "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "description": "",
+      "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+      "images_list": [
+        "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_903149-MLA119598020382_112026-F.webp",
+        "https://http2.mlstatic.com/D_NQ_NP_2X_662221-MLA119596991400_112026-F.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4189066460-tabla-bandeja-madera-asado-combo-6-platos-picada-marron-_JM",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "Ver en Mercado Libre",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 25000,
+          "cost_price": 12500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA4189066460"
+            ]
+          },
+          "volumeDiscounts": [
+            {
+              "minQty": 1,
+              "discountPercent": 5,
+              "shippingDiscountPercent": 0
+            }
+          ]
+        }
+      ],
+      "hidden": false
+    }
+  ],
+  "tags": [],
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 5,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1796990502940,
+  "last_modified": 1796990502940,
+  "lastPublicChangeAt": 1796990502940,
+  "lastPublicChangeType": "nuevo",
+  "audit": {
+    "created": {
+      "timestamp": 1796990502940,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 1,
+      "seconds": 42,
+      "date": "11/12/2026",
+      "time": "09:01:42",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Editor de Producto"
+    },
+    "modifications": []
+  },
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "carpinteria-todos",
+    "bazar-cocina"
+  ],
+  "history": [],
+  "rubro": "carpinteria"
+}

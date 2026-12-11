@@ -55,5 +55,11 @@
     "muebles"
   ],
   "rubro": "carpinteria",
-  "visible": true
+  "visible": true,
+  "shortId": "4F",
+  "external_ids": {
+    "ml": [
+      "MLA2174908960"
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "A1",
-  "shortId": "3Q",
+  "shortId": "6C",
   "title": "Steps / Cajones / Profesionales",
   "description": "Escalón de madera multiusos para ejercicios y más",
   "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
@@ -27,6 +27,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 80000,
+          "cost_price": 80000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -46,6 +47,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 40000,
+          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -65,6 +67,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 35000,
+          "cost_price": 35000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -126,5 +129,12 @@
   "visible": true,
   "categories": [
     "Steps"
-  ]
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2642214640",
+      "MLA1726571267",
+      "MLA3118878616"
+    ]
+  }
 }

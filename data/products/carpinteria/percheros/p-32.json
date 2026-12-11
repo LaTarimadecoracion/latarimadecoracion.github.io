@@ -1,6 +1,6 @@
 {
   "id": "32",
-  "shortId": "3O",
+  "shortId": "50",
   "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
   "description": "Funcionalidad y elegancia para organizar tu entrada.",
   "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
@@ -198,5 +198,10 @@
   ],
   "visible": true,
   "rubro": "carpinteria",
-  "views": 15
+  "views": 15,
+  "external_ids": {
+    "ml": [
+      "MLA2015388606"
+    ]
+  }
 }
