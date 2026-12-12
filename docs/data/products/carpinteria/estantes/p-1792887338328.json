@@ -3,14 +3,14 @@
   "shortId": "3S",
   "title": "Ménsula Madera 45x45cm - Para Escritorios Nórdicos",
   "description": "Publicación importada desde Mercado Libre (MLA1248080101).",
-  "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
       "images_list": [
-        "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp"
+        "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -72,14 +72,14 @@
     }
   ],
   "views": 1,
-  "categories": [
-    "carpinteria-todos",
-    "Estantes"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA1248080101"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Estantes"
+  ]
 }

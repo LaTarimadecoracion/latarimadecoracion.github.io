@@ -3,14 +3,14 @@
   "shortId": "3M",
   "title": "Estante Esquinero Torneado 3 Estantes",
   "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
-  "image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+  "image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+      "cover_image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
       "images_list": [
-        "img/organizadores/esquinero-x3/Esquinero x3.webp"
+        "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp"
       ],
       "medidas_variants": [
         {
@@ -127,10 +127,10 @@
   "history": [],
   "views": 29,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Organizadores",
     "Estantes"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

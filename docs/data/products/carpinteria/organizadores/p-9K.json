@@ -3,15 +3,15 @@
   "shortId": "6I",
   "title": "Exhibidor Organizador 4 Estantes De Madera",
   "description": "",
-  "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
       "images_list": [
-        "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
-        "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790738317690-edit_1790738316527webp.webp"
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790738317690-edit_1790738316527webp.webp"
       ],
       "medidas_variants": [
         {
@@ -68,12 +68,12 @@
   "price": 0,
   "views": 26,
   "visible": true,
-  "categories": [
-    "Organizadores"
-  ],
   "external_ids": {
     "ml": [
       "MLA3941252298"
     ]
-  }
+  },
+  "categories": [
+    "Organizadores"
+  ]
 }

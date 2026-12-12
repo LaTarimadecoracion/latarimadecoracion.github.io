@@ -3,14 +3,14 @@
   "shortId": "2Z",
   "title": "Cortes de Madera a Medida",
   "description": "Calculá tu corte exacto al milímetro para cualquier proyecto: escalones, mesadas, tapas especiales o estantes a medida. Madera maciza de pino seleccionada.",
-  "image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
       "images_list": [
-        "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
+        "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -64,9 +64,9 @@
   "history": [],
   "visible": true,
   "views": 110,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "cortes-madera"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

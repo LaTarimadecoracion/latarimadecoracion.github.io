@@ -3,14 +3,14 @@
   "shortId": "5T",
   "title": "Mensula De Madera -  La Tarima (30 X 30 Cm) Nordico",
   "description": "Publicación importada desde Mercado Libre (MLA1377475740).",
-  "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
       "images_list": [
-        "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
+        "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -90,15 +90,15 @@
     }
   ],
   "views": 0,
-  "categories": [
-    "carpinteria-todos",
-    "Estantes"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA1377475740",
       "MLA907849303"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Estantes"
+  ]
 }

@@ -3,16 +3,16 @@
   "shortId": "5D",
   "title": "Perchero De Pie Torneado 8 Ganchos Niños",
   "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
-  "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+  "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Percherito",
       "description": "",
-      "cover_image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
       "images_list": [
-        "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
-        "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
-        "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
+        "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+        "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
+        "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -67,15 +67,15 @@
   "history": [],
   "views": 5,
   "visible": true,
-  "categories": [
-    "carpinteria-todos",
-    "Percheros",
-    "Juguetes"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA2073891131"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Percheros",
+    "Juguetes"
+  ]
 }

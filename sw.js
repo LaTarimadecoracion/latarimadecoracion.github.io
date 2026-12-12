@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tarima-cache-v60-1797034088411';
+const CACHE_NAME = 'tarima-cache-v60-1797039017235';
 // Solo pre-cacheamos el esqueleto mínimo en la instalación para NO competir
 // con el ancho de banda del usuario cuando entra por primera vez a la web.
 const STATIC_ASSETS = [

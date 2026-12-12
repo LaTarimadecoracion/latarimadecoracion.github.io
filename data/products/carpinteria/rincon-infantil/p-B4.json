@@ -3,16 +3,16 @@
   "shortId": "5F",
   "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
   "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
-  "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Pino",
       "description": "",
-      "cover_image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
       "images_list": [
-        "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
-        "img/juguetes/Juego de Mesa y Sillas Infantiles/1786838792263-imagen.webp",
-        "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
+        "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+        "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1786838792263-imagen.webp",
+        "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -61,15 +61,15 @@
   "order": 1,
   "views": 11,
   "visible": true,
-  "categories": [
-    "carpinteria-todos",
-    "Juguetes",
-    "sillas-sillones"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA1998800625"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Juguetes",
+    "sillas-sillones"
+  ]
 }

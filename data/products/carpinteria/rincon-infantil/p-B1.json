@@ -2,13 +2,13 @@
   "id": "B1",
   "title": "Jenga",
   "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-  "image": "img/juguetes/jenga/jenga.webp",
+  "image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
-      "cover_image": "img/juguetes/jenga/jenga.webp",
+      "cover_image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
       "images_list": [
-        "img/juguetes/jenga/jenga.webp"
+        "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp"
       ],
       "medidas_variants": [
         {

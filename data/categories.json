@@ -3,14 +3,14 @@
     "id": "carpinteria-todos",
     "name": "Carpintería ",
     "rubro": "carpinteria",
-    "image": "img/carpinteria-/portada-1783038461695-imagen.webp",
+    "image": "img/carpinteria/categorias/carpinteria/portada-1783038461695-imagen.webp",
     "visible": false,
     "order": 0
   },
   {
     "id": "Borrador",
     "name": "Borrador",
-    "image": "img/borrador/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/borrador/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 1,
     "visible": false
@@ -18,21 +18,21 @@
   {
     "id": "Vinotecas",
     "name": "Vinotecas & Bodegas",
-    "image": "img/vinotecas---bodegas/portada-1780289410168-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/portada-1780289410168-imagen.webp",
     "order": 2,
     "rubro": "carpinteria"
   },
   {
     "id": "Percheros",
     "name": "Percheros",
-    "image": "img/percheros/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 3
   },
   {
     "id": "Barandas",
     "name": "Barandas para Cama",
-    "image": "img/barandas-para-cama/portada-1782437522433-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/portada-1782437522433-imagen.webp",
     "order": 4,
     "visible": true,
     "rubro": "carpinteria"
@@ -40,21 +40,21 @@
   {
     "id": "cat-28-mvay9cq6",
     "name": "Pizarras & Carteles",
-    "image": "img/pizzarones/portada-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/pizarras-carteles/portada-imagenwebp.webp",
     "rubro": "carpinteria",
     "order": 5
   },
   {
     "id": "Steps",
     "name": "Fitness & Steps",
-    "image": "img/steps---cajones/portada-1780590385947-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/portada-1780590385947-imagen.webp",
     "order": 6,
     "rubro": "carpinteria"
   },
   {
     "id": "Organizadores",
     "name": "Organizadores & Muebles",
-    "image": "img/organizadores/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/organizadores-muebles/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 7
   },
@@ -62,21 +62,21 @@
     "id": "cortes-madera",
     "name": "Cortes a Medida",
     "rubro": "carpinteria",
-    "image": "img/cortes-de-madera/portada-1791766769534-imagen.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/portada-1791766769534-imagen.webp",
     "visible": true,
     "order": 8
   },
   {
     "id": "Estantes",
     "name": "Estantes & Repisas",
-    "image": "img/estantes/portada-1780775756126-imagen.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/portada-1780775756126-imagen.webp",
     "order": 9,
     "rubro": "carpinteria"
   },
   {
     "id": "cunas-madera-pino",
     "name": "Cunas",
-    "image": "img/cunas/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 10,
     "visible": true
@@ -84,56 +84,56 @@
   {
     "id": "camas-madera-pino",
     "name": "Camas & Dormitorio",
-    "image": "img/camas-para-ninos/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/camas-dormitorio/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 11
   },
   {
     "id": "muebles",
     "name": "Escaleras",
-    "image": "img/escaleras/portada-1780288150186-imagen.webp",
+    "image": "img/carpinteria/categorias/escaleras/portada-1780288150186-imagen.webp",
     "order": 12,
     "rubro": "carpinteria"
   },
   {
     "id": "Juguetes",
     "name": "Línea Infantil",
-    "image": "img/juguetes/portada-1783038439545-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/portada-1783038439545-imagen.webp",
     "order": 13,
     "rubro": "carpinteria"
   },
   {
     "id": "sillas-sillones",
     "name": "Sillas & Sillones",
-    "image": "img/sillas-y-sillones/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/sillas-sillones/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 14
   },
   {
     "id": "Mesas-madera",
     "name": "Mesas & Escritorios",
-    "image": "img/mesas-de-madera/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 15
   },
   {
     "id": "jardin-patio",
     "name": "Jardín & Decks",
-    "image": "img/jardin/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 16
   },
   {
     "id": "productos-algarrobo",
     "name": "Línea Algarrobo",
-    "image": "img/todo-algarrobo/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-algarrobo/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 17
   },
   {
     "id": "bazar-cocina",
     "name": "Bazar & Cocina",
-    "image": "img/bazar-cocina/portada-1793480888205-imagen.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/portada-1793480888205-imagen.webp",
     "rubro": "carpinteria",
     "order": 18,
     "visible": true
@@ -141,7 +141,7 @@
   {
     "id": "cajones-madera",
     "name": "Baúles de Madera",
-    "image": "img/baules-de-madera/portada-1793480550075-imagen.webp",
+    "image": "img/carpinteria/categorias/baules-de-madera/portada-1793480550075-imagen.webp",
     "rubro": "carpinteria",
     "order": 19,
     "visible": true
@@ -149,7 +149,7 @@
   {
     "id": "Podios",
     "name": "Podios de Premiación",
-    "image": "img/podios-de-premiacion/portada-1780773834568-imagen.webp",
+    "image": "img/carpinteria/categorias/podios-de-premiacion/portada-1780773834568-imagen.webp",
     "order": 20,
     "rubro": "carpinteria"
   },
@@ -172,7 +172,7 @@
   {
     "id": "cat-21-mu7q9i7y",
     "name": "Kits Electricos",
-    "image": "img/kits-electricos/portada-imagenwebp.webp",
+    "image": "img/electricidad/categorias/kits-electricos/portada-imagenwebp.webp",
     "rubro": "electricidad",
     "order": 23,
     "visible": true
@@ -188,7 +188,7 @@
   {
     "id": "cat-23-mu93q76a",
     "name": "Tornillos",
-    "image": "img/herrajes/tornillos/portada-imagenwebp.webp",
+    "image": "img/herrajes/categorias/tornillos/portada-imagenwebp.webp",
     "rubro": "herrajes",
     "order": 25,
     "visible": true

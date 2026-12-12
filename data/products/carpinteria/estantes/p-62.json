@@ -3,14 +3,14 @@
   "shortId": "4J",
   "title": "Estantes x3 Hexagonales",
   "description": "Organización creativa y estilo para tus paredes.",
-  "image": "img/estantes/hexagonales/hexagonales.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/estantes/hexagonales/hexagonales.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
       "images_list": [
-        "img/estantes/hexagonales/hexagonales.webp"
+        "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp"
       ],
       "medidas_variants": [
         {
@@ -84,9 +84,9 @@
   "history": [],
   "visible": true,
   "views": 1,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Estantes"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

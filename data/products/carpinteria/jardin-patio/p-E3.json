@@ -3,20 +3,20 @@
   "shortId": "6Q",
   "title": "Macetas colgante de eucalipto",
   "description": "Porta maceta colgante de madera. Funciona y decora cualquier ambiente de tu casa.\n\nCalidad Artesanal: Hechos a mano con dedicación y cuidado en cada detalle, asegurando un producto firme y diseñado para durar.\n\nMedidas: Externas: 26 x 26 x 11 cm\n\nInternas: 17 x 17 cm (ideal para macetas de esa medida)\n\nMaterial: Madera eucalipto de primera (ya está seco).",
-  "image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+  "image": "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+      "cover_image": "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
       "images_list": [
-        "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
-        "img/jardn-decks/macetas-colgante-de-eucalipto/1793681627862-imagenwebp.webp",
-        "img/jardn-decks/macetas-colgante-de-eucalipto/1793681645222-edit_1793681644255webp.webp",
-        "img/jardin/macetas-colgante-eucalipto/1786334564549-imagen.webp",
-        "img/jardin/macetas-colgante-eucalipto/1786334564675-imagen.webp",
-        "img/jardin/macetas-colgante-eucalipto/1786334564815-imagen.webp",
-        "img/jardin/macetas-colgante-eucalipto/1786334564942-imagen.webp"
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681627862-imagenwebp.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681645222-edit_1793681644255webp.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564549-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564675-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564815-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564942-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -118,12 +118,12 @@
   "rubro": "carpinteria",
   "views": 13,
   "visible": true,
-  "categories": [
-    "jardin-patio"
-  ],
   "external_ids": {
     "ml": [
       "MLA1791659295"
     ]
-  }
+  },
+  "categories": [
+    "jardin-patio"
+  ]
 }

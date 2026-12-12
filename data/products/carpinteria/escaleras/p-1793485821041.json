@@ -3,17 +3,17 @@
   "shortId": "6P",
   "title": "Banco Banquito Escalera",
   "description": "Banquito Escalera Infantil de 2 Escalones – Madera de Pino\n\nPráctico banquito escalera fabricado en madera de pino, ideal para ayudar a los niños a alcanzar el lavamanos, mesadas y otros lugares de uso cotidiano.\n\nSu diseño de 2 escalones brinda una mayor altura de apoyo y es ideal para acompañar a los más pequeños en sus actividades diarias.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n2 escalones.\nAltura total: 29 cm.\nAncho: 35 cm.\nProfundidad: 32 cm.\nAltura del escalón inferior: 15 cm.\nDiseño firme y práctico.\nTerminación en madera natural.\n\nEl producto se entrega en madera de pino natural, tal como se indica en la publicación.\n\nIdeal para baño, cocina, dormitorio y otros espacios del hogar.\n\nLink del mismo modelo pero mas chico : https://www.mercadolibre.com.ar/banco-banquito-escalera-ninos-infantil/up/MLAU3294874194?pdp_filters=item_id:MLA2174447176\n\nGarantía del vendedor: 30 días",
-  "image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
+  "image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
       "description": "",
-      "cover_image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
       "images_list": [
-        "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
-        "img/banco-banquito-escalera/1793485820153-3-imagen.webp",
-        "img/banco-banquito-escalera/1793485820425-5-imagen.webp",
-        "img/banco-banquito-escalera/1793485820651-7-imagen.webp"
+        "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
+        "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820153-3-imagen.webp",
+        "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820425-5-imagen.webp",
+        "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820651-7-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -64,12 +64,12 @@
   "rubro": "carpinteria",
   "price": 0,
   "views": 5,
-  "categories": [
-    "muebles"
-  ],
   "external_ids": {
     "ml": [
       "MLA4005819732"
     ]
-  }
+  },
+  "categories": [
+    "muebles"
+  ]
 }

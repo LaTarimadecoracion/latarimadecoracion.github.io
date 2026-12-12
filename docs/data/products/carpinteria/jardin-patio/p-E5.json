@@ -2,15 +2,15 @@
   "id": "E5",
   "title": "Cesto de Basura",
   "description": "Fanales, bandejas y complementos artesanales únicos.",
-  "image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+  "image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
-      "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
       "images_list": [
-        "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-        "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-        "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -30,11 +30,11 @@
     },
     {
       "acabado_name": "Barniz + Brea",
-      "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
       "images_list": [
-        "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-        "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-        "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+        "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
       ],
       "medidas_variants": [
         {

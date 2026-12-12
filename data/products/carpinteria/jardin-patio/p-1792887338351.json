@@ -3,16 +3,16 @@
   "shortId": "5V",
   "title": "Mesa De Madera Plegable Jardín Camping",
   "description": "Publicación importada desde Mercado Libre (MLA3946285696).",
-  "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "",
       "description": "",
-      "cover_image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
       "images_list": [
-        "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
-        "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275111-imagenwebp.webp",
-        "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275117-imagenwebp.webp"
+        "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
+        "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275111-imagenwebp.webp",
+        "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275117-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -75,9 +75,9 @@
   ],
   "views": 1,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "jardin-patio"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

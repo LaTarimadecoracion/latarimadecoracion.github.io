@@ -3,19 +3,19 @@
   "shortId": "38",
   "title": "Estante 3 Triángulos",
   "description": "Organización creativa y estilo para tus paredes.",
-  "image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
       "images_list": [
-        "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
-        "img/estantes/triangulos/1789446728644-edit_1789446684459webp.webp",
-        "img/estantes/triangulos/1789446648531-imagenwebp.webp",
-        "img/estantes/triangulos/1789446728650-edit_1789446696377webp.webp",
-        "img/estantes/triangulos/1789446760217-edit_1789446756212webp.webp",
-        "img/estantes/triangulos/1789446728660-edit_1789446720905webp.webp"
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728644-edit_1789446684459webp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446648531-imagenwebp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728650-edit_1789446696377webp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446760217-edit_1789446756212webp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728660-edit_1789446720905webp.webp"
       ],
       "medidas_variants": [
         {
@@ -86,9 +86,9 @@
   "history": [],
   "views": 6,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Estantes"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

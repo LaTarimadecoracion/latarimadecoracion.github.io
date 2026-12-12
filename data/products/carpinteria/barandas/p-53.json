@@ -3,14 +3,14 @@
   "shortId": "64",
   "title": "Baranda: Desmontable Clásica - Triple",
   "description": "Seguridad y comodidad superior para la cama de los más chicos.",
-  "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+  "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp"
       ],
       "medidas_variants": [
         {
@@ -124,12 +124,12 @@
     {
       "acabado_name": "Blanco",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
-        "img/barandas-para-cama/baranda-desmontable-triple/1780542227529-imagen.webp",
-        "img/barandas-para-cama/baranda-desmontable-triple/1780542227646-imagen.webp",
-        "img/barandas-para-cama/baranda-desmontable-triple/1780542227773-imagen.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227529-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227646-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227773-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -277,7 +277,6 @@
   "history": [],
   "visible": true,
   "views": 8,
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA2639109142",
@@ -285,5 +284,6 @@
       "MLA1168350423",
       "MLA1741233007"
     ]
-  }
+  },
+  "rubro": "carpinteria"
 }

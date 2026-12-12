@@ -3,14 +3,14 @@
   "shortId": "5U",
   "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
   "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
-  "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
       "images_list": [
-        "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp"
+        "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -73,14 +73,14 @@
     }
   ],
   "views": 0,
-  "categories": [
-    "carpinteria-todos",
-    "Estantes"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA3345915146"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Estantes"
+  ]
 }

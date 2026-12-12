@@ -3,14 +3,14 @@
   "shortId": "5Y",
   "title": "Mesa Mesita Auxiliar Matera Plegable",
   "description": "",
-  "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Wengue",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
+        "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -42,9 +42,9 @@
     {
       "acabado_name": "Vivaro",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
+      "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
+        "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
       ],
       "medidas_variants": [
         {
@@ -75,9 +75,9 @@
     {
       "acabado_name": "Algarrobo",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
+        "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -116,7 +116,9 @@
           "showPrice": true,
           "logisticaEnabled": true,
           "external_ids": {
-            "ml": []
+            "ml": [
+              "MLA3936801982"
+            ]
           }
         },
         {
@@ -132,7 +134,9 @@
           "showPrice": true,
           "logisticaEnabled": true,
           "external_ids": {
-            "ml": []
+            "ml": [
+              "MLA3936801982"
+            ]
           }
         }
       ],
@@ -141,9 +145,9 @@
     {
       "acabado_name": "Pitiribi",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
+        "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
       ],
       "medidas_variants": [
         {

@@ -3,14 +3,14 @@
   "shortId": "5S",
   "title": "Placa Fenólico Industrial 124 × 244 cm (1 Cara Buena / Pino 18 mm)",
   "description": "Tablero fenólico multilaminado industrial con 1 cara buena en madera de pino, espesor 18 mm y medidas estándar de 124 × 244 cm. Gran resistencia estructural, estabilidad dimensional y excelente terminación para encofrados vistos, entrepisos, mobiliario rústico, obradores o revestimientos. Venta por placa cerrada.",
-  "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "Tablero multilaminado fenólico con una cara seleccionada.",
-      "cover_image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
       "images_list": [
-        "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp"
+        "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -65,9 +65,9 @@
   "history": [],
   "visible": true,
   "views": 9,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "cortes-madera"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

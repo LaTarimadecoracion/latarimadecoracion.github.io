@@ -3,16 +3,16 @@
   "shortId": "5X",
   "title": "Mesa  Plegable Playera Jardín (2 Modelos)",
   "description": "Publicación importada desde Mercado Libre (MLA1475679709).",
-  "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "",
       "description": "",
-      "cover_image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
       "images_list": [
-        "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
-        "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476122-imagenwebp.webp",
-        "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476131-imagenwebp.webp"
+        "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
+        "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476122-imagenwebp.webp",
+        "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476131-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -74,9 +74,9 @@
   ],
   "views": 5,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "jardin-patio"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

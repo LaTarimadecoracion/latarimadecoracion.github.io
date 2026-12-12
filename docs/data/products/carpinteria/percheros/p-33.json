@@ -3,22 +3,22 @@
   "shortId": "51",
   "title": "Perchero 5 - Rustico",
   "description": "Medidas:\n63 x 13 cm",
-  "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+  "image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
       "images_list": [
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037492-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037651-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037806-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037966-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038106-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038278-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038433-imagen.webp",
-        "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038614-imagen.webp"
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037492-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037651-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037806-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037966-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038106-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038278-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038433-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038614-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -134,14 +134,14 @@
   ],
   "visible": true,
   "views": 1,
-  "categories": [
-    "carpinteria-todos",
-    "Percheros"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA3651570004"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Percheros"
+  ]
 }

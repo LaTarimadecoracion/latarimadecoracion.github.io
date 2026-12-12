@@ -2,13 +2,13 @@
   "id": "1796990609673",
   "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
   "description": "",
-  "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
   "order": 0,
   "visible": true,
   "primaryCatId": "bazar-cocina",
   "categories": [
-    "bazar-cocina",
-    "carpinteria-todos"
+    "carpinteria-todos",
+    "bazar-cocina"
   ],
   "external_ids": {
     "ml": [
@@ -41,12 +41,12 @@
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
-      "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
       "images_list": [
-        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
-        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609029-2-imagen.webp",
-        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609287-3-imagen.webp",
-        "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609507-4-imagen.webp"
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
       ],
       "medidas_variants": [
         {

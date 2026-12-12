@@ -3,19 +3,19 @@
   "shortId": "6C",
   "title": "Steps / Cajones / Profesionales",
   "description": "Escalón de madera multiusos para ejercicios y más",
-  "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+  "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
       "images_list": [
-        "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
-        "img/steps-cajones/cajones-profesional/1780589892571-imagen.webp",
-        "img/steps-cajones/cajones-profesional/1780589892697-imagen.webp",
-        "img/steps-cajones/cajones-profesional/1780589892809-imagen.webp",
-        "img/steps-cajones/cajones-profesional/1782417150808-imagen.webp",
-        "img/steps-cajones/cajones-profesional/1782417150969-imagen.webp"
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892571-imagen.webp",
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892697-imagen.webp",
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892809-imagen.webp",
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1782417150808-imagen.webp",
+        "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1782417150969-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -127,14 +127,14 @@
   "rubro": "carpinteria",
   "views": 10,
   "visible": true,
-  "categories": [
-    "Steps"
-  ],
   "external_ids": {
     "ml": [
       "MLA2642214640",
       "MLA1726571267",
       "MLA3118878616"
     ]
-  }
+  },
+  "categories": [
+    "Steps"
+  ]
 }

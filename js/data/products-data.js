@@ -3,7 +3,7 @@ const productsData = [
         "id": "carpinteria-todos",
         "name": "Carpintería ",
         "rubro": "carpinteria",
-        "image": "img/carpinteria-/portada-1783038461695-imagen.webp",
+        "image": "img/carpinteria/categorias/carpinteria/portada-1783038461695-imagen.webp",
         "visible": false,
         "order": 0,
         "products": [
@@ -11,7 +11,7 @@ const productsData = [
                 "id": "1796408622905",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
                 "description": "PIZARRA CABALLETE DE MADERA – 120 x 54 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 120 cm\nAncho: 54 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nSin garantía",
-                "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "cat-28-mvay9cq6",
@@ -29,12 +29,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
                         "images_list": [
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -63,32 +63,33 @@ const productsData = [
                 ],
                 "price": 33000,
                 "views": 1,
-                "shortId": "3W"
+                "shortId": "3W",
+                "rubro": "carpinteria"
             },
             {
                 "id": "1794021665338",
                 "title": "Caja De Madera Organizadora Multiuso",
                 "description": "",
-                "image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
                         "images_list": [
-                            "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -127,30 +128,31 @@ const productsData = [
                     "ml": [
                         "MLA2268632069"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1794021585691",
                 "title": "Tabla De Madera Picada Sushi",
                 "description": "Lo que tenés que saber de este producto\nEspesor: 2 cm\nAncho: 10 cm\nLargo: 25 cm\nCantidad de envases: 1\nForma: Rectangular\nMaterial: madera.",
-                "image": "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
                         "images_list": [
-                            "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585020-2-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585090-3-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585217-4-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585279-5-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585352-6-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585398-7-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585480-8-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585531-9-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585020-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585090-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585217-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585279-5-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585352-6-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585398-7-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585480-8-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585531-9-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -189,20 +191,21 @@ const productsData = [
                     "ml": [
                         "MLA2268489155"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "57",
                 "title": "Baranda Fija: Clásica",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
-                            "img/barandas-para-cama/baranda-fija-clasica/1780542656050-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542656050-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -298,15 +301,15 @@ const productsData = [
                 "shortId": "3Q",
                 "title": "Baranda Fija: Montessori",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
-                            "img/barandas-para-cama/baranda-montessori/1780542646603-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646603-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -392,20 +395,21 @@ const productsData = [
                 "primaryCatId": "Barandas",
                 "history": [],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "59",
                 "title": "Baranda Fija: Simple",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
-                            "img/barandas-para-cama/baranda-simple/1780542765537-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765537-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -495,17 +499,17 @@ const productsData = [
                 "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
-                "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                         "images_list": [
-                            "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775635-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775640-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775647-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775635-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775640-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775647-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -677,20 +681,21 @@ const productsData = [
                         "MLAU3318838885",
                         "MLAU4167320361"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "4A",
                 "title": "Posa Torta De Madera Torneado Candy Bar",
                 "description": "Posa Torta De Madera Torneado Candy Bar 22 Diam X 21 Alto",
-                "image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
-                            "img/organizadores/Posa-Tortas/1782622590872-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590872-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -803,16 +808,16 @@ const productsData = [
                 "id": "41",
                 "title": "Baúl de madera de pino - Mediano (80 cm)",
                 "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
-                "image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702751-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702897-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -901,16 +906,16 @@ const productsData = [
                 "id": "J1",
                 "title": "Baúl de madera de pino - Chico (60 cm)",
                 "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
-                "image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038614-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038778-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -999,15 +1004,15 @@ const productsData = [
                 "id": "J2",
                 "title": "Baúl de madera de pino - Grande (100 cm)",
                 "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
-                "image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801106027-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -1096,15 +1101,15 @@ const productsData = [
                 "id": "81",
                 "title": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
                 "description": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones\nMedidas\n\nTomamos pedidos, con entrega a todo el pais.",
-                "image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                         "images_list": [
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161963-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305162112-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1136,14 +1141,14 @@ const productsData = [
                 "id": "71",
                 "title": "Cuna: Colecho Retro",
                 "description": "",
-                "image": "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
                         "images_list": [
-                            "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
-                            "img/cunas/Colecho_retro_madera/1783750658998-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658998-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1231,15 +1236,15 @@ const productsData = [
                 "id": "72",
                 "title": "Cuna: Corral - Colecho con doble",
                 "description": "Corral - Colecho con doble posición de parrilla",
-                "image": "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
                         "images_list": [
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731679-imagen.webp",
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731827-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731679-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731827-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1327,13 +1332,13 @@ const productsData = [
                 "id": "73",
                 "title": "Cuna: Eco fija - Modelo único",
                 "description": "Eco fija - 100 x 50 cm - Modelo único",
-                "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp",
                         "images_list": [
-                            "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -1448,14 +1453,14 @@ const productsData = [
                 "id": "74",
                 "title": "Cuna: Eco rebatible",
                 "description": "",
-                "image": "img/cunas/eco-rebatible/1783750834642-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/eco-rebatible/1783750834642-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
                         "images_list": [
-                            "img/cunas/eco-rebatible/1783750834642-imagen.webp",
-                            "img/cunas/eco-rebatible/1783750834793-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834793-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -1552,14 +1557,14 @@ const productsData = [
                 "id": "75",
                 "title": "Cuna: rebatible con cajones",
                 "description": "",
-                "image": "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
                         "images_list": [
-                            "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
-                            "img/cunas/cuna-Rebatible-cajones/1783750894277-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894277-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1647,14 +1652,14 @@ const productsData = [
                 "id": "76",
                 "title": "Cuna: Romana - Rebatible - Cajones",
                 "description": "",
-                "image": "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
                         "images_list": [
-                            "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
-                            "img/cunas/Romana-Rebatible-Cajones/1783750938079-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750938079-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1742,14 +1747,14 @@ const productsData = [
                 "id": "77",
                 "title": "Cuna: Romana - Rebatible - Cajones - en XX",
                 "description": "",
-                "image": "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
                         "images_list": [
-                            "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
-                            "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962973-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962973-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1837,14 +1842,14 @@ const productsData = [
                 "id": "78",
                 "title": "Cuna: Sol - Rebatible - Cajones",
                 "description": "",
-                "image": "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
                         "images_list": [
-                            "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
-                            "img/cunas/Sol - Rebatible - Cajones/1783750987098-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750987098-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -1932,15 +1937,15 @@ const productsData = [
                 "id": "4D",
                 "title": "Banco Escalera De Pino 3 Escalones",
                 "description": "Banco Escalera De Pino 3 Escalones\n\nAltura Máxima: 60 cm\nProfundidad: 40 cm\nAncho: 35 cm",
-                "image": "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275705-imagen.webp",
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275851-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275705-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275851-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -1999,14 +2004,14 @@ const productsData = [
                 "id": "91",
                 "title": "Escaleras para cama",
                 "description": "Seguridad y firmeza absoluta para alcanzar cada nivel.",
-                "image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                         "images_list": [
-                            "img/escaleras/escaleras/1780288089831-imagen.webp",
-                            "img/escaleras/escaleras/1780288089987-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089987-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2131,14 +2136,14 @@ const productsData = [
                 "id": "92",
                 "title": "Escaleras para altillos",
                 "description": "",
-                "image": "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
                         "images_list": [
-                            "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
-                            "img/escaleras/escalera-altillo/1780287625629-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625629-imagen.webp"
                         ],
                         "medidas_variants": []
                     }
@@ -2201,16 +2206,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2242,11 +2247,11 @@ const productsData = [
                     {
                         "acabado_name": "80 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2347,11 +2352,11 @@ const productsData = [
                     {
                         "acabado_name": "100 cm",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2577,16 +2582,16 @@ const productsData = [
                 "id": "4H",
                 "title": "Repisa Biblioteca Estantes Montessori",
                 "description": "Repisa Flotante Multifunción Tipo Montessori\n\nUn diseño versátil, práctico y cálido, hecho a mano en nuestro taller LA TARIMA DECORACION. Cada pieza se trabaja de forma artesanal, cuidando cada detalle de terminación para ofrecerte un producto duradero, funcional y con la calidez única de la madera de taller.\n\nCaracterísticas principales:\n\nDiseño reversible 2 en 1: Podés instalarla en ambos sentidos. Con los estantes hacia arriba para organizar objetos, o invertida para aprovechar el barral inferior como perchero (ideal para colgar toallas, tazas o ropa).\n\nAutonomía para los más chicos: Pensada bajo el concepto Montessori, colocada a su altura fomenta la independencia de los niños, permitiéndoles alcanzar sus libros o juguetes favoritos de forma segura y ordenada.\n\nUso sin límites: Si bien es ideal como librero infantil, su estética limpia se adapta perfecto a talleres, cocinas o escritorios para organizar frascos, pinturas, lápices y herramientas de trabajo.\n\nInstalación flexible: Apta para apoyar sobre un mueble o amurar directo a la pared.\n\nMedidas:\n\nLargo: 60 cm\nAlto: 75 cm\nProfundidad: 15 cm",
-                "image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158882-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159002-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159125-imagen.webp"
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158882-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159002-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159125-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2647,14 +2652,14 @@ const productsData = [
                 "shortId": "4J",
                 "title": "Estantes x3 Hexagonales",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/hexagonales/hexagonales.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/hexagonales/hexagonales.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
                         "images_list": [
-                            "img/estantes/hexagonales/hexagonales.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -2727,22 +2732,23 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "rubro": "carpinteria"
             },
             {
                 "id": "63",
                 "shortId": "4K",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3030,19 +3036,19 @@ const productsData = [
                 "shortId": "38",
                 "title": "Estante 3 Triángulos",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
                         "images_list": [
-                            "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
-                            "img/estantes/triangulos/1789446728644-edit_1789446684459webp.webp",
-                            "img/estantes/triangulos/1789446648531-imagenwebp.webp",
-                            "img/estantes/triangulos/1789446728650-edit_1789446696377webp.webp",
-                            "img/estantes/triangulos/1789446760217-edit_1789446756212webp.webp",
-                            "img/estantes/triangulos/1789446728660-edit_1789446720905webp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728644-edit_1789446684459webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446648531-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728650-edit_1789446696377webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446760217-edit_1789446756212webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728660-edit_1789446720905webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3113,23 +3119,24 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 6,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "65",
                 "shortId": "4L",
                 "title": "Estante Cuadrado Combo X3un",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
-                            "img/estantes-repisas/estantes-x3-cuadrados/1794021464295-imagenwebp.webp",
-                            "img/estantes/cuadrados/cuadrados.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464295-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/cuadrados.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3204,23 +3211,24 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 8,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "7D",
                 "shortId": "37",
                 "title": "Estante Repisa Casita X 3 Unidades",
                 "description": "Lo que tenés que saber de este producto\nCantidad de estantes: 3\nMaterial: Madera\nProfundidad: 10 cm\nAltura: 33.5 cm\nLargo: 40 cm\nHecho en madera.",
-                "image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Casita X3",
-                        "cover_image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                         "images_list": [
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3290,18 +3298,18 @@ const productsData = [
                 "title": "Steps / Cajones (50cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
-                "image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "50x28x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3329,13 +3337,13 @@ const productsData = [
                     {
                         "acabado_name": "50x28x16 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3363,13 +3371,13 @@ const productsData = [
                     {
                         "acabado_name": "50x28x23 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3397,13 +3405,13 @@ const productsData = [
                     {
                         "acabado_name": "50x50x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3491,19 +3499,20 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "79",
                 "title": "Pie de cama romano",
                 "description": "",
-                "image": "img/cunas/pie-cama-romano/1786839481815-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/pie-cama-romano/1786839481815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
                         "images_list": [
-                            "img/cunas/pie-cama-romano/1786839481815-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3615,15 +3624,15 @@ const productsData = [
                 "id": "F2",
                 "title": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
                 "description": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
-                "image": "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
                         "images_list": [
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774793-imagen.webp",
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774926-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774793-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774926-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -3655,15 +3664,15 @@ const productsData = [
                 "id": "G8",
                 "title": "Palo De Amasar De Madera Mango Fijo 40 Cm",
                 "description": "Lo que tenés que saber de este producto\nLargo del mango: 7 cm\nLargo total: 40 cm\nDiámetro: 4.5 cm\nFabricado en madera.\nEs apto para lavavajillas.",
-                "image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
                         "images_list": [
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679939-imagen.webp",
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916680073-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679939-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916680073-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3775,15 +3784,15 @@ const productsData = [
                 "id": "G9",
                 "title": "Tabla Para Picada Mapa Argentina + Regalos",
                 "description": "Lo que tenés que saber de este producto\nEspesor: 1.5 mm\nAncho: 14 cm\nLargo: 40 cm\nUnidades por pack: 1\nForma: MAPA ARGENTINA",
-                "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                         "images_list": [
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343741-imagen.webp",
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343901-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343741-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343901-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -3856,14 +3865,14 @@ const productsData = [
                 "id": "E1",
                 "title": "Deck rectangular",
                 "description": "Embellece tus espacios exteriores con madera de primera calidad.\nUtilizamos listones de Pino de 1 pulgada de espesor (22mm aprox)\n\nSi la medida que deseas no esta publicada, no dudes en hacer tu consulta por nuestro canal de wpp",
-                "image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "25 x 50 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4005,10 +4014,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 40 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4070,10 +4079,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 80 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4231,13 +4240,13 @@ const productsData = [
                 "id": "E2",
                 "title": "Deck cuadrado",
                 "description": "Embellece tus espacios exteriores con madera de primera calidad.\nUtilizamos listones de Pino de 1 pulgada de espesor (22mm aprox)\n\nSi la medida que deseas no esta publicada, no dudes en hacer tu consulta por nuestro canal de wpp",
-                "image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "25 x 25 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4360,9 +4369,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 30 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4428,9 +4437,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "40 x 40 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4496,9 +4505,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "50 x 50 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4660,15 +4669,15 @@ const productsData = [
                 "id": "E5",
                 "title": "Cesto de Basura",
                 "description": "Fanales, bandejas y complementos artesanales únicos.",
-                "image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                         "images_list": [
-                            "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4689,11 +4698,11 @@ const productsData = [
                     },
                     {
                         "acabado_name": "Barniz + Brea",
-                        "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                         "images_list": [
-                            "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4770,15 +4779,15 @@ const productsData = [
                 "id": "D2",
                 "title": "Mesa Plegabe",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601058954-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601059141-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058954-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601059141-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -4822,14 +4831,14 @@ const productsData = [
                 "id": "D3",
                 "title": "Mesa Plegable - Redonda",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636382-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4899,14 +4908,14 @@ const productsData = [
                 "id": "D4",
                 "title": "Mesas para Candy Bar / Mesa nido",
                 "description": "",
-                "image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269412-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269412-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -4971,10 +4980,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "Blanca",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178232-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178232-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5161,17 +5170,17 @@ const productsData = [
                 "id": "D6",
                 "title": "Escritorio para PC - Soporte Gabinete",
                 "description": "",
-                "image": "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334410946-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411078-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411190-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411310-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334410946-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411078-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411190-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411310-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -5204,14 +5213,14 @@ const productsData = [
                 "shortId": "3M",
                 "title": "Estante Esquinero Torneado 3 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
-                "image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                         "images_list": [
-                            "img/organizadores/esquinero-x3/Esquinero x3.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5327,19 +5336,20 @@ const productsData = [
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "views": 29,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "4B",
                 "title": "Ménsulas para escritorios",
                 "description": "Ménsulas para escritorios\nIdeal para aquellos que buscan un estilo simple y minimalista",
-                "image": "img/organizadores/mensulas/mensulas.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "40 x 40 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5399,9 +5409,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "45 x 45 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5461,9 +5471,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "50 x 50 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5570,13 +5580,13 @@ const productsData = [
                 "id": "4C",
                 "title": "Ménsulas para estantes",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/organizadores/mensulas/mensulas.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "20 x 20 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5620,9 +5630,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 30 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5730,17 +5740,17 @@ const productsData = [
                 "shortId": "3O",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
-                "image": "img/percheros/perchero-1/1782624223963-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-1/1782624223963-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-1/1782624223963-imagen.webp",
-                            "img/percheros/perchero-1/1782624224140-imagen.webp",
-                            "img/percheros/perchero-1/1782624224273-imagen.webp",
-                            "img/percheros/perchero-1/1782624224400-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224140-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224273-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224400-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -5878,22 +5888,23 @@ const productsData = [
                         "MLA2015388606",
                         "MLA3799637824"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "32",
                 "shortId": "50",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
-                "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-1-2/1786839959391-imagen.webp",
-                            "img/percheros/perchero-1-2/1786839928203-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839928203-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6056,22 +6067,22 @@ const productsData = [
                 "shortId": "51",
                 "title": "Perchero 5 - Rustico",
                 "description": "Medidas:\n63 x 13 cm",
-                "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
                         "images_list": [
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037492-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037651-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037806-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037966-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038106-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038278-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038433-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038614-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037492-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037651-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037806-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037966-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038106-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038278-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038433-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038614-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6192,26 +6203,27 @@ const productsData = [
                     "ml": [
                         "MLA3651570004"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "34",
                 "shortId": "52",
                 "title": "Perchero 3 - Rustico",
                 "description": "Medidas:\n50 x 13 cm",
-                "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
                         "images_list": [
-                            "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711455-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711581-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711706-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711837-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711968-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711455-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711581-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711706-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711837-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711968-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6332,25 +6344,26 @@ const productsData = [
                     "ml": [
                         "MLA3651569406"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "35",
                 "title": "Perchero nórdico de pared x5",
                 "description": "",
-                "image": "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163561762-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163561907-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562052-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562207-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562362-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562519-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561762-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561907-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562052-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562207-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562362-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562519-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6514,18 +6527,18 @@ const productsData = [
                 "shortId": "54",
                 "title": "Perchero nórdico de pared x3",
                 "description": "",
-                "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163402-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163552-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163843-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162219206-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163402-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163552-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163843-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162219206-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6737,23 +6750,24 @@ const productsData = [
                         "MLA1508779537",
                         "MLAU4337170294"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "37",
                 "title": "Perchero 5 - Minimalista",
                 "description": "Medidas:\n50 x 13 cm",
-                "image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389644962-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645099-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645246-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645362-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644962-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645099-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645246-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645362-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -6894,18 +6908,18 @@ const productsData = [
                 "id": "38",
                 "title": "Perchero 6 - Minimalista",
                 "description": "Medidas:\n60 x 13 cm",
-                "image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390037952-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038064-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038179-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038295-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038432-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037952-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038064-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038179-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038295-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038432-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7031,15 +7045,15 @@ const productsData = [
                 "shortId": "57",
                 "title": "Perchero de pared",
                 "description": "Medidas:\n3 ganchos:\n5 Ganchos:\n7 Ganchos:",
-                "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
-                            "img/percheros/perchero-pared-doblegancho/1783617272637-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272637-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7216,23 +7230,24 @@ const productsData = [
                     }
                 ],
                 "views": 9,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "H1",
                 "title": "Podio profesional | Grande",
                 "description": "",
-                "image": "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
+                "image": "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Negro",
-                        "cover_image": "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
                         "images_list": [
-                            "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774147784-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774147917-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774148049-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774148175-imagen.webp"
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147784-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147917-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774148049-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774148175-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7369,18 +7384,18 @@ const productsData = [
                 "id": "H2",
                 "title": "Podio premiación Profesional",
                 "description": "Podios modulares resistentes para eventos y premiaciones.\n\nMódulo 1: 80 x 40 x 50 cm\nMódulo 2: 80 x 40 x 35 cm\nMódulo 3: 80 x 40 x 20 cm\n\nEnvió gratis a las zonas 1 2 y 3, se puede ver en la ultima foto de la publicación.",
-                "image": "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
+                "image": "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
                         "images_list": [
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911040-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911168-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911301-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911452-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1784645593411-imagen.webp"
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911040-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911168-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911301-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911452-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1784645593411-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7482,15 +7497,15 @@ const productsData = [
                 "id": "G1",
                 "title": "Platons de Madera - Asado",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850147-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850318-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850147-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850318-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7603,14 +7618,14 @@ const productsData = [
                 "id": "G2",
                 "title": "Cuencos",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904423-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904423-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false,
@@ -7698,18 +7713,18 @@ const productsData = [
                 "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
-                "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Algarrobo",
                         "description": "",
-                        "cover_image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
-                            "img/todo-algarrobo/Mate/1788927967845-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903884-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903622-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903756-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967845-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903884-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903622-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903756-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7869,16 +7884,16 @@ const productsData = [
                 "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
-                "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Percherito",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -7937,19 +7952,20 @@ const productsData = [
                     "ml": [
                         "MLA2073891131"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "B1",
                 "title": "Jenga",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/juguetes/jenga/jenga.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/juguetes/jenga/jenga.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
                         "images_list": [
-                            "img/juguetes/jenga/jenga.webp"
+                            "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8038,16 +8054,16 @@ const productsData = [
                 "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
-                "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
                         "description": "",
-                        "cover_image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                         "images_list": [
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
-                            "img/juguetes/Juego de Mesa y Sillas Infantiles/1786838792263-imagen.webp",
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1786838792263-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8100,19 +8116,20 @@ const productsData = [
                     "ml": [
                         "MLA1998800625"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "B5",
                 "title": "Juego de Mesa y Sillas Infantiles (Redondos)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8159,13 +8176,13 @@ const productsData = [
                 "id": "B6",
                 "title": "Juego de Mesa y Sillas Infantiles (Colonial)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8212,14 +8229,14 @@ const productsData = [
                 "id": "C1",
                 "title": "Banquito de Plaza",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                "image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606557223-imagen.webp"
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606557223-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8293,14 +8310,14 @@ const productsData = [
                 "shortId": "3E",
                 "title": "Silla infantil",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
-                            "img/sillas-y-sillones/silla-infantil/1790379461985-imagenwebp.webp"
+                            "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/silla-infantil/1790379461985-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8413,15 +8430,15 @@ const productsData = [
                 "id": "C3",
                 "title": "Sillon Gervasoni - Chicos",
                 "description": "",
-                "image": "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814276080-imagen.webp",
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814276253-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814276080-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814276253-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8533,15 +8550,15 @@ const productsData = [
                 "shortId": "5K",
                 "title": "Vinoteca Cava Bodega Madera Mueble 5 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
-                            "img/vinotecas-bodegas/chico/1783741139706-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139706-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8629,23 +8646,24 @@ const productsData = [
                     }
                 ],
                 "views": 152,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "22",
                 "shortId": "5L",
                 "title": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
-                            "img/vinotecas-bodegas/9-vinos/1783741401450-imagen.webp",
-                            "img/vinotecas-bodegas/9-vinos/1783741401599-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401450-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401599-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8764,23 +8782,24 @@ const productsData = [
                     "ml": [
                         "MLA1786260171"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "23",
                 "shortId": "5M",
                 "title": "Vinoteca Cava Bodega Madera Mueble 13 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
-                            "img/vinotecas-bodegas/13-vinos/1783741654615-imagen.webp",
-                            "img/vinotecas-bodegas/13-vinos/1783741654752-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654615-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654752-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -8905,22 +8924,23 @@ const productsData = [
                     }
                 ],
                 "views": 9,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "25",
                 "title": "Bodega 6 Vinos",
                 "description": "Medidas\nAlto: 40 cm\nAncho: 30 cm\nProfundidad: 23 cm",
-                "image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190322-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190438-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190550-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190322-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190438-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190550-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9022,14 +9042,14 @@ const productsData = [
                 "id": "26",
                 "title": "Soporte Para 6 Vinos Bodega Vinoteca",
                 "description": "56,5 cm. de alto\n12 cm. de ancho\n29,5 cm. de profundidad",
-                "image": "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
-                            "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828055071-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828055071-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9084,13 +9104,13 @@ const productsData = [
                 "id": "27",
                 "title": "Soporte Para 12 Vinos Bodega Vinoteca",
                 "description": "» MEDIDAS\n56,5 cm. de alto\n22,5 cm. de ancho\n29,5 cm. de profundidad",
-                "image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9152,15 +9172,15 @@ const productsData = [
                 "shortId": "31",
                 "title": "Estantes a medida",
                 "description": "Tablas de pino macizo seleccionadas y cepilladas en taller. Medidas estándar ideales para repisas flotantes o con ménsulas.",
-                "image": "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
-                            "img/cortes-de-madera/estantes-a-medida/1791766625847-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
+                            "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625847-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9288,14 +9308,14 @@ const productsData = [
                 "shortId": "5Q",
                 "title": "Escritorios y Mesas",
                 "description": "Tableros de pino macizo de gran formato, cepillados y pulidos a mano. Ideales para armar escritorios, mesas de comedor, mesadas o escritorios home office.",
-                "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9390,21 +9410,22 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "93",
                 "shortId": "5R",
                 "title": "Placa de Pino Alistonada 124 × 244 cm (18 mm)",
                 "description": "Tablero entero de pino macizo alistonado de primera calidad, secado a horno, cepillado y calibrado. Dimensiones estándar de 124 × 244 cm en 18 mm de espesor. Ideal para carpintería general, tapas de mesas, frentes de placard, estanterías y muebles a medida. Venta por placa cerrada.",
-                "image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Placa entera alistonada calibrada de fábrica, lista para cortar o lijar.",
-                        "cover_image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9459,21 +9480,22 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 4
+                "views": 4,
+                "rubro": "carpinteria"
             },
             {
                 "id": "94",
                 "shortId": "5S",
                 "title": "Placa Fenólico Industrial 124 × 244 cm (1 Cara Buena / Pino 18 mm)",
                 "description": "Tablero fenólico multilaminado industrial con 1 cara buena en madera de pino, espesor 18 mm y medidas estándar de 124 × 244 cm. Gran resistencia estructural, estabilidad dimensional y excelente terminación para encofrados vistos, entrepisos, mobiliario rústico, obradores o revestimientos. Venta por placa cerrada.",
-                "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Tablero multilaminado fenólico con una cara seleccionada.",
-                        "cover_image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9528,21 +9550,22 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 9
+                "views": 9,
+                "rubro": "carpinteria"
             },
             {
                 "id": "69",
                 "shortId": "2Z",
                 "title": "Cortes de Madera a Medida",
                 "description": "Calculá tu corte exacto al milímetro para cualquier proyecto: escalones, mesadas, tapas especiales o estantes a medida. Madera maciza de pino seleccionada.",
-                "image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9596,23 +9619,24 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 110
+                "views": 110,
+                "rubro": "carpinteria"
             },
             {
                 "id": "95",
                 "shortId": "33",
                 "title": "Cajones a medida (Personalizados)",
                 "description": "Cajón de salto pliométrico multifuncional 3 en 1 para CrossFit, entrenamiento funcional y preparación física. Fabricado en Fenólico Industrial de 18 mm con refuerzo estructural interno en cruz y manijas ergonómicas.",
-                "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Fenólico 18mm",
                         "description": "Placa Fenólica de 18 mm de alta resistencia con refuerzo interno en cruz",
-                        "cover_image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892571-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892697-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780589892571-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780589892697-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9770,21 +9794,22 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 87
+                "views": 87,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338328",
                 "shortId": "3S",
                 "title": "Ménsula Madera 45x45cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA1248080101).",
-                "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9851,21 +9876,22 @@ const productsData = [
                     "ml": [
                         "MLA1248080101"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338330",
                 "shortId": "5T",
                 "title": "Mensula De Madera -  La Tarima (30 X 30 Cm) Nordico",
                 "description": "Publicación importada desde Mercado Libre (MLA1377475740).",
-                "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -9950,21 +9976,22 @@ const productsData = [
                         "MLA1377475740",
                         "MLA907849303"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338340",
                 "shortId": "5U",
                 "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
-                "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10031,23 +10058,24 @@ const productsData = [
                     "ml": [
                         "MLA3345915146"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338351",
                 "shortId": "5V",
                 "title": "Mesa De Madera Plegable Jardín Camping",
                 "description": "Publicación importada desde Mercado Libre (MLA3946285696).",
-                "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275111-imagenwebp.webp",
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275117-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275111-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275117-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10109,23 +10137,24 @@ const productsData = [
                     }
                 ],
                 "views": 1,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338335",
                 "shortId": "5W",
                 "title": "Fanal Madera Pino Por Tres Unidades",
                 "description": "Publicación importada desde Mercado Libre (MLA2164674452).",
-                "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381852-imagenwebp.webp",
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381859-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381852-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381859-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10192,23 +10221,24 @@ const productsData = [
                     "ml": [
                         "MLA2164674452"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338342",
                 "shortId": "5X",
                 "title": "Mesa  Plegable Playera Jardín (2 Modelos)",
                 "description": "Publicación importada desde Mercado Libre (MLA1475679709).",
-                "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476122-imagenwebp.webp",
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476131-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476122-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476131-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10270,21 +10300,22 @@ const productsData = [
                     }
                 ],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338350",
                 "shortId": "5Y",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
-                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Wengue",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10317,9 +10348,9 @@ const productsData = [
                     {
                         "acabado_name": "Vivaro",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10351,9 +10382,9 @@ const productsData = [
                     {
                         "acabado_name": "Algarrobo",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10420,9 +10451,9 @@ const productsData = [
                     {
                         "acabado_name": "Pitiribi",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10575,15 +10606,15 @@ const productsData = [
                 "shortId": "5Z",
                 "title": "Mesa Plegable Madera Pino Redonda",
                 "description": "Publicación importada desde Mercado Libre (MLA2083657243).",
-                "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
-                            "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10645,24 +10676,25 @@ const productsData = [
                     }
                 ],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "55",
                 "shortId": "3L",
                 "title": "Baranda: Para camas Sommier - Triple",
                 "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
-                "image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739244-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780602364557-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739261-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739244-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739261-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10740,12 +10772,12 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780602364557-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10808,12 +10840,12 @@ const productsData = [
                     {
                         "acabado_name": "Blanco",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-sommier-triple/1780589029876-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589029876-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030031-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030175-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030314-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030031-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030175-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030314-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -10945,20 +10977,20 @@ const productsData = [
                 "title": "Baranda: Desmontable Clásica",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
                 "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
-                "image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -11164,15 +11196,15 @@ const productsData = [
                     {
                         "acabado_name": "Blanca",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -11319,15 +11351,15 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -11660,17 +11692,17 @@ const productsData = [
                 "shortId": "61",
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
-                "image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687226-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687407-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687542-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687226-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687407-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687542-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -11871,15 +11903,15 @@ const productsData = [
                     {
                         "acabado_name": "Blanca",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1780289632908-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289632908-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780289632908-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541858852-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859223-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859334-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859445-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780289633113-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438785271-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289632908-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541858852-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859223-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859334-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859445-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289633113-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438785271-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -11996,12 +12028,12 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438763672-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763672-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438763672-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438763850-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438764011-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438764144-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763672-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763850-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438764011-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438764144-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -12508,14 +12540,14 @@ const productsData = [
                 "shortId": "64",
                 "title": "Baranda: Desmontable Clásica - Triple",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.",
-                "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -12629,12 +12661,12 @@ const productsData = [
                     {
                         "acabado_name": "Blanco",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227529-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227646-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227773-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227529-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227646-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227773-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -12789,25 +12821,26 @@ const productsData = [
                         "MLA1168350423",
                         "MLA1741233007"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "56",
                 "shortId": "65",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
-                "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399631066-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630546-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630822-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630951-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399631066-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -12939,17 +12972,17 @@ const productsData = [
                 "shortId": "66",
                 "title": "Organizador  Estante De Baño/cocina Pino",
                 "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
-                "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788817626-imagenwebp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952792-edit_1794021950818webp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952801-edit_1794021944292webp.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788817626-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1794021952792-edit_1794021950818webp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1794021952801-edit_1794021944292webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13072,7 +13105,8 @@ const productsData = [
                     "ml": [
                         "MLA4171037596"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1796788368243",
@@ -13085,16 +13119,16 @@ const productsData = [
                 },
                 "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
                 "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
-                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                         "images_list": [
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367832-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788368070-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13206,7 +13240,7 @@ const productsData = [
                 "id": "1796989835645",
                 "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
                 "description": "MESA BANDEJA DE MADERA CON PATAS PLEGABLES\n\nPráctica mesa bandeja de madera natural, ideal para desayunar, merendar, trabajar o disfrutar de una comida cómodamente desde la cama o el sillón.\n\nFabricada en madera de pino, con bordes elevados para evitar que los objetos se deslicen y patas plegables que facilitan su guardado cuando no está en uso.\n\nSu diseño funcional y versátil la convierte en un accesorio ideal para el hogar.\n\nMEDIDAS:\n\nLargo: 50 cm.\n\nAncho: 30 cm.\n\nAlto total : 25 cm.\n\nAlto de los bordes: 7 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera, las vetas y tonalidades pueden presentar variaciones naturales.\n\nSin garantía",
-                "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13246,12 +13280,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
                         "images_list": [
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835104-2-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835295-3-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835515-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835104-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835295-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835515-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13305,7 +13339,7 @@ const productsData = [
                 "id": "1796989923006",
                 "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
                 "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
-                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13346,12 +13380,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                         "images_list": [
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13405,7 +13439,7 @@ const productsData = [
                 "id": "1796990094746",
                 "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
                 "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
-                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13446,11 +13480,11 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                         "images_list": [
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13504,7 +13538,7 @@ const productsData = [
                 "id": "1796990330998",
                 "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13536,12 +13570,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13595,7 +13629,7 @@ const productsData = [
                 "id": "1796990408982",
                 "title": "Tabla De Asado Con 4 Platos Con Accesorios",
                 "description": "Tabla de asado 50cm x 27cm\n4 platos redondos de 21 cm de diametro.\nPala y atizador 57 cm.\n\nGarantía del vendedor: 30 días",
-                "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13626,10 +13660,10 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
                         "images_list": [
-                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
-                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13680,7 +13714,7 @@ const productsData = [
                 "id": "1796990445275",
                 "title": "Canasto Ramillero/paragüero De Mimbre Madera",
                 "description": "",
-                "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13719,12 +13753,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
                         "images_list": [
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13882,7 +13916,7 @@ const productsData = [
                 "id": "1796990573326",
                 "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
                 "description": "ORGANIZADOR EXHIBIDOR DE MADERA – 4 ESTANTES\n\nPráctico y funcional organizador de madera de pino natural, ideal para exhibir y mantener ordenadas frutas, verduras, plantas, productos de almacén y artículos de uso cotidiano.\n\nSu diseño tipo escalera permite aprovechar los espacios verticales y mantener los productos visibles y al alcance de la mano. Ideal para verdulerías, comercios, cocinas, patios y espacios de guardado.\n\nCARACTERÍSTICAS Y MEDIDAS\n\nMaterial: madera de pino natural.\n\nAltura total: 120 cm.\n\nAncho: 44 cm.\n\nProfundidad de los estantes: 13, 20, 28, 38 y 40 cm, según nivel.\n\nSeparación entre estantes: 25 cm.\n\nBorde interior: 4,5 cm.\n\nBorde exterior delantero: 5 cm.\n\nVENTAJAS\n\nDiseño práctico y decorativo.\n\nEstantes con bordes para contener los productos.\n\nEstructura de madera natural.\n\nIdeal para uso comercial o doméstico.\n\nPermite organizar y exhibir productos de manera ordenada.\n\nFACTURACIÓN\n\nRealizamos factura A.\n\nIMPORTANTE: Las imágenes ambientadas son ilustrativas. El producto se entrega sin frutas, verduras ni elementos decorativos. Al ser madera natural, puede presentar variaciones propias de sus vetas y tonalidades.\n\nGarantía del vendedor: 30 días",
-                "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -13921,13 +13955,13 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
                         "images_list": [
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572266-2-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572597-3-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572903-4-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990573163-5-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572266-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572597-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572903-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990573163-5-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13978,7 +14012,7 @@ const productsData = [
                 "id": "1796990609673",
                 "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -14017,12 +14051,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
                         "images_list": [
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609029-2-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609287-3-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609507-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14073,7 +14107,7 @@ const productsData = [
                 "id": "1797007367935",
                 "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
                 "description": "La Tarima Decoración\n\n&quot;Baranda de seguridad para cama Infantil o Adultos&quot; (Desmontable)\n\nMedidas: Alto x Largo: 35 x 110 cm. Hacemos todo tipo de medidas, no dudes en consultarnos.\n\n• La publicación corresponde a 1 baranda en su estado natural/rústico: esto significa que no se entregará enmasillada, pintada ni barnizada.\n• Nuestra baranda es súper resistente y tiene un fuerte empalme a la cama.\n• La madera se encuentra cepillada, lijada y con los bordes contorneados o redondeados para que sea suave al tacto. Está diseñada para ser utilizada inmediatamente después de recibirla en su hogar.\n• El encastre estándar mide 10cm x 3,5cm. Sin embargo, hacemos los anchos de los encastres a medida, para adaptarnos a las medidas de su cama.\n\nUtilizamos madera de pino de 1x3 pulgadas, muy resistente y duradera. No usamos clavos ni remaches, las uniones se realizan con tornillos y cola vinílica para garantizar su resistencia.\n\nSI VA A RETIRAR LA BARANDA, NO ABONE ENVÍO.\nPuede retirarla en nuestro punto de entrega ubicado a 3 cuadras de la &quot;Estación Hurlingham del tren San Martin&quot;.\n\nGarantía del vendedor: 12 meses",
-                "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "Barandas",
@@ -14113,13 +14147,13 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
                         "images_list": [
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14174,7 +14208,7 @@ const productsData = [
     {
         "id": "Borrador",
         "name": "Borrador",
-        "image": "img/borrador/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/borrador/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 1,
         "visible": false,
@@ -14183,7 +14217,7 @@ const productsData = [
     {
         "id": "Vinotecas",
         "name": "Vinotecas & Bodegas",
-        "image": "img/vinotecas---bodegas/portada-1780289410168-imagen.webp",
+        "image": "img/carpinteria/categorias/vinotecas-bodegas/portada-1780289410168-imagen.webp",
         "order": 2,
         "rubro": "carpinteria",
         "products": [
@@ -14192,15 +14226,15 @@ const productsData = [
                 "shortId": "5K",
                 "title": "Vinoteca Cava Bodega Madera Mueble 5 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
-                            "img/vinotecas-bodegas/chico/1783741139706-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139706-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14289,23 +14323,24 @@ const productsData = [
                     }
                 ],
                 "views": 152,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "22",
                 "shortId": "5L",
                 "title": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
-                            "img/vinotecas-bodegas/9-vinos/1783741401450-imagen.webp",
-                            "img/vinotecas-bodegas/9-vinos/1783741401599-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401450-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401599-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14424,23 +14459,24 @@ const productsData = [
                     "ml": [
                         "MLA1786260171"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "23",
                 "shortId": "5M",
                 "title": "Vinoteca Cava Bodega Madera Mueble 13 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Tintado",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
-                            "img/vinotecas-bodegas/13-vinos/1783741654615-imagen.webp",
-                            "img/vinotecas-bodegas/13-vinos/1783741654752-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654615-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654752-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14566,22 +14602,23 @@ const productsData = [
                     }
                 ],
                 "views": 9,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "24",
                 "shortId": "68",
                 "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
                 "description": "Cavas y bodegas rústicas de madera.",
-                "image": "img/vinotecas-bodegas/17-vinos/1783741906853-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-17-vinos-rustica/1783741906853-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Wengue",
                         "description": "",
-                        "cover_image": "img/vinotecas-bodegas/17-vinos/1783741906853-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-17-vinos-rustica/1783741906853-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/17-vinos/1783741906853-imagen.webp",
-                            "img/vinotecas-bodegas/17-vinos/1783741907006-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-17-vinos-rustica/1783741906853-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-17-vinos-rustica/1783741907006-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14714,16 +14751,16 @@ const productsData = [
                 "id": "25",
                 "title": "Bodega 6 Vinos",
                 "description": "Medidas\nAlto: 40 cm\nAncho: 30 cm\nProfundidad: 23 cm",
-                "image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190322-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190438-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190550-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190322-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190438-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190550-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14826,14 +14863,14 @@ const productsData = [
                 "id": "26",
                 "title": "Soporte Para 6 Vinos Bodega Vinoteca",
                 "description": "56,5 cm. de alto\n12 cm. de ancho\n29,5 cm. de profundidad",
-                "image": "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
-                            "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828055071-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828055071-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14889,13 +14926,13 @@ const productsData = [
                 "id": "27",
                 "title": "Soporte Para 12 Vinos Bodega Vinoteca",
                 "description": "» MEDIDAS\n56,5 cm. de alto\n22,5 cm. de ancho\n29,5 cm. de profundidad",
-                "image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -14957,7 +14994,7 @@ const productsData = [
                 "id": "1796990094746",
                 "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
                 "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
-                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -14998,11 +15035,11 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                         "images_list": [
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15057,7 +15094,7 @@ const productsData = [
     {
         "id": "Percheros",
         "name": "Percheros",
-        "image": "img/percheros/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/percheros/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 3,
         "products": [
@@ -15066,17 +15103,17 @@ const productsData = [
                 "shortId": "3O",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
-                "image": "img/percheros/perchero-1/1782624223963-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-1/1782624223963-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-1/1782624223963-imagen.webp",
-                            "img/percheros/perchero-1/1782624224140-imagen.webp",
-                            "img/percheros/perchero-1/1782624224273-imagen.webp",
-                            "img/percheros/perchero-1/1782624224400-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224140-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224273-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624224400-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15215,22 +15252,23 @@ const productsData = [
                         "MLA2015388606",
                         "MLA3799637824"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "32",
                 "shortId": "50",
                 "title": "Perchero De Pie Torneado Reforzado 8 Ganchos (2)",
                 "description": "Funcionalidad y elegancia para organizar tu entrada.",
-                "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-1-2/1786839959391-imagen.webp",
-                            "img/percheros/perchero-1-2/1786839928203-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839928203-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15393,16 +15431,16 @@ const productsData = [
                 "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
-                "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Percherito",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15461,29 +15499,30 @@ const productsData = [
                     "ml": [
                         "MLA2073891131"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "33",
                 "shortId": "51",
                 "title": "Perchero 5 - Rustico",
                 "description": "Medidas:\n63 x 13 cm",
-                "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
                         "images_list": [
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037492-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037651-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037806-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347037966-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038106-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038278-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038433-imagen.webp",
-                            "img/percheros/Perchero 5 - Rusctio - campo decorado/1784347038614-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037492-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037651-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037806-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347037966-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038106-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038278-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038433-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-rustico/1784347038614-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15604,26 +15643,27 @@ const productsData = [
                     "ml": [
                         "MLA3651570004"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "34",
                 "shortId": "52",
                 "title": "Perchero 3 - Rustico",
                 "description": "Medidas:\n50 x 13 cm",
-                "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
                         "images_list": [
-                            "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711455-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711581-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711706-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711837-imagen.webp",
-                            "img/percheros/Perchero 3 - Rustico/1784347711968-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711455-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711581-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711706-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711837-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711968-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15744,25 +15784,26 @@ const productsData = [
                     "ml": [
                         "MLA3651569406"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "35",
                 "title": "Perchero nórdico de pared x5",
                 "description": "",
-                "image": "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163561762-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163561907-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562052-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562207-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562362-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x5/1784163562519-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561762-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561907-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562052-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562207-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562362-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163562519-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -15926,18 +15967,18 @@ const productsData = [
                 "shortId": "54",
                 "title": "Perchero nórdico de pared x3",
                 "description": "",
-                "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163402-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163552-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162163843-imagen.webp",
-                            "img/percheros/perchero-nordico-pared-x3/1784162219206-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163402-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163552-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163843-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162219206-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -16150,23 +16191,24 @@ const productsData = [
                         "MLA1508779537",
                         "MLAU4337170294"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "37",
                 "title": "Perchero 5 - Minimalista",
                 "description": "Medidas:\n50 x 13 cm",
-                "image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389644962-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645099-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645246-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos5/1784389645362-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644962-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645099-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645246-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389645362-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -16308,18 +16350,18 @@ const productsData = [
                 "id": "38",
                 "title": "Perchero 6 - Minimalista",
                 "description": "Medidas:\n60 x 13 cm",
-                "image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390037952-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038064-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038179-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038295-imagen.webp",
-                            "img/percheros/perchero-madera-tuvitos/1784390038432-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037952-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038064-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038179-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038295-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390038432-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -16445,15 +16487,15 @@ const productsData = [
                 "shortId": "57",
                 "title": "Perchero de pared",
                 "description": "Medidas:\n3 ganchos:\n5 Ganchos:\n7 Ganchos:",
-                "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+                "image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
-                            "img/percheros/perchero-pared-doblegancho/1783617272637-imagen.webp"
+                            "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
+                            "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272637-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -16633,14 +16675,15 @@ const productsData = [
                     }
                 ],
                 "views": 9,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
     {
         "id": "Barandas",
         "name": "Barandas para Cama",
-        "image": "img/barandas-para-cama/portada-1782437522433-imagen.webp",
+        "image": "img/carpinteria/categorias/barandas-para-cama/portada-1782437522433-imagen.webp",
         "order": 4,
         "visible": true,
         "rubro": "carpinteria",
@@ -16651,20 +16694,20 @@ const productsData = [
                 "title": "Baranda: Desmontable Clásica",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
                 "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
-                "image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -16879,15 +16922,15 @@ const productsData = [
                     {
                         "acabado_name": "Blanca",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -17040,15 +17083,15 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -17387,17 +17430,17 @@ const productsData = [
                 "shortId": "61",
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
-                "image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687226-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687407-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438687542-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687226-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687407-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687542-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -17607,15 +17650,15 @@ const productsData = [
                     {
                         "acabado_name": "Blanca",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1780289632908-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289632908-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780289632908-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541858852-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859223-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859334-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780541859445-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1780289633113-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438785271-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289632908-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541858852-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859223-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859334-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780541859445-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1780289633113-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438785271-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -17738,12 +17781,12 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438763672-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763672-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438763672-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438763850-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438764011-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-montessori/1782438764144-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763672-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438763850-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438764011-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438764144-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -17987,14 +18030,14 @@ const productsData = [
                 "shortId": "64",
                 "title": "Baranda: Desmontable Clásica - Triple",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.",
-                "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18113,12 +18156,12 @@ const productsData = [
                     {
                         "acabado_name": "Blanco",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227331-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227529-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227646-imagen.webp",
-                            "img/barandas-para-cama/baranda-desmontable-triple/1780542227773-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227331-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227529-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227646-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/1780542227773-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18275,23 +18318,24 @@ const productsData = [
                         "MLA1168350423",
                         "MLA1741233007"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "54",
                 "shortId": "69",
                 "title": "Baranda: Para camas Sommier",
                 "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
-                "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/1780602269617-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/02.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269617-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/02.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18491,12 +18535,12 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/01.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/01.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-sommier-clasica/01.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/02.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/03.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/04.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/01.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/02.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/03.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/04.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18601,11 +18645,11 @@ const productsData = [
                     {
                         "acabado_name": "Blanca",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/1780589141478-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141478-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-sommier-clasica/1780589141478-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/1780589141607-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-clasica/1780589141755-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141478-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141607-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141755-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18798,17 +18842,17 @@ const productsData = [
                 "shortId": "3L",
                 "title": "Baranda: Para camas Sommier - Triple",
                 "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
-                "image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739244-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780602364557-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739261-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739244-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739261-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18889,12 +18933,12 @@ const productsData = [
                     {
                         "acabado_name": "Barnizado",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780602364557-imagen.webp",
-                            "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -18960,12 +19004,12 @@ const productsData = [
                     {
                         "acabado_name": "Blanco",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-sommier-triple/1780589029876-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589029876-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030031-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030175-imagen.webp",
-                            "img/barandas-para-cama/baranda-sommier-triple/1780589030314-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030031-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030175-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589030314-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19098,18 +19142,18 @@ const productsData = [
                 "shortId": "65",
                 "title": "Baranda: Desmontable con bulones - Especial",
                 "description": "",
-                "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630546-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630822-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399630951-imagen.webp",
-                            "img/barandas-para-cama/baranda-reforzada-geriatricos/1782399631066-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630546-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630822-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399630951-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1782399631066-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19240,14 +19284,14 @@ const productsData = [
                 "id": "57",
                 "title": "Baranda Fija: Clásica",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
-                            "img/barandas-para-cama/baranda-fija-clasica/1780542656050-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542656050-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19344,15 +19388,15 @@ const productsData = [
                 "shortId": "3Q",
                 "title": "Baranda Fija: Montessori",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
-                            "img/barandas-para-cama/baranda-montessori/1780542646603-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646603-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19439,20 +19483,21 @@ const productsData = [
                 "primaryCatId": "Barandas",
                 "history": [],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "59",
                 "title": "Baranda Fija: Simple",
                 "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-                "image": "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
                         "images_list": [
-                            "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
-                            "img/barandas-para-cama/baranda-simple/1780542765537-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765537-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19542,7 +19587,7 @@ const productsData = [
                 "id": "1797007367935",
                 "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
                 "description": "La Tarima Decoración\n\n&quot;Baranda de seguridad para cama Infantil o Adultos&quot; (Desmontable)\n\nMedidas: Alto x Largo: 35 x 110 cm. Hacemos todo tipo de medidas, no dudes en consultarnos.\n\n• La publicación corresponde a 1 baranda en su estado natural/rústico: esto significa que no se entregará enmasillada, pintada ni barnizada.\n• Nuestra baranda es súper resistente y tiene un fuerte empalme a la cama.\n• La madera se encuentra cepillada, lijada y con los bordes contorneados o redondeados para que sea suave al tacto. Está diseñada para ser utilizada inmediatamente después de recibirla en su hogar.\n• El encastre estándar mide 10cm x 3,5cm. Sin embargo, hacemos los anchos de los encastres a medida, para adaptarnos a las medidas de su cama.\n\nUtilizamos madera de pino de 1x3 pulgadas, muy resistente y duradera. No usamos clavos ni remaches, las uniones se realizan con tornillos y cola vinílica para garantizar su resistencia.\n\nSI VA A RETIRAR LA BARANDA, NO ABONE ENVÍO.\nPuede retirarla en nuestro punto de entrega ubicado a 3 cuadras de la &quot;Estación Hurlingham del tren San Martin&quot;.\n\nGarantía del vendedor: 12 meses",
-                "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "Barandas",
@@ -19582,13 +19627,13 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
                         "images_list": [
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
-                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19643,7 +19688,7 @@ const productsData = [
     {
         "id": "cat-28-mvay9cq6",
         "name": "Pizarras & Carteles",
-        "image": "img/pizzarones/portada-imagenwebp.webp",
+        "image": "img/carpinteria/categorias/pizarras-carteles/portada-imagenwebp.webp",
         "rubro": "carpinteria",
         "order": 5,
         "products": [
@@ -19651,7 +19696,7 @@ const productsData = [
                 "id": "1796408622905",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
                 "description": "PIZARRA CABALLETE DE MADERA – 120 x 54 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 120 cm\nAncho: 54 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nSin garantía",
-                "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "cat-28-mvay9cq6",
@@ -19669,12 +19714,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
                         "images_list": [
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622211-2-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622521-3-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408622724-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19703,27 +19748,28 @@ const productsData = [
                 ],
                 "price": 33000,
                 "views": 1,
-                "shortId": "3W"
+                "shortId": "3W",
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792123134173",
                 "shortId": "6A",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
                 "description": "PIZARRA  DE MADERA – 100 x 45 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\n\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 100 cm\nAncho: 45 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nLas imagenes son ilustrativas.\n\nSin garantía",
-                "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
+                "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
                         "images_list": [
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133598-2-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133703-3-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133798-4-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133851-5-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133950-6-imagen.webp",
-                            "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123134008-7-imagen.webp"
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133598-2-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133703-3-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133798-4-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133851-5-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133950-6-imagen.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123134008-7-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19787,16 +19833,16 @@ const productsData = [
                 "shortId": "3R",
                 "title": "Pizarra Pizarron Cartel Doble Hoja",
                 "description": "PIZARRA CABALLETE DE MADERA – 80 x 50 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\n\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 80 cm\nAncho: 50 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nLas imagenes son ilustrativas.\n\nSin garantía",
-                "image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
                         "images_list": [
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700368-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479738312-edit_1793479717508webp.webp"
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700368-imagenwebp.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479738312-edit_1793479717508webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -19935,15 +19981,15 @@ const productsData = [
                 "shortId": "6B",
                 "title": "Pizarra Pizarron Para Colgar X3",
                 "description": "Publicación importada desde Mercado Libre (MLA3946726502).",
-                "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
                         "images_list": [
-                            "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
-                            "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479566823-imagenwebp.webp"
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+                            "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479566823-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20021,7 +20067,7 @@ const productsData = [
     {
         "id": "Steps",
         "name": "Fitness & Steps",
-        "image": "img/steps---cajones/portada-1780590385947-imagen.webp",
+        "image": "img/carpinteria/categorias/fitness-steps/portada-1780590385947-imagen.webp",
         "order": 6,
         "rubro": "carpinteria",
         "products": [
@@ -20030,16 +20076,16 @@ const productsData = [
                 "shortId": "33",
                 "title": "Cajones a medida (Personalizados)",
                 "description": "Cajón de salto pliométrico multifuncional 3 en 1 para CrossFit, entrenamiento funcional y preparación física. Fabricado en Fenólico Industrial de 18 mm con refuerzo estructural interno en cruz y manijas ergonómicas.",
-                "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Fenólico 18mm",
                         "description": "Placa Fenólica de 18 mm de alta resistencia con refuerzo interno en cruz",
-                        "cover_image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892571-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892697-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780589892571-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780589892697-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20201,26 +20247,27 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 87
+                "views": 87,
+                "rubro": "carpinteria"
             },
             {
                 "id": "A1",
                 "shortId": "6C",
                 "title": "Steps / Cajones / Profesionales",
                 "description": "Escalón de madera multiusos para ejercicios y más",
-                "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892571-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892697-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1780589892809-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1782417150808-imagen.webp",
-                            "img/steps-cajones/cajones-profesional/1782417150969-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892571-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892697-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780589892809-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1782417150808-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1782417150969-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20346,18 +20393,18 @@ const productsData = [
                 "title": "Steps / Cajones (30 cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
-                "image": "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "30x28x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20386,13 +20433,13 @@ const productsData = [
                     {
                         "acabado_name": "30x28x16 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20421,13 +20468,13 @@ const productsData = [
                     {
                         "acabado_name": "30x28x23 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20525,18 +20572,18 @@ const productsData = [
                 "title": "Steps / Cajones (40 cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
-                "image": "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "40x28x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20565,13 +20612,13 @@ const productsData = [
                     {
                         "acabado_name": "40x28x16 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20600,13 +20647,13 @@ const productsData = [
                     {
                         "acabado_name": "40x28x23 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20635,13 +20682,13 @@ const productsData = [
                     {
                         "acabado_name": "40x28x30 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685807-imagen.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20747,18 +20794,18 @@ const productsData = [
                 "title": "Steps / Cajones (50cm)",
                 "description": "Plataformas funcionales para entrenamiento y uso doméstico.",
                 "video": "https://www.youtube.com/watch?v=qGQ32TUNXSo",
-                "image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "50x28x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20787,13 +20834,13 @@ const productsData = [
                     {
                         "acabado_name": "50x28x16 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20822,13 +20869,13 @@ const productsData = [
                     {
                         "acabado_name": "50x28x23 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20857,13 +20904,13 @@ const productsData = [
                     {
                         "acabado_name": "50x50x9 cm",
                         "description": "",
-                        "cover_image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
                         "images_list": [
-                            "img/steps-cajones/cajones-50cm/stepscajones.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685807-imagen.webp",
-                            "img/steps-cajones/cajones-50cm/1780589685928-imagen.webp"
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685491-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685655-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685807-imagen.webp",
+                            "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/1780589685928-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -20952,14 +20999,15 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338329",
                 "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
                 "description": "Publicación importada desde Mercado Libre (MLA1375418215).",
                 "video": "",
-                "image": "img/borrador/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
                 "acabados_groups": [
                     {
                         "name": "Estándar",
@@ -21032,7 +21080,7 @@ const productsData = [
                 "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
                 "description": "Publicación importada desde Mercado Libre (MLA2180486792).",
                 "video": "",
-                "image": "img/borrador/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
                 "acabados_groups": [
                     {
                         "name": "Estándar",
@@ -21105,14 +21153,14 @@ const productsData = [
                 "shortId": "2V",
                 "title": "Cajon GYM",
                 "description": "",
-                "image": "img/cajones-de-madera/cajon-gym/1791374134259-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/cajones-de-madera/cajon-gym/1791374134259-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
                         "images_list": [
-                            "img/cajones-de-madera/cajon-gym/1791374134259-imagenwebp.webp"
+                            "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -21147,7 +21195,7 @@ const productsData = [
     {
         "id": "Organizadores",
         "name": "Organizadores & Muebles",
-        "image": "img/organizadores/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/organizadores-muebles/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 7,
         "products": [
@@ -21156,17 +21204,17 @@ const productsData = [
                 "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
-                "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                         "images_list": [
-                            "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775635-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775640-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775647-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775635-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775640-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775647-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21343,24 +21391,25 @@ const productsData = [
                         "MLAU3318838885",
                         "MLAU4167320361"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1794021715927",
                 "shortId": "66",
                 "title": "Organizador  Estante De Baño/cocina Pino",
                 "description": "Estantería Organizadora de Madera – 3 Niveles\n\nPráctica y funcional estantería de madera natural, ideal para organizar y aprovechar espacios en distintos ambientes del hogar.\n\nSu diseño compacto permite utilizarla en baños, cocinas, lavaderos, dormitorios o cualquier espacio donde necesites sumar lugar de guardado.\n\nCuenta con tres estantes con bordes elevados que ayudan a mantener los objetos en su lugar. Su estructura de madera ofrece firmeza y un estilo natural que combina con diferentes ambientes.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural \n\nDiseño de 3 niveles.\n\nEstantes con bordes elevados de 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nEstructura compacta y funcional.\n\n\nMEDIDAS DEL PRODUCTO\n\nAlto: 70 cm.\n\nAncho: 32 cm.\n\nProfundidad: 26 cm.\n\nAltura de los bordes de los estantes: 4 cm.\n\nDistancia entre estantes: 24 cm.\n\nFACTURACIÓN\n\nRealizamos factura A y factura B.\n\nIMPORTANTE\n\nLas imágenes publicadas son ilustrativas y tienen como finalidad mostrar posibles usos y formas de ambientación del producto. Los accesorios y elementos decorativos que aparecen en las fotografías no están incluidos.\n\nEl producto se entrega sin los elementos decorativos de las imágenes.\n\nSin garantía",
-                "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788817626-imagenwebp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952792-edit_1794021950818webp.webp",
-                            "img/organizadores-muebles/organizador-estante-de-baococina-pino/1794021952801-edit_1794021944292webp.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788817626-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1794021952792-edit_1794021950818webp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1794021952801-edit_1794021944292webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21483,24 +21532,25 @@ const productsData = [
                     "ml": [
                         "MLA4171037596"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "45",
                 "shortId": "6H",
                 "title": "Exhibidor Organizador 3 Estantes De Madera",
                 "description": "",
-                "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546875-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546905-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546912-imagenwebp.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546875-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546905-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546912-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21605,15 +21655,15 @@ const productsData = [
                 "shortId": "6I",
                 "title": "Exhibidor Organizador 4 Estantes De Madera",
                 "description": "",
-                "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
-                            "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790738317690-edit_1790738316527webp.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790738317690-edit_1790738316527webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21682,15 +21732,15 @@ const productsData = [
                 "shortId": "6J",
                 "title": "Organizador Tribuna X3",
                 "description": "Fanales, bandejas y complementos artesanales únicos.",
-                "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/organizador-tribuna-x3/1780323408539-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/organizador-tribuna-x3/1780323408539-imagen.webp",
                         "images_list": [
-                            "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
-                            "img/organizadores/organizador-tribuna-x3/1780323408690-imagen.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-tribuna-x3/1780323408539-imagen.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/organizador-tribuna-x3/1780323408690-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21799,19 +21849,19 @@ const productsData = [
                 "shortId": "6K",
                 "title": "4 Maceteros Canasta Organizadores En Junco",
                 "description": "Publicación importada desde Mercado Libre (MLA4087248102).",
-                "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
                         "images_list": [
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225824-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225831-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225839-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225845-imagenwebp.webp",
-                            "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494240972-edit_1793494239519webp.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225824-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225831-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225839-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225845-imagenwebp.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494240972-edit_1793494239519webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -21900,16 +21950,16 @@ const productsData = [
                 "id": "41",
                 "title": "Baúl de madera de pino - Mediano (80 cm)",
                 "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
-                "image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702751-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702897-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22000,16 +22050,16 @@ const productsData = [
                 "id": "J1",
                 "title": "Baúl de madera de pino - Chico (60 cm)",
                 "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
-                "image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038614-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038778-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22100,15 +22150,15 @@ const productsData = [
                 "id": "J2",
                 "title": "Baúl de madera de pino - Grande (100 cm)",
                 "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
-                "image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801106027-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22200,14 +22250,14 @@ const productsData = [
                 "shortId": "3M",
                 "title": "Estante Esquinero Torneado 3 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
-                "image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                         "images_list": [
-                            "img/organizadores/esquinero-x3/Esquinero x3.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22324,7 +22374,8 @@ const productsData = [
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "views": 28,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "46",
@@ -22332,17 +22383,17 @@ const productsData = [
                 "title": "Mueble Multifunción - Estilo Nórdico",
                 "description": "¡Un solo mueble, infinitas posibilidades!\n\nDiseñado bajo un concepto minimalista y funcional, este mueble de pino macizo es ideal para optimizar cualquier rincón de tu hogar. Su estructura robusta y terminación impecable lo convierten en la pieza comodín que te faltaba.\n\n¿Cómo podés usarlo?\n\nEn la entrada: Como banco recibidor para sentarte cómodamente y organizar tus calzados abajo.\n\nEn el living: Como mesa ratona o de centro compacta, perfecta para departamentos.\n\nEn tu espacio de trabajo: Como mini escritorio bajo o elevador robusto para tu configuración de Home Office.\n\nComo soporte: Ideal para lucir tus plantas, audio o decoración de forma ordenada.\n\nMedidas: 60 cm (Ancho) x 30 cm (Alto) x 45 cm (Profundidad).\nHacemos envíos a todo el país. ¡Sumá diseño y practicidad a tu casa!",
                 "video": "https://youtube.com/shorts/Wg8iuP_r0aU?feature=share",
-                "image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094761-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094761-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094497-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094652-imagen.webp",
-                            "img/organizadores/Mueble-Multifunción/1780707094874-imagen.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094761-imagen.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094497-imagen.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094652-imagen.webp",
+                            "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094874-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22455,7 +22506,7 @@ const productsData = [
                 "id": "1796990330998",
                 "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -22487,12 +22538,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22548,7 +22599,7 @@ const productsData = [
         "id": "cortes-madera",
         "name": "Cortes a Medida",
         "rubro": "carpinteria",
-        "image": "img/cortes-de-madera/portada-1791766769534-imagen.webp",
+        "image": "img/carpinteria/categorias/cortes-a-medida/portada-1791766769534-imagen.webp",
         "visible": true,
         "order": 8,
         "products": [
@@ -22557,14 +22608,14 @@ const productsData = [
                 "shortId": "2Z",
                 "title": "Cortes de Madera a Medida",
                 "description": "Calculá tu corte exacto al milímetro para cualquier proyecto: escalones, mesadas, tapas especiales o estantes a medida. Madera maciza de pino seleccionada.",
-                "image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22619,22 +22670,23 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 110
+                "views": 110,
+                "rubro": "carpinteria"
             },
             {
                 "id": "67",
                 "shortId": "31",
                 "title": "Estantes a medida",
                 "description": "Tablas de pino macizo seleccionadas y cepilladas en taller. Medidas estándar ideales para repisas flotantes o con ménsulas.",
-                "image": "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
-                            "img/cortes-de-madera/estantes-a-medida/1791766625847-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
+                            "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625847-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22768,14 +22820,14 @@ const productsData = [
                 "shortId": "5Q",
                 "title": "Escritorios y Mesas",
                 "description": "Tableros de pino macizo de gran formato, cepillados y pulidos a mano. Ideales para armar escritorios, mesas de comedor, mesadas o escritorios home office.",
-                "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22874,21 +22926,22 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "views": 5,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "93",
                 "shortId": "5R",
                 "title": "Placa de Pino Alistonada 124 × 244 cm (18 mm)",
                 "description": "Tablero entero de pino macizo alistonado de primera calidad, secado a horno, cepillado y calibrado. Dimensiones estándar de 124 × 244 cm en 18 mm de espesor. Ideal para carpintería general, tapas de mesas, frentes de placard, estanterías y muebles a medida. Venta por placa cerrada.",
-                "image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Placa entera alistonada calibrada de fábrica, lista para cortar o lijar.",
-                        "cover_image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22944,21 +22997,22 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 4
+                "views": 4,
+                "rubro": "carpinteria"
             },
             {
                 "id": "94",
                 "shortId": "5S",
                 "title": "Placa Fenólico Industrial 124 × 244 cm (1 Cara Buena / Pino 18 mm)",
                 "description": "Tablero fenólico multilaminado industrial con 1 cara buena en madera de pino, espesor 18 mm y medidas estándar de 124 × 244 cm. Gran resistencia estructural, estabilidad dimensional y excelente terminación para encofrados vistos, entrepisos, mobiliario rústico, obradores o revestimientos. Venta por placa cerrada.",
-                "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Tablero multilaminado fenólico con una cara seleccionada.",
-                        "cover_image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
                         "images_list": [
-                            "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp"
+                            "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23014,14 +23068,15 @@ const productsData = [
                 "primaryCatId": "cortes-madera",
                 "history": [],
                 "visible": true,
-                "views": 9
+                "views": 9,
+                "rubro": "carpinteria"
             }
         ]
     },
     {
         "id": "Estantes",
         "name": "Estantes & Repisas",
-        "image": "img/estantes/portada-1780775756126-imagen.webp",
+        "image": "img/carpinteria/categorias/estantes-repisas/portada-1780775756126-imagen.webp",
         "order": 9,
         "rubro": "carpinteria",
         "products": [
@@ -23029,16 +23084,16 @@ const productsData = [
                 "id": "4H",
                 "title": "Repisa Biblioteca Estantes Montessori",
                 "description": "Repisa Flotante Multifunción Tipo Montessori\n\nUn diseño versátil, práctico y cálido, hecho a mano en nuestro taller LA TARIMA DECORACION. Cada pieza se trabaja de forma artesanal, cuidando cada detalle de terminación para ofrecerte un producto duradero, funcional y con la calidez única de la madera de taller.\n\nCaracterísticas principales:\n\nDiseño reversible 2 en 1: Podés instalarla en ambos sentidos. Con los estantes hacia arriba para organizar objetos, o invertida para aprovechar el barral inferior como perchero (ideal para colgar toallas, tazas o ropa).\n\nAutonomía para los más chicos: Pensada bajo el concepto Montessori, colocada a su altura fomenta la independencia de los niños, permitiéndoles alcanzar sus libros o juguetes favoritos de forma segura y ordenada.\n\nUso sin límites: Si bien es ideal como librero infantil, su estética limpia se adapta perfecto a talleres, cocinas o escritorios para organizar frascos, pinturas, lápices y herramientas de trabajo.\n\nInstalación flexible: Apta para apoyar sobre un mueble o amurar directo a la pared.\n\nMedidas:\n\nLargo: 60 cm\nAlto: 75 cm\nProfundidad: 15 cm",
-                "image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158882-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159002-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159125-imagen.webp"
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158882-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159002-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159125-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23100,17 +23155,17 @@ const productsData = [
                 "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
-                "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                         "images_list": [
-                            "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775635-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775640-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775647-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775635-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775640-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775647-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23282,25 +23337,26 @@ const productsData = [
                         "MLAU3318838885",
                         "MLAU4167320361"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "7C",
                 "shortId": "6M",
                 "title": "Repisa-estante de pared con toallero",
                 "description": "Nuevo\nRepisa-estante De Pared Con Toallero Madera De Pino\nAgregar a favoritos\n$\n25.000\n6 cuotas de \n$\n5.624\n,\n58\n con tarjetas de crédito\n\nPrecio sin impuestos nacionales: \n$\n20.661\n\nCréditos de Mercado Pago\nActivá la Línea de Crédito\n\nDisponible para pagar en hasta 12 cuotas\n\n\nActivar\nVer los medios de pago\nAcabado y Color:Natural\n\nNatural\nLo que tenés que saber de este producto\nMaterial: Madera de pino\nEspesor: 1.7 cm\nProfundidad: 12 cm\nAltura: 50 cm\nLargo: 40 cm\nHecho en madera de pino.",
-                "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
                         "images_list": [
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001628-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001772-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916001907-imagen.webp",
-                            "img/estantes/repisa-estante-de-pared-con-toallero/1788916002040-imagen.webp"
+                            "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001628-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001772-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001907-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916002040-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23370,16 +23426,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23411,11 +23467,11 @@ const productsData = [
                     {
                         "acabado_name": "80 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23516,11 +23572,11 @@ const productsData = [
                     {
                         "acabado_name": "100 cm",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -23747,15 +23803,15 @@ const productsData = [
                 "shortId": "4K",
                 "title": "Estante Librero Especiero",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787853134-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24043,14 +24099,14 @@ const productsData = [
                 "shortId": "4J",
                 "title": "Estantes x3 Hexagonales",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/hexagonales/hexagonales.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/hexagonales/hexagonales.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
                         "images_list": [
-                            "img/estantes/hexagonales/hexagonales.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24124,26 +24180,27 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "visible": true,
-                "views": 1
+                "views": 1,
+                "rubro": "carpinteria"
             },
             {
                 "id": "64",
                 "shortId": "38",
                 "title": "Estante 3 Triángulos",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
                         "images_list": [
-                            "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
-                            "img/estantes/triangulos/1789446728644-edit_1789446684459webp.webp",
-                            "img/estantes/triangulos/1789446648531-imagenwebp.webp",
-                            "img/estantes/triangulos/1789446728650-edit_1789446696377webp.webp",
-                            "img/estantes/triangulos/1789446760217-edit_1789446756212webp.webp",
-                            "img/estantes/triangulos/1789446728660-edit_1789446720905webp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728644-edit_1789446684459webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446648531-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728650-edit_1789446696377webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446760217-edit_1789446756212webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728660-edit_1789446720905webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24215,23 +24272,24 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 6,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "65",
                 "shortId": "4L",
                 "title": "Estante Cuadrado Combo X3un",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
-                            "img/estantes-repisas/estantes-x3-cuadrados/1794021464295-imagenwebp.webp",
-                            "img/estantes/cuadrados/cuadrados.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464295-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/cuadrados.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24307,23 +24365,24 @@ const productsData = [
                 "primaryCatId": "Estantes",
                 "history": [],
                 "views": 8,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "7D",
                 "shortId": "37",
                 "title": "Estante Repisa Casita X 3 Unidades",
                 "description": "Lo que tenés que saber de este producto\nCantidad de estantes: 3\nMaterial: Madera\nProfundidad: 10 cm\nAltura: 33.5 cm\nLargo: 40 cm\nHecho en madera.",
-                "image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Casita X3",
-                        "cover_image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                         "images_list": [
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24392,14 +24451,14 @@ const productsData = [
                 "shortId": "3M",
                 "title": "Estante Esquinero Torneado 3 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
-                "image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                "image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+                        "cover_image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
                         "images_list": [
-                            "img/organizadores/esquinero-x3/Esquinero x3.webp"
+                            "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24515,21 +24574,22 @@ const productsData = [
                 "primaryCatId": "Organizadores",
                 "history": [],
                 "views": 28,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338328",
                 "shortId": "3S",
                 "title": "Ménsula Madera 45x45cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA1248080101).",
-                "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24596,21 +24656,22 @@ const productsData = [
                     "ml": [
                         "MLA1248080101"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338330",
                 "shortId": "5T",
                 "title": "Mensula De Madera -  La Tarima (30 X 30 Cm) Nordico",
                 "description": "Publicación importada desde Mercado Libre (MLA1377475740).",
-                "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24695,21 +24756,22 @@ const productsData = [
                         "MLA1377475740",
                         "MLA907849303"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338340",
                 "shortId": "5U",
                 "title": "Ménsula Madera 50x50cm - Para Escritorios Nórdicos",
                 "description": "Publicación importada desde Mercado Libre (MLA3345915146).",
-                "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
                         "images_list": [
-                            "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24776,19 +24838,20 @@ const productsData = [
                     "ml": [
                         "MLA3345915146"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "4B",
                 "title": "Ménsulas para escritorios",
                 "description": "Ménsulas para escritorios\nIdeal para aquellos que buscan un estilo simple y minimalista",
-                "image": "img/organizadores/mensulas/mensulas.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "40 x 40 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24852,9 +24915,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "45 x 45 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -24918,9 +24981,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "50 x 50 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -25031,13 +25094,13 @@ const productsData = [
                 "id": "4C",
                 "title": "Ménsulas para estantes",
                 "description": "Organización creativa y estilo para tus paredes.",
-                "image": "img/organizadores/mensulas/mensulas.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "20 x 20 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -25083,9 +25146,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 30 cm",
-                        "cover_image": "img/organizadores/mensulas/mensulas.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
                         "images_list": [
-                            "img/organizadores/mensulas/mensulas.webp"
+                            "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -25197,7 +25260,7 @@ const productsData = [
     {
         "id": "cunas-madera-pino",
         "name": "Cunas",
-        "image": "img/cunas/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/cunas/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 10,
         "visible": true,
@@ -25206,14 +25269,14 @@ const productsData = [
                 "id": "71",
                 "title": "Cuna: Colecho Retro",
                 "description": "",
-                "image": "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
                         "images_list": [
-                            "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
-                            "img/cunas/Colecho_retro_madera/1783750658998-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658998-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -25301,15 +25364,15 @@ const productsData = [
                 "id": "72",
                 "title": "Cuna: Corral - Colecho con doble",
                 "description": "Corral - Colecho con doble posición de parrilla",
-                "image": "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
                         "images_list": [
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731679-imagen.webp",
-                            "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731827-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731679-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731827-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -25397,13 +25460,13 @@ const productsData = [
                 "id": "73",
                 "title": "Cuna: Eco fija - Modelo único",
                 "description": "Eco fija - 100 x 50 cm - Modelo único",
-                "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp",
                         "images_list": [
-                            "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -25518,14 +25581,14 @@ const productsData = [
                 "id": "74",
                 "title": "Cuna: Eco rebatible",
                 "description": "",
-                "image": "img/cunas/eco-rebatible/1783750834642-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/eco-rebatible/1783750834642-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
                         "images_list": [
-                            "img/cunas/eco-rebatible/1783750834642-imagen.webp",
-                            "img/cunas/eco-rebatible/1783750834793-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834793-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -25623,14 +25686,14 @@ const productsData = [
                 "id": "75",
                 "title": "Cuna: rebatible con cajones",
                 "description": "",
-                "image": "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
                         "images_list": [
-                            "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
-                            "img/cunas/cuna-Rebatible-cajones/1783750894277-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894277-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -25718,14 +25781,14 @@ const productsData = [
                 "id": "76",
                 "title": "Cuna: Romana - Rebatible - Cajones",
                 "description": "",
-                "image": "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
                         "images_list": [
-                            "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
-                            "img/cunas/Romana-Rebatible-Cajones/1783750938079-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750938079-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -25813,14 +25876,14 @@ const productsData = [
                 "id": "77",
                 "title": "Cuna: Romana - Rebatible - Cajones - en XX",
                 "description": "",
-                "image": "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
                         "images_list": [
-                            "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
-                            "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962973-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962973-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -25908,14 +25971,14 @@ const productsData = [
                 "id": "78",
                 "title": "Cuna: Sol - Rebatible - Cajones",
                 "description": "",
-                "image": "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
+                "image": "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
                         "images_list": [
-                            "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
-                            "img/cunas/Sol - Rebatible - Cajones/1783750987098-imagen.webp"
+                            "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
+                            "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750987098-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -26004,7 +26067,7 @@ const productsData = [
     {
         "id": "camas-madera-pino",
         "name": "Camas & Dormitorio",
-        "image": "img/camas-para-ninos/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/camas-dormitorio/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 11,
         "products": [
@@ -26013,15 +26076,15 @@ const productsData = [
                 "shortId": "3D",
                 "title": "Mesita de luz - Angosta",
                 "description": "Mesita de luz - Angosta",
-                "image": "img/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
                         "images_list": [
-                            "img/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
-                            "img/hogar/mesita-de-luz-angosta/1790378658840-imagenwebp.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1790378658840-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26084,17 +26147,17 @@ const productsData = [
                 "shortId": "6N",
                 "title": "Mesa Mesita De Luz Alta  Economica Pino 2 Cajones",
                 "description": "MESA AUXILIAR DE MADERA – IDEAL PARA LIVING O DORMITORIO\n\nPráctica y funcional mesa auxiliar de madera, ideal para colocar junto al sillón o la cama. Su diseño combina cajones frontales y un espacio de guardado inferior abierto, ofreciendo una solución práctica para organizar tus objetos y aprovechar mejor los espacios.\n\nSu estilo natural permite combinarla con diferentes ambientes y estilos de decoración.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural.\n\nDiseño con cajones frontales y estante inferior abierto.\n\nIdeal para living, dormitorio o espacios reducidos.\n\nTerminación en madera natural.\n\nMEDIDAS\n\nAlto: 75 cm.\n\nAncho: 30 cm.\n\nProfundidad: 23 cm.\n\n\nRealizamos factura A.\n\nIMPORTANTE\n\nLas imágenes son ilustrativas y tienen como finalidad mostrar el producto en un ambiente decorado. Al tratarse de madera natural, las vetas, los nudos y las tonalidades pueden variar de una pieza a otra.\n\nAntes de realizar la compra, verificá las medidas para asegurarte de que el producto se adapte al espacio donde querés colocarlo.\n\nSin garantía",
-                "image": "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
                         "images_list": [
-                            "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
-                            "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693331-3-imagen.webp",
-                            "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693554-5-imagen.webp",
-                            "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693713-7-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693331-3-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693554-5-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239693713-7-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26153,15 +26216,15 @@ const productsData = [
                 "id": "F2",
                 "title": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
                 "description": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
-                "image": "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
                         "images_list": [
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774793-imagen.webp",
-                            "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774926-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774793-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774926-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -26194,14 +26257,14 @@ const productsData = [
                 "id": "91",
                 "title": "Escaleras para cama",
                 "description": "Seguridad y firmeza absoluta para alcanzar cada nivel.",
-                "image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                         "images_list": [
-                            "img/escaleras/escaleras/1780288089831-imagen.webp",
-                            "img/escaleras/escaleras/1780288089987-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089987-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26333,16 +26396,16 @@ const productsData = [
                 "id": "41",
                 "title": "Baúl de madera de pino - Mediano (80 cm)",
                 "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
-                "image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702751-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702897-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26432,16 +26495,16 @@ const productsData = [
                 "id": "J1",
                 "title": "Baúl de madera de pino - Chico (60 cm)",
                 "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
-                "image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038614-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038778-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26531,15 +26594,15 @@ const productsData = [
                 "id": "J2",
                 "title": "Baúl de madera de pino - Grande (100 cm)",
                 "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
-                "image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801106027-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26629,15 +26692,15 @@ const productsData = [
                 "id": "81",
                 "title": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
                 "description": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones\nMedidas\n\nTomamos pedidos, con entrega a todo el pais.",
-                "image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                         "images_list": [
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161963-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305162112-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -26670,13 +26733,13 @@ const productsData = [
                 "id": "79",
                 "title": "Pie de cama romano",
                 "description": "",
-                "image": "img/cunas/pie-cama-romano/1786839481815-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/cunas/pie-cama-romano/1786839481815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
                         "images_list": [
-                            "img/cunas/pie-cama-romano/1786839481815-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26796,16 +26859,16 @@ const productsData = [
                 },
                 "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
                 "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
-                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                         "images_list": [
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367832-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788368070-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -26917,7 +26980,7 @@ const productsData = [
                 "id": "1796989923006",
                 "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
                 "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
-                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -26958,12 +27021,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                         "images_list": [
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27018,7 +27081,7 @@ const productsData = [
     {
         "id": "muebles",
         "name": "Escaleras",
-        "image": "img/escaleras/portada-1780288150186-imagen.webp",
+        "image": "img/carpinteria/categorias/escaleras/portada-1780288150186-imagen.webp",
         "order": 12,
         "rubro": "carpinteria",
         "products": [
@@ -27026,14 +27089,14 @@ const productsData = [
                 "id": "91",
                 "title": "Escaleras para cama",
                 "description": "Seguridad y firmeza absoluta para alcanzar cada nivel.",
-                "image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
                         "images_list": [
-                            "img/escaleras/escaleras/1780288089831-imagen.webp",
-                            "img/escaleras/escaleras/1780288089987-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089987-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27158,14 +27221,14 @@ const productsData = [
                 "id": "92",
                 "title": "Escaleras para altillos",
                 "description": "",
-                "image": "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
                         "images_list": [
-                            "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
-                            "img/escaleras/escalera-altillo/1780287625629-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625629-imagen.webp"
                         ],
                         "medidas_variants": []
                     }
@@ -27226,15 +27289,15 @@ const productsData = [
                 "id": "4D",
                 "title": "Banco Escalera De Pino 3 Escalones",
                 "description": "Banco Escalera De Pino 3 Escalones\n\nAltura Máxima: 60 cm\nProfundidad: 40 cm\nAncho: 35 cm",
-                "image": "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275705-imagen.webp",
-                            "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275851-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275705-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275851-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27294,16 +27357,16 @@ const productsData = [
                 "shortId": "6O",
                 "title": "Banco Banquito Escalera Niños Infantil",
                 "description": "Altura máxima: 20 cm\nProfundidad: 30 cm\nDiámetro: 24 cm\nAncho: 23 cm",
-                "image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683697-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683697-imagenwebp.webp",
                         "images_list": [
-                            "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
-                            "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683712-imagenwebp.webp",
-                            "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683718-imagenwebp.webp"
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683697-imagenwebp.webp",
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683712-imagenwebp.webp",
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683718-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27365,17 +27428,17 @@ const productsData = [
                 "shortId": "6P",
                 "title": "Banco Banquito Escalera",
                 "description": "Banquito Escalera Infantil de 2 Escalones – Madera de Pino\n\nPráctico banquito escalera fabricado en madera de pino, ideal para ayudar a los niños a alcanzar el lavamanos, mesadas y otros lugares de uso cotidiano.\n\nSu diseño de 2 escalones brinda una mayor altura de apoyo y es ideal para acompañar a los más pequeños en sus actividades diarias.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n2 escalones.\nAltura total: 29 cm.\nAncho: 35 cm.\nProfundidad: 32 cm.\nAltura del escalón inferior: 15 cm.\nDiseño firme y práctico.\nTerminación en madera natural.\n\nEl producto se entrega en madera de pino natural, tal como se indica en la publicación.\n\nIdeal para baño, cocina, dormitorio y otros espacios del hogar.\n\nLink del mismo modelo pero mas chico : https://www.mercadolibre.com.ar/banco-banquito-escalera-ninos-infantil/up/MLAU3294874194?pdp_filters=item_id:MLA2174447176\n\nGarantía del vendedor: 30 días",
-                "image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
+                "image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
                         "images_list": [
-                            "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
-                            "img/banco-banquito-escalera/1793485820153-3-imagen.webp",
-                            "img/banco-banquito-escalera/1793485820425-5-imagen.webp",
-                            "img/banco-banquito-escalera/1793485820651-7-imagen.webp"
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820153-3-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820425-5-imagen.webp",
+                            "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485820651-7-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27437,7 +27500,7 @@ const productsData = [
     {
         "id": "Juguetes",
         "name": "Línea Infantil",
-        "image": "img/juguetes/portada-1783038439545-imagen.webp",
+        "image": "img/carpinteria/categorias/linea-infantil/portada-1783038439545-imagen.webp",
         "order": 13,
         "rubro": "carpinteria",
         "products": [
@@ -27445,14 +27508,14 @@ const productsData = [
                 "id": "C1",
                 "title": "Banquito de Plaza",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                "image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606557223-imagen.webp"
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606557223-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27527,14 +27590,14 @@ const productsData = [
                 "shortId": "3E",
                 "title": "Silla infantil",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
-                            "img/sillas-y-sillones/silla-infantil/1790379461985-imagenwebp.webp"
+                            "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/silla-infantil/1790379461985-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27650,16 +27713,16 @@ const productsData = [
                 "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
-                "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
                         "description": "",
-                        "cover_image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                         "images_list": [
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
-                            "img/juguetes/Juego de Mesa y Sillas Infantiles/1786838792263-imagen.webp",
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1786838792263-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27712,23 +27775,24 @@ const productsData = [
                     "ml": [
                         "MLA1998800625"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "4I",
                 "shortId": "5D",
                 "title": "Perchero De Pie Torneado 8 Ganchos Niños",
                 "description": "Lo que tenés que saber de este producto\nFabricado en madera.\nDimensiones: 27 cm de ancho, 110 cm de alto y 13 cm de profundidad.",
-                "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Percherito",
                         "description": "",
-                        "cover_image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
                         "images_list": [
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
-                            "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811091-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918811246-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27787,20 +27851,21 @@ const productsData = [
                     "ml": [
                         "MLA2073891131"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "4A",
                 "title": "Posa Torta De Madera Torneado Candy Bar",
                 "description": "Posa Torta De Madera Torneado Candy Bar 22 Diam X 21 Alto",
-                "image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
-                            "img/organizadores/Posa-Tortas/1782622590872-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590872-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27918,16 +27983,16 @@ const productsData = [
                 "title": "Estante Librero Condimentero",
                 "description": "Organización creativa y estilo para tus paredes.",
                 "video": "https://www.youtube.com/watch?v=1f3Yla3t_i0",
-                "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "60 CM",
                         "description": "",
-                        "cover_image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
                         "images_list": [
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
-                            "img/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044878-imagenwebp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786045100-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -27959,11 +28024,11 @@ const productsData = [
                     {
                         "acabado_name": "80 CM",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28064,11 +28129,11 @@ const productsData = [
                     {
                         "acabado_name": "100 cm",
                         "description": "",
-                        "cover_image": "img/organizadores/estantes-montessori/1.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
                         "images_list": [
-                            "img/organizadores/estantes-montessori/1.webp",
-                            "img/organizadores/estantes-montessori/2.webp",
-                            "img/organizadores/estantes-montessori/Estantes Montessori.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/2.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/Estantes Montessori.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28294,16 +28359,16 @@ const productsData = [
                 "id": "4H",
                 "title": "Repisa Biblioteca Estantes Montessori",
                 "description": "Repisa Flotante Multifunción Tipo Montessori\n\nUn diseño versátil, práctico y cálido, hecho a mano en nuestro taller LA TARIMA DECORACION. Cada pieza se trabaja de forma artesanal, cuidando cada detalle de terminación para ofrecerte un producto duradero, funcional y con la calidez única de la madera de taller.\n\nCaracterísticas principales:\n\nDiseño reversible 2 en 1: Podés instalarla en ambos sentidos. Con los estantes hacia arriba para organizar objetos, o invertida para aprovechar el barral inferior como perchero (ideal para colgar toallas, tazas o ropa).\n\nAutonomía para los más chicos: Pensada bajo el concepto Montessori, colocada a su altura fomenta la independencia de los niños, permitiéndoles alcanzar sus libros o juguetes favoritos de forma segura y ordenada.\n\nUso sin límites: Si bien es ideal como librero infantil, su estética limpia se adapta perfecto a talleres, cocinas o escritorios para organizar frascos, pinturas, lápices y herramientas de trabajo.\n\nInstalación flexible: Apta para apoyar sobre un mueble o amurar directo a la pared.\n\nMedidas:\n\nLargo: 60 cm\nAlto: 75 cm\nProfundidad: 15 cm",
-                "image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158882-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159002-imagen.webp",
-                            "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709159125-imagen.webp"
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158882-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159002-imagen.webp",
+                            "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709159125-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28365,16 +28430,16 @@ const productsData = [
                 "shortId": "37",
                 "title": "Estante Repisa Casita X 3 Unidades",
                 "description": "Lo que tenés que saber de este producto\nCantidad de estantes: 3\nMaterial: Madera\nProfundidad: 10 cm\nAltura: 33.5 cm\nLargo: 40 cm\nHecho en madera.",
-                "image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                "image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Casita X3",
-                        "cover_image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                        "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
                         "images_list": [
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
-                            "img/estantes/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426288-edit_1789446407783webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426300-edit_1789446413436webp.webp",
+                            "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789445834349-edit_1789445806152webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28443,13 +28508,13 @@ const productsData = [
                 "id": "B5",
                 "title": "Juego de Mesa y Sillas Infantiles (Redondos)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28498,13 +28563,13 @@ const productsData = [
                 "id": "B1",
                 "title": "Jenga",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/juguetes/jenga/jenga.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/juguetes/jenga/jenga.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
                         "images_list": [
-                            "img/juguetes/jenga/jenga.webp"
+                            "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28594,15 +28659,15 @@ const productsData = [
                 "id": "81",
                 "title": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
                 "description": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones\nMedidas\n\nTomamos pedidos, con entrega a todo el pais.",
-                "image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
                         "images_list": [
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161963-imagen.webp",
-                            "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305162112-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -28635,14 +28700,14 @@ const productsData = [
                 "id": "D4",
                 "title": "Mesas para Candy Bar / Mesa nido",
                 "description": "",
-                "image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269412-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269412-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28711,10 +28776,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "Blanca",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178232-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178232-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28906,13 +28971,13 @@ const productsData = [
                 "id": "B6",
                 "title": "Juego de Mesa y Sillas Infantiles (Colonial)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -28961,15 +29026,15 @@ const productsData = [
                 "id": "C3",
                 "title": "Sillon Gervasoni - Chicos",
                 "description": "",
-                "image": "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814276080-imagen.webp",
-                            "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814276253-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814276080-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814276253-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29354,7 +29419,7 @@ const productsData = [
     {
         "id": "sillas-sillones",
         "name": "Sillas & Sillones",
-        "image": "img/sillas-y-sillones/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/sillas-sillones/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 14,
         "products": [
@@ -29362,14 +29427,14 @@ const productsData = [
                 "id": "C1",
                 "title": "Banquito de Plaza",
                 "description": "Productos pensados para fomentar la autonomía de los más pequeños.",
-                "image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                "image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
                         "images_list": [
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
-                            "img/sillas-y-sillones/banquito-de-plaza/1782606557223-imagen.webp"
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+                            "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606557223-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29444,16 +29509,16 @@ const productsData = [
                 "shortId": "5F",
                 "title": "Mesa Y 2 Sillas Infantil (excelente Calidad)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nConstruido a mano mediante el sistema tradicional de caja y espiga, la técnica de ensamble utilizada en la carpintería clásica para garantizar una estructura sólida, estable y de máxima durabilidad.\n\nMaterial: Madera maciza de pino\n\nConstrucción: Encajonado tradicional con uniones en caja y espiga\n\nTrabajo: 100% artesanal",
-                "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
                         "description": "",
-                        "cover_image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
                         "images_list": [
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
-                            "img/juguetes/Juego de Mesa y Sillas Infantiles/1786838792263-imagen.webp",
-                            "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1786838792263-imagen.webp",
+                            "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356059-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29506,19 +29571,20 @@ const productsData = [
                     "ml": [
                         "MLA1998800625"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "B5",
                 "title": "Juego de Mesa y Sillas Infantiles (Redondos)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29566,13 +29632,13 @@ const productsData = [
                 "id": "B6",
                 "title": "Juego de Mesa y Sillas Infantiles (Colonial)",
                 "description": "Juego de Mesa y Sillas Infantiles\n\nFabricado íntegramente en madera maciza de pino con acabado natural.\n\nMaterial: Madera maciza de pino\n\nTrabajo: 100% artesanal",
-                "image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Pino",
-                        "cover_image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
                         "images_list": [
-                            "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp"
+                            "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29711,7 +29777,7 @@ const productsData = [
     {
         "id": "Mesas-madera",
         "name": "Mesas & Escritorios",
-        "image": "img/mesas-de-madera/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/mesas-escritorios/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 15,
         "products": [
@@ -29719,15 +29785,15 @@ const productsData = [
                 "id": "D2",
                 "title": "Mesa Plegabe",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601058954-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601059141-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058954-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601059141-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -29771,14 +29837,14 @@ const productsData = [
                 "id": "D3",
                 "title": "Mesa Plegable - Redonda",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636382-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29848,14 +29914,14 @@ const productsData = [
                 "id": "D4",
                 "title": "Mesas para Candy Bar / Mesa nido",
                 "description": "",
-                "image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813269412-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269412-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29920,10 +29986,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "Blanca",
-                        "cover_image": "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178095-imagen.webp",
-                            "img/mesas-de-madera/Mesas para Candy Bar/1783813178232-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178095-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813178232-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30110,17 +30176,17 @@ const productsData = [
                 "id": "D6",
                 "title": "Escritorio para PC - Soporte Gabinete",
                 "description": "",
-                "image": "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334410946-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411078-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411190-imagen.webp",
-                            "img/mesas-de-madera/Escritorio-PC-PRO/1786334411310-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334410946-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411078-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411190-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411310-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -30153,15 +30219,15 @@ const productsData = [
                 "shortId": "5Z",
                 "title": "Mesa Plegable Madera Pino Redonda",
                 "description": "Publicación importada desde Mercado Libre (MLA2083657243).",
-                "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
-                            "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30224,21 +30290,22 @@ const productsData = [
                     }
                 ],
                 "views": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338350",
                 "shortId": "5Y",
                 "title": "Mesa Mesita Auxiliar Matera Plegable",
                 "description": "",
-                "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Wengue",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30271,9 +30338,9 @@ const productsData = [
                     {
                         "acabado_name": "Vivaro",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491876813-edit_1793491863269webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30305,9 +30372,9 @@ const productsData = [
                     {
                         "acabado_name": "Algarrobo",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797078-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30374,9 +30441,9 @@ const productsData = [
                     {
                         "acabado_name": "Pitiribi",
                         "description": "",
-                        "cover_image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp",
                         "images_list": [
-                            "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1793491797084-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30535,16 +30602,16 @@ const productsData = [
                 },
                 "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
                 "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
-                "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
                         "images_list": [
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367832-2-imagen.webp",
-                            "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788368070-3-imagen.webp"
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367832-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788368070-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30657,7 +30724,7 @@ const productsData = [
     {
         "id": "jardin-patio",
         "name": "Jardín & Decks",
-        "image": "img/jardin/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/jardin-decks/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 16,
         "products": [
@@ -30666,20 +30733,20 @@ const productsData = [
                 "shortId": "6Q",
                 "title": "Macetas colgante de eucalipto",
                 "description": "Porta maceta colgante de madera. Funciona y decora cualquier ambiente de tu casa.\n\nCalidad Artesanal: Hechos a mano con dedicación y cuidado en cada detalle, asegurando un producto firme y diseñado para durar.\n\nMedidas: Externas: 26 x 26 x 11 cm\n\nInternas: 17 x 17 cm (ideal para macetas de esa medida)\n\nMaterial: Madera eucalipto de primera (ya está seco).",
-                "image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
                         "images_list": [
-                            "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
-                            "img/jardn-decks/macetas-colgante-de-eucalipto/1793681627862-imagenwebp.webp",
-                            "img/jardn-decks/macetas-colgante-de-eucalipto/1793681645222-edit_1793681644255webp.webp",
-                            "img/jardin/macetas-colgante-eucalipto/1786334564549-imagen.webp",
-                            "img/jardin/macetas-colgante-eucalipto/1786334564675-imagen.webp",
-                            "img/jardin/macetas-colgante-eucalipto/1786334564815-imagen.webp",
-                            "img/jardin/macetas-colgante-eucalipto/1786334564942-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681627862-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681645222-edit_1793681644255webp.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564549-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564675-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564815-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1786334564942-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30792,16 +30859,16 @@ const productsData = [
                 "shortId": "5W",
                 "title": "Fanal Madera Pino Por Tres Unidades",
                 "description": "Publicación importada desde Mercado Libre (MLA2164674452).",
-                "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
                         "description": "",
-                        "cover_image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381852-imagenwebp.webp",
-                            "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381859-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381852-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381859-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -30870,21 +30937,22 @@ const productsData = [
                     "ml": [
                         "MLA2164674452"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "D2",
                 "title": "Mesa Plegabe",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601058954-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegabe/1782601059141-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058954-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601059141-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false
@@ -30930,16 +30998,16 @@ const productsData = [
                 "shortId": "5V",
                 "title": "Mesa De Madera Plegable Jardín Camping",
                 "description": "Publicación importada desde Mercado Libre (MLA3946285696).",
-                "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275111-imagenwebp.webp",
-                            "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275117-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275111-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275117-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31003,23 +31071,24 @@ const productsData = [
                 ],
                 "views": 1,
                 "order": 3,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338342",
                 "shortId": "5X",
                 "title": "Mesa  Plegable Playera Jardín (2 Modelos)",
                 "description": "Publicación importada desde Mercado Libre (MLA1475679709).",
-                "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476122-imagenwebp.webp",
-                            "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476131-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476122-imagenwebp.webp",
+                            "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476131-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31083,20 +31152,21 @@ const productsData = [
                 ],
                 "views": 5,
                 "order": 4,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "D3",
                 "title": "Mesa Plegable - Redonda",
                 "description": "",
-                "image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
                         "images_list": [
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
-                            "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
+                            "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636382-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31167,15 +31237,15 @@ const productsData = [
                 "id": "E5",
                 "title": "Cesto de Basura",
                 "description": "Fanales, bandejas y complementos artesanales únicos.",
-                "image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                         "images_list": [
-                            "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31197,11 +31267,11 @@ const productsData = [
                     },
                     {
                         "acabado_name": "Barniz + Brea",
-                        "cover_image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
                         "images_list": [
-                            "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742426925-imagen.webp",
-                            "img/jardin/cesto-de-basura/1783742427140-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426925-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742427140-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31280,14 +31350,14 @@ const productsData = [
                 "id": "E1",
                 "title": "Deck rectangular",
                 "description": "Embellece tus espacios exteriores con madera de primera calidad.\nUtilizamos listones de Pino de 1 pulgada de espesor (22mm aprox)\n\nSi la medida que deseas no esta publicada, no dudes en hacer tu consulta por nuestro canal de wpp",
-                "image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "25 x 50 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31435,10 +31505,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 40 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31503,10 +31573,10 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 80 cm",
-                        "cover_image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
                         "images_list": [
-                            "img/jardin/deck-rectangular/1780707680810-imagen.webp",
-                            "img/jardin/deck-rectangular/1780707680977-imagen.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
+                            "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680977-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31668,13 +31738,13 @@ const productsData = [
                 "id": "E2",
                 "title": "Deck cuadrado",
                 "description": "Embellece tus espacios exteriores con madera de primera calidad.\nUtilizamos listones de Pino de 1 pulgada de espesor (22mm aprox)\n\nSi la medida que deseas no esta publicada, no dudes en hacer tu consulta por nuestro canal de wpp",
-                "image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "25 x 25 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31800,9 +31870,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "30 x 30 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31871,9 +31941,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "40 x 40 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -31942,9 +32012,9 @@ const productsData = [
                     },
                     {
                         "acabado_name": "50 x 50 cm",
-                        "cover_image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
                         "images_list": [
-                            "img/jardin/deck-cuadrado/deckcuadrado.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32111,7 +32181,7 @@ const productsData = [
                 "title": "Deck Base Macetas Madera (30 X 40 Cm)",
                 "description": "Publicación importada desde Mercado Libre (MLA3322888876).",
                 "video": "",
-                "image": "img/borrador/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-30-x-40-cm/portada-imagen.webp",
                 "acabados_groups": [
                     {
                         "name": "Estándar",
@@ -32183,14 +32253,14 @@ const productsData = [
                 "shortId": "6S",
                 "title": "Deck Base Macetas Madera (50 X 20 Cm)",
                 "description": "Publicación importada desde Mercado Libre (MLA2149413391).",
-                "image": "img/jardn-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32264,14 +32334,14 @@ const productsData = [
                 "shortId": "6T",
                 "title": "Deck Base Macetas Madera (80 X 40 Cm)",
                 "description": "Publicación importada desde Mercado Libre (MLA3941452422).",
-                "image": "img/jardn-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
                         "description": "",
-                        "cover_image": "img/jardn-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
                         "images_list": [
-                            "img/jardn-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp"
+                            "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32345,7 +32415,7 @@ const productsData = [
     {
         "id": "productos-algarrobo",
         "name": "Línea Algarrobo",
-        "image": "img/todo-algarrobo/portada-imagen.webp",
+        "image": "img/carpinteria/categorias/linea-algarrobo/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 17,
         "products": [
@@ -32353,15 +32423,15 @@ const productsData = [
                 "id": "G1",
                 "title": "Platons de Madera - Asado",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850147-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850318-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850147-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850318-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32474,14 +32544,14 @@ const productsData = [
                 "id": "G2",
                 "title": "Cuencos",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904423-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904423-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false,
@@ -32569,18 +32639,18 @@ const productsData = [
                 "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
-                "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Algarrobo",
                         "description": "",
-                        "cover_image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
-                            "img/todo-algarrobo/Mate/1788927967845-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903884-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903622-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903756-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967845-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903884-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903622-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903756-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32740,7 +32810,7 @@ const productsData = [
                 "title": "Platos Asado Madera Algarrobo Tablita Redonda Calada 20 Cm",
                 "description": "Publicación importada desde Mercado Libre (MLA3993235002).",
                 "video": "",
-                "image": "img/borrador/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/platos-asado-madera-algarrobo-tablita-redonda-calada/portada-imagen.webp",
                 "acabados_groups": [
                     {
                         "name": "Estándar",
@@ -32814,7 +32884,7 @@ const productsData = [
     {
         "id": "bazar-cocina",
         "name": "Bazar & Cocina",
-        "image": "img/bazar-cocina/portada-1793480888205-imagen.webp",
+        "image": "img/carpinteria/categorias/bazar-cocina/portada-1793480888205-imagen.webp",
         "rubro": "carpinteria",
         "order": 18,
         "visible": true,
@@ -32823,26 +32893,26 @@ const productsData = [
                 "id": "1794021665338",
                 "title": "Caja De Madera Organizadora Multiuso",
                 "description": "",
-                "image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
                         "images_list": [
-                            "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
-                            "img/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32881,30 +32951,31 @@ const productsData = [
                     "ml": [
                         "MLA2268632069"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "1794021585691",
                 "title": "Tabla De Madera Picada Sushi",
                 "description": "Lo que tenés que saber de este producto\nEspesor: 2 cm\nAncho: 10 cm\nLargo: 25 cm\nCantidad de envases: 1\nForma: Rectangular\nMaterial: madera.",
-                "image": "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
                         "images_list": [
-                            "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585020-2-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585090-3-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585217-4-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585279-5-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585352-6-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585398-7-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585480-8-imagen.webp",
-                            "img/tabla-de-madera-picada-sushi/1794021585531-9-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585020-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585090-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585217-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585279-5-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585352-6-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585398-7-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585480-8-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021585531-9-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -32943,24 +33014,25 @@ const productsData = [
                     "ml": [
                         "MLA2268489155"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "42",
                 "shortId": "41",
                 "title": "Especiero Condimentero para Frascos",
                 "description": "Fanales, bandejas y complementos artesanales únicos.\n\nMedidas (Alto x Largo x Profundidad)\n\nCalculamos el alto para cada frasco:\n\n30 cm = Frascos de 8 cm de alto\n34 cm = Frascos de 11 cm de alto",
-                "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
                         "images_list": [
-                            "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775635-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775640-imagenwebp.webp",
-                            "img/bazar-cocina/especiero/1793480775647-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775635-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775640-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775647-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33132,26 +33204,27 @@ const productsData = [
                         "MLAU3318838885",
                         "MLAU4167320361"
                     ]
-                }
+                },
+                "rubro": "carpinteria"
             },
             {
                 "id": "44",
                 "shortId": "6V",
                 "title": "Organizador Verdulero Frutero Pino 2 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
-                "image": "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
                         "images_list": [
-                            "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
-                            "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981525-imagenwebp.webp",
-                            "img/organizadores/verdule-para-mesada/1782439355150-imagen.webp",
-                            "img/organizadores/verdule-para-mesada/1782439355270-imagen.webp",
-                            "img/organizadores/verdule-para-mesada/1782439355394-imagen.webp",
-                            "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887949991-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981525-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355150-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355270-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355394-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887949991-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33248,14 +33321,14 @@ const productsData = [
                 "id": "4A",
                 "title": "Posa Torta De Madera Torneado Candy Bar",
                 "description": "Posa Torta De Madera Torneado Candy Bar 22 Diam X 21 Alto",
-                "image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
                         "images_list": [
-                            "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
-                            "img/organizadores/Posa-Tortas/1782622590872-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590872-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33369,15 +33442,15 @@ const productsData = [
                 "shortId": "6W",
                 "title": "Porta Rollo De Cocina Con Base Madera",
                 "description": "Lo que tenés que saber de este producto\nLa base mide 12cm.\nHecho de: pino.",
-                "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
                         "images_list": [
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
-                            "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932957-imagenwebp.webp"
+                            "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932957-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33439,15 +33512,15 @@ const productsData = [
                 "id": "G8",
                 "title": "Palo De Amasar De Madera Mango Fijo 40 Cm",
                 "description": "Lo que tenés que saber de este producto\nLargo del mango: 7 cm\nLargo total: 40 cm\nDiámetro: 4.5 cm\nFabricado en madera.\nEs apto para lavavajillas.",
-                "image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
                         "images_list": [
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679939-imagen.webp",
-                            "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916680073-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679939-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916680073-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33559,15 +33632,15 @@ const productsData = [
                 "id": "G9",
                 "title": "Tabla Para Picada Mapa Argentina + Regalos",
                 "description": "Lo que tenés que saber de este producto\nEspesor: 1.5 mm\nAncho: 14 cm\nLargo: 40 cm\nUnidades por pack: 1\nForma: MAPA ARGENTINA",
-                "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Base",
-                        "cover_image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                         "images_list": [
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343741-imagen.webp",
-                            "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343901-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343741-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343901-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33640,15 +33713,15 @@ const productsData = [
                 "id": "G1",
                 "title": "Platons de Madera - Asado",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850147-imagen.webp",
-                            "img/todo-algarrobo/Platos-madera/1782611850318-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850147-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611850318-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -33761,14 +33834,14 @@ const productsData = [
                 "id": "G2",
                 "title": "Cuencos",
                 "description": "",
-                "image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
-                            "img/todo-algarrobo/Platos - Cuencos/1782610904423-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904423-imagen.webp"
                         ],
                         "medidas_variants": [],
                         "hidden": false,
@@ -33856,18 +33929,18 @@ const productsData = [
                 "shortId": "5C",
                 "title": "Mate - Algarrobo - Criollo",
                 "description": "",
-                "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                "image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Algarrobo",
                         "description": "",
-                        "cover_image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
                         "images_list": [
-                            "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
-                            "img/todo-algarrobo/Mate/1788927967845-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903884-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903622-imagen.webp",
-                            "img/todo-algarrobo/Mate/1780708903756-imagen.webp"
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967845-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903884-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903622-imagen.webp",
+                            "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1780708903756-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34026,16 +34099,16 @@ const productsData = [
                 "id": "25",
                 "title": "Bodega 6 Vinos",
                 "description": "Medidas\nAlto: 40 cm\nAncho: 30 cm\nProfundidad: 23 cm",
-                "image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                "image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
                         "images_list": [
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190322-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190438-imagen.webp",
-                            "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190550-imagen.webp"
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190322-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190438-imagen.webp",
+                            "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190550-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34137,7 +34210,7 @@ const productsData = [
                 "id": "1796989835645",
                 "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
                 "description": "MESA BANDEJA DE MADERA CON PATAS PLEGABLES\n\nPráctica mesa bandeja de madera natural, ideal para desayunar, merendar, trabajar o disfrutar de una comida cómodamente desde la cama o el sillón.\n\nFabricada en madera de pino, con bordes elevados para evitar que los objetos se deslicen y patas plegables que facilitan su guardado cuando no está en uso.\n\nSu diseño funcional y versátil la convierte en un accesorio ideal para el hogar.\n\nMEDIDAS:\n\nLargo: 50 cm.\n\nAncho: 30 cm.\n\nAlto total : 25 cm.\n\nAlto de los bordes: 7 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera, las vetas y tonalidades pueden presentar variaciones naturales.\n\nSin garantía",
-                "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34177,12 +34250,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
                         "images_list": [
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835104-2-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835295-3-imagen.webp",
-                            "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989835515-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835104-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835295-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989835515-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34236,7 +34309,7 @@ const productsData = [
                 "id": "1796989923006",
                 "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
                 "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
-                "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34277,12 +34350,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                         "images_list": [
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
-                            "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34336,7 +34409,7 @@ const productsData = [
                 "id": "1796990094746",
                 "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
                 "description": "Estante Vinoteca Cava Repisa de Pino para Botella y Copas\n\nDale un toque cálido y original a tu comedor, cocina o quincho con este práctico estante vinoteca de madera de pino natural.\n\nSu diseño permite colocar una botella en posición horizontal y sostener dos copas invertidas, combinando funcionalidad y decoración en un solo producto.\n\nCaracterísticas:\n\nFabricado en madera de pino.\n\nCapacidad para 1 botella.\n\nEspacio para 2 copas.\n\nOrificios para fijación a la pared.\n\nIdeal para comedor, cocina, quincho o bar.\n\nMedidas:\n\nAlto: 38 cm.\n\nAncho: 25 cm.\n\nProfundidad: 12 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en las vetas, tonalidades y detalles propios del pino. Estas características hacen que cada pieza sea única.\n\nSin garantía",
-                "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34377,11 +34450,11 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
                         "images_list": [
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
-                            "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094201-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990094491-3-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34435,7 +34508,7 @@ const productsData = [
                 "id": "1796990330998",
                 "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34467,12 +34540,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330371-2-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330613-3-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34526,7 +34599,7 @@ const productsData = [
                 "id": "1796990408982",
                 "title": "Tabla De Asado Con 4 Platos Con Accesorios",
                 "description": "Tabla de asado 50cm x 27cm\n4 platos redondos de 21 cm de diametro.\nPala y atizador 57 cm.\n\nGarantía del vendedor: 30 días",
-                "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34557,10 +34630,10 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
                         "images_list": [
-                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
-                            "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408774-2-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34611,7 +34684,7 @@ const productsData = [
                 "id": "1796990445275",
                 "title": "Canasto Ramillero/paragüero De Mimbre Madera",
                 "description": "",
-                "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34650,12 +34723,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
                         "images_list": [
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
-                            "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34813,7 +34886,7 @@ const productsData = [
                 "id": "1796990573326",
                 "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
                 "description": "ORGANIZADOR EXHIBIDOR DE MADERA – 4 ESTANTES\n\nPráctico y funcional organizador de madera de pino natural, ideal para exhibir y mantener ordenadas frutas, verduras, plantas, productos de almacén y artículos de uso cotidiano.\n\nSu diseño tipo escalera permite aprovechar los espacios verticales y mantener los productos visibles y al alcance de la mano. Ideal para verdulerías, comercios, cocinas, patios y espacios de guardado.\n\nCARACTERÍSTICAS Y MEDIDAS\n\nMaterial: madera de pino natural.\n\nAltura total: 120 cm.\n\nAncho: 44 cm.\n\nProfundidad de los estantes: 13, 20, 28, 38 y 40 cm, según nivel.\n\nSeparación entre estantes: 25 cm.\n\nBorde interior: 4,5 cm.\n\nBorde exterior delantero: 5 cm.\n\nVENTAJAS\n\nDiseño práctico y decorativo.\n\nEstantes con bordes para contener los productos.\n\nEstructura de madera natural.\n\nIdeal para uso comercial o doméstico.\n\nPermite organizar y exhibir productos de manera ordenada.\n\nFACTURACIÓN\n\nRealizamos factura A.\n\nIMPORTANTE: Las imágenes ambientadas son ilustrativas. El producto se entrega sin frutas, verduras ni elementos decorativos. Al ser madera natural, puede presentar variaciones propias de sus vetas y tonalidades.\n\nGarantía del vendedor: 30 días",
-                "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34852,13 +34925,13 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
                         "images_list": [
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572266-2-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572597-3-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990572903-4-imagen.webp",
-                            "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990573163-5-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572266-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572597-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990572903-4-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990573163-5-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -34909,7 +34982,7 @@ const productsData = [
                 "id": "1796990609673",
                 "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
                 "order": 0,
                 "visible": true,
                 "primaryCatId": "bazar-cocina",
@@ -34948,12 +35021,12 @@ const productsData = [
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
-                        "cover_image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
                         "images_list": [
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609029-2-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609287-3-imagen.webp",
-                            "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990609507-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35005,7 +35078,7 @@ const productsData = [
     {
         "id": "cajones-madera",
         "name": "Baúles de Madera",
-        "image": "img/baules-de-madera/portada-1793480550075-imagen.webp",
+        "image": "img/carpinteria/categorias/baules-de-madera/portada-1793480550075-imagen.webp",
         "rubro": "carpinteria",
         "order": 19,
         "visible": true,
@@ -35014,16 +35087,16 @@ const productsData = [
                 "id": "41",
                 "title": "Baúl de madera de pino - Mediano (80 cm)",
                 "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
-                "image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702751-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1782607702897-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35112,16 +35185,16 @@ const productsData = [
                 "id": "J1",
                 "title": "Baúl de madera de pino - Chico (60 cm)",
                 "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
-                "image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038614-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801038778-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35210,15 +35283,15 @@ const productsData = [
                 "id": "J2",
                 "title": "Baúl de madera de pino - Grande (100 cm)",
                 "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
-                "image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
-                        "cover_image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
                         "images_list": [
-                            "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
-                            "img/organizadores/baul-madera-mediano/1783801106027-imagen.webp"
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35308,7 +35381,7 @@ const productsData = [
     {
         "id": "Podios",
         "name": "Podios de Premiación",
-        "image": "img/podios-de-premiacion/portada-1780773834568-imagen.webp",
+        "image": "img/carpinteria/categorias/podios-de-premiacion/portada-1780773834568-imagen.webp",
         "order": 20,
         "rubro": "carpinteria",
         "products": [
@@ -35316,17 +35389,17 @@ const productsData = [
                 "id": "H1",
                 "title": "Podio profesional | Grande",
                 "description": "",
-                "image": "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
+                "image": "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Negro",
-                        "cover_image": "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
                         "images_list": [
-                            "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774147784-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774147917-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774148049-imagen.webp",
-                            "img/podios-de-premiacion/podio-profesional/1780774148175-imagen.webp"
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147784-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147917-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774148049-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774148175-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35463,18 +35536,18 @@ const productsData = [
                 "id": "H2",
                 "title": "Podio premiación Profesional",
                 "description": "Podios modulares resistentes para eventos y premiaciones.\n\nMódulo 1: 80 x 40 x 50 cm\nMódulo 2: 80 x 40 x 35 cm\nMódulo 3: 80 x 40 x 20 cm\n\nEnvió gratis a las zonas 1 2 y 3, se puede ver en la ultima foto de la publicación.",
-                "image": "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
+                "image": "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
-                        "cover_image": "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
                         "images_list": [
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911040-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911168-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911301-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774911452-imagen.webp",
-                            "img/podios-de-premiacion/podio-premiacion--3-modulos-/1784645593411-imagen.webp"
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911040-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911168-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911301-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774911452-imagen.webp",
+                            "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1784645593411-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35578,14 +35651,14 @@ const productsData = [
                 "shortId": "6X",
                 "title": "Podios individuales",
                 "description": "Podios modulares resistentes para eventos y premiaciones.",
-                "image": "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
+                "image": "img/carpinteria/categorias/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
                         "description": "",
-                        "cover_image": "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
+                        "cover_image": "img/carpinteria/categorias/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
                         "images_list": [
-                            "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp"
+                            "img/carpinteria/categorias/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35768,14 +35841,14 @@ const productsData = [
                 "shortId": "6Y",
                 "title": "Kit Instalación Electrica Domiciliario Termica Y Diyuntor",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 x Caño corrugado blanco 3/4\" (ignífugo) - Rollo x 25 mts.\n1 x Caja de embutir para térmica y disyuntor\n1 x Térmica Sica bipolar (2 x 32A.)\n1 x Disyuntor Sica bipolar (2 x 40A.)\n10 x Caja rectangular metálica 10x5\n3 x Caja octogonal metálica\n3 x Portalámparas\n3 x Lámpara LED 9W (luz día)\n25 x Conector 3/4\" PVC\n1 x Cinta aisladora Tacsa x 10 mts.\n1 x Buscapolo Sica\n8 x Tapa TAAD armada (2 módulos tomas)\n1 x Tapa TAAD armada (1 tecla + 1 toma)\n1 x Tapa TAAD armada (2 teclas)\n\nLA TARIMA\n\nComercializamos una selección de artículos de marcas líderes para ofrecerte soluciones prácticas y confiables.\nCalidad garantizada: Todos los productos con los que trabajamos son normalizados y cumplen con los más altos estándares de seguridad y calidad del mercado.\nEnvíos: Realizamos Envíos a todo el país.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
-                            "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789783660611-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789783660611-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35831,14 +35904,14 @@ const productsData = [
                 "shortId": "39",
                 "title": "Kit Materiales Eléctricos Domiciliarios C/cables 2 Ambientes",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR P/TÉRMICA + DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 32A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 40A.)\n10 = CAJA RECTANGULAR METÁLICA 10X5\n3 = CAJA OCTOGONAL METÁLICA\n3 = PORTALÁMPARAS\n3 = LÁMPARA LED 9W (LUZ DÍA)\n25 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 10 mts.\n1 = BUSCAPOLO\n30 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n30 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n30 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n15 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n8 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n1 = TAPA TAAD ARMADA (1 TECLA + 1 TOMA)\n1 = TAPA TAAD ARMADA (2 TECLAS)\n\nLOS CABLES SON NORMALIZADOS, RESPETA 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos exclusivamente como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\n\nAviso legal:\n\nCable no propagador de incendio.\nCumple con norma IRAM.\nGarantía de fábrica: 6 meses",
-                "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Kit",
-                        "cover_image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031547-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031547-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35894,14 +35967,14 @@ const productsData = [
                 "shortId": "3A",
                 "title": "Kit Materiales Eléctricos Domiciliarios C/cables 3 Ambientes",
                 "description": "KIT INSTALACIÓN ELÉCTRICA\n\nEste kit tiene la particularidad de estar hecho a medida para una vivienda, lo que significa que se utiliza el 100% de los materiales sin producir un gasto innecesario. Asimismo, cuenta con la posibilidad de dejar la casa o departamento completamente habitable en lo que a la parte eléctrica respecta.\n\nMATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n2 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR P/TÉRMICA + DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 32A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 40A.)\n20 = CAJA RECTANGULAR METÁLICA 10X5\n6 = CAJA OCTOGONAL METÁLICA\n6 = PORTALÁMPARAS\n6 = LÁMPARA LED 9W (LUZ DÍA)\n50 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 20 mts.\n1 = BUSCAPOLO SICA\n60 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n60 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n60 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n30 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n15 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n4 = TAPA TAAD ARMADA (1 TECLA + 1 TOMA)\n1 = TAPA TAAD ARMADA (2 TECLAS)\n\nLOS CABLES SON NORMALIZADOS, RESPETAN 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.\n\nAviso legal:\n\nCable no propagador de incendio.\n\nCumple con norma IRAM.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502389-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502389-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35957,14 +36030,14 @@ const productsData = [
                 "shortId": "3B",
                 "title": "Kit Instalación Materiales Eléctricos Cables Completo Full",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n4 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR/EXTERIOR 3 TÉRMICAS + 1 DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 25A.)\n1 = TÉRMICA SICA BIPOLAR (2 X 20A.)\n1 = TÉRMICA SICA BIPOLAR (2 X 15A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 25A.)\n25 = CAJA RECTANGULAR METÁLICA 10X5\n15 = CAJA OCTOGONAL METÁLICA\n10 = PORTALÁMPARAS\n10 = LÁMPARA LED 9W (LUZ DÍA)\n75 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 10 mts.\n1 = BUSCAPOLO SICA\n100 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n100 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n100 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n50 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n50 mts. = CABLE 1 X 1,5 mm CELESTE (NORMALIZADO)\n17 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n6 = TAPA TAAD ARMADA (1 TECLA)\n2 = TAPA TAAD ARMADA (2 TECLAS)\n1 = CINTA PASACABLE PVC X 10 mts.\n\nLOS CABLES SON NORMALIZADOS, RESPETAN 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.\n\nAviso legal:\n\nCable no propagador de incendio.\n\nCumple con norma IRAM.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
-                            "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498788-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498788-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36020,7 +36093,7 @@ const productsData = [
     {
         "id": "cat-21-mu7q9i7y",
         "name": "Kits Electricos",
-        "image": "img/kits-electricos/portada-imagenwebp.webp",
+        "image": "img/electricidad/categorias/kits-electricos/portada-imagenwebp.webp",
         "rubro": "electricidad",
         "order": 23,
         "visible": true,
@@ -36030,14 +36103,14 @@ const productsData = [
                 "shortId": "6Y",
                 "title": "Kit Instalación Electrica Domiciliario Termica Y Diyuntor",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 x Caño corrugado blanco 3/4\" (ignífugo) - Rollo x 25 mts.\n1 x Caja de embutir para térmica y disyuntor\n1 x Térmica Sica bipolar (2 x 32A.)\n1 x Disyuntor Sica bipolar (2 x 40A.)\n10 x Caja rectangular metálica 10x5\n3 x Caja octogonal metálica\n3 x Portalámparas\n3 x Lámpara LED 9W (luz día)\n25 x Conector 3/4\" PVC\n1 x Cinta aisladora Tacsa x 10 mts.\n1 x Buscapolo Sica\n8 x Tapa TAAD armada (2 módulos tomas)\n1 x Tapa TAAD armada (1 tecla + 1 toma)\n1 x Tapa TAAD armada (2 teclas)\n\nLA TARIMA\n\nComercializamos una selección de artículos de marcas líderes para ofrecerte soluciones prácticas y confiables.\nCalidad garantizada: Todos los productos con los que trabajamos son normalizados y cumplen con los más altos estándares de seguridad y calidad del mercado.\nEnvíos: Realizamos Envíos a todo el país.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
-                            "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789783660611-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789783660611-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36094,14 +36167,14 @@ const productsData = [
                 "shortId": "39",
                 "title": "Kit Materiales Eléctricos Domiciliarios C/cables 2 Ambientes",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n1 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR P/TÉRMICA + DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 32A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 40A.)\n10 = CAJA RECTANGULAR METÁLICA 10X5\n3 = CAJA OCTOGONAL METÁLICA\n3 = PORTALÁMPARAS\n3 = LÁMPARA LED 9W (LUZ DÍA)\n25 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 10 mts.\n1 = BUSCAPOLO\n30 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n30 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n30 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n15 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n8 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n1 = TAPA TAAD ARMADA (1 TECLA + 1 TOMA)\n1 = TAPA TAAD ARMADA (2 TECLAS)\n\nLOS CABLES SON NORMALIZADOS, RESPETA 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos exclusivamente como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\n\nAviso legal:\n\nCable no propagador de incendio.\nCumple con norma IRAM.\nGarantía de fábrica: 6 meses",
-                "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Kit",
-                        "cover_image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031547-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031547-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36158,14 +36231,14 @@ const productsData = [
                 "shortId": "3A",
                 "title": "Kit Materiales Eléctricos Domiciliarios C/cables 3 Ambientes",
                 "description": "KIT INSTALACIÓN ELÉCTRICA\n\nEste kit tiene la particularidad de estar hecho a medida para una vivienda, lo que significa que se utiliza el 100% de los materiales sin producir un gasto innecesario. Asimismo, cuenta con la posibilidad de dejar la casa o departamento completamente habitable en lo que a la parte eléctrica respecta.\n\nMATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n2 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR P/TÉRMICA + DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 32A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 40A.)\n20 = CAJA RECTANGULAR METÁLICA 10X5\n6 = CAJA OCTOGONAL METÁLICA\n6 = PORTALÁMPARAS\n6 = LÁMPARA LED 9W (LUZ DÍA)\n50 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 20 mts.\n1 = BUSCAPOLO SICA\n60 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n60 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n60 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n30 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n15 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n4 = TAPA TAAD ARMADA (1 TECLA + 1 TOMA)\n1 = TAPA TAAD ARMADA (2 TECLAS)\n\nLOS CABLES SON NORMALIZADOS, RESPETAN 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.\n\nAviso legal:\n\nCable no propagador de incendio.\n\nCumple con norma IRAM.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
-                            "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502389-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502389-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36222,14 +36295,14 @@ const productsData = [
                 "shortId": "3B",
                 "title": "Kit Instalación Materiales Eléctricos Cables Completo Full",
                 "description": "MATERIALES INCLUIDOS EN LA PUBLICACIÓN:\n\n4 = CAÑO CORRUGADO BLANCO 3/4 (IGNÍFUGO) ROLLO X 25 mts.\n1 = CAJA DE EMBUTIR/EXTERIOR 3 TÉRMICAS + 1 DISYUNTOR\n1 = TÉRMICA SICA BIPOLAR (2 X 25A.)\n1 = TÉRMICA SICA BIPOLAR (2 X 20A.)\n1 = TÉRMICA SICA BIPOLAR (2 X 15A.)\n1 = DISYUNTOR SICA BIPOLAR (2 X 25A.)\n25 = CAJA RECTANGULAR METÁLICA 10X5\n15 = CAJA OCTOGONAL METÁLICA\n10 = PORTALÁMPARAS\n10 = LÁMPARA LED 9W (LUZ DÍA)\n75 = CONECTOR 3/4 PVC\n1 = CINTA AISLADORA TACSA X 10 mts.\n1 = BUSCAPOLO SICA\n100 mts. = CABLE 1 X 2,5 mm CELESTE (NORMALIZADO)\n100 mts. = CABLE 1 X 2,5 mm MARRÓN (NORMALIZADO)\n100 mts. = CABLE 1 X 2,5 mm VERDE/AMARILLO (NORMALIZADO)\n50 mts. = CABLE 1 X 1,5 mm NEGRO (NORMALIZADO)\n50 mts. = CABLE 1 X 1,5 mm CELESTE (NORMALIZADO)\n17 = TAPA TAAD ARMADA (2 MÓDULOS TOMAS)\n6 = TAPA TAAD ARMADA (1 TECLA)\n2 = TAPA TAAD ARMADA (2 TECLAS)\n1 = CINTA PASACABLE PVC X 10 mts.\n\nLOS CABLES SON NORMALIZADOS, RESPETAN 100% LA CANTIDAD DE COBRE (la mayoría de los que publican no lo hacen).\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.\n\nAviso legal:\n\nCable no propagador de incendio.\n\nCumple con norma IRAM.\n\nGarantía de fábrica: 3 meses",
-                "image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+                "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+                        "cover_image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
                         "images_list": [
-                            "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
-                            "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498788-imagenwebp.webp"
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
+                            "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498788-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36296,13 +36369,13 @@ const productsData = [
                 "shortId": "3C",
                 "title": "Tornillo Punta Aguja 6 X 1 1/2 Drywall P/ Madera",
                 "description": "El Tornillo Punta Aguja 6 x 1 1/2\" Drywall para Madera es la solución ideal para la fijación de placas de yeso a estructuras de madera. Con un diámetro de 3.5 mm y una forma de cabeza trompeta, este tornillo ofrece un agarre firme y estable, asegurando un ensamblaje duradero. Su punta aguja permite una penetración precisa en la madera, facilitando el trabajo en proyectos de construcción y renovación.\n\nEste tornillo destaca por su rosca helicoidal, diseñada para proporcionar un apriete eficiente y seguro, siendo compatible con el sistema PH2. Fabricado en acero con recubrimiento negro anticorrosivo, garantiza resistencia frente a la corrosión, lo que lo convierte en una elección confiable para aplicaciones tanto interiores como exteriores. Viene en un paquete de 1000 unidades, lo que asegura contar con el material suficiente para llevar a cabo grandes proyectos sin preocupaciones.\n\nLa superficie recomendada para su uso son las placas de yeso y la madera, lo que amplía su versatilidad en diferentes trabajos. Ideal tanto para profesionales de la construcción como para aficionados al bricolaje, estos tornillos son esenciales en la caja de herramientas de cualquier persona que busque calidad y eficacia en sus fijaciones. Cada proyecto se ejecutará con precisión y seguridad.\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.",
-                "image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+                "image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+                        "cover_image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
                         "images_list": [
-                            "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp"
+                            "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -36370,7 +36443,7 @@ const productsData = [
     {
         "id": "cat-23-mu93q76a",
         "name": "Tornillos",
-        "image": "img/herrajes/tornillos/portada-imagenwebp.webp",
+        "image": "img/herrajes/categorias/tornillos/portada-imagenwebp.webp",
         "rubro": "herrajes",
         "order": 25,
         "visible": true,
@@ -36380,13 +36453,13 @@ const productsData = [
                 "shortId": "3C",
                 "title": "Tornillo Punta Aguja 6 X 1 1/2 Drywall P/ Madera",
                 "description": "El Tornillo Punta Aguja 6 x 1 1/2\" Drywall para Madera es la solución ideal para la fijación de placas de yeso a estructuras de madera. Con un diámetro de 3.5 mm y una forma de cabeza trompeta, este tornillo ofrece un agarre firme y estable, asegurando un ensamblaje duradero. Su punta aguja permite una penetración precisa en la madera, facilitando el trabajo en proyectos de construcción y renovación.\n\nEste tornillo destaca por su rosca helicoidal, diseñada para proporcionar un apriete eficiente y seguro, siendo compatible con el sistema PH2. Fabricado en acero con recubrimiento negro anticorrosivo, garantiza resistencia frente a la corrosión, lo que lo convierte en una elección confiable para aplicaciones tanto interiores como exteriores. Viene en un paquete de 1000 unidades, lo que asegura contar con el material suficiente para llevar a cabo grandes proyectos sin preocupaciones.\n\nLa superficie recomendada para su uso son las placas de yeso y la madera, lo que amplía su versatilidad en diferentes trabajos. Ideal tanto para profesionales de la construcción como para aficionados al bricolaje, estos tornillos son esenciales en la caja de herramientas de cualquier persona que busque calidad y eficacia en sus fijaciones. Cada proyecto se ejecutará con precisión y seguridad.\n\nSomos LA TARIMA. Estamos en Hurlingham con atención al público y hacemos Mercado Envíos a todo el país.\nTrabajamos como revendedores seleccionando marcas de confianza; todos nuestros productos son normalizados y cumplen con los más altos estándares de calidad.\nRealizamos facturas A y B.",
-                "image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+                "image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "",
-                        "cover_image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+                        "cover_image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
                         "images_list": [
-                            "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp"
+                            "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {

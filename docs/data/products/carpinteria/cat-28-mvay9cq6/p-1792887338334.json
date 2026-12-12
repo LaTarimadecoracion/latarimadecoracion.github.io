@@ -3,15 +3,15 @@
   "shortId": "6B",
   "title": "Pizarra Pizarron Para Colgar X3",
   "description": "Publicación importada desde Mercado Libre (MLA3946726502).",
-  "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
       "images_list": [
-        "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
-        "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479566823-imagenwebp.webp"
+        "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+        "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479566823-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -77,12 +77,12 @@
   "price": 23000,
   "views": 4,
   "visible": true,
-  "categories": [
-    "cat-28-mvay9cq6"
-  ],
   "external_ids": {
     "ml": [
       "MLA3946726502"
     ]
-  }
+  },
+  "categories": [
+    "cat-28-mvay9cq6"
+  ]
 }

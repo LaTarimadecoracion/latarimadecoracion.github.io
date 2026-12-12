@@ -2,26 +2,26 @@
   "id": "1794021665338",
   "title": "Caja De Madera Organizadora Multiuso",
   "description": "",
-  "image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+  "image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
   "order": 0,
   "visible": true,
   "primaryCatId": "bazar-cocina",
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
-      "cover_image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
       "images_list": [
-        "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
-        "img/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663951-2-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664019-3-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664138-4-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664206-5-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664330-6-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664393-7-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664500-8-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021664821-9-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665127-10-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021665186-11-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -54,15 +54,15 @@
     "creditEnabled": true
   },
   "last_modified": 1796697430858,
-  "categories": [
-    "carpinteria-todos",
-    "bazar-cocina"
-  ],
-  "rubro": "carpinteria",
   "shortId": "3X",
   "external_ids": {
     "ml": [
       "MLA2268632069"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "bazar-cocina"
+  ]
 }

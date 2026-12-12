@@ -273,19 +273,15 @@ const storage = multer.diskStorage({
             return cb(null, targetDir);
         }
 
-        // Obtenemos los datos sanitizados forzados a minúsculas
-        const rubroFolder = req.body.rubro && req.body.rubro !== 'carpinteria' ? sanitizeFolderName(req.body.rubro).toLowerCase() : '';
+        // Obtenemos los datos sanitizados forzados a minúsculas (árbol img/<rubro>/categorias/<categoria>/<producto>)
+        const rubroFolder = (sanitizeFolderName(req.body.rubro) || 'carpinteria').toLowerCase();
         const catFolder = (sanitizeFolderName(req.body.category) || 'general').toLowerCase();
         const prodFolder = sanitizeFolderName(req.body.title).toLowerCase();
 
-        // Construimos la ruta base: img/[rubro]/[categoria] o img/[categoria] (siempre 100% minúsculas)
-        let baseFolder = rubroFolder 
-            ? path.join(ROOT_DIR, 'img', rubroFolder, catFolder)
-            : path.join(ROOT_DIR, 'img', catFolder);
-
-        let targetDir = baseFolder;
+        // Construimos la ruta base: img/[rubro]/categorias/[categoria]/[producto] (siempre 100% minúsculas)
+        let targetDir = path.join(ROOT_DIR, 'img', rubroFolder, 'categorias', catFolder);
         if (prodFolder) {
-            targetDir = path.join(baseFolder, prodFolder);
+            targetDir = path.join(targetDir, prodFolder);
         }
 
         // Forzar la creación recursiva de las carpetas en el disco en minúsculas
@@ -1343,14 +1339,17 @@ app.post('/api/scrape-ml-product', async (req, res) => {
 // =========================================================================
 app.post('/api/download-remote-images', async (req, res) => {
     try {
-        const { title, images } = req.body;
+        const { title, images, rubro, category } = req.body;
         if (!Array.isArray(images) || images.length === 0) {
             return res.json({ success: true, savedImages: [] });
         }
 
-        const safeTitle = sanitizeFolderName(title || 'producto-importado');
-        const targetDir = path.join(ROOT_DIR, 'img', safeTitle);
-        const docsTargetDir = path.join(ROOT_DIR, 'docs', 'img', safeTitle);
+        const safeRubro = (sanitizeFolderName(rubro) || 'carpinteria').toLowerCase();
+        const safeCat = (sanitizeFolderName(category) || 'general').toLowerCase();
+        const safeTitle = sanitizeFolderName(title || 'producto-importado').toLowerCase();
+        const relDir = `img/${safeRubro}/categorias/${safeCat}/${safeTitle}`;
+        const targetDir = path.join(ROOT_DIR, 'img', safeRubro, 'categorias', safeCat, safeTitle);
+        const docsTargetDir = path.join(ROOT_DIR, 'docs', 'img', safeRubro, 'categorias', safeCat, safeTitle);
 
         [targetDir, docsTargetDir].forEach(d => {
             if (!fs.existsSync(d)) fs.mkdirSync(d, { recursive: true });
@@ -1401,13 +1400,13 @@ app.post('/api/download-remote-images', async (req, res) => {
 
                 try { fs.copyFileSync(finalPath, docsFinalPath); } catch (e) {}
 
-                savedRelativePaths.push(`img/${safeTitle}/${fileName}`);
+                savedRelativePaths.push(`${relDir}/${fileName}`);
             } catch (downloadErr) {
                 console.warn(`⚠️ No se pudo descargar foto ${imgUrl}:`, downloadErr.message);
             }
         }
 
-        console.log(`✅ ${savedRelativePaths.length} fotos grandes descargadas en img/${safeTitle}/ (${skippedSmallCount} miniaturas descartadas)`);
+        console.log(`✅ ${savedRelativePaths.length} fotos grandes descargadas en ${relDir}/ (${skippedSmallCount} miniaturas descartadas)`);
         return res.json({ success: true, savedImages: savedRelativePaths, skippedSmallCount });
     } catch (err) {
         console.error('❌ Error en /api/download-remote-images:', err);
@@ -2312,11 +2311,11 @@ app.post('/api/upload-image', upload.single('image'), async (req, res) => {
             console.error('⚠️ Error al optimizar la imagen con Sharp:', sharpError.message);
         }
 
-        const rubroFolder = req.body.rubro && req.body.rubro !== 'carpinteria' ? sanitizeFolderName(req.body.rubro) : '';
-        const catFolder = sanitizeFolderName(req.body.category) || 'general';
-        const prodFolder = sanitizeFolderName(req.body.title);
+        const rubroFolder = (sanitizeFolderName(req.body.rubro) || 'carpinteria').toLowerCase();
+        const catFolder = (sanitizeFolderName(req.body.category) || 'general').toLowerCase();
+        const prodFolder = sanitizeFolderName(req.body.title).toLowerCase();
         
-        let publicPath = rubroFolder ? `img/${rubroFolder}/${catFolder}/` : `img/${catFolder}/`;
+        let publicPath = `img/${rubroFolder}/categorias/${catFolder}/`;
         if (prodFolder) publicPath += `${prodFolder}/`;
         
         const imagePath = publicPath + req.file.filename;

@@ -2,13 +2,13 @@
   "id": "4C",
   "title": "Ménsulas para estantes",
   "description": "Organización creativa y estilo para tus paredes.",
-  "image": "img/organizadores/mensulas/mensulas.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
   "acabados_groups": [
     {
       "acabado_name": "20 x 20 cm",
-      "cover_image": "img/organizadores/mensulas/mensulas.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
       "images_list": [
-        "img/organizadores/mensulas/mensulas.webp"
+        "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
       ],
       "medidas_variants": [
         {
@@ -50,9 +50,9 @@
     },
     {
       "acabado_name": "30 x 30 cm",
-      "cover_image": "img/organizadores/mensulas/mensulas.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
       "images_list": [
-        "img/organizadores/mensulas/mensulas.webp"
+        "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp"
       ],
       "medidas_variants": [
         {

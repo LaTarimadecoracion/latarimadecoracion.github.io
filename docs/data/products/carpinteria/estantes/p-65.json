@@ -3,16 +3,16 @@
   "shortId": "4L",
   "title": "Estante Cuadrado Combo X3un",
   "description": "Organización creativa y estilo para tus paredes.",
-  "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
       "images_list": [
-        "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
-        "img/estantes-repisas/estantes-x3-cuadrados/1794021464295-imagenwebp.webp",
-        "img/estantes/cuadrados/cuadrados.webp"
+        "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464295-imagenwebp.webp",
+        "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/cuadrados.webp"
       ],
       "medidas_variants": [
         {
@@ -87,9 +87,9 @@
   "history": [],
   "views": 8,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Estantes"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

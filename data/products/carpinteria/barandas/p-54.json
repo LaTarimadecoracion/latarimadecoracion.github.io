@@ -3,16 +3,16 @@
   "shortId": "69",
   "title": "Baranda: Para camas Sommier",
   "description": "Diseño exclusivo reforzado, especial para sommiers y camas altas.",
-  "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
+  "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/1780602269617-imagen.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/02.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269617-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/02.webp"
       ],
       "medidas_variants": [
         {
@@ -212,12 +212,12 @@
     {
       "acabado_name": "Barnizado",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/01.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/01.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-sommier-clasica/01.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/02.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/03.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/04.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/01.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/02.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/03.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/04.webp"
       ],
       "medidas_variants": [
         {
@@ -322,11 +322,11 @@
     {
       "acabado_name": "Blanca",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-sommier-clasica/1780589141478-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141478-imagen.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-sommier-clasica/1780589141478-imagen.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/1780589141607-imagen.webp",
-        "img/barandas-para-cama/baranda-sommier-clasica/1780589141755-imagen.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141478-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141607-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780589141755-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -498,9 +498,6 @@
   "price": 0,
   "views": 3,
   "visible": true,
-  "categories": [
-    "Barandas"
-  ],
   "external_ids": {
     "ml": [
       "MLA1545790215",
@@ -515,5 +512,8 @@
       "MLA1516468901",
       "MLA2792477832"
     ]
-  }
+  },
+  "categories": [
+    "Barandas"
+  ]
 }

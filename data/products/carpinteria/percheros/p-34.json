@@ -3,19 +3,19 @@
   "shortId": "52",
   "title": "Perchero 3 - Rustico",
   "description": "Medidas:\n50 x 13 cm",
-  "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+  "image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Base",
       "description": "",
-      "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
       "images_list": [
-        "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
-        "img/percheros/Perchero 3 - Rustico/1784347711455-imagen.webp",
-        "img/percheros/Perchero 3 - Rustico/1784347711581-imagen.webp",
-        "img/percheros/Perchero 3 - Rustico/1784347711706-imagen.webp",
-        "img/percheros/Perchero 3 - Rustico/1784347711837-imagen.webp",
-        "img/percheros/Perchero 3 - Rustico/1784347711968-imagen.webp"
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711455-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711581-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711706-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711837-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711968-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -132,14 +132,14 @@
   ],
   "visible": true,
   "views": 1,
-  "categories": [
-    "carpinteria-todos",
-    "Percheros"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA3651569406"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Percheros"
+  ]
 }

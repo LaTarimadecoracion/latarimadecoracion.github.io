@@ -3,18 +3,18 @@
   "shortId": "54",
   "title": "Perchero nórdico de pared x3",
   "description": "",
-  "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+  "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
       "images_list": [
-        "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
-        "img/percheros/perchero-nordico-pared-x3/1784162163402-imagen.webp",
-        "img/percheros/perchero-nordico-pared-x3/1784162163552-imagen.webp",
-        "img/percheros/perchero-nordico-pared-x3/1784162163843-imagen.webp",
-        "img/percheros/perchero-nordico-pared-x3/1784162219206-imagen.webp"
+        "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163402-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163552-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163843-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162219206-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -217,16 +217,16 @@
   "price": 24000,
   "views": 5,
   "visible": true,
-  "categories": [
-    "carpinteria-todos",
-    "Percheros"
-  ],
-  "rubro": "carpinteria",
   "external_ids": {
     "ml": [
       "MLA3613103496",
       "MLA1508779537",
       "MLAU4337170294"
     ]
-  }
+  },
+  "rubro": "carpinteria",
+  "categories": [
+    "carpinteria-todos",
+    "Percheros"
+  ]
 }

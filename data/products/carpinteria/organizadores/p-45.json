@@ -3,17 +3,17 @@
   "shortId": "6H",
   "title": "Exhibidor Organizador 3 Estantes De Madera",
   "description": "",
-  "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
       "images_list": [
-        "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
-        "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546875-imagenwebp.webp",
-        "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546905-imagenwebp.webp",
-        "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546912-imagenwebp.webp"
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546875-imagenwebp.webp",
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546905-imagenwebp.webp",
+        "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546912-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -107,12 +107,12 @@
   "price": 0,
   "views": 5,
   "visible": true,
-  "categories": [
-    "Organizadores"
-  ],
   "external_ids": {
     "ml": [
       "MLA2124213415"
     ]
-  }
+  },
+  "categories": [
+    "Organizadores"
+  ]
 }

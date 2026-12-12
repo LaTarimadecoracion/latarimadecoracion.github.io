@@ -3,15 +3,15 @@
   "shortId": "57",
   "title": "Perchero de pared",
   "description": "Medidas:\n3 ganchos:\n5 Ganchos:\n7 Ganchos:",
-  "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+  "image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
       "images_list": [
-        "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
-        "img/percheros/perchero-pared-doblegancho/1783617272637-imagen.webp"
+        "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
+        "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272637-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -186,9 +186,9 @@
   ],
   "views": 9,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Percheros"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

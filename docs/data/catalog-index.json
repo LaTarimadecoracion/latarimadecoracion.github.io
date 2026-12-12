@@ -10,8 +10,8 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 33000,
-    "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-120x54/1796408621865-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -28,8 +28,8 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 13000,
-    "image": "img/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
+    "price": 15500,
+    "image": "img/carpinteria/categorias/bazar-cocina/caja-de-madera-organizadora-multiuso/1794021663825-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -46,8 +46,8 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 7500,
-    "image": "img/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
+    "price": 15500,
+    "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-madera-picada-sushi/1794021584757-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -65,7 +65,7 @@
     ],
     "subcategoria": "",
     "price": 15000,
-    "image": "img/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -121,7 +121,7 @@
     ],
     "subcategoria": "",
     "price": 15000,
-    "image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -177,7 +177,7 @@
     ],
     "subcategoria": "",
     "price": 11000,
-    "image": "img/barandas-para-cama/baranda-simple/1780542765336-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -234,7 +234,7 @@
     ],
     "subcategoria": "",
     "price": 17500,
-    "image": "img/bazar-cocina/especiero/1793480775623-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/especiero-condimentero-para-frascos/1793480775623-imagenwebp.webp",
     "tags": [
       "Estante",
       "especiero",
@@ -286,7 +286,7 @@
     ],
     "subcategoria": "",
     "price": 12500,
-    "image": "img/organizadores/Posa-Tortas/1782622590711-imagen.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/posa-torta-de-madera-torneado-candy-bar/1782622590711-imagen.webp",
     "tags": [
       "posa",
       "tortas",
@@ -319,7 +319,7 @@
     ],
     "subcategoria": "",
     "price": 68000,
-    "image": "img/organizadores/baul-madera-mediano/1782607702562-imagen.webp",
+    "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
     "tags": [
       "baul",
       "cofre",
@@ -377,7 +377,7 @@
     ],
     "subcategoria": "",
     "price": 64000,
-    "image": "img/organizadores/baul-madera-mediano/1783801038221-imagen.webp",
+    "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
     "tags": [
       "baul",
       "cofre",
@@ -435,7 +435,7 @@
     ],
     "subcategoria": "",
     "price": 72000,
-    "image": "img/organizadores/baul-madera-mediano/1783801105880-imagen.webp",
+    "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
     "tags": [
       "baul",
       "cofre",
@@ -492,7 +492,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/camas-para-ninos/Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones/1786305161815-imagen.webp",
+    "image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1795719905445,
@@ -510,7 +510,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/Colecho_retro_madera/1783750658828-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-colecho-retro/1783750658828-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -585,7 +585,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/Corral-Colecho-con-doble-posicion-de-parrilla/1783750731525-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-corral-colecho-con-doble/1783750731525-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -659,8 +659,8 @@
       "cunas-madera-pino"
     ],
     "subcategoria": "",
-    "price": 75000,
-    "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
+    "price": 125000,
+    "image": "img/carpinteria/categorias/cunas/cuna-eco-fija-modelo-unico/1783750807676-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -735,7 +735,7 @@
     ],
     "subcategoria": "",
     "price": 103500,
-    "image": "img/cunas/eco-rebatible/1783750834642-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-eco-rebatible/1783750834642-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -804,7 +804,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/cuna-Rebatible-cajones/1783750894115-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-rebatible-con-cajones/1783750894115-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -879,7 +879,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/Romana-Rebatible-Cajones/1783750937925-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones/1783750937925-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -954,7 +954,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/Romana - Rebatible - Cajones - en XX/1783750962820-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-romana-rebatible-cajones-en-xx/1783750962820-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -1029,7 +1029,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cunas/Sol - Rebatible - Cajones/1783750986939-imagen.webp",
+    "image": "img/carpinteria/categorias/cunas/cuna-sol-rebatible-cajones/1783750986939-imagen.webp",
     "tags": [
       "cuna",
       "cunas",
@@ -1104,7 +1104,7 @@
     ],
     "subcategoria": "",
     "price": 33000,
-    "image": "img/organizadores/Banco Escalera De Pino 3 Escalones/1786226275337-imagen.webp",
+    "image": "img/carpinteria/categorias/escaleras/banco-escalera-de-pino-3-escalones/1786226275337-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1123,7 +1123,7 @@
     ],
     "subcategoria": "",
     "price": 55000,
-    "image": "img/escaleras/escaleras/1780288089831-imagen.webp",
+    "image": "img/carpinteria/categorias/escaleras/escaleras-para-cama/1780288089831-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1141,7 +1141,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/escaleras/escalera-altillo/1780287625467-imagen.webp",
+    "image": "img/carpinteria/categorias/escaleras/escaleras-para-altillos/1780287625467-imagen.webp",
     "tags": [
       "escalera",
       "escaleras",
@@ -1191,7 +1191,7 @@
     ],
     "subcategoria": "",
     "price": 13000,
-    "image": "img/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-condimentero/1796786044666-imagenwebp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1242,8 +1242,8 @@
       "Juguetes"
     ],
     "subcategoria": "",
-    "price": 37000,
-    "image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+    "price": 40000,
+    "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1261,7 +1261,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/estantes/hexagonales/hexagonales.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/estantes-x3-hexagonales/hexagonales.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1304,7 +1304,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/estante-librero-especiero/1796787852903-imagenwebp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1347,7 +1347,7 @@
     ],
     "subcategoria": "",
     "price": 20000,
-    "image": "img/estantes/triangulos/1789446728633-edit_1789446674661webp.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/estante-3-triangulos/1789446728633-edit_1789446674661webp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1388,7 +1388,7 @@
     ],
     "subcategoria": "",
     "price": 20000,
-    "image": "img/estantes-repisas/estantes-x3-cuadrados/1794021464288-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/estante-cuadrado-combo-x3un/1794021464288-imagenwebp.webp",
     "tags": [
       "estante",
       "estantes",
@@ -1429,8 +1429,8 @@
       "Juguetes"
     ],
     "subcategoria": "",
-    "price": 20000,
-    "image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+    "price": 37000,
+    "image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1448,7 +1448,7 @@
     ],
     "subcategoria": "",
     "price": 17000,
-    "image": "img/steps-cajones/cajones-50cm/stepscajones.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-50cm/stepscajones.webp",
     "tags": [
       "steps",
       "cajones",
@@ -1506,7 +1506,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/cunas/pie-cama-romano/1786839481815-imagen.webp",
+    "image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
     "tags": [
       "pie",
       "cama",
@@ -1575,7 +1575,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/hogar/Mesa De Luz De Pino Con Cajón Y Puerta Nórdica/1786334774605-imagen.webp",
+    "image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1795719905445,
@@ -1592,8 +1592,8 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 10000,
-    "image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+    "price": 13500,
+    "image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1611,7 +1611,7 @@
     ],
     "subcategoria": "",
     "price": 17500,
-    "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -1628,8 +1628,8 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/jardin/deck-rectangular/1780707680810-imagen.webp",
+    "price": 17500,
+    "image": "img/carpinteria/categorias/jardin-decks/deck-rectangular/1780707680810-imagen.webp",
     "tags": [
       "Base de madera para macetas",
       "Deck para plantas",
@@ -1706,8 +1706,8 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/jardin/deck-cuadrado/deckcuadrado.webp",
+    "price": 8500,
+    "image": "img/carpinteria/categorias/jardin-decks/deck-cuadrado/deckcuadrado.webp",
     "tags": [
       "Base de madera para macetas",
       "Deck para plantas",
@@ -1785,7 +1785,7 @@
     ],
     "subcategoria": "",
     "price": 55000,
-    "image": "img/jardin/cesto-de-basura/1783742426725-imagen.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/cesto-de-basura/1783742426725-imagen.webp",
     "tags": [
       "cesto de basura",
       "basura",
@@ -1835,7 +1835,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/mesas-de-madera/mesa-plegabe/1782601058760-imagen.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegabe/1782601058760-imagen.webp",
     "tags": [
       "mesa",
       "mesita",
@@ -1864,8 +1864,8 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
+    "price": 50000,
+    "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-redonda/1782606636181-imagen.webp",
     "tags": [
       "mesa",
       "mesita",
@@ -1895,7 +1895,7 @@
     ],
     "subcategoria": "",
     "price": 80000,
-    "image": "img/mesas-de-madera/Mesas para Candy Bar/1783813269259-imagen.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/mesas-para-candy-bar-mesa-nido/1783813269259-imagen.webp",
     "tags": [
       "mesas candy bar",
       "mesa nido",
@@ -2014,7 +2014,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/mesas-de-madera/Escritorio-PC-PRO/1786334303185-imagen.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1795719905445,
@@ -2033,7 +2033,7 @@
     ],
     "subcategoria": "",
     "price": 75000,
-    "image": "img/organizadores/esquinero-x3/Esquinero x3.webp",
+    "image": "img/carpinteria/categorias/organizadores-muebles/estante-esquinero-torneado-3-estantes/Esquinero x3.webp",
     "tags": [
       "esquinero",
       "carpintería",
@@ -2102,7 +2102,7 @@
     ],
     "subcategoria": "",
     "price": 9000,
-    "image": "img/organizadores/mensulas/mensulas.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-escritorios/mensulas.webp",
     "tags": [
       "mensula",
       "mensulas",
@@ -2139,7 +2139,7 @@
     ],
     "subcategoria": "",
     "price": 4500,
-    "image": "img/organizadores/mensulas/mensulas.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/mensulas-para-estantes/mensulas.webp",
     "tags": [
       "mensula",
       "mensulas",
@@ -2176,7 +2176,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/percheros/perchero-1/1782624223963-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos/1782624223963-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2231,7 +2231,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/percheros/perchero-1-2/1786839959391-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-de-pie-torneado-reforzado-8-ganchos-2/1786839959391-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2285,8 +2285,8 @@
       "Percheros"
     ],
     "subcategoria": "",
-    "price": 35000,
-    "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
+    "price": 45000,
+    "image": "img/carpinteria/categorias/percheros/perchero-5-rustico/1784346979215-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2355,7 +2355,7 @@
     ],
     "subcategoria": "",
     "price": 30000,
-    "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2424,7 +2424,7 @@
     ],
     "subcategoria": "",
     "price": 30000,
-    "image": "img/percheros/perchero-nordico-pared-x5/1784163561616-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x5/1784163561616-imagen.webp",
     "tags": [
       "percheros de pared nórdicos",
       "dale onda a tu recibidor",
@@ -2543,7 +2543,7 @@
     ],
     "subcategoria": "",
     "price": 24000,
-    "image": "img/percheros/perchero-nordico-pared-x3/1784162163699-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-nordico-de-pared-x3/1784162163699-imagen.webp",
     "tags": [
       "percheros de pared nórdicos",
       "dale onda a tu recibidor",
@@ -2662,7 +2662,7 @@
     ],
     "subcategoria": "",
     "price": 23000,
-    "image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-5-minimalista/1784389644815-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2731,7 +2731,7 @@
     ],
     "subcategoria": "",
     "price": 24000,
-    "image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-6-minimalista/1784390037823-imagen.webp",
     "tags": [
       "perchero",
       "percheros",
@@ -2800,7 +2800,7 @@
     ],
     "subcategoria": "",
     "price": 19000,
-    "image": "img/percheros/perchero-pared-doblegancho/1783617272520-imagen.webp",
+    "image": "img/carpinteria/categorias/percheros/perchero-de-pared/1783617272520-imagen.webp",
     "tags": [
       "perchero",
       "pared",
@@ -2863,8 +2863,8 @@
       "Podios"
     ],
     "subcategoria": "",
-    "price": 450000,
-    "image": "img/podios-de-premiacion/podio-profesional/1780774147587-imagen.webp",
+    "price": 500000,
+    "image": "img/carpinteria/categorias/podios-de-premiacion/podio-profesional-grande/1780774147587-imagen.webp",
     "tags": [
       "Podio de premiación",
       "3 niveles",
@@ -2942,7 +2942,7 @@
     ],
     "subcategoria": "",
     "price": 300000,
-    "image": "img/podios-de-premiacion/podio-premiacion--3-modulos-/1780774910905-imagen.webp",
+    "image": "img/carpinteria/categorias/podios-de-premiacion/podio-premiacion-profesional/1780774910905-imagen.webp",
     "tags": [
       "podio",
       "podios",
@@ -2996,8 +2996,8 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 9000,
-    "image": "img/todo-algarrobo/Platos-madera/1782611849956-imagen.webp",
+    "price": 12000,
+    "image": "img/carpinteria/categorias/linea-algarrobo/platons-de-madera-asado/1782611849956-imagen.webp",
     "tags": [
       "plato",
       "platos",
@@ -3067,7 +3067,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/todo-algarrobo/Platos - Cuencos/1782610904255-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-algarrobo/cuencos/1782610904255-imagen.webp",
     "tags": [
       "plato",
       "platos",
@@ -3137,7 +3137,7 @@
     ],
     "subcategoria": "",
     "price": 15000,
-    "image": "img/todo-algarrobo/Mate/1788927967853-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-algarrobo/mate-algarrobo-criollo/1788927967853-imagen.webp",
     "tags": [
       "mate",
       "carpintería",
@@ -3207,7 +3207,7 @@
     ],
     "subcategoria": "",
     "price": 42000,
-    "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -3225,7 +3225,7 @@
     ],
     "subcategoria": "",
     "price": 18000,
-    "image": "img/juguetes/jenga/jenga.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
     "tags": [
       "jenga",
       "yenga",
@@ -3275,8 +3275,8 @@
       "sillas-sillones"
     ],
     "subcategoria": "",
-    "price": 100000,
-    "image": "img/lnea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
+    "price": 140000,
+    "image": "img/carpinteria/categorias/linea-infantil/mesa-y-2-sillas-infantil-excelente-calidad/1793504356051-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -3295,7 +3295,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/juguetes/Juego de Mesa y Sillas redondos/1786838965424-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-redondos/1786838965424-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -3314,7 +3314,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/juguetes/Juego de Mesa y Sillas colonial/1786839007827-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/juego-de-mesa-y-sillas-infantiles-colonial/1786839007827-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -3332,8 +3332,8 @@
       "sillas-sillones"
     ],
     "subcategoria": "",
-    "price": 35000,
-    "image": "img/sillas-y-sillones/banquito-de-plaza/1782606556989-imagen.webp",
+    "price": 45000,
+    "image": "img/carpinteria/categorias/sillas-sillones/banquito-de-plaza/1782606556989-imagen.webp",
     "tags": [
       "sillon",
       "banquito",
@@ -3362,7 +3362,7 @@
     ],
     "subcategoria": "",
     "price": 23000,
-    "image": "img/sillas-y-sillones/silla-infantil/1780323571344-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-infantil/silla-infantil/1780323571344-imagen.webp",
     "tags": [
       "silla",
       "infantil",
@@ -3430,8 +3430,8 @@
       "Juguetes"
     ],
     "subcategoria": "",
-    "price": 36000,
-    "image": "img/sillas-y-sillones/sillon-gervasoni-simple-chico/1783814275891-imagen.webp",
+    "price": 40000,
+    "image": "img/carpinteria/categorias/linea-infantil/sillon-gervasoni-chicos/1783814275891-imagen.webp",
     "tags": [
       "sillon",
       "sillones",
@@ -3500,7 +3500,7 @@
     ],
     "subcategoria": "",
     "price": 100000,
-    "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -3518,7 +3518,7 @@
     ],
     "subcategoria": "",
     "price": 135000,
-    "image": "img/vinotecas-bodegas/9-vinos/1783741401314-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-c/1783741401314-imagen.webp",
     "tags": [
       "vinos",
       "vino",
@@ -3589,7 +3589,7 @@
     ],
     "subcategoria": "",
     "price": 150000,
-    "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
     "tags": [
       "vinos",
       "vino",
@@ -3661,7 +3661,7 @@
     ],
     "subcategoria": "",
     "price": 25000,
-    "image": "img/vinotecas-bodegas/bodega-madera-6-rectangular/1784391190209-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/bodega-6-vinos/1784391190209-imagen.webp",
     "tags": [
       "bodega",
       "bodegas",
@@ -3730,7 +3730,7 @@
     ],
     "subcategoria": "",
     "price": 25000,
-    "image": "img/vinotecas-bodegas/soporte-vinos-vinoteca-6/1786828054739-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-6-vinos-bodega-vinoteca/1786828054739-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -3748,7 +3748,7 @@
     ],
     "subcategoria": "",
     "price": 35000,
-    "image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -3766,7 +3766,7 @@
     ],
     "subcategoria": "",
     "price": 6800,
-    "image": "img/cortes-de-madera/estantes-a-medida/1791766625835-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/estantes-a-medida/1791766625835-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -3784,7 +3784,7 @@
     ],
     "subcategoria": "",
     "price": 31900,
-    "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
     "tags": [
       "escritorio",
       "mesa",
@@ -3810,7 +3810,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cortes-de-madera/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/placa-de-pino-alistonada-124-244-cm-18-mm/1791766694906-imagenwebp.webp",
     "tags": [
       "placa",
       "tablero",
@@ -3840,7 +3840,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cortes-de-madera/placa-fenlico-industrial-124-244-cm-1-cara-buena-pino-18-mm/1791766726658-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/placa-fenolico-industrial-124-244-cm-1-cara-buena-pi/1791766726658-imagenwebp.webp",
     "tags": [
       "fenolico",
       "placa fenolica",
@@ -3870,7 +3870,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cortes-de-madera/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/cortes-a-medida/cortes-de-madera-a-medida/1791766460587-imagenwebp.webp",
     "tags": [
       "corte",
       "a medida",
@@ -3897,7 +3897,7 @@
     ],
     "subcategoria": "",
     "price": 72000,
-    "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/cajones-a-medida-personalizados/1780590450688-imagen.webp",
     "tags": [
       "cajon",
       "pliometrico",
@@ -3926,8 +3926,8 @@
       "Estantes"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
+    "price": 23999,
+    "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-45x45cm-para-escritorios-nordicos/1792896610285-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -3954,8 +3954,8 @@
       "Estantes"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
+    "price": 11000,
+    "image": "img/carpinteria/categorias/estantes-repisas/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -3980,8 +3980,8 @@
       "Estantes"
     ],
     "subcategoria": "",
-    "price": 0,
-    "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
+    "price": 23999,
+    "image": "img/carpinteria/categorias/estantes-repisas/mensula-madera-50x50cm-para-escritorios-nordicos/1792896633807-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4009,7 +4009,7 @@
     ],
     "subcategoria": "",
     "price": 45000,
-    "image": "img/jardn-decks/mesa-de-madera-plegable-jardn-camping/1793480275098-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/mesa-de-madera-plegable-jardin-camping/1793480275098-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4035,8 +4035,8 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 20000,
-    "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
+    "price": 24500,
+    "image": "img/carpinteria/categorias/jardin-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4063,7 +4063,7 @@
     ],
     "subcategoria": "",
     "price": 25000,
-    "image": "img/jardn-decks/mesa-plegable-playera-jardn-2-modelos/1793480476107-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4090,7 +4090,7 @@
     ],
     "subcategoria": "",
     "price": 30000,
-    "image": "img/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/mesa-mesita-auxiliar-matera-plegable/1796785775781-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4117,7 +4117,7 @@
     ],
     "subcategoria": "",
     "price": 37000,
-    "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+    "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4144,7 +4144,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -4206,7 +4206,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
     "tags": [
       "baranda",
       "seguridad",
@@ -4277,7 +4277,7 @@
     ],
     "subcategoria": "",
     "price": 60000,
-    "image": "img/barandas-para-cama/baranda-desmontable-montessori/1782438687066-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -4395,7 +4395,7 @@
     ],
     "subcategoria": "",
     "price": 85000,
-    "image": "img/barandas-para-cama/baranda-desmontable-triple/barandadesmontabletriple.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica-triple/barandadesmontabletriple.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -4457,7 +4457,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-con-bulones-especial/1796788059922-imagenwebp.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -4502,12 +4502,214 @@
       "Organizadores"
     ],
     "subcategoria": "",
-    "price": 33000,
-    "image": "img/organizadores-muebles/organizador-estante-de-baococina-pino/1796788785406-imagenwebp.webp",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/organizadores-muebles/organizador-estante-de-bano-cocina-pino/1796788785406-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796788817888,
     "file": "data/products/carpinteria/organizadores/p-1794021715927.json"
+  },
+  {
+    "id": "1796788368243",
+    "shortId": "67",
+    "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+    "rubro": "carpinteria",
+    "primaryCatId": "camas-madera-pino",
+    "categories": [
+      "carpinteria-todos",
+      "camas-madera-pino",
+      "Mesas-madera"
+    ],
+    "subcategoria": "",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796790155087,
+    "file": "data/products/carpinteria/camas-madera-pino/p-1796788368243.json"
+  },
+  {
+    "id": "1796989835645",
+    "shortId": "70",
+    "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 20000,
+    "image": "img/carpinteria/categorias/bazar-cocina/bandeja-para-desayunos-de-cama-madera-patas-plegable/1796989834708-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796989835645,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796989835645.json"
+  },
+  {
+    "id": "1796989923006",
+    "shortId": "71",
+    "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "camas-madera-pino",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 60000,
+    "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796989923006,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796989923006.json"
+  },
+  {
+    "id": "1796990094746",
+    "shortId": "72",
+    "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "Vinotecas",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 25000,
+    "image": "img/carpinteria/categorias/bazar-cocina/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990094746,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990094746.json"
+  },
+  {
+    "id": "1796990330998",
+    "shortId": "73",
+    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "Organizadores",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990330998,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990330998.json"
+  },
+  {
+    "id": "1796990408982",
+    "shortId": "74",
+    "title": "Tabla De Asado Con 4 Platos Con Accesorios",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 33000,
+    "image": "img/carpinteria/categorias/bazar-cocina/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990408982,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990408982.json"
+  },
+  {
+    "id": "1796990445275",
+    "shortId": "75",
+    "title": "Canasto Ramillero/paragüero De Mimbre Madera",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 60000,
+    "image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990445275,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990445275.json"
+  },
+  {
+    "id": "JK",
+    "shortId": "6Z",
+    "title": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 25000,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990502940,
+    "file": "data/products/carpinteria/bazar-cocina/p-JK.json"
+  },
+  {
+    "id": "1796990573326",
+    "shortId": "76",
+    "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 45000,
+    "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990573326,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990573326.json"
+  },
+  {
+    "id": "1796990609673",
+    "shortId": "77",
+    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 45000,
+    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1796990609673,
+    "file": "data/products/carpinteria/bazar-cocina/p-1796990609673.json"
+  },
+  {
+    "id": "1797007367935",
+    "shortId": "78",
+    "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+    "rubro": "carpinteria",
+    "primaryCatId": "Barandas",
+    "categories": [
+      "carpinteria-todos",
+      "Barandas"
+    ],
+    "subcategoria": "",
+    "price": 24999,
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1797007367935,
+    "file": "data/products/carpinteria/barandas/p-1797007367935.json"
   },
   {
     "id": "24",
@@ -4520,7 +4722,7 @@
     ],
     "subcategoria": "",
     "price": 160000,
-    "image": "img/vinotecas-bodegas/17-vinos/1783741906853-imagen.webp",
+    "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-17-vinos-rustica/1783741906853-imagen.webp",
     "tags": [
       "vinos",
       "vino",
@@ -4590,7 +4792,7 @@
     ],
     "subcategoria": "",
     "price": 75000,
-    "image": "img/barandas-para-cama/baranda-sommier-clasica/1780602269421-imagen.webp",
+    "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier/1780602269421-imagen.webp",
     "tags": [
       "baranda",
       "barandas",
@@ -4651,7 +4853,7 @@
     ],
     "subcategoria": "",
     "price": 31000,
-    "image": "img/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
+    "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja-grande-vereda/1792123133332-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -4667,8 +4869,8 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 28000,
-    "image": "img/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
+    "price": 30000,
+    "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-cartel-doble-hoja/1793479700352-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430857,
@@ -4701,8 +4903,8 @@
       "cat-28-mvay9cq6"
     ],
     "subcategoria": "",
-    "price": 23000,
-    "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
+    "price": 23999,
+    "image": "img/carpinteria/categorias/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4727,7 +4929,7 @@
     ],
     "subcategoria": "",
     "price": 80000,
-    "image": "img/steps-cajones/cajones-profesional/1780590450688-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-profesionales/1780590450688-imagen.webp",
     "tags": [
       "cajon",
       "cajones",
@@ -4765,7 +4967,7 @@
     ],
     "subcategoria": "",
     "price": 15000,
-    "image": "img/steps-cajones/cajones-50cm/1780589685655-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-30-cm/1780589685655-imagen.webp",
     "tags": [
       "steps",
       "cajones",
@@ -4822,7 +5024,7 @@
     ],
     "subcategoria": "",
     "price": 17000,
-    "image": "img/steps-cajones/cajones-50cm/1780589685491-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/steps-cajones-40-cm/1780589685491-imagen.webp",
     "tags": [
       "steps",
       "cajones",
@@ -4879,7 +5081,7 @@
     ],
     "subcategoria": "fitness",
     "price": 55000,
-    "image": "img/borrador/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4906,7 +5108,7 @@
     ],
     "subcategoria": "fitness",
     "price": 30000,
-    "image": "img/borrador/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -4933,7 +5135,7 @@
     ],
     "subcategoria": "",
     "price": 0,
-    "image": "img/cajones-de-madera/cajon-gym/1791374134259-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1795719905445,
@@ -4949,8 +5151,8 @@
       "Organizadores"
     ],
     "subcategoria": "",
-    "price": 30000,
-    "image": "img/organizadores/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
+    "price": 28000,
+    "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-3-estantes-de-madera/1790380546868-imagenwebp.webp",
     "tags": [
       "verdulero",
       "verduras",
@@ -5002,8 +5204,8 @@
       "Organizadores"
     ],
     "subcategoria": "",
-    "price": 33000,
-    "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+    "price": 30000,
+    "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5020,7 +5222,7 @@
     ],
     "subcategoria": "",
     "price": 9000,
-    "image": "img/organizadores/organizador-tribuna-x3/1780323408539-imagen.webp",
+    "image": "img/carpinteria/categorias/organizadores-muebles/organizador-tribuna-x3/1780323408539-imagen.webp",
     "tags": [
       "organizador",
       "tribuna",
@@ -5088,7 +5290,7 @@
     ],
     "subcategoria": "",
     "price": 88000,
-    "image": "img/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/organizadores-muebles/4-maceteros-canasta-organizadores-en-junco/1793494225817-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5112,8 +5314,8 @@
       "Organizadores"
     ],
     "subcategoria": "",
-    "price": 30000,
-    "image": "img/organizadores/Mueble-Multifunción/1780707094761-imagen.webp",
+    "price": 72000,
+    "image": "img/carpinteria/categorias/organizadores-muebles/mueble-multifuncion-estilo-nordico/1780707094761-imagen.webp",
     "tags": [
       "mueble",
       "multifunción",
@@ -5181,7 +5383,7 @@
     ],
     "subcategoria": "",
     "price": 25000,
-    "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
+    "image": "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5197,8 +5399,8 @@
       "camas-madera-pino"
     ],
     "subcategoria": "",
-    "price": 30000,
-    "image": "img/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5214,8 +5416,8 @@
       "camas-madera-pino"
     ],
     "subcategoria": "",
-    "price": 35000,
-    "image": "img/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
+    "price": 32999,
+    "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5231,8 +5433,8 @@
       "muebles"
     ],
     "subcategoria": "",
-    "price": 25000,
-    "image": "img/escaleras/banco-banquito-escalera-nios-infantil/1793485683697-imagenwebp.webp",
+    "price": 26999,
+    "image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera-ninos-infantil/1793485683697-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5248,8 +5450,8 @@
       "muebles"
     ],
     "subcategoria": "",
-    "price": 25000,
-    "image": "img/banco-banquito-escalera/1793485819869-1-imagen.webp",
+    "price": 26999,
+    "image": "img/carpinteria/categorias/escaleras/banco-banquito-escalera/1793485819869-1-imagen.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5265,8 +5467,8 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 20000,
-    "image": "img/jardn-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
+    "price": 23999,
+    "image": "img/carpinteria/categorias/jardin-decks/macetas-colgante-de-eucalipto/1793681585775-edit_1793681583731webp.webp",
     "tags": [
       "Porta maceta colgante de madera",
       "Portamacetas colgante",
@@ -5335,7 +5537,7 @@
     ],
     "subcategoria": "decks-macetas",
     "price": 14500,
-    "image": "img/borrador/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-30-x-40-cm/portada-imagen.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5360,7 +5562,7 @@
     ],
     "subcategoria": "",
     "price": 8500,
-    "image": "img/jardn-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-50-x-20-cm/1794017501386-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5385,7 +5587,7 @@
     ],
     "subcategoria": "",
     "price": 55000,
-    "image": "img/jardn-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
+    "image": "img/carpinteria/categorias/jardin-decks/deck-base-macetas-madera-80-x-40-cm/1794017570899-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5410,7 +5612,7 @@
     ],
     "subcategoria": "platos-asado",
     "price": 12000,
-    "image": "img/borrador/portada-imagen.webp",
+    "image": "img/carpinteria/categorias/linea-algarrobo/platos-asado-madera-algarrobo-tablita-redonda-calada/portada-imagen.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5438,7 +5640,7 @@
     ],
     "subcategoria": "",
     "price": 13000,
-    "image": "img/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
     "tags": [
       "verdulero",
       "verduras",
@@ -5491,8 +5693,8 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 8000,
-    "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
+    "price": 10000,
+    "image": "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5509,7 +5711,7 @@
     ],
     "subcategoria": "",
     "price": 120000,
-    "image": "img/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
+    "image": "img/carpinteria/categorias/podios-de-premiacion/podios-individuales/Podio premiacion (3 modulos).webp",
     "tags": [
       "podio",
       "podios",
@@ -5562,7 +5764,7 @@
     ],
     "subcategoria": "",
     "price": 123500,
-    "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+    "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5580,7 +5782,7 @@
     ],
     "subcategoria": "",
     "price": 250000,
-    "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+    "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5598,7 +5800,7 @@
     ],
     "subcategoria": "",
     "price": 390000,
-    "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+    "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5616,7 +5818,7 @@
     ],
     "subcategoria": "",
     "price": 599000,
-    "image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+    "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
@@ -5634,231 +5836,10 @@
     ],
     "subcategoria": "",
     "price": 17000,
-    "image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+    "image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
     "tags": [],
     "visible": true,
     "last_modified": 1796697430858,
     "file": "data/products/herrajes/tornillos/p-N1.json"
-  },
-  {
-    "id": "1796788368243",
-    "shortId": "67",
-    "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
-    "rubro": "carpinteria",
-    "primaryCatId": "camas-madera-pino",
-    "categories": [
-      "carpinteria-todos",
-      "camas-madera-pino",
-      "Mesas-madera"
-    ],
-    "subcategoria": "",
-    "price": 32999,
-    "image": "img/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/1796788367453-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796790155087,
-    "file": "data/products/carpinteria/camas-madera-pino/p-1796788368243.json"
-  },
-  {
-    "id": "1796989835645",
-    "shortId": "70",
-    "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 20000,
-    "image": "img/bandeja-para-desayunos-de-cama-madera-patas-plegables/1796989834708-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796989835645,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796989835645.json"
-  },
-  {
-    "id": "1796989923006",
-    "shortId": "71",
-    "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "camas-madera-pino",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 60000,
-    "image": "img/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796989923006,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796989923006.json"
-  },
-  {
-    "id": "1796990015163",
-    "shortId": null,
-    "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "Vinotecas",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 25000,
-    "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990014123-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990015163,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990015163.json"
-  },
-  {
-    "id": "1796990094746",
-    "shortId": "72",
-    "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "Vinotecas",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 25000,
-    "image": "img/estante-repisa-vinoteca-cava-1-botellas-y-dos-copas/1796990093886-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990094746,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990094746.json"
-  },
-  {
-    "id": "1796990330998",
-    "shortId": "73",
-    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "Organizadores",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 32999,
-    "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990330080-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990330998,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990330998.json"
-  },
-  {
-    "id": "1796990408982",
-    "shortId": "74",
-    "title": "Tabla De Asado Con 4 Platos Con Accesorios",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 33000,
-    "image": "img/tabla-de-asado-con-4-platos-con-accesorios/1796990408536-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990408982,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990408982.json"
-  },
-  {
-    "id": "1796990445275",
-    "shortId": "75",
-    "title": "Canasto Ramillero/paragüero De Mimbre Madera",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 60000,
-    "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990445275,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990445275.json"
-  },
-  {
-    "id": "JK",
-    "shortId": "6Z",
-    "title": "Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "carpinteria-todos",
-      "bazar-cocina"
-    ],
-    "subcategoria": "",
-    "price": 25000,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990502940,
-    "file": "data/products/carpinteria/bazar-cocina/p-JK.json"
-  },
-  {
-    "id": "1796990573326",
-    "shortId": "76",
-    "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 45000,
-    "image": "img/exhibidor-organizador-4-estantes-de-madera-120-de-altura/1796990571928-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990573326,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990573326.json"
-  },
-  {
-    "id": "1796990609673",
-    "shortId": "77",
-    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "bazar-cocina",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 45000,
-    "image": "img/organizador-verdulero-frutero-canasta-pino-3-estantes/1796990608750-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1796990609673,
-    "file": "data/products/carpinteria/bazar-cocina/p-1796990609673.json"
-  },
-  {
-    "id": "1797007367935",
-    "shortId": "78",
-    "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
-    "rubro": "carpinteria",
-    "primaryCatId": "Barandas",
-    "categories": [
-      "Barandas",
-      "carpinteria-todos"
-    ],
-    "subcategoria": "",
-    "price": 24999,
-    "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
-    "tags": [],
-    "visible": true,
-    "last_modified": 1797007367935,
-    "file": "data/products/carpinteria/barandas/p-1797007367935.json"
   }
 ]

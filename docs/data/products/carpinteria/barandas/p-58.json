@@ -3,15 +3,15 @@
   "shortId": "3Q",
   "title": "Baranda Fija: Montessori",
   "description": "Máxima estabilidad y seguridad garantizada para toda la familia.",
-  "image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+  "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
       "images_list": [
-        "img/barandas-para-cama/baranda-montessori/1780542646419-imagen.webp",
-        "img/barandas-para-cama/baranda-montessori/1780542646603-imagen.webp"
+        "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
+        "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646603-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -97,9 +97,9 @@
   "history": [],
   "views": 3,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Barandas"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

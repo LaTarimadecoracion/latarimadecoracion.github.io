@@ -3,15 +3,15 @@
   "shortId": "5K",
   "title": "Vinoteca Cava Bodega Madera Mueble 5 Vinos Rustica Campo",
   "description": "Cavas y bodegas rústicas de madera.",
-  "image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+  "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Tintado",
       "description": "",
-      "cover_image": "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
       "images_list": [
-        "img/vinotecas-bodegas/chico/1783741139430-imagen.webp",
-        "img/vinotecas-bodegas/chico/1783741139706-imagen.webp"
+        "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139430-imagen.webp",
+        "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-5-vinos-rustica-c/1783741139706-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -99,9 +99,9 @@
   ],
   "views": 152,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Vinotecas"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

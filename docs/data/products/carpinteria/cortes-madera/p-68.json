@@ -3,14 +3,14 @@
   "shortId": "5Q",
   "title": "Escritorios y Mesas",
   "description": "Tableros de pino macizo de gran formato, cepillados y pulidos a mano. Ideales para armar escritorios, mesas de comedor, mesadas o escritorios home office.",
-  "image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+  "image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
       "description": "",
-      "cover_image": "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp",
+      "cover_image": "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp",
       "images_list": [
-        "img/cortes-de-madera/escritorios-y-mesas/1791766660522-imagenwebp.webp"
+        "img/carpinteria/categorias/cortes-a-medida/escritorios-y-mesas/1791766660522-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -102,9 +102,9 @@
   "history": [],
   "views": 5,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "cortes-madera"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

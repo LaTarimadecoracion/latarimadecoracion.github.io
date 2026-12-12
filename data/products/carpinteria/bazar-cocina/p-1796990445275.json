@@ -2,13 +2,13 @@
   "id": "1796990445275",
   "title": "Canasto Ramillero/paragüero De Mimbre Madera",
   "description": "",
-  "image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+  "image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
   "order": 0,
   "visible": true,
   "primaryCatId": "bazar-cocina",
   "categories": [
-    "bazar-cocina",
-    "carpinteria-todos"
+    "carpinteria-todos",
+    "bazar-cocina"
   ],
   "external_ids": {
     "ml": [
@@ -41,12 +41,12 @@
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
-      "cover_image": "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
       "images_list": [
-        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
-        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
-        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
-        "img/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
+        "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444092-1-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444436-2-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990444760-3-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/canasto-ramillero-paraguero-de-mimbre-madera/1796990445045-4-imagen.webp"
       ],
       "medidas_variants": [
         {

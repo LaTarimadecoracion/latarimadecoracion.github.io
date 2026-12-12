@@ -3,15 +3,15 @@
   "shortId": "5Z",
   "title": "Mesa Plegable Madera Pino Redonda",
   "description": "Publicación importada desde Mercado Libre (MLA2083657243).",
-  "image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+  "image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
   "acabados_groups": [
     {
       "acabado_name": "",
       "description": "",
-      "cover_image": "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+      "cover_image": "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
       "images_list": [
-        "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
-        "img/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
+        "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205812-edit_1793500204338webp.webp",
+        "img/carpinteria/categorias/mesas-escritorios/mesa-plegable-madera-pino-redonda/1793500205820-edit_1793500195512webp.webp"
       ],
       "medidas_variants": [
         {
@@ -73,9 +73,9 @@
   ],
   "views": 3,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Mesas-madera"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

@@ -3,16 +3,16 @@
   "shortId": "5M",
   "title": "Vinoteca Cava Bodega Madera Mueble 13 Vinos Rustica Campo",
   "description": "Cavas y bodegas rústicas de madera.",
-  "image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+  "image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Tintado",
       "description": "",
-      "cover_image": "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
       "images_list": [
-        "img/vinotecas-bodegas/13-vinos/1783741654477-imagen.webp",
-        "img/vinotecas-bodegas/13-vinos/1783741654615-imagen.webp",
-        "img/vinotecas-bodegas/13-vinos/1783741654752-imagen.webp"
+        "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654477-imagen.webp",
+        "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654615-imagen.webp",
+        "img/carpinteria/categorias/vinotecas-bodegas/vinoteca-cava-bodega-madera-mueble-13-vinos-rustica/1783741654752-imagen.webp"
       ],
       "medidas_variants": [
         {
@@ -138,9 +138,9 @@
   ],
   "views": 9,
   "visible": true,
+  "rubro": "carpinteria",
   "categories": [
     "carpinteria-todos",
     "Vinotecas"
-  ],
-  "rubro": "carpinteria"
+  ]
 }

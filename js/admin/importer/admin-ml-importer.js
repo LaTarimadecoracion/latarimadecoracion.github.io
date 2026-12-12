@@ -1020,15 +1020,24 @@
         setStatus('Procesando imágenes en WebP y guardando en las categorías seleccionadas...', 'info');
 
         try {
-            // 1. Descargar y optimizar imágenes si vinieron
+            // 1. Descargar y optimizar imágenes si vinieron (en img/<rubro>/categorias/<categoria>/<producto>/)
             let localImages = [];
             const photos = currentImportData.pictures || [];
             if (photos.length > 0) {
+                const targetCatObj = (window.sessionProducts || []).find(c => c && c.id === targetCatId);
+                const catNameForImg = (targetCatObj && targetCatObj.name) ? targetCatObj.name : targetCatId;
+                let rubroForImg = 'carpinteria';
+                if (targetCatId === 'cat-21-mu7q9i7y' || targetCatId === 'electricidad-todos') rubroForImg = 'electricidad';
+                else if (targetCatId === 'cat-23-mu93q76a' || targetCatId === 'herrajes-todos') rubroForImg = 'herrajes';
+                else if (String(targetCatId).startsWith('pintureria')) rubroForImg = 'pintureria';
+
                 const dlRes = await fetch('/api/download-remote-images', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
                         title: titleVal,
+                        rubro: rubroForImg,
+                        category: catNameForImg,
                         images: photos
                     })
                 });
