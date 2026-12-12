@@ -234,7 +234,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Exhibidor Organizador 4 Estantes De Madera!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Exhibidor Organizador 4 Estantes De Madera!",
             "mediaType": "image",
-            "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
+            "image": "img/carpinteria/categorias/organizadores-muebles/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -253,7 +253,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Porta Rollo De Cocina Con Base Madera!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Porta Rollo De Cocina Con Base Madera!",
             "mediaType": "image",
-            "image": "img/hogar/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
+            "image": "img/carpinteria/categorias/bazar-cocina/porta-rollo-de-cocina-con-base-madera/1790378932950-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -272,7 +272,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Tornillo Punta Aguja 6 X 1 1/2 Drywall P/ Madera!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Tornillo Punta Aguja 6 X 1 1/2 Drywall P/ Madera!",
             "mediaType": "image",
-            "image": "img/tornillos/tornillo-punta-aguja-6-x-1-12-drywall-p-madera/1789865946940-imagenwebp.webp",
+            "image": "img/herrajes/categorias/tornillos/tornillo-punta-aguja-6-x-1-1-2-drywall-p-madera/1789865946940-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -291,7 +291,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Kit Instalación Materiales Eléctricos Cables Completo Full!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Kit Instalación Materiales Eléctricos Cables Completo Full!",
             "mediaType": "image",
-            "image": "img/kits-electricos/kit-instalacin-materiales-elctricos-cables-completo-full/1789848498770-imagenwebp.webp",
+            "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-materiales-electricos-cables-complet/1789848498770-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -310,7 +310,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Kit Materiales Eléctricos Domiciliarios C/cables 3 Ambientes!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Kit Materiales Eléctricos Domiciliarios C/cables 3 Ambientes!",
             "mediaType": "image",
-            "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-3-ambientes/1789839502383-imagenwebp.webp",
+            "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-3-a/1789839502383-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -329,7 +329,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Kit Materiales Eléctricos Domiciliarios C/cables 2 Ambientes!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Kit Materiales Eléctricos Domiciliarios C/cables 2 Ambientes!",
             "mediaType": "image",
-            "image": "img/kits-electricos/kit-materiales-elctricos-domiciliarios-ccables-2-ambientes/1789839031531-imagenwebp.webp",
+            "image": "img/electricidad/categorias/kits-electricos/kit-materiales-electricos-domiciliarios-c-cables-2-a/1789839031531-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -348,7 +348,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Kit Instalación Electrica Domiciliario Termica Y Diyuntor!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Kit Instalación Electrica Domiciliario Termica Y Diyuntor!",
             "mediaType": "image",
-            "image": "img/kits-electricos/kit-instalacin-electrica-domiciliario-termica-y-diyuntor/1789839131702-imagenwebp.webp",
+            "image": "img/electricidad/categorias/kits-electricos/kit-instalacion-electrica-domiciliario-termica-y-diy/1789839131702-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -367,7 +367,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Estante Repisa Casita X 3 Unidades!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Estante Repisa Casita X 3 Unidades!",
             "mediaType": "image",
-            "image": "img/estantes/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
+            "image": "img/carpinteria/categorias/estantes-repisas/estante-repisa-casita-x-3-unidades/1789446426275-edit_1789446400027webp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -386,7 +386,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Perchero De Pie Torneado 8 Ganchos Niños!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Perchero De Pie Torneado 8 Ganchos Niños!",
             "mediaType": "image",
-            "image": "img/percheros/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
+            "image": "img/carpinteria/categorias/linea-infantil/perchero-de-pie-torneado-8-ganchos-ninos/1788918810907-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -405,7 +405,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Tabla Para Picada Mapa Argentina + Regalos!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Tabla Para Picada Mapa Argentina + Regalos!",
             "mediaType": "image",
-            "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
+            "image": "img/carpinteria/categorias/bazar-cocina/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -424,7 +424,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Palo De Amasar De Madera Mango Fijo 40 Cm!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Palo De Amasar De Madera Mango Fijo 40 Cm!",
             "mediaType": "image",
-            "image": "img/hogar/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
+            "image": "img/carpinteria/categorias/bazar-cocina/palo-de-amasar-de-madera-mango-fijo-40-cm/1788916679797-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -443,7 +443,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Repisa-estante de pared con toallero!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Repisa-estante de pared con toallero!",
             "mediaType": "image",
-            "image": "img/estantes/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
+            "image": "img/carpinteria/categorias/estantes-repisas/repisa-estante-de-pared-con-toallero/1788916001180-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -462,7 +462,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Repisa Biblioteca Estantes Montessori!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Repisa Biblioteca Estantes Montessori!",
             "mediaType": "image",
-            "image": "img/organizadores/Repisa Biblioteca Estantes Montessori/1787709158727-imagen.webp",
+            "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -538,7 +538,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Soporte Para 12 Vinos Bodega Vinoteca!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Soporte Para 12 Vinos Bodega Vinoteca!",
             "mediaType": "image",
-            "image": "img/vinotecas-bodegas/Soporte Para 12 Vinos Bodega Vinoteca/1786828216763-imagen.webp",
+            "image": "img/carpinteria/categorias/vinotecas-bodegas/soporte-para-12-vinos-bodega-vinoteca/1786828216763-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -728,7 +728,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Perchero 3 - Rustico!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Perchero 3 - Rustico!",
             "mediaType": "image",
-            "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
+            "image": "img/carpinteria/categorias/percheros/perchero-3-rustico/1784347711326-imagen.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [
@@ -870,7 +870,7 @@ window.siteConfig = {
         "contactTitle": "Contacto",
         "phoneDisplay": "+54 9 11 6700-7723",
         "email": "latarimadecoracion@gmail.com",
-        "hours": "Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs",
+        "hours": "Lun a Vie 9 a 20 hs",
         "quickLinks": [
             {
                 "label": "Catálogo",
@@ -910,6 +910,6 @@ window.siteConfig = {
             "badgeBg": "#0c2738",
             "badgeTextColor": "#7dd3fc"
         },
-        "updatedAt": 1796827388628
+        "updatedAt": 1797079990468
     }
 };

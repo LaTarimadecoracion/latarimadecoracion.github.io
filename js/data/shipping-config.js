@@ -3,7 +3,7 @@ window.sessionShippingFullData = {
     "logistica": {
         "caba": {
             "active": true,
-            "baseCost": 10000
+            "baseCost": 8000
         },
         "cordon_1": {
             "active": true,
