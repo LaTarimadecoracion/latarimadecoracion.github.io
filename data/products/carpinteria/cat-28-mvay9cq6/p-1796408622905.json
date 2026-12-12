@@ -29,24 +29,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "price": 33000,
-          "cost_price": 16500,
-          "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
-          "linkLabel": "Ver en Mercado Libre",
+          "medida": "120 x 54 cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2138418381",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 32999,
+          "cost_price": 32999,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5309079417"
+              "MLA2138418381"
             ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
   "price": 33000,

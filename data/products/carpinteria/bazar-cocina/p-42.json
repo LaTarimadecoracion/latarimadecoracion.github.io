@@ -47,7 +47,10 @@
           "cost_price": 2500,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         },
         {
           "medida": "34 x 34 x 10 cm",
@@ -80,7 +83,29 @@
           "cost_price": 2500,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
+        },
+        {
+          "medida": "Especiero Condimentero  Frascos - La Tarima",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1511558959",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 17500,
+          "cost_price": 17500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1511558959"
+            ]
+          }
         }
       ],
       "hidden": false
@@ -163,7 +188,9 @@
   "rubro": "carpinteria",
   "external_ids": {
     "ml": [
-      "MLA1511558959"
+      "MLA1511558959",
+      "MLAU3318838885",
+      "MLAU4167320361"
     ]
   }
 }

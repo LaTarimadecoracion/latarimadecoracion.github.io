@@ -6,7 +6,7 @@
   "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "description": "",
       "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
       "images_list": [
@@ -22,32 +22,20 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Rustico 5 Ganchos",
-          "link": "https://www.mercadolibre.com.ar/perchero-5-ganchos--rustico/up/MLAU4387056305",
-          "default": false,
+          "medida": "Perchero 5 Ganchos - Rustico",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3651570004",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 35000,
-          "cost_price": 12500,
+          "price": 45000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU4387056305"
+              "MLA3651570004"
             ]
           }
         }

@@ -21,7 +21,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 80000,
-          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -39,7 +38,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 28000,
-          "cost_price": 14000,
           "legend": "",
           "showPrice": true
         },
@@ -52,7 +50,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 34000,
-          "cost_price": 17000,
           "legend": "",
           "showPrice": true
         },
@@ -65,7 +62,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 40000,
-          "cost_price": 20000,
           "legend": "",
           "showPrice": true
         }
@@ -89,7 +85,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -102,7 +97,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -115,7 +109,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         },
@@ -128,7 +121,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false
         }

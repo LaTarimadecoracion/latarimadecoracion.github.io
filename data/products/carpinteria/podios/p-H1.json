@@ -16,23 +16,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Grande",
-          "link": "https://www.mercadolibre.com.ar/podio-de-premiacion-profesional--3-niveles/up/MLAU3923567631",
-          "default": false,
-          "volumeDiscounts": [],
-          "cost_price": 35000,
-          "price": 450000,
-          "stock": 0,
+          "medida": "Podio De Premiación Profesional - 3 Niveles",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3246798562",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 500000,
+          "cost_price": 500000,
+          "legend": "",
           "showPrice": true,
-          "weight": 2.5,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU3923567631"
+              "MLA3246798562"
             ]
-          },
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
   "tags": [

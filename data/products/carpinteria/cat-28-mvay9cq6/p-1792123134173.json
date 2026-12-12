@@ -20,28 +20,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-vereda/up/MLAU5156448073",
+          "medida": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2088113837",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 31000,
-          "cost_price": 15500,
+          "cost_price": 31000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5156448073"
+              "MLA2088113837"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

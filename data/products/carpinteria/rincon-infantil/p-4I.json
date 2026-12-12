@@ -16,9 +16,9 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Alto 110 cm",
-          "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-8-ganchos-ninos/up/MLAU5114065953?pdp_filters=item_id:MLA2073891131",
-          "default": false,
+          "medida": "Perchero De Pie Torneado 8 Ganchos Niños",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2073891131",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
@@ -28,20 +28,9 @@
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU5114065953"
+              "MLA2073891131"
             ]
           }
         }

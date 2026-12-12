@@ -7,7 +7,7 @@
     "ml2",
     "other"
   ],
-  "updatedAt": 1796990609886,
+  "updatedAt": 1797007368132,
   "platforms": [
     {
       "key": "ml",
@@ -35,12 +35,12 @@
     }
   ],
   "stats": {
-    "totalProducts": 142,
-    "totalVariants": 295,
-    "variantsWithMl": 182,
+    "totalProducts": 143,
+    "totalVariants": 296,
+    "variantsWithMl": 183,
     "variantsWithTn": 0,
     "variantsWithOther": 0,
-    "uniqueExternalKeys": 307
+    "uniqueExternalKeys": 308
   },
   "byWebId": {
     "21": {
@@ -1976,8 +1976,7 @@
       "visible": true,
       "external_ids": {
         "ml": [
-          "MLA1241768126",
-          "MLA1127872608"
+          "MLA1241768126"
         ]
       },
       "variants": [
@@ -2738,6 +2737,36 @@
         }
       ]
     },
+    "1797007367935": {
+      "webId": "1797007367935",
+      "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+      "category": "Barandas",
+      "rubro": "carpinteria",
+      "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+      "visible": true,
+      "external_ids": {
+        "ml": [
+          "MLAU219874655"
+        ]
+      },
+      "variants": [
+        {
+          "variantKey": "1797007367935::estandar::estandar",
+          "gIdx": 0,
+          "vIdx": 0,
+          "acabado": "Estándar",
+          "medida": "Estándar",
+          "price": 24999,
+          "hidden": false,
+          "link": "https://www.mercadolibre.com.ar/baranda-de-seguridad-para-cama-infantil-mod-02/up/MLAU219874655",
+          "external_ids": {
+            "ml": [
+              "MLAU219874655"
+            ]
+          }
+        }
+      ]
+    },
     "1794021585691": {
       "webId": "1794021585691",
       "title": "Tabla De Madera Picada Sushi",
@@ -2930,7 +2959,7 @@
       "visible": true,
       "external_ids": {
         "ml": [
-          "MLA2107005005"
+          "MLA1508958407"
         ]
       },
       "variants": [
@@ -5969,6 +5998,28 @@
     }
   },
   "byExternalId": {
+    "ml:MLAU219874655": [
+      {
+        "webId": "1797007367935",
+        "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+        "category": "Barandas",
+        "acabado": "",
+        "medida": "",
+        "variantKey": "",
+        "scope": "product"
+      },
+      {
+        "webId": "1797007367935",
+        "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+        "category": "Barandas",
+        "acabado": "Estándar",
+        "medida": "Estándar",
+        "variantKey": "1797007367935::estandar::estandar",
+        "gIdx": 0,
+        "vIdx": 0,
+        "scope": "variant"
+      }
+    ],
     "ml:MLA2102398740": [
       {
         "webId": "51",
@@ -7572,17 +7623,6 @@
         "scope": "variant"
       }
     ],
-    "ml:MLA1127872608": [
-      {
-        "webId": "57",
-        "title": "Baranda Fija: Clásica",
-        "category": "Barandas",
-        "acabado": "",
-        "medida": "",
-        "variantKey": "",
-        "scope": "product"
-      }
-    ],
     "ml:MLA1145213600": [
       {
         "webId": "58",
@@ -7776,7 +7816,7 @@
         "scope": "product"
       }
     ],
-    "ml:MLA2107005005": [
+    "ml:MLA1508958407": [
       {
         "webId": "1796990330998",
         "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
@@ -7785,7 +7825,9 @@
         "medida": "",
         "variantKey": "",
         "scope": "product"
-      },
+      }
+    ],
+    "ml:MLA2107005005": [
       {
         "webId": "1796990330998",
         "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
@@ -10378,6 +10420,30 @@
     ]
   },
   "byRawId": {
+    "MLAU219874655": [
+      {
+        "platform": "ml",
+        "webId": "1797007367935",
+        "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+        "category": "Barandas",
+        "acabado": "",
+        "medida": "",
+        "variantKey": "",
+        "scope": "product"
+      },
+      {
+        "platform": "ml",
+        "webId": "1797007367935",
+        "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+        "category": "Barandas",
+        "acabado": "Estándar",
+        "medida": "Estándar",
+        "variantKey": "1797007367935::estandar::estandar",
+        "gIdx": 0,
+        "vIdx": 0,
+        "scope": "variant"
+      }
+    ],
     "MLA2102398740": [
       {
         "platform": "ml",
@@ -12124,18 +12190,6 @@
         "scope": "variant"
       }
     ],
-    "MLA1127872608": [
-      {
-        "platform": "ml",
-        "webId": "57",
-        "title": "Baranda Fija: Clásica",
-        "category": "Barandas",
-        "acabado": "",
-        "medida": "",
-        "variantKey": "",
-        "scope": "product"
-      }
-    ],
     "MLA1145213600": [
       {
         "platform": "ml",
@@ -12346,7 +12400,7 @@
         "scope": "product"
       }
     ],
-    "MLA2107005005": [
+    "MLA1508958407": [
       {
         "platform": "ml",
         "webId": "1796990330998",
@@ -12356,7 +12410,9 @@
         "medida": "",
         "variantKey": "",
         "scope": "product"
-      },
+      }
+    ],
+    "MLA2107005005": [
       {
         "platform": "ml",
         "webId": "1796990330998",

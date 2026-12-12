@@ -33,6 +33,7 @@
         catalog: 'catalog',
         'bulk-edit': 'catalog',
         'ml-importer': 'catalog',
+        'ml-matcher': 'catalog',
         'id-registry': 'catalog',
         tnube: 'catalog',
         'inventory-v3': 'catalog',

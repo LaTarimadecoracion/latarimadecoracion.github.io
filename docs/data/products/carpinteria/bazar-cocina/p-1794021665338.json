@@ -25,24 +25,26 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "price": 13000,
-          "cost_price": 6500,
-          "link": "https://www.mercadolibre.com.ar/caja-de-madera-organizadora-multiuso/up/MLAU5782902933",
-          "linkLabel": "Ver en Mercado Libre",
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
+          "medida": "Caja De Madera Organizadora Multiuso",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2268632069",
           "default": true,
           "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 15500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5782902933"
+              "MLA2268632069"
             ]
           }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
   "views": 0,

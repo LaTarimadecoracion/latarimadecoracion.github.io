@@ -16,7 +16,7 @@
         {
           "medida": "Algarrobo",
           "link": "https://www.mercadolibre.com.ar/mesa-mesita-auxiliar-matera-plegable/up/MLAU5168740588",
-          "default": false,
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
@@ -32,7 +32,8 @@
           "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5168740588"
+              "MLAU5168740588",
+              "MLA3936801982"
             ]
           }
         }
@@ -100,8 +101,43 @@
           "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5168740588"
+              "MLAU5168740588",
+              "MLA3936801982"
             ]
+          }
+        },
+        {
+          "medida": "Mesa Mesita Auxiliar Matera Plegable",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 32999,
+          "cost_price": 32999,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
+        },
+        {
+          "medida": "Mesa Mesita Auxiliar Matera Plegable",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 32999,
+          "cost_price": 32999,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
           }
         }
       ],
@@ -255,7 +291,8 @@
       "MLA3936801982",
       "MLA2073922617",
       "MLA3936714566",
-      "MLA2074250953"
+      "MLA2074250953",
+      "MLAU5168740588"
     ]
   }
 }

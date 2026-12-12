@@ -20,28 +20,22 @@
       ],
       "medidas_variants": [
         {
-          "medida": "26 x 26 x 11 cm",
-          "link": "https://www.mercadolibre.com.ar/porta-macetas-colgante-de-madera-eucalipto-26-x-26-cm/up/MLAU3980462508?pdp_filters=item_id:MLA1791659295",
-          "default": false,
+          "medida": "26 X 26 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1791659295",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 20000,
-          "cost_price": 9000,
+          "price": 23999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU3980462508"
+              "MLA1791659295"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

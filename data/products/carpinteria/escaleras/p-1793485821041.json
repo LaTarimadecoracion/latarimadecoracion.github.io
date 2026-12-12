@@ -17,28 +17,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/banco-banquito-escalera/up/MLAU5336395874",
+          "medida": "Banco Banquito Escalera",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4005819732",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
-          "cost_price": 10000,
+          "price": 26999,
+          "cost_price": 26999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5336395874"
+              "MLA4005819732"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

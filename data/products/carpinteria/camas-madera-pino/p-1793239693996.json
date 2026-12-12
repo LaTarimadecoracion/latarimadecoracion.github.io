@@ -17,28 +17,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-alta--economica-pino-2-cajones/up/MLAU5669889579",
+          "medida": "Mesa Mesita De Luz Alta  Economica Pino 2 Cajone",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4132591668",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 35000,
-          "cost_price": 14000,
+          "price": 32999,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5669889579"
+              "MLA4132591668"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

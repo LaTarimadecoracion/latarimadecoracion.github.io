@@ -14,9 +14,9 @@
       ],
       "medidas_variants": [
         {
-          "medida": "60 x 40 x 35 cm",
-          "link": "https://www.mercadolibre.com.ar/banco-escalera-de-pino-3-escalones/up/MLAU3289044905",
-          "default": false,
+          "medida": "Banco Escalera De Pino 3 Escalones",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2174908960",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
@@ -25,14 +25,16 @@
           "cost_price": 33000,
           "legend": "",
           "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU3289044905"
+              "MLA2174908960"
             ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [],

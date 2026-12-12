@@ -18,25 +18,21 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Mate",
-          "link": "https://www.mercadolibre.com.ar/mate--algarrobo--criollo/up/MLAU4305469806?pdp_filters=item_id:MLA3596352192",
-          "default": false,
+          "medida": "Mate - Algarrobo - Criollo",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3596352192",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 15000,
-          "cost_price": 4500,
+          "cost_price": 15000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU4305469806"
+              "MLA3596352192"
             ]
           }
         }

@@ -51,24 +51,28 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
+          "medida": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos C",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4219627174",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
           "price": 25000,
-          "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
-          "linkLabel": "Ver en Mercado Libre",
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5925462297"
+              "MLA4219627174"
             ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "72"
 }

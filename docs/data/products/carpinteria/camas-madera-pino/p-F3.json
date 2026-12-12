@@ -15,28 +15,22 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Mesita",
-          "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-alta--economica-pino-1-cajon/up/MLAU5310445256",
-          "default": false,
+          "medida": "Mesa Mesita De Luz Alta  Economica Pino 1 Cajon",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2126240401",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 30000,
-          "cost_price": 18000,
+          "price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5310445256"
+              "MLA2126240401"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

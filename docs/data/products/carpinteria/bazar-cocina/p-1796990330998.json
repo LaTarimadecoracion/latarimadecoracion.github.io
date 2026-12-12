@@ -13,7 +13,7 @@
   ],
   "external_ids": {
     "ml": [
-      "MLA2107005005"
+      "MLA1508958407"
     ]
   },
   "shippingConfig": {
@@ -43,24 +43,28 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
+          "medida": "Organizador Verdulero Frutero Canasta Pino 3 Est",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1508958407",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
           "price": 32999,
-          "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-          "linkLabel": "Ver en Mercado Libre",
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLA2107005005"
+              "MLA1508958407"
             ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "73"
 }

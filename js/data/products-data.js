@@ -38,24 +38,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 33000,
-                                "cost_price": 16500,
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "medida": "120 x 54 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2138418381",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5309079417"
+                                        "MLA2138418381"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "price": 33000,
@@ -89,24 +92,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 13000,
-                                "cost_price": 6500,
-                                "link": "https://www.mercadolibre.com.ar/caja-de-madera-organizadora-multiuso/up/MLAU5782902933",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
+                                "medida": "Caja De Madera Organizadora Multiuso",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2268632069",
                                 "default": true,
                                 "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 15500,
+                                "cost_price": 15500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5782902933"
+                                        "MLA2268632069"
                                     ]
                                 }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "views": 0,
@@ -148,24 +154,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 7500,
-                                "cost_price": 3750,
-                                "link": "https://www.mercadolibre.com.ar/tabla-de-madera-picada-sushi/up/MLAU5782447121",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
+                                "medida": "Tabla De Madera Picada Sushi",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2268489155",
                                 "default": true,
                                 "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 15500,
+                                "cost_price": 15500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5782447121"
+                                        "MLA2268489155"
                                     ]
                                 }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "views": 1,
@@ -280,8 +289,7 @@ const productsData = [
                 "shortId": "3Z",
                 "external_ids": {
                     "ml": [
-                        "MLA1241768126",
-                        "MLA1127872608"
+                        "MLA1241768126"
                     ]
                 }
             },
@@ -531,7 +539,10 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "34 x 34 x 10 cm",
@@ -564,7 +575,29 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Especiero Condimentero  Frascos - La Tarima",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511558959",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1511558959"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -640,7 +673,9 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA1511558959"
+                        "MLA1511558959",
+                        "MLAU3318838885",
+                        "MLAU4167320361"
                     ]
                 }
             },
@@ -674,7 +709,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3618805830"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "28 Diam x 17 Alto",
@@ -692,10 +728,31 @@ const productsData = [
                                     "ml": [
                                         "MLAU3610970883"
                                     ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "Posa Torta De Madera Torneado Candy Bar 22 Diam",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1590370469",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 20000,
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1590370469"
+                                    ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -736,7 +793,9 @@ const productsData = [
                 "shortId": "42",
                 "external_ids": {
                     "ml": [
-                        "MLA1590370469"
+                        "MLA1590370469",
+                        "MLAU3618805830",
+                        "MLAU3610970883"
                     ]
                 }
             },
@@ -1271,27 +1330,34 @@ const productsData = [
                 "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
                         "images_list": [
                             "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Unida medida",
-                                "link": "",
-                                "default": false,
+                                "medida": "Cuna Fija De Madera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4000621786",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
-                                "cost_price": 50000,
+                                "price": 125000,
+                                "cost_price": 125000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4000621786"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -1878,9 +1944,9 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "60 x 40 x 35 cm",
-                                "link": "https://www.mercadolibre.com.ar/banco-escalera-de-pino-3-escalones/up/MLAU3289044905",
-                                "default": false,
+                                "medida": "Banco Escalera De Pino 3 Escalones",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2174908960",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -1889,14 +1955,16 @@ const productsData = [
                                 "cost_price": 33000,
                                 "legend": "",
                                 "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3289044905"
+                                        "MLA2174908960"
                                     ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -2523,24 +2591,26 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "75 x 60 x 15 cm",
-                                "link": "https://www.mercadolibre.com.ar/repisa-biblioteca-estantes-montessori/up/MLAU4928059473",
-                                "default": false,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2036647219",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 37000,
+                                "price": 40000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4928059473"
+                                        "MLA2036647219"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -3154,21 +3224,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Casita X 3",
-                                "link": "",
-                                "default": false,
+                                "medida": "X 3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3951482074",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
-                                "cost_price": 20000,
+                                "price": 37000,
+                                "cost_price": 37000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3951482074"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -3431,27 +3507,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "80 cm",
-                                "link": "https://www.mercadolibre.com.ar/banco-romano--pie-de-cama--80-cm-de-ancho/up/MLAU4772479312",
-                                "default": false,
+                                "medida": "Banco Romano - Pie De Cama - 80 Cm De Ancho",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799590602",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 60000,
-                                "cost_price": 40000,
+                                "cost_price": 60000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772479312"
+                                        "MLA3799590602"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -3590,85 +3667,65 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "40 cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-40-cm/up/MLAU5146280044?pdp_filters=item_id:MLA3927660378",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 40 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3927660378",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 10000,
-                                "cost_price": 10000,
+                                "price": 13500,
+                                "cost_price": 13500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5146280044"
+                                        "MLA3927660378"
                                     ]
                                 }
                             },
                             {
-                                "medida": "30 Cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-30-cm/up/MLAU5146287732?pdp_filters=item_id:MLA3927660894",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 50 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073267325",
                                 "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
-                                "cost_price": 0,
+                                "price": 15000,
+                                "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5146287732"
+                                        "MLA2073267325"
                                     ]
                                 }
                             },
                             {
-                                "medida": "50 cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-50-cm/up/MLAU5145970482?pdp_filters=item_id:MLA2073267325",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3927660894",
                                 "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 12000,
-                                "cost_price": 0,
+                                "price": 12500,
+                                "cost_price": 12500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5145970482"
+                                        "MLA3927660894"
                                     ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -3721,7 +3778,7 @@ const productsData = [
                 "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                         "images_list": [
                             "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
@@ -3730,33 +3787,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Argentina!!!",
-                                "link": "https://www.mercadolibre.com.ar/tabla-para-picada-mapa-argentina/up/MLAU5145322972?pdp_filters=item_id:MLA3926974000",
-                                "default": false,
+                                "medida": "Tabla Para Picada Mapa Argentina",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3926974000",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17500,
-                                "cost_price": 0,
+                                "cost_price": 17500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5145322972"
+                                        "MLA3926974000"
                                     ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -3818,7 +3869,7 @@ const productsData = [
                             {
                                 "medida": "(1 Unidad)",
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814-deck-base-macetas-madera-25-x-50-cm-_JM",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -3831,7 +3882,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2413115814"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -3849,7 +3901,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2416052694"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -3867,10 +3920,88 @@ const productsData = [
                                     "ml": [
                                         "MLA2416026574"
                                     ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2413115814"
+                                    ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm - X2 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416052694",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 31000,
+                                "cost_price": 31000,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416052694"
+                                    ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm - X3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416026574",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 55000,
+                                "cost_price": 55000,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416026574"
+                                    ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "80 X 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2813675242",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 44000,
+                                "cost_price": 44000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2813675242"
+                                    ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 40 cm",
@@ -3896,7 +4027,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3974458202"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(2 Unidad)",
@@ -3909,7 +4041,11 @@ const productsData = [
                                 "price": "",
                                 "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "(3 Unidad)",
@@ -3922,10 +4058,15 @@ const productsData = [
                                 "price": "",
                                 "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 80 cm",
@@ -3951,7 +4092,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3755092617"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -3964,7 +4106,11 @@ const productsData = [
                                 "price": "",
                                 "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -3977,10 +4123,15 @@ const productsData = [
                                 "price": "",
                                 "cost_price": 0,
                                 "legend": "",
-                                "showPrice": false
+                                "showPrice": false,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -4070,7 +4221,9 @@ const productsData = [
                         "MLA2413115814",
                         "MLA2416052694",
                         "MLA2416026574",
-                        "MLA2813675242"
+                        "MLA2813675242",
+                        "MLAU3974458202",
+                        "MLAU3755092617"
                     ]
                 }
             },
@@ -4090,7 +4243,7 @@ const productsData = [
                             {
                                 "medida": "1 Unidad",
                                 "link": "https://www.mercadolibre.com.ar/deck-base-macetas-madera-25-x-25-cm/up/MLAU3454515164?pdp_filters=item_id:MLA2399572790",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -4103,7 +4256,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3454515164"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "2 Unidades",
@@ -4121,7 +4275,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3466094368"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "3 Unidades",
@@ -4139,10 +4294,69 @@ const productsData = [
                                     "ml": [
                                         "MLAU3459333947"
                                     ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 25 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2399572790",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 8500,
+                                "cost_price": 8500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2399572790"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "25 X 25 Cm - X2 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416155670",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 18000,
+                                "cost_price": 18000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416155670"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "25 X 25 Cm - X 3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2415986866",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23500,
+                                "cost_price": 23500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2415986866"
+                                    ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 30 cm",
@@ -4167,7 +4381,8 @@ const productsData = [
                                     "ml": [
                                         "MLA1483178333"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x2)",
@@ -4185,7 +4400,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2415999608"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x3)",
@@ -4203,10 +4419,12 @@ const productsData = [
                                     "ml": [
                                         "MLA2169149306"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "40 x 40 cm",
@@ -4231,7 +4449,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2308177372"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x2)",
@@ -4249,7 +4468,8 @@ const productsData = [
                                     "ml": [
                                         "MLA2416155916"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x3)",
@@ -4267,10 +4487,12 @@ const productsData = [
                                     "ml": [
                                         "MLA2416156026"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "50 x 50 cm",
@@ -4290,7 +4512,11 @@ const productsData = [
                                 "price": 20000,
                                 "cost_price": 20000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "2 Unidades",
@@ -4303,7 +4529,11 @@ const productsData = [
                                 "price": 38000,
                                 "cost_price": 38000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "3 Unidades",
@@ -4316,10 +4546,15 @@ const productsData = [
                                 "price": 55000,
                                 "cost_price": 55000,
                                 "legend": "",
-                                "showPrice": true
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -4414,7 +4649,10 @@ const productsData = [
                         "MLA2416156026",
                         "MLA2399572790",
                         "MLA2416155670",
-                        "MLA2415986866"
+                        "MLA2415986866",
+                        "MLAU3454515164",
+                        "MLAU3466094368",
+                        "MLAU3459333947"
                     ]
                 }
             },
@@ -4593,8 +4831,29 @@ const productsData = [
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
                         ],
-                        "medidas_variants": [],
-                        "hidden": false
+                        "medidas_variants": [
+                            {
+                                "medida": "Mesa Plegable Madera Pino Redonda",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2083657243",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 50000,
+                                "cost_price": 50000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2083657243"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -5485,9 +5744,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "1 Unidad",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606-perchero-de-pie-torneado-reforzado-8-ganchos-_JM",
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799637824",
                                 "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3799637824"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606",
+                                "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -5513,31 +5791,6 @@ const productsData = [
                                         "MLA2015388606"
                                     ]
                                 }
-                            },
-                            {
-                                "medida": "2 Unidad",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 35000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
                             }
                         ],
                         "hidden": false
@@ -5644,59 +5897,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "1 Unidad",
-                                "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-reforzado-8-ganchos/up/MLAU4772440234",
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 60000,
-                                "cost_price": 20000,
+                                "cost_price": 60000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772440234"
+                                        "MLA2015388606"
                                     ]
-                                },
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 10,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            },
-                            {
-                                "medida": "2 Unidad",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 39000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 10,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -5842,7 +6059,7 @@ const productsData = [
                 "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
                         "images_list": [
@@ -5858,32 +6075,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Rustico 5 Ganchos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-5-ganchos--rustico/up/MLAU4387056305",
-                                "default": false,
+                                "medida": "Perchero 5 Ganchos - Rustico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651570004",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 12500,
+                                "price": 45000,
+                                "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4387056305"
+                                        "MLA3651570004"
                                     ]
                                 }
                             }
@@ -5996,7 +6202,7 @@ const productsData = [
                 "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
                         "images_list": [
@@ -6009,32 +6215,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "3 Ganchos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-3-ganchos--rustico/up/MLAU4386927211",
-                                "default": false,
+                                "medida": "Perchero 3 Ganchos - Rustico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569406",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 30000,
-                                "cost_price": 10500,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4386927211"
+                                        "MLA3651569406"
                                     ]
                                 }
                             }
@@ -6159,27 +6354,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "x 5",
-                                "link": "https://www.mercadolibre.com.ar/perchero-nordico-repisa-pared-x5-ganchos/up/MLAU4315193911?pdp_filters=item_id:MLA3613104286",
-                                "default": false,
+                                "medida": "X5",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3613104286",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 30000,
-                                "cost_price": 9500,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4315193911"
+                                        "MLA3613104286"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -6335,7 +6531,7 @@ const productsData = [
                             {
                                 "medida": "x 3",
                                 "link": "https://www.mercadolibre.com.ar/perchero-nordico-repisa-pared-x3-ganchos/up/MLAU4337170294?pdp_filters=item_id:MLA3613103496",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -6359,6 +6555,44 @@ const productsData = [
                                 "external_ids": {
                                     "ml": [
                                         "MLAU4337170294"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "X3",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3613103496",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3613103496"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "Perchero Pared Por 3 Gancho Doble En Pino",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508779537",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 19000,
+                                "cost_price": 19000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1508779537"
                                     ]
                                 }
                             }
@@ -6500,7 +6734,8 @@ const productsData = [
                 "external_ids": {
                     "ml": [
                         "MLA3613103496",
-                        "MLA1508779537"
+                        "MLA1508779537",
+                        "MLAU4337170294"
                     ]
                 }
             },
@@ -6511,7 +6746,7 @@ const productsData = [
                 "image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
                         "images_list": [
                             "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
@@ -6524,7 +6759,7 @@ const productsData = [
                             {
                                 "medida": "5 Ganchitos",
                                 "link": "https://www.mercadolibre.com.ar/perchero-5-ganchos--minimalista/up/MLAU4410348762?pdp_filters=item_id:MLA3651569262",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -6538,11 +6773,32 @@ const productsData = [
                                     "ml": [
                                         "MLAU4410348762"
                                     ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "Perchero 5 Ganchos - Minimalista",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569262",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23000,
+                                "cost_price": 23000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3651569262"
+                                    ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -6629,7 +6885,8 @@ const productsData = [
                 "shortId": "55",
                 "external_ids": {
                     "ml": [
-                        "MLA3651569262"
+                        "MLA3651569262",
+                        "MLAU4410348762"
                     ]
                 }
             },
@@ -6640,7 +6897,7 @@ const productsData = [
                 "image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
                         "images_list": [
                             "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
@@ -6652,27 +6909,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "6 Ganchitos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-6-ganchos--minimalista/up/MLAU4410318352?pdp_filters=item_id:MLA3651569076",
-                                "default": false,
+                                "medida": "Perchero 6 Ganchos - Minimalista",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569076",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 24000,
-                                "cost_price": 8500,
+                                "cost_price": 24000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4410318352"
+                                        "MLA3651569076"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -6978,23 +7236,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Grande",
-                                "link": "https://www.mercadolibre.com.ar/podio-de-premiacion-profesional--3-niveles/up/MLAU3923567631",
-                                "default": false,
-                                "volumeDiscounts": [],
-                                "cost_price": 35000,
-                                "price": 450000,
-                                "stock": 0,
+                                "medida": "Podio De Premiación Profesional - 3 Niveles",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3246798562",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 500000,
+                                "cost_price": 500000,
+                                "legend": "",
                                 "showPrice": true,
-                                "weight": 2.5,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3923567631"
+                                        "MLA3246798562"
                                     ]
-                                },
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "tags": [
@@ -7232,27 +7494,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "20 cm",
-                                "link": "https://www.mercadolibre.com.ar/platos-asado-madera-algarrobo-tablita-redonda-calada-20-cm/up/MLAU4328185506?pdp_filters=item_id:MLA3608096788",
-                                "default": false,
+                                "medida": "Platos Asado Madera Algarrobo Tablita Redonda Ca",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3608096788",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
-                                "cost_price": 4500,
+                                "price": 12000,
+                                "cost_price": 12000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 2,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4328185506"
+                                        "MLA3608096788"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 2
+                        "stock": 2,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -7450,25 +7713,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Mate",
-                                "link": "https://www.mercadolibre.com.ar/mate--algarrobo--criollo/up/MLAU4305469806?pdp_filters=item_id:MLA3596352192",
-                                "default": false,
+                                "medida": "Mate - Algarrobo - Criollo",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3596352192",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 15000,
-                                "cost_price": 4500,
+                                "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4305469806"
+                                        "MLA3596352192"
                                     ]
                                 }
                             }
@@ -7623,9 +7882,9 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Alto 110 cm",
-                                "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-8-ganchos-ninos/up/MLAU5114065953?pdp_filters=item_id:MLA2073891131",
-                                "default": false,
+                                "medida": "Perchero De Pie Torneado 8 Ganchos Niños",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073891131",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -7635,20 +7894,9 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5114065953"
+                                        "MLA2073891131"
                                     ]
                                 }
                             }
@@ -7803,21 +8051,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "(Combo 1)",
-                                "link": "https://www.mercadolibre.com.ar/mesa-y-2-sillas-infantil-excelente-calidad/up/MLAU4772559126",
-                                "default": false,
+                                "medida": "excelente Calidad",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1998800625",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 100000,
-                                "cost_price": 40000,
+                                "price": 140000,
+                                "cost_price": 140000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772559126"
+                                        "MLA1998800625"
                                     ]
                                 }
                             }
@@ -7975,27 +8223,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Doble",
-                                "link": "https://www.mercadolibre.com.ar/banquito-de-plaza-para-ninos-montessori/up/MLAU3378028588",
-                                "default": false,
+                                "medida": "Banquito De Plaza Para Niños Montessori",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2278051678",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 33000,
+                                "price": 45000,
+                                "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3378028588"
+                                        "MLA2278051678"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -8176,25 +8425,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Chico",
-                                "link": "https://www.mercadolibre.com.ar/silla-gervasoni-pino-natural-1-cuerpo-con-apoyabrazos-ninos/up/MLAU4284162507?pdp_filters=item_id:MLA3596352006",
-                                "default": false,
+                                "medida": "Silla Gervasoni Pino Natural 1 Cuerpo Con Apoyab",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3596352006",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 36000,
-                                "cost_price": 18000,
+                                "price": 40000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4284162507"
+                                        "MLA3596352006"
                                     ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -8398,32 +8649,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "9 Vinos",
-                                "link": "https://www.mercadolibre.com.ar/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-campo/up/MLAU3969313254",
+                                "medida": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rusti",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1786260171",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 135000,
-                                "cost_price": 27000,
+                                "cost_price": 135000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3969313254"
+                                        "MLA1786260171"
                                     ]
                                 }
                             }
@@ -9540,13 +9780,33 @@ const productsData = [
                 "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "45x45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1248080101",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1248080101"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -9601,13 +9861,52 @@ const productsData = [
                 "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "30 X 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1377475740",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 11000,
+                                "cost_price": 11000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1377475740"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "6 Unidades - 20x20",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-907849303",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 33000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA907849303"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -9661,13 +9960,33 @@ const productsData = [
                 "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "50x50 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3345915146",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3345915146"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -9800,7 +10119,7 @@ const productsData = [
                 "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                         "images_list": [
@@ -9810,14 +10129,14 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Fanales",
+                                "medida": "Fanal Madera Pino Por Tres Unidades",
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2164674452",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
+                                "price": 24500,
                                 "cost_price": 24500,
                                 "legend": "",
                                 "showPrice": true,
@@ -9871,8 +10190,7 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA2164674452",
-                        "MLA1515072551"
+                        "MLA2164674452"
                     ]
                 }
             },
@@ -9972,7 +10290,7 @@ const productsData = [
                             {
                                 "medida": "Algarrobo",
                                 "link": "https://www.mercadolibre.com.ar/mesa-mesita-auxiliar-matera-plegable/up/MLAU5168740588",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -9988,7 +10306,8 @@ const productsData = [
                                 "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5168740588"
+                                        "MLAU5168740588",
+                                        "MLA3936801982"
                                     ]
                                 }
                             }
@@ -10056,8 +10375,43 @@ const productsData = [
                                 "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5168740588"
+                                        "MLAU5168740588",
+                                        "MLA3936801982"
                                     ]
+                                }
+                            },
+                            {
+                                "medida": "Mesa Mesita Auxiliar Matera Plegable",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Mesa Mesita Auxiliar Matera Plegable",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
                                 }
                             }
                         ],
@@ -10211,7 +10565,8 @@ const productsData = [
                         "MLA3936801982",
                         "MLA2073922617",
                         "MLA3936714566",
-                        "MLA2074250953"
+                        "MLA2074250953",
+                        "MLAU5168740588"
                     ]
                 }
             },
@@ -12598,25 +12953,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
+                                "medida": "Organizador  Estante De Baño/cocina Pino",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4171037596",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 33000,
-                                "cost_price": 14000,
+                                "price": 32999,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5835370576"
+                                        "MLA4171037596"
                                     ]
                                 }
                             }
@@ -12747,34 +13098,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925618433"
+                                        "MLA4219494356"
                                     ]
-                                },
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -12915,24 +13255,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Bandeja Para Desayunos De Cama Madera Patas Pleg",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2282184587",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 20000,
-                                "cost_price": 10000,
-                                "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5834336379"
+                                        "MLA2282184587"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -12955,7 +13298,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "70"
             },
             {
                 "id": "1796989923006",
@@ -13011,24 +13355,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 60000,
-                                "cost_price": 30000,
-                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5570386362"
+                                        "MLA2201713179"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -13051,7 +13398,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "71"
             },
             {
                 "id": "1796990094746",
@@ -13106,24 +13454,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos C",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219627174",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 25000,
-                                "cost_price": 12500,
-                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 25000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925462297"
+                                        "MLA4219627174"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -13146,7 +13497,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "72"
             },
             {
                 "id": "1796990330998",
@@ -13163,7 +13515,7 @@ const productsData = [
                 ],
                 "external_ids": {
                     "ml": [
-                        "MLA2107005005"
+                        "MLA1508958407"
                     ]
                 },
                 "shippingConfig": {
@@ -13193,24 +13545,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Organizador Verdulero Frutero Canasta Pino 3 Est",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508958407",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
-                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLA2107005005"
+                                        "MLA1508958407"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -13233,7 +13588,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "73"
             },
             {
                 "id": "1796990408982",
@@ -13317,7 +13673,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "74"
             },
             {
                 "id": "1796990445275",
@@ -13411,7 +13768,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "75"
             },
             {
                 "id": "JK",
@@ -13613,7 +13971,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "76"
             },
             {
                 "id": "1796990609673",
@@ -13707,7 +14066,108 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "77"
+            },
+            {
+                "id": "1797007367935",
+                "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+                "description": "La Tarima Decoración\n\n&quot;Baranda de seguridad para cama Infantil o Adultos&quot; (Desmontable)\n\nMedidas: Alto x Largo: 35 x 110 cm. Hacemos todo tipo de medidas, no dudes en consultarnos.\n\n• La publicación corresponde a 1 baranda en su estado natural/rústico: esto significa que no se entregará enmasillada, pintada ni barnizada.\n• Nuestra baranda es súper resistente y tiene un fuerte empalme a la cama.\n• La madera se encuentra cepillada, lijada y con los bordes contorneados o redondeados para que sea suave al tacto. Está diseñada para ser utilizada inmediatamente después de recibirla en su hogar.\n• El encastre estándar mide 10cm x 3,5cm. Sin embargo, hacemos los anchos de los encastres a medida, para adaptarnos a las medidas de su cama.\n\nUtilizamos madera de pino de 1x3 pulgadas, muy resistente y duradera. No usamos clavos ni remaches, las uniones se realizan con tornillos y cola vinílica para garantizar su resistencia.\n\nSI VA A RETIRAR LA BARANDA, NO ABONE ENVÍO.\nPuede retirarla en nuestro punto de entrega ubicado a 3 cuadras de la &quot;Estación Hurlingham del tren San Martin&quot;.\n\nGarantía del vendedor: 12 meses",
+                "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "Barandas",
+                "categories": [
+                    "Barandas",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA1127872608",
+                        "MLAU219874655"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 4,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 15,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797007367935,
+                "last_modified": 1797007367935,
+                "lastPublicChangeAt": 1797007367935,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                        "images_list": [
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "mod: 02",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1127872608",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 24999,
+                                "cost_price": 24999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1127872608"
+                                    ]
+                                }
+                            }
+                        ],
+                        "description": "",
+                        "hidden": false
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1797007367935,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 13,
+                        "minutes": 42,
+                        "seconds": 47,
+                        "date": "11/12/2026",
+                        "time": "13:42:47",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria",
+                "shortId": "78"
             }
         ]
     },
@@ -13849,35 +14309,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "9 Vinos",
-                                "link": "https://www.mercadolibre.com.ar/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-campo/up/MLAU3969313254",
+                                "medida": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rusti",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1786260171",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 135000,
-                                "cost_price": 27000,
+                                "cost_price": 135000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3969313254"
+                                        "MLA1786260171"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -14558,24 +15006,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos C",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219627174",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 25000,
-                                "cost_price": 12500,
-                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 25000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925462297"
+                                        "MLA4219627174"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -14598,7 +15049,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "72"
             }
         ]
     },
@@ -14628,9 +15080,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "1 Unidad",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606-perchero-de-pie-torneado-reforzado-8-ganchos-_JM",
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799637824",
                                 "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3799637824"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606",
+                                "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -14656,32 +15127,6 @@ const productsData = [
                                         "MLA2015388606"
                                     ]
                                 },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "2 Unidad",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 35000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "weight": 3
                             }
                         ],
@@ -14789,59 +15234,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "1 Unidad",
-                                "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-reforzado-8-ganchos/up/MLAU4772440234",
+                                "medida": "Perchero De Pie Torneado Reforzado 8 Ganchos",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2015388606",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 60000,
-                                "cost_price": 20000,
+                                "cost_price": 60000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772440234"
+                                        "MLA2015388606"
                                     ]
-                                },
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 10,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
-                            },
-                            {
-                                "medida": "2 Unidad",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 39000,
-                                "cost_price": 20000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 10,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -14997,9 +15406,9 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Alto 110 cm",
-                                "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-8-ganchos-ninos/up/MLAU5114065953?pdp_filters=item_id:MLA2073891131",
-                                "default": false,
+                                "medida": "Perchero De Pie Torneado 8 Ganchos Niños",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073891131",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -15009,23 +15418,11 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5114065953"
+                                        "MLA2073891131"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -15074,7 +15471,7 @@ const productsData = [
                 "image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/percheros/Perchero 5 - Rusctio - campo decorado/1784346979215-imagen.webp",
                         "images_list": [
@@ -15090,35 +15487,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Rustico 5 Ganchos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-5-ganchos--rustico/up/MLAU4387056305",
-                                "default": false,
+                                "medida": "Perchero 5 Ganchos - Rustico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651570004",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 12500,
+                                "price": 45000,
+                                "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4387056305"
+                                        "MLA3651570004"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -15229,7 +15614,7 @@ const productsData = [
                 "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
                         "images_list": [
@@ -15242,35 +15627,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "3 Ganchos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-3-ganchos--rustico/up/MLAU4386927211",
-                                "default": false,
+                                "medida": "Perchero 3 Ganchos - Rustico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569406",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 30000,
-                                "cost_price": 10500,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4386927211"
+                                        "MLA3651569406"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -15393,28 +15766,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "x 5",
-                                "link": "https://www.mercadolibre.com.ar/perchero-nordico-repisa-pared-x5-ganchos/up/MLAU4315193911?pdp_filters=item_id:MLA3613104286",
-                                "default": false,
+                                "medida": "X5",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3613104286",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 30000,
-                                "cost_price": 9500,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4315193911"
+                                        "MLA3613104286"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -15570,7 +15943,7 @@ const productsData = [
                             {
                                 "medida": "x 3",
                                 "link": "https://www.mercadolibre.com.ar/perchero-nordico-repisa-pared-x3-ganchos/up/MLAU4337170294?pdp_filters=item_id:MLA3613103496",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -15597,6 +15970,44 @@ const productsData = [
                                     ]
                                 },
                                 "weight": 3
+                            },
+                            {
+                                "medida": "X3",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3613103496",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3613103496"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "Perchero Pared Por 3 Gancho Doble En Pino",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508779537",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 19000,
+                                "cost_price": 19000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1508779537"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -15736,7 +16147,8 @@ const productsData = [
                 "external_ids": {
                     "ml": [
                         "MLA3613103496",
-                        "MLA1508779537"
+                        "MLA1508779537",
+                        "MLAU4337170294"
                     ]
                 }
             },
@@ -15747,7 +16159,7 @@ const productsData = [
                 "image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
                         "images_list": [
                             "img/percheros/perchero-madera-tuvitos5/1784389644815-imagen.webp",
@@ -15760,7 +16172,7 @@ const productsData = [
                             {
                                 "medida": "5 Ganchitos",
                                 "link": "https://www.mercadolibre.com.ar/perchero-5-ganchos--minimalista/up/MLAU4410348762?pdp_filters=item_id:MLA3651569262",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -15775,11 +16187,32 @@ const productsData = [
                                         "MLAU4410348762"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "Perchero 5 Ganchos - Minimalista",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569262",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23000,
+                                "cost_price": 23000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3651569262"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -15866,7 +16299,8 @@ const productsData = [
                 "shortId": "55",
                 "external_ids": {
                     "ml": [
-                        "MLA3651569262"
+                        "MLA3651569262",
+                        "MLAU4410348762"
                     ]
                 }
             },
@@ -15877,7 +16311,7 @@ const productsData = [
                 "image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
                         "images_list": [
                             "img/percheros/perchero-madera-tuvitos/1784390037823-imagen.webp",
@@ -15889,28 +16323,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "6 Ganchitos",
-                                "link": "https://www.mercadolibre.com.ar/perchero-6-ganchos--minimalista/up/MLAU4410318352?pdp_filters=item_id:MLA3651569076",
-                                "default": false,
+                                "medida": "Perchero 6 Ganchos - Minimalista",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3651569076",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 24000,
-                                "cost_price": 8500,
+                                "cost_price": 24000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4410318352"
+                                        "MLA3651569076"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -18901,8 +19335,7 @@ const productsData = [
                 "shortId": "3Z",
                 "external_ids": {
                     "ml": [
-                        "MLA1241768126",
-                        "MLA1127872608"
+                        "MLA1241768126"
                     ]
                 }
             },
@@ -19104,6 +19537,106 @@ const productsData = [
                 "rubro": "carpinteria",
                 "visible": true,
                 "shortId": "40"
+            },
+            {
+                "id": "1797007367935",
+                "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+                "description": "La Tarima Decoración\n\n&quot;Baranda de seguridad para cama Infantil o Adultos&quot; (Desmontable)\n\nMedidas: Alto x Largo: 35 x 110 cm. Hacemos todo tipo de medidas, no dudes en consultarnos.\n\n• La publicación corresponde a 1 baranda en su estado natural/rústico: esto significa que no se entregará enmasillada, pintada ni barnizada.\n• Nuestra baranda es súper resistente y tiene un fuerte empalme a la cama.\n• La madera se encuentra cepillada, lijada y con los bordes contorneados o redondeados para que sea suave al tacto. Está diseñada para ser utilizada inmediatamente después de recibirla en su hogar.\n• El encastre estándar mide 10cm x 3,5cm. Sin embargo, hacemos los anchos de los encastres a medida, para adaptarnos a las medidas de su cama.\n\nUtilizamos madera de pino de 1x3 pulgadas, muy resistente y duradera. No usamos clavos ni remaches, las uniones se realizan con tornillos y cola vinílica para garantizar su resistencia.\n\nSI VA A RETIRAR LA BARANDA, NO ABONE ENVÍO.\nPuede retirarla en nuestro punto de entrega ubicado a 3 cuadras de la &quot;Estación Hurlingham del tren San Martin&quot;.\n\nGarantía del vendedor: 12 meses",
+                "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "Barandas",
+                "categories": [
+                    "Barandas",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA1127872608",
+                        "MLAU219874655"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 4,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 15,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797007367935,
+                "last_modified": 1797007367935,
+                "lastPublicChangeAt": 1797007367935,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                        "images_list": [
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
+                            "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "mod: 02",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1127872608",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 24999,
+                                "cost_price": 24999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1127872608"
+                                    ]
+                                }
+                            }
+                        ],
+                        "description": "",
+                        "hidden": false
+                    }
+                ],
+                "audit": {
+                    "created": {
+                        "timestamp": 1797007367935,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 13,
+                        "minutes": 42,
+                        "seconds": 47,
+                        "date": "11/12/2026",
+                        "time": "13:42:47",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria",
+                "shortId": "78"
             }
         ]
     },
@@ -19145,25 +19678,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 33000,
-                                "cost_price": 16500,
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-120x54/up/MLAU5309079417",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU5309079417"
-                                    ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
+                                "medida": "120 x 54 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2138418381",
                                 "default": true,
                                 "hidden": false,
-                                "weight": 3
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2138418381"
+                                    ]
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "price": 33000,
@@ -19192,28 +19727,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja-grande-vereda/up/MLAU5156448073",
+                                "medida": "Pizarra Pizarron Cartel Doble Hoja Grande Vereda",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2088113837",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 31000,
-                                "cost_price": 15500,
+                                "cost_price": 31000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5156448073"
+                                        "MLA2088113837"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -19270,28 +19800,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-doble-hoja/up/MLAU5507345905",
+                                "medida": "Pizarra Pizarron Cartel Doble Hoja",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4081617266",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 28000,
-                                "cost_price": 11500,
+                                "price": 30000,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5507345905"
+                                        "MLA4081617266"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -19350,28 +19875,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-para-colgar-95x54/up/MLAU5552344028",
+                                "medida": "120x54",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4081522126",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 25000,
-                                "cost_price": 10000,
+                                "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5552344028"
+                                        "MLA4081522126"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -19418,7 +19938,7 @@ const productsData = [
                 "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
                         "images_list": [
@@ -19427,23 +19947,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Pizzaron x3",
-                                "link": "",
-                                "default": false,
+                                "medida": "X3",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3946726502",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 23000,
-                                "cost_price": 20500,
+                                "price": 23999,
+                                "cost_price": 23999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3946726502"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -20682,7 +21202,10 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "weight": 3,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "34 x 34 x 10 cm",
@@ -20717,7 +21240,29 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "weight": 3,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Especiero Condimentero  Frascos - La Tarima",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511558959",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1511558959"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -20794,7 +21339,9 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA1511558959"
+                        "MLA1511558959",
+                        "MLAU3318838885",
+                        "MLAU4167320361"
                     ]
                 }
             },
@@ -20817,25 +21364,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
+                                "medida": "Organizador  Estante De Baño/cocina Pino",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4171037596",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 33000,
-                                "cost_price": 14000,
+                                "price": 32999,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5835370576"
+                                        "MLA4171037596"
                                     ]
                                 }
                             }
@@ -20961,35 +21504,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Único",
-                                "link": "https://www.mercadolibre.com.ar/exhibidor-organizador-3-estantes-de-madera/p/MLA2107815138?pdp_filters=item_id:MLA2124213415",
+                                "medida": "Exhibidor Organizador 3 Estantes De Madera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2124213415",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
-                                "cost_price": 30000,
+                                "price": 28000,
+                                "cost_price": 28000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLA2107815138"
+                                        "MLA2124213415"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -21077,7 +21608,7 @@ const productsData = [
                 "image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/organizadores/exhibidor-organizador-4-estantes-de-madera/1790381108412-imagenwebp.webp",
                         "images_list": [
@@ -21086,35 +21617,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Natural",
-                                "link": "https://www.mercadolibre.com.ar/exhibidor-organizador-4-estantes-de-madera/up/MLAU5177919188?pdp_filters=item_id:MLA3941252298",
-                                "default": false,
+                                "medida": "Exhibidor Organizador 4 Estantes De Madera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3941252298",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 33000,
-                                "cost_price": 23000,
+                                "price": 30000,
+                                "cost_price": 30000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5177919188"
+                                        "MLA3941252298"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -21827,28 +22346,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "60 x 45 x 30 cm",
-                                "link": "https://www.mercadolibre.com.ar/mueble-multifuncion--estilo-nordico/up/MLAU3500170200",
-                                "default": false,
+                                "medida": "Mueble Multifunción - Estilo Nórdico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2461129114",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
-                                "cost_price": 6500,
+                                "price": 72000,
+                                "cost_price": 72000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3500170200"
+                                        "MLA2461129114"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -21952,7 +22466,7 @@ const productsData = [
                 ],
                 "external_ids": {
                     "ml": [
-                        "MLA2107005005"
+                        "MLA1508958407"
                     ]
                 },
                 "shippingConfig": {
@@ -21982,24 +22496,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Organizador Verdulero Frutero Canasta Pino 3 Est",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508958407",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
-                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLA2107005005"
+                                        "MLA1508958407"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -22022,7 +22539,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "73"
             }
         ]
     },
@@ -22525,25 +23043,27 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "75 x 60 x 15 cm",
-                                "link": "https://www.mercadolibre.com.ar/repisa-biblioteca-estantes-montessori/up/MLAU4928059473",
-                                "default": false,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2036647219",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 37000,
+                                "price": 40000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4928059473"
+                                        "MLA2036647219"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -22624,7 +23144,10 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "34 x 34 x 10 cm",
@@ -22657,7 +23180,29 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Especiero Condimentero  Frascos - La Tarima",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511558959",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1511558959"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -22733,7 +23278,9 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA1511558959"
+                        "MLA1511558959",
+                        "MLAU3318838885",
+                        "MLAU4167320361"
                     ]
                 }
             },
@@ -22757,35 +23304,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Unico",
-                                "link": "https://www.mercadolibre.com.ar/repisaestante-de-pared--con-toallero--madera-de-pino/up/MLAU5148491060?pdp_filters=item_id:MLA2073887919",
-                                "default": false,
+                                "medida": "Repisa-estante De Pared  Con Toallero  Madera De",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073887919",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 25000,
-                                "cost_price": 20000,
+                                "cost_price": 25000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5148491060"
+                                        "MLA2073887919"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -23792,22 +24327,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Casita X 3",
-                                "link": "",
-                                "default": false,
+                                "medida": "X 3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3951482074",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
-                                "cost_price": 20000,
+                                "price": 37000,
+                                "cost_price": 37000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "weight": 3
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3951482074"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -23985,13 +24525,33 @@ const productsData = [
                 "image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mnsula-madera-45x45cm-para-escritorios-nrdicos/1792896610285-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "45x45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1248080101",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1248080101"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -24046,13 +24606,52 @@ const productsData = [
                 "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "30 X 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1377475740",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 11000,
+                                "cost_price": 11000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1377475740"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "6 Unidades - 20x20",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-907849303",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 33000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA907849303"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -24106,13 +24705,33 @@ const productsData = [
                 "image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp",
                         "images_list": [
                             "img/repisas-estantes/mnsula-madera-50x50cm-para-escritorios-nrdicos/1792896633807-imagenwebp.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "50x50 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3345915146",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23999,
+                                "cost_price": 23999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3345915146"
+                                    ]
+                                }
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
@@ -24781,28 +25400,34 @@ const productsData = [
                 "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
                         "images_list": [
                             "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp"
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Unida medida",
-                                "link": "",
-                                "default": false,
+                                "medida": "Cuna Fija De Madera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4000621786",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
-                                "cost_price": 50000,
+                                "price": 125000,
+                                "cost_price": 125000,
                                 "legend": "",
                                 "showPrice": true,
-                                "weight": 3
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4000621786"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -25400,28 +26025,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Mesita",
-                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-alta--economica-pino-1-cajon/up/MLAU5310445256",
-                                "default": false,
+                                "medida": "Mesa Mesita De Luz Alta  Economica Pino 1 Cajon",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2126240401",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
-                                "cost_price": 18000,
+                                "price": 32999,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5310445256"
+                                        "MLA2126240401"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -25478,28 +26098,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-alta--economica-pino-2-cajones/up/MLAU5669889579",
+                                "medida": "Mesa Mesita De Luz Alta  Economica Pino 2 Cajone",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4132591668",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 14000,
+                                "price": 32999,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5669889579"
+                                        "MLA4132591668"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26065,28 +26680,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "80 cm",
-                                "link": "https://www.mercadolibre.com.ar/banco-romano--pie-de-cama--80-cm-de-ancho/up/MLAU4772479312",
-                                "default": false,
+                                "medida": "Banco Romano - Pie De Cama - 80 Cm De Ancho",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799590602",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 60000,
-                                "cost_price": 40000,
+                                "cost_price": 60000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772479312"
+                                        "MLA3799590602"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -26194,34 +26809,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925618433"
+                                        "MLA4219494356"
                                     ]
-                                },
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -26363,24 +26967,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 60000,
-                                "cost_price": 30000,
-                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5570386362"
+                                        "MLA2201713179"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -26403,7 +27010,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "71"
             }
         ]
     },
@@ -26630,9 +27238,9 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "60 x 40 x 35 cm",
-                                "link": "https://www.mercadolibre.com.ar/banco-escalera-de-pino-3-escalones/up/MLAU3289044905",
-                                "default": false,
+                                "medida": "Banco Escalera De Pino 3 Escalones",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2174908960",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -26641,15 +27249,16 @@ const productsData = [
                                 "cost_price": 33000,
                                 "legend": "",
                                 "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3289044905"
+                                        "MLA2174908960"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -26698,28 +27307,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "30 x 30",
-                                "link": "https://www.mercadolibre.com.ar/banco-banquito-escalera-ninos-infantil/up/MLAU3294874194?pdp_filters=item_id:MLA2174447176",
-                                "default": false,
+                                "medida": "Banco Banquito Escalera Niños Infantil",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2174447176",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
-                                "cost_price": 33000,
+                                "price": 26999,
+                                "cost_price": 26999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3294874194"
+                                        "MLA2174447176"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26775,28 +27379,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/banco-banquito-escalera/up/MLAU5336395874",
+                                "medida": "Banco Banquito Escalera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4005819732",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
-                                "cost_price": 10000,
+                                "price": 26999,
+                                "cost_price": 26999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5336395874"
+                                        "MLA4005819732"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -26857,28 +27456,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Doble",
-                                "link": "https://www.mercadolibre.com.ar/banquito-de-plaza-para-ninos-montessori/up/MLAU3378028588",
-                                "default": false,
+                                "medida": "Banquito De Plaza Para Niños Montessori",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2278051678",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 33000,
+                                "price": 45000,
+                                "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3378028588"
+                                        "MLA2278051678"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -27064,24 +27663,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "(Combo 1)",
-                                "link": "https://www.mercadolibre.com.ar/mesa-y-2-sillas-infantil-excelente-calidad/up/MLAU4772559126",
-                                "default": false,
+                                "medida": "excelente Calidad",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1998800625",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 100000,
-                                "cost_price": 40000,
+                                "price": 140000,
+                                "cost_price": 140000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772559126"
+                                        "MLA1998800625"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -27134,9 +27732,9 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Alto 110 cm",
-                                "link": "https://www.mercadolibre.com.ar/perchero-de-pie-torneado-8-ganchos-ninos/up/MLAU5114065953?pdp_filters=item_id:MLA2073891131",
-                                "default": false,
+                                "medida": "Perchero De Pie Torneado 8 Ganchos Niños",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073891131",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -27146,20 +27744,9 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5114065953"
+                                        "MLA2073891131"
                                     ]
                                 }
                             }
@@ -27233,7 +27820,8 @@ const productsData = [
                                         "MLAU3618805830"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "28 Diam x 17 Alto",
@@ -27252,10 +27840,31 @@ const productsData = [
                                         "MLAU3610970883"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "Posa Torta De Madera Torneado Candy Bar 22 Diam",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1590370469",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 20000,
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1590370469"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -27297,7 +27906,9 @@ const productsData = [
                 "shortId": "42",
                 "external_ids": {
                     "ml": [
-                        "MLA1590370469"
+                        "MLA1590370469",
+                        "MLAU3618805830",
+                        "MLAU3610970883"
                     ]
                 }
             },
@@ -27697,24 +28308,26 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "75 x 60 x 15 cm",
-                                "link": "https://www.mercadolibre.com.ar/repisa-biblioteca-estantes-montessori/up/MLAU4928059473",
-                                "default": false,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2036647219",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 37000,
+                                "price": 40000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4928059473"
+                                        "MLA2036647219"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -27765,21 +28378,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Casita X 3",
-                                "link": "",
-                                "default": false,
+                                "medida": "X 3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3951482074",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
-                                "cost_price": 20000,
+                                "price": 37000,
+                                "cost_price": 37000,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3951482074"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -28354,26 +28973,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Chico",
-                                "link": "https://www.mercadolibre.com.ar/silla-gervasoni-pino-natural-1-cuerpo-con-apoyabrazos-ninos/up/MLAU4284162507?pdp_filters=item_id:MLA3596352006",
-                                "default": false,
+                                "medida": "Silla Gervasoni Pino Natural 1 Cuerpo Con Apoyab",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3596352006",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 36000,
-                                "cost_price": 18000,
+                                "price": 40000,
+                                "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4284162507"
+                                        "MLA3596352006"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -28753,27 +29373,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Doble",
-                                "link": "https://www.mercadolibre.com.ar/banquito-de-plaza-para-ninos-montessori/up/MLAU3378028588",
-                                "default": false,
+                                "medida": "Banquito De Plaza Para Niños Montessori",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2278051678",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
-                                "cost_price": 33000,
+                                "price": 45000,
+                                "cost_price": 45000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 0,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3378028588"
+                                        "MLA2278051678"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 0
+                        "stock": 0,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -28836,21 +29457,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "(Combo 1)",
-                                "link": "https://www.mercadolibre.com.ar/mesa-y-2-sillas-infantil-excelente-calidad/up/MLAU4772559126",
-                                "default": false,
+                                "medida": "excelente Calidad",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1998800625",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 100000,
-                                "cost_price": 40000,
+                                "price": 140000,
+                                "cost_price": 140000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4772559126"
+                                        "MLA1998800625"
                                     ]
                                 }
                             }
@@ -29159,8 +29780,29 @@ const productsData = [
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
                         ],
-                        "medidas_variants": [],
-                        "hidden": false
+                        "medidas_variants": [
+                            {
+                                "medida": "Mesa Plegable Madera Pino Redonda",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2083657243",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 50000,
+                                "cost_price": 50000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2083657243"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -29602,7 +30244,7 @@ const productsData = [
                             {
                                 "medida": "Algarrobo",
                                 "link": "https://www.mercadolibre.com.ar/mesa-mesita-auxiliar-matera-plegable/up/MLAU5168740588",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -29618,7 +30260,8 @@ const productsData = [
                                 "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5168740588"
+                                        "MLAU5168740588",
+                                        "MLA3936801982"
                                     ]
                                 }
                             }
@@ -29686,8 +30329,43 @@ const productsData = [
                                 "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5168740588"
+                                        "MLAU5168740588",
+                                        "MLA3936801982"
                                     ]
+                                }
+                            },
+                            {
+                                "medida": "Mesa Mesita Auxiliar Matera Plegable",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Mesa Mesita Auxiliar Matera Plegable",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3936801982",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
                                 }
                             }
                         ],
@@ -29841,7 +30519,8 @@ const productsData = [
                         "MLA3936801982",
                         "MLA2073922617",
                         "MLA3936714566",
-                        "MLA2074250953"
+                        "MLA2074250953",
+                        "MLAU5168740588"
                     ]
                 }
             },
@@ -29869,34 +30548,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+                                "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
                                 "default": true,
                                 "hidden": false,
-                                "linkLabel": "Ver en Mercado Libre",
+                                "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
+                                "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925618433"
+                                        "MLA4219494356"
                                     ]
-                                },
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 1,
-                                        "discountPercent": 15,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -30015,28 +30683,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "26 x 26 x 11 cm",
-                                "link": "https://www.mercadolibre.com.ar/porta-macetas-colgante-de-madera-eucalipto-26-x-26-cm/up/MLAU3980462508?pdp_filters=item_id:MLA1791659295",
-                                "default": false,
+                                "medida": "26 X 26 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1791659295",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
-                                "cost_price": 9000,
+                                "price": 23999,
+                                "cost_price": 23999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3980462508"
+                                        "MLA1791659295"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -30132,7 +30795,7 @@ const productsData = [
                 "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "description": "",
                         "cover_image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
                         "images_list": [
@@ -30142,14 +30805,14 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Fanales",
+                                "medida": "Fanal Madera Pino Por Tres Unidades",
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2164674452",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 20000,
+                                "price": 24500,
                                 "cost_price": 24500,
                                 "legend": "",
                                 "showPrice": true,
@@ -30205,8 +30868,7 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA2164674452",
-                        "MLA1515072551"
+                        "MLA2164674452"
                     ]
                 }
             },
@@ -30436,8 +31098,29 @@ const productsData = [
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636181-imagen.webp",
                             "img/mesas-de-madera/mesa-plegable-redonda-chica/1782606636382-imagen.webp"
                         ],
-                        "medidas_variants": [],
-                        "hidden": false
+                        "medidas_variants": [
+                            {
+                                "medida": "Mesa Plegable Madera Pino Redonda",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2083657243",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 50000,
+                                "cost_price": 50000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2083657243"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -30610,7 +31293,7 @@ const productsData = [
                             {
                                 "medida": "(1 Unidad)",
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814-deck-base-macetas-madera-25-x-50-cm-_JM",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -30624,7 +31307,8 @@ const productsData = [
                                         "MLA2413115814"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -30643,7 +31327,8 @@ const productsData = [
                                         "MLA2416052694"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -30662,10 +31347,91 @@ const productsData = [
                                         "MLA2416026574"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2413115814"
+                                    ]
+                                },
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm - X2 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416052694",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 31000,
+                                "cost_price": 31000,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416052694"
+                                    ]
+                                },
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 50 Cm - X3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416026574",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 55000,
+                                "cost_price": 55000,
+                                "legend": "",
+                                "showPrice": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416026574"
+                                    ]
+                                },
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "80 X 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2813675242",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 44000,
+                                "cost_price": 44000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2813675242"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 40 cm",
@@ -30692,7 +31458,8 @@ const productsData = [
                                         "MLAU3974458202"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(2 Unidad)",
@@ -30706,7 +31473,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "(3 Unidad)",
@@ -30720,10 +31491,15 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 80 cm",
@@ -30750,7 +31526,8 @@ const productsData = [
                                         "MLAU3755092617"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "(Combo x2)",
@@ -30764,7 +31541,11 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "(Combo x3)",
@@ -30778,10 +31559,15 @@ const productsData = [
                                 "cost_price": 0,
                                 "legend": "",
                                 "showPrice": false,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -30872,7 +31658,9 @@ const productsData = [
                         "MLA2413115814",
                         "MLA2416052694",
                         "MLA2416026574",
-                        "MLA2813675242"
+                        "MLA2813675242",
+                        "MLAU3974458202",
+                        "MLAU3755092617"
                     ]
                 }
             },
@@ -30892,7 +31680,7 @@ const productsData = [
                             {
                                 "medida": "1 Unidad",
                                 "link": "https://www.mercadolibre.com.ar/deck-base-macetas-madera-25-x-25-cm/up/MLAU3454515164?pdp_filters=item_id:MLA2399572790",
-                                "default": false,
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
@@ -30906,7 +31694,8 @@ const productsData = [
                                         "MLAU3454515164"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "2 Unidades",
@@ -30925,7 +31714,8 @@ const productsData = [
                                         "MLAU3466094368"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "3 Unidades",
@@ -30944,10 +31734,69 @@ const productsData = [
                                         "MLAU3459333947"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "25 X 25 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2399572790",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 8500,
+                                "cost_price": 8500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2399572790"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "25 X 25 Cm - X2 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2416155670",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 18000,
+                                "cost_price": 18000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2416155670"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "25 X 25 Cm - X 3 Un",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2415986866",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 23500,
+                                "cost_price": 23500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2415986866"
+                                    ]
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "30 x 30 cm",
@@ -30973,7 +31822,8 @@ const productsData = [
                                         "MLA1483178333"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x2)",
@@ -30992,7 +31842,8 @@ const productsData = [
                                         "MLA2415999608"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "30 x 30 cm (Combo x3)",
@@ -31011,10 +31862,12 @@ const productsData = [
                                         "MLA2169149306"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "40 x 40 cm",
@@ -31040,7 +31893,8 @@ const productsData = [
                                         "MLA2308177372"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x2)",
@@ -31059,7 +31913,8 @@ const productsData = [
                                         "MLA2416155916"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "40 x 40 cm (Combo x3)",
@@ -31078,10 +31933,12 @@ const productsData = [
                                         "MLA2416156026"
                                     ]
                                 },
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     },
                     {
                         "acabado_name": "50 x 50 cm",
@@ -31102,7 +31959,11 @@ const productsData = [
                                 "cost_price": 20000,
                                 "legend": "",
                                 "showPrice": true,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "2 Unidades",
@@ -31116,7 +31977,11 @@ const productsData = [
                                 "cost_price": 38000,
                                 "legend": "",
                                 "showPrice": true,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "3 Unidades",
@@ -31130,10 +31995,15 @@ const productsData = [
                                 "cost_price": 55000,
                                 "legend": "",
                                 "showPrice": true,
-                                "weight": 3
+                                "weight": 3,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -31229,7 +32099,10 @@ const productsData = [
                         "MLA2416156026",
                         "MLA2399572790",
                         "MLA2416155670",
-                        "MLA2415986866"
+                        "MLA2415986866",
+                        "MLAU3454515164",
+                        "MLAU3466094368",
+                        "MLAU3459333947"
                     ]
                 }
             },
@@ -31492,28 +32365,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "20 cm",
-                                "link": "https://www.mercadolibre.com.ar/platos-asado-madera-algarrobo-tablita-redonda-calada-20-cm/up/MLAU4328185506?pdp_filters=item_id:MLA3608096788",
-                                "default": false,
+                                "medida": "Platos Asado Madera Algarrobo Tablita Redonda Ca",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3608096788",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
-                                "cost_price": 4500,
+                                "price": 12000,
+                                "cost_price": 12000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 2,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4328185506"
+                                        "MLA3608096788"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false,
-                        "stock": 2
+                        "stock": 2,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -31711,25 +32584,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Mate",
-                                "link": "https://www.mercadolibre.com.ar/mate--algarrobo--criollo/up/MLAU4305469806?pdp_filters=item_id:MLA3596352192",
-                                "default": false,
+                                "medida": "Mate - Algarrobo - Criollo",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3596352192",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 15000,
-                                "cost_price": 4500,
+                                "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4305469806"
+                                        "MLA3596352192"
                                     ]
                                 }
                             }
@@ -31977,25 +32846,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 13000,
-                                "cost_price": 6500,
-                                "link": "https://www.mercadolibre.com.ar/caja-de-madera-organizadora-multiuso/up/MLAU5782902933",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
+                                "medida": "Caja De Madera Organizadora Multiuso",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2268632069",
                                 "default": true,
                                 "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 15500,
+                                "cost_price": 15500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5782902933"
+                                        "MLA2268632069"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "views": 0,
@@ -32037,25 +32908,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
-                                "price": 7500,
-                                "cost_price": 3750,
-                                "link": "https://www.mercadolibre.com.ar/tabla-de-madera-picada-sushi/up/MLAU5782447121",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
+                                "medida": "Tabla De Madera Picada Sushi",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2268489155",
                                 "default": true,
                                 "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 15500,
+                                "cost_price": 15500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5782447121"
+                                        "MLA2268489155"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "views": 1,
@@ -32121,7 +32994,10 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
                             },
                             {
                                 "medida": "34 x 34 x 10 cm",
@@ -32154,7 +33030,29 @@ const productsData = [
                                 "cost_price": 2500,
                                 "legend": "",
                                 "showPrice": true,
-                                "logisticaEnabled": true
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": []
+                                }
+                            },
+                            {
+                                "medida": "Especiero Condimentero  Frascos - La Tarima",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511558959",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 17500,
+                                "cost_price": 17500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1511558959"
+                                    ]
+                                }
                             }
                         ],
                         "hidden": false
@@ -32230,7 +33128,9 @@ const productsData = [
                 "visible": true,
                 "external_ids": {
                     "ml": [
-                        "MLA1511558959"
+                        "MLA1511558959",
+                        "MLAU3318838885",
+                        "MLAU4167320361"
                     ]
                 }
             },
@@ -32374,7 +33274,8 @@ const productsData = [
                                     "ml": [
                                         "MLAU3618805830"
                                     ]
-                                }
+                                },
+                                "logisticaEnabled": true
                             },
                             {
                                 "medida": "28 Diam x 17 Alto",
@@ -32392,10 +33293,31 @@ const productsData = [
                                     "ml": [
                                         "MLAU3610970883"
                                     ]
+                                },
+                                "logisticaEnabled": true
+                            },
+                            {
+                                "medida": "Posa Torta De Madera Torneado Candy Bar 22 Diam",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1590370469",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 20000,
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1590370469"
+                                    ]
                                 }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -32436,7 +33358,9 @@ const productsData = [
                 "shortId": "42",
                 "external_ids": {
                     "ml": [
-                        "MLA1590370469"
+                        "MLA1590370469",
+                        "MLAU3618805830",
+                        "MLAU3610970883"
                     ]
                 }
             },
@@ -32457,28 +33381,23 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Porta Rollo",
-                                "link": "https://www.mercadolibre.com.ar/porta-rollo-de-cocina-con-base-madera/up/MLAU5309185446?pdp_filters=item_id:MLA3995248568",
-                                "default": false,
+                                "medida": "Porta Rollo De Cocina Con Base Madera",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3995248568",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 8000,
-                                "cost_price": 8000,
+                                "price": 10000,
+                                "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5309185446"
+                                        "MLA3995248568"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -32532,88 +33451,65 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "40 cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-40-cm/up/MLAU5146280044?pdp_filters=item_id:MLA3927660378",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 40 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3927660378",
                                 "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 10000,
-                                "cost_price": 10000,
+                                "price": 13500,
+                                "cost_price": 13500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5146280044"
+                                        "MLA3927660378"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
-                                "medida": "30 Cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-30-cm/up/MLAU5146287732?pdp_filters=item_id:MLA3927660894",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 50 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2073267325",
                                 "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
-                                "cost_price": 0,
+                                "price": 15000,
+                                "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5146287732"
+                                        "MLA2073267325"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
-                                "medida": "50 cm",
-                                "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-50-cm/up/MLAU5145970482?pdp_filters=item_id:MLA2073267325",
+                                "medida": "Palo De Amasar De Madera Mango Fijo 30 Cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3927660894",
                                 "default": false,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 12000,
-                                "cost_price": 0,
+                                "price": 12500,
+                                "cost_price": 12500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5145970482"
+                                        "MLA3927660894"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -32666,7 +33562,7 @@ const productsData = [
                 "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                 "acabados_groups": [
                     {
-                        "acabado_name": "",
+                        "acabado_name": "Base",
                         "cover_image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
                         "images_list": [
                             "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
@@ -32675,34 +33571,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Argentina!!!",
-                                "link": "https://www.mercadolibre.com.ar/tabla-para-picada-mapa-argentina/up/MLAU5145322972?pdp_filters=item_id:MLA3926974000",
-                                "default": false,
+                                "medida": "Tabla Para Picada Mapa Argentina",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3926974000",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 17500,
-                                "cost_price": 0,
+                                "cost_price": 17500,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "volumeDiscounts": [
-                                    {
-                                        "minQty": 10,
-                                        "discountPercent": 25,
-                                        "shippingDiscountPercent": 0
-                                    }
-                                ],
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5145322972"
+                                        "MLA3926974000"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
-                        "hidden": false
+                        "hidden": false,
+                        "description": ""
                     }
                 ],
                 "tags": [],
@@ -32763,27 +33652,28 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "20 cm",
-                                "link": "https://www.mercadolibre.com.ar/platos-asado-madera-algarrobo-tablita-redonda-calada-20-cm/up/MLAU4328185506?pdp_filters=item_id:MLA3608096788",
-                                "default": false,
+                                "medida": "Platos Asado Madera Algarrobo Tablita Redonda Ca",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3608096788",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 9000,
-                                "cost_price": 4500,
+                                "price": 12000,
+                                "cost_price": 12000,
                                 "legend": "",
                                 "showPrice": true,
-                                "stock": 2,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4328185506"
+                                        "MLA3608096788"
                                     ]
                                 }
                             }
                         ],
                         "hidden": false,
-                        "stock": 2
+                        "stock": 2,
+                        "description": ""
                     }
                 ],
                 "tags": [
@@ -32981,25 +33871,21 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Mate",
-                                "link": "https://www.mercadolibre.com.ar/mate--algarrobo--criollo/up/MLAU4305469806?pdp_filters=item_id:MLA3596352192",
-                                "default": false,
+                                "medida": "Mate - Algarrobo - Criollo",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3596352192",
+                                "default": true,
                                 "hidden": false,
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 15000,
-                                "cost_price": 4500,
+                                "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU4305469806"
+                                        "MLA3596352192"
                                     ]
                                 }
                             }
@@ -33300,24 +34186,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Bandeja Para Desayunos De Cama Madera Patas Pleg",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2282184587",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 20000,
-                                "cost_price": 10000,
-                                "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5834336379"
+                                        "MLA2282184587"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -33340,7 +34229,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "70"
             },
             {
                 "id": "1796989923006",
@@ -33396,24 +34286,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 60000,
-                                "cost_price": 30000,
-                                "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5570386362"
+                                        "MLA2201713179"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -33436,7 +34329,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "71"
             },
             {
                 "id": "1796990094746",
@@ -33491,24 +34385,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos C",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219627174",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 25000,
-                                "cost_price": 12500,
-                                "link": "https://www.mercadolibre.com.ar/estante--repisa-vinoteca-cava-1-botellas-y-dos-copas/up/MLAU5925462297",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 25000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU5925462297"
+                                        "MLA4219627174"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -33531,7 +34428,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "72"
             },
             {
                 "id": "1796990330998",
@@ -33548,7 +34446,7 @@ const productsData = [
                 ],
                 "external_ids": {
                     "ml": [
-                        "MLA2107005005"
+                        "MLA1508958407"
                     ]
                 },
                 "shippingConfig": {
@@ -33578,24 +34476,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Estándar",
+                                "medida": "Organizador Verdulero Frutero Canasta Pino 3 Est",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508958407",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
                                 "price": 32999,
-                                "cost_price": 16500,
-                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-                                "linkLabel": "Ver en Mercado Libre",
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLA2107005005"
+                                        "MLA1508958407"
                                     ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "audit": {
@@ -33618,7 +34519,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "73"
             },
             {
                 "id": "1796990408982",
@@ -33702,7 +34604,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "74"
             },
             {
                 "id": "1796990445275",
@@ -33796,7 +34699,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "75"
             },
             {
                 "id": "JK",
@@ -33998,7 +34902,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "76"
             },
             {
                 "id": "1796990609673",
@@ -34092,7 +34997,8 @@ const productsData = [
                     },
                     "modifications": []
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "shortId": "77"
             }
         ]
     },
@@ -34424,23 +35330,27 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "Grande",
-                                "link": "https://www.mercadolibre.com.ar/podio-de-premiacion-profesional--3-niveles/up/MLAU3923567631",
-                                "default": false,
-                                "volumeDiscounts": [],
-                                "cost_price": 35000,
-                                "price": 450000,
-                                "stock": 0,
+                                "medida": "Podio De Premiación Profesional - 3 Niveles",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3246798562",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 500000,
+                                "cost_price": 500000,
+                                "legend": "",
                                 "showPrice": true,
-                                "weight": 3,
+                                "logisticaEnabled": true,
                                 "external_ids": {
                                     "ml": [
-                                        "MLAU3923567631"
+                                        "MLA3246798562"
                                     ]
-                                },
-                                "hidden": false
+                                }
                             }
-                        ]
+                        ],
+                        "description": "",
+                        "hidden": false
                     }
                 ],
                 "tags": [

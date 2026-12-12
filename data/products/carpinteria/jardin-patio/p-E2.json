@@ -14,7 +14,7 @@
         {
           "medida": "1 Unidad",
           "link": "https://www.mercadolibre.com.ar/deck-base-macetas-madera-25-x-25-cm/up/MLAU3454515164?pdp_filters=item_id:MLA2399572790",
-          "default": false,
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
@@ -27,7 +27,8 @@
             "ml": [
               "MLAU3454515164"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "2 Unidades",
@@ -45,7 +46,8 @@
             "ml": [
               "MLAU3466094368"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "3 Unidades",
@@ -63,10 +65,69 @@
             "ml": [
               "MLAU3459333947"
             ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "25 X 25 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2399572790",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 8500,
+          "cost_price": 8500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2399572790"
+            ]
+          }
+        },
+        {
+          "medida": "25 X 25 Cm - X2 Un",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2416155670",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 18000,
+          "cost_price": 18000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2416155670"
+            ]
+          }
+        },
+        {
+          "medida": "25 X 25 Cm - X 3 Un",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2415986866",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 23500,
+          "cost_price": 23500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2415986866"
+            ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     },
     {
       "acabado_name": "30 x 30 cm",
@@ -91,7 +152,8 @@
             "ml": [
               "MLA1483178333"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "30 x 30 cm (Combo x2)",
@@ -109,7 +171,8 @@
             "ml": [
               "MLA2415999608"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "30 x 30 cm (Combo x3)",
@@ -127,10 +190,12 @@
             "ml": [
               "MLA2169149306"
             ]
-          }
+          },
+          "logisticaEnabled": true
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     },
     {
       "acabado_name": "40 x 40 cm",
@@ -155,7 +220,8 @@
             "ml": [
               "MLA2308177372"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "40 x 40 cm (Combo x2)",
@@ -173,7 +239,8 @@
             "ml": [
               "MLA2416155916"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "40 x 40 cm (Combo x3)",
@@ -191,10 +258,12 @@
             "ml": [
               "MLA2416156026"
             ]
-          }
+          },
+          "logisticaEnabled": true
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     },
     {
       "acabado_name": "50 x 50 cm",
@@ -214,7 +283,11 @@
           "price": 20000,
           "cost_price": 20000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         },
         {
           "medida": "2 Unidades",
@@ -227,7 +300,11 @@
           "price": 38000,
           "cost_price": 38000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         },
         {
           "medida": "3 Unidades",
@@ -240,10 +317,15 @@
           "price": 55000,
           "cost_price": 55000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [
@@ -338,7 +420,10 @@
       "MLA2416156026",
       "MLA2399572790",
       "MLA2416155670",
-      "MLA2415986866"
+      "MLA2415986866",
+      "MLAU3454515164",
+      "MLAU3466094368",
+      "MLAU3459333947"
     ]
   }
 }

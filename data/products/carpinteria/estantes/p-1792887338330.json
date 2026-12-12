@@ -6,13 +6,52 @@
   "image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "description": "",
       "cover_image": "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp",
       "images_list": [
         "img/repisas-estantes/mensula-de-madera-la-tarima-30-x-30-cm-nordico/1792896622136-imagenwebp.webp"
       ],
-      "medidas_variants": [],
+      "medidas_variants": [
+        {
+          "medida": "30 X 30 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1377475740",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 11000,
+          "cost_price": 11000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1377475740"
+            ]
+          }
+        },
+        {
+          "medida": "6 Unidades - 20x20",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-907849303",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 33000,
+          "cost_price": 33000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA907849303"
+            ]
+          }
+        }
+      ],
       "hidden": false
     }
   ],

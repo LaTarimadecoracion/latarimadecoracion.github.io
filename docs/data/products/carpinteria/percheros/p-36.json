@@ -20,13 +20,12 @@
         {
           "medida": "x 3",
           "link": "https://www.mercadolibre.com.ar/perchero-nordico-repisa-pared-x3-ganchos/up/MLAU4337170294?pdp_filters=item_id:MLA3613103496",
-          "default": false,
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 24000,
-          "cost_price": 7500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -44,6 +43,42 @@
           "external_ids": {
             "ml": [
               "MLAU4337170294"
+            ]
+          }
+        },
+        {
+          "medida": "X3",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3613103496",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 23999,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA3613103496"
+            ]
+          }
+        },
+        {
+          "medida": "Perchero Pared Por 3 Gancho Doble En Pino",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1508779537",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 19000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1508779537"
             ]
           }
         }
@@ -190,7 +225,8 @@
   "external_ids": {
     "ml": [
       "MLA3613103496",
-      "MLA1508779537"
+      "MLA1508779537",
+      "MLAU4337170294"
     ]
   }
 }

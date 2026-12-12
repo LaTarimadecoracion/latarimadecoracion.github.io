@@ -5661,7 +5661,7 @@
   },
   {
     "id": "1796989835645",
-    "shortId": null,
+    "shortId": "70",
     "title": "Bandeja Para Desayunos De Cama Madera Patas Plegables",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5679,7 +5679,7 @@
   },
   {
     "id": "1796989923006",
-    "shortId": null,
+    "shortId": "71",
     "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5717,7 +5717,7 @@
   },
   {
     "id": "1796990094746",
-    "shortId": null,
+    "shortId": "72",
     "title": "Estante  Repisa Vinoteca Cava 1 Botellas Y Dos Copas",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5736,7 +5736,7 @@
   },
   {
     "id": "1796990330998",
-    "shortId": null,
+    "shortId": "73",
     "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5755,7 +5755,7 @@
   },
   {
     "id": "1796990408982",
-    "shortId": null,
+    "shortId": "74",
     "title": "Tabla De Asado Con 4 Platos Con Accesorios",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5773,7 +5773,7 @@
   },
   {
     "id": "1796990445275",
-    "shortId": null,
+    "shortId": "75",
     "title": "Canasto Ramillero/paragüero De Mimbre Madera",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "1796990573326",
-    "shortId": null,
+    "shortId": "76",
     "title": "Exhibidor Organizador 4 Estantes De Madera 120 De Altura",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5827,7 +5827,7 @@
   },
   {
     "id": "1796990609673",
-    "shortId": null,
+    "shortId": "77",
     "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
@@ -5842,5 +5842,23 @@
     "visible": true,
     "last_modified": 1796990609673,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990609673.json"
+  },
+  {
+    "id": "1797007367935",
+    "shortId": "78",
+    "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+    "rubro": "carpinteria",
+    "primaryCatId": "Barandas",
+    "categories": [
+      "Barandas",
+      "carpinteria-todos"
+    ],
+    "subcategoria": "",
+    "price": 24999,
+    "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1797007367935,
+    "file": "data/products/carpinteria/barandas/p-1797007367935.json"
   }
 ]

@@ -272,6 +272,7 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'partials/admin/view-bulk-edit.html',
                 'partials/admin/view-offers.html',
                 'partials/admin/view-ml-importer.html?v=3',
+                'partials/admin/view-ml-matcher.html?v=2',
                 'partials/admin/view-id-registry.html?v=2',
                 'partials/admin/view-tnube.html'
             ];

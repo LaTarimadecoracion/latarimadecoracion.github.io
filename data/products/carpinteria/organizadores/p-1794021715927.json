@@ -17,25 +17,21 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
+          "medida": "Organizador  Estante De Baño/cocina Pino",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4171037596",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 33000,
-          "cost_price": 14000,
+          "price": 32999,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5835370576"
+              "MLA4171037596"
             ]
           }
         }

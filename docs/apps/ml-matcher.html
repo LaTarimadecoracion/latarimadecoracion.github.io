@@ -271,11 +271,194 @@
             z-index: 999;
         }
         .toast.show { display: block; }
+
+        /* Pestañas de modo en la barra superior */
+        .mode-tabs { display: flex; gap: 6px; background: rgba(255,255,255,0.08); padding: 4px; border-radius: 11px; }
+        .mode-tab {
+            background: transparent;
+            color: #cbd5e1;
+            border: none;
+            padding: 6px 13px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background 0.15s, color 0.15s;
+        }
+        .mode-tab:hover { color: #fff; background: rgba(255,255,255,0.08); }
+        .mode-tab.active { background: #38bdf8; color: #0f172a; }
+
+        /* Panel 2: Gestor de Variantes y Combos */
+        .split-variants {
+            flex: 1;
+            display: none;
+            grid-template-columns: 380px 1fr;
+            gap: 14px;
+            padding: 12px 16px;
+            min-height: 0;
+        }
+        .split-variants.active { display: grid; }
+        .split.hidden { display: none; }
+
+        .var-editor-wrap {
+            flex: 1;
+            overflow-y: auto;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .var-prod-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 14px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+        }
+        .var-section-title {
+            font-size: 0.88rem;
+            font-weight: 900;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin: 0 0 8px 0;
+        }
+        .ml-var-grid { display: flex; flex-direction: column; gap: 7px; }
+        .ml-var-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 8px 11px;
+            border-radius: 10px;
+            border: 1.5px solid #fde047;
+            background: #fefce8;
+            flex-wrap: wrap;
+        }
+        .ml-var-card.covered { border-color: #86efac; background: #f0fdf4; }
+        .ml-var-info { flex: 1; min-width: 220px; }
+        .ml-var-title { font-weight: 800; font-size: 0.82rem; color: #0f172a; }
+        .ml-var-meta { font-size: 0.72rem; color: #475569; display: flex; gap: 7px; flex-wrap: wrap; margin-top: 3px; align-items: center; }
+        .ml-var-controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+        .sel-mini {
+            padding: 4px 7px;
+            border-radius: 7px;
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #0f172a;
+            max-width: 175px;
+        }
+
+        .acabado-box {
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            background: #fff;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .acabado-head {
+            background: #f1f5f9;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .acabado-name-in {
+            font-weight: 800;
+            font-size: 0.86rem;
+            padding: 5px 9px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            background: #fff;
+            min-width: 180px;
+        }
+        .var-rows { display: flex; flex-direction: column; }
+        .var-row {
+            display: grid;
+            grid-template-columns: 1.4fr 115px 1.2fr auto auto;
+            gap: 8px;
+            align-items: center;
+            padding: 8px 12px;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 0.8rem;
+        }
+        .var-row:last-child { border-bottom: none; }
+        .var-row.is-hidden { opacity: 0.55; background: #f8fafc; }
+        .var-in {
+            width: 100%;
+            padding: 6px 8px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .var-in.zero-warn { border-color: #f59e0b; background: #fffbeb; }
+        .var-ml-chips { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+        .var-ml-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #fef08a;
+            color: #854d0e;
+            border: 1px solid #fde047;
+            border-radius: 6px;
+            padding: 2px 6px;
+            font-size: 0.68rem;
+            font-weight: 800;
+        }
+        .var-ml-pill button {
+            border: none;
+            background: transparent;
+            color: #dc2626;
+            font-weight: 900;
+            cursor: pointer;
+            padding: 0;
+            line-height: 1;
+        }
+        .badge-warn { background: #fef3c7; color: #b45309; border: 1px solid #fcd34d; }
+        .badge-ok { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+        .btn-edit-pub {
+            background: #0284c7;
+            color: #fff;
+            border: none;
+            padding: 7px 14px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 0.8rem;
+            cursor: pointer;
+            box-shadow: 0 3px 10px rgba(2,132,199,0.28);
+            transition: transform 0.12s, background 0.15s;
+        }
+        .btn-edit-pub:hover { background: #0369a1; transform: translateY(-1px); }
+
+        /* Modo embebido dentro del Admin Panel: aprovechar 100% del alto y espacio */
+        body.is-embed { height: auto; min-height: 100vh; overflow-y: auto; }
+        body.is-embed .topbar { padding: 7px 12px; position: sticky; top: 0; }
+        body.is-embed .topbar h1 { display: none; }
+        body.is-embed .tip-bar { padding: 4px 12px; font-size: 0.74rem; }
+        body.is-embed .split,
+        body.is-embed .split-variants { padding: 8px 10px; gap: 10px; flex: 1; min-height: calc(100vh - 82px); }
+        body.is-embed .col { max-height: calc(100vh - 96px); }
+        body.is-embed .split-variants .col:last-child { max-height: none; overflow: visible; }
+        body.is-embed .var-editor-wrap { overflow-y: visible; }
     </style>
 </head>
 <body>
     <header class="topbar">
         <h1>🔗 Vinculador Visual: La Tarima ↔ Mercado Libre</h1>
+        <div class="mode-tabs">
+            <button type="button" class="mode-tab active" id="tab-btn-links" onclick="switchMode('links')">🔗 1. Vincular Links ML</button>
+            <button type="button" class="mode-tab" id="tab-btn-variants" onclick="switchMode('variants')">🧩 2. Variantes y Combos</button>
+        </div>
         <div class="stats">
             <span class="stat-pill" id="stat-web">Web vinculados: ...</span>
             <span class="stat-pill" id="stat-ml">ML sin asignar: ...</span>
@@ -284,12 +467,12 @@
         <button type="button" class="btn-save" id="btn-save-all" onclick="saveAllLinks()">💾 Guardar Cambios en La Tarima</button>
     </header>
 
-    <div class="tip-bar">
-        <span>💡 <b>Tocá un producto a la izquierda</b>, tildá las casillas de todas las publicaciones de ML que le correspondan (derecha) y apretá <b>Vincular seleccionados</b> (o arrastralos en bloque).</span>
+    <div class="tip-bar" id="tip-bar">
+        <span id="tip-text">💡 <b>Tocá un producto a la izquierda</b>, tildá las casillas de todas las publicaciones de ML que le correspondan (derecha) y apretá <b>Vincular seleccionados</b> (o arrastralos en bloque).</span>
         <span id="selected-indicator" style="font-weight:800; color:#0369a1;"></span>
     </div>
 
-    <main class="split">
+    <main class="split" id="panel-links">
         <!-- Columna Izquierda: La Tarima -->
         <section class="col">
             <div class="col-head">
@@ -333,6 +516,34 @@
         </section>
     </main>
 
+    <!-- Panel 2: Gestor de Variantes y Combos -->
+    <main class="split-variants" id="panel-variants">
+        <section class="col">
+            <div class="col-head">
+                <div class="col-title-row">
+                    <h2 class="col-title">🪵 Publicaciones (<span id="count-var-web">0</span>)</h2>
+                </div>
+                <input type="text" id="search-var-web" class="search-in" placeholder="Buscar producto de La Tarima..." oninput="renderVarProducts()">
+                <div class="filters" id="filters-var-web">
+                    <button type="button" class="filter-btn active" data-f="uncovered" onclick="setVarFilter('uncovered')">Links sin variante</button>
+                    <button type="button" class="filter-btn" data-f="multi" onclick="setVarFilter('multi')">Varios links (2+)</button>
+                    <button type="button" class="filter-btn" data-f="zero" onclick="setVarFilter('zero')">Precios $0</button>
+                    <button type="button" class="filter-btn" data-f="linked" onclick="setVarFilter('linked')">Con links ML</button>
+                    <button type="button" class="filter-btn" data-f="all" onclick="setVarFilter('all')">Todos</button>
+                </div>
+            </div>
+            <div class="col-list" id="list-var-web">Cargando...</div>
+        </section>
+
+        <section class="col">
+            <div class="var-editor-wrap" id="var-editor-wrap">
+                <div style="padding:3rem; text-align:center; color:#64748b; font-weight:700;">
+                    👈 Elegí un producto de La Tarima a la izquierda para organizar sus Acabados, Variantes y Combos de Mercado Libre.
+                </div>
+            </div>
+        </section>
+    </main>
+
     <div id="toast" class="toast"></div>
 
     <script>
@@ -340,12 +551,18 @@
         let mlItems = [];
         let mlById = {};
         let linksByWebId = {}; // { webId: ['MLA...', ...] }
+        let serverSupportsVariants = true;
         let dirtyIds = new Set();
+        let dirtyVariantIds = new Set();
+        let acabadosByWebId = {}; // { webId: [ { acabado_name, hidden, medidas_variants: [...] } ] }
+        let currentMode = 'links';
         let selectedWebId = null;
+        let selectedVarWebId = null;
         let checkedMlIds = new Set();
         let lastFilteredMlIds = [];
         let webFilter = 'all';
         let mlFilter = 'unassigned';
+        let varFilter = 'uncovered';
 
         function esc(s) {
             return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -380,9 +597,10 @@
             document.getElementById('stat-web').textContent = `Web vinculados: ${linkedWeb} / ${webProducts.length}`;
             document.getElementById('stat-ml').textContent = `ML sin asignar: ${unassignedMl} / ${mlItems.length}`;
             const dirtyEl = document.getElementById('stat-dirty');
-            if (dirtyIds.size > 0) {
+            const totalDirty = new Set([...dirtyIds, ...dirtyVariantIds]).size;
+            if (totalDirty > 0) {
                 dirtyEl.style.display = 'inline-block';
-                dirtyEl.textContent = `${dirtyIds.size} producto(s) con cambios sin guardar`;
+                dirtyEl.textContent = `${totalDirty} producto(s) con cambios sin guardar`;
             } else {
                 dirtyEl.style.display = 'none';
             }
@@ -693,31 +911,447 @@
 
         async function saveAllLinks() {
             const btn = document.getElementById('btn-save-all');
-            if (dirtyIds.size === 0) {
+            if (dirtyIds.size === 0 && dirtyVariantIds.size === 0) {
                 showToast('ℹ️ No hay cambios pendientes para guardar.');
                 return;
             }
             btn.disabled = true;
             btn.textContent = '⏳ Guardando...';
             try {
-                const payload = {};
-                dirtyIds.forEach(id => { payload[id] = linksByWebId[id] || []; });
-                const res = await fetch('/api/ml-matcher/save', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ linksByWebId: payload })
-                });
-                const data = await res.json();
-                if (!res.ok || !data.success) throw new Error(data.error || 'Error guardando');
-                dirtyIds.clear();
+                let updatedLinks = 0;
+                let updatedVars = 0;
+
+                if (dirtyIds.size > 0) {
+                    const payload = {};
+                    dirtyIds.forEach(id => { payload[id] = linksByWebId[id] || []; });
+                    const res = await fetch('/api/ml-matcher/save', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ linksByWebId: payload })
+                    });
+                    const data = await res.json();
+                    if (!res.ok || !data.success) throw new Error(data.error || 'Error guardando links');
+                    updatedLinks = data.updatedProducts || 0;
+                    dirtyIds.clear();
+                }
+
+                if (dirtyVariantIds.size > 0) {
+                    const vPayload = {};
+                    dirtyVariantIds.forEach(id => { vPayload[id] = acabadosByWebId[id] || []; });
+                    const resV = await fetch('/api/ml-matcher/save-variants', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ variantsByWebId: vPayload })
+                    });
+                    const dataV = await resV.json();
+                    if (!resV.ok || !dataV.success) throw new Error(dataV.error || 'Error guardando variantes (reiniciá iniciar.bat si aún no lo hiciste)');
+                    updatedVars = dataV.updatedProducts || 0;
+                    dirtyVariantIds.clear();
+                }
+
                 updateStats();
-                showToast(`🎉 ¡Guardado! ${data.updatedProducts} producto(s) actualizados.`);
+                showToast(`🎉 ¡Guardado! Links: ${updatedLinks} prod. · Variantes: ${updatedVars} prod.`);
             } catch (e) {
                 alert('❌ Error al guardar: ' + e.message);
             } finally {
                 btn.disabled = false;
                 btn.textContent = '💾 Guardar Cambios en La Tarima';
             }
+        }
+
+        // =====================================================================
+        // PANEL 2: GESTOR DE VARIANTES Y COMBOS (estilo La Tarima)
+        // =====================================================================
+        function switchMode(mode) {
+            currentMode = mode;
+            document.getElementById('tab-btn-links').classList.toggle('active', mode === 'links');
+            document.getElementById('tab-btn-variants').classList.toggle('active', mode === 'variants');
+            document.getElementById('panel-links').classList.toggle('hidden', mode !== 'links');
+            document.getElementById('panel-variants').classList.toggle('active', mode === 'variants');
+            const tip = document.getElementById('tip-text');
+            if (mode === 'variants') {
+                tip.innerHTML = '🧩 <b>Elegí un producto a la izquierda</b> para ver sus acabados y variantes igual que en La Tarima, convertir combos de ML en variantes o editar precios y visibilidad.';
+                renderVarProducts();
+                renderVarEditor();
+            } else {
+                tip.innerHTML = '💡 <b>Tocá un producto a la izquierda</b>, tildá las casillas de todas las publicaciones de ML que le correspondan (derecha) y apretá <b>Vincular seleccionados</b> (o arrastralos en bloque).';
+            }
+        }
+
+        function setVarFilter(f) {
+            varFilter = f;
+            document.querySelectorAll('#filters-var-web .filter-btn').forEach(b => b.classList.toggle('active', b.dataset.f === f));
+            renderVarProducts();
+        }
+
+        function getVariantCoverage(webId) {
+            const groups = acabadosByWebId[webId] || [];
+            const mlToVarName = {};
+            let totalVars = 0;
+            let zeroPriceVars = 0;
+            groups.forEach(g => {
+                (g.medidas_variants || []).forEach(v => {
+                    totalVars++;
+                    if (!v.hidden && (!v.price || Number(v.price) <= 0)) zeroPriceVars++;
+                    (v.mlIds || []).forEach(id => {
+                        const clean = String(id).toUpperCase();
+                        if (!mlToVarName[clean]) mlToVarName[clean] = `${g.acabado_name || 'Base'} › ${v.medida || 'Sin nombre'}`;
+                    });
+                });
+            });
+            const prodMlas = linksByWebId[webId] || [];
+            const uncoveredMlas = prodMlas.filter(id => !mlToVarName[id]);
+            return { totalVars, zeroPriceVars, mlToVarName, prodMlas, uncoveredMlas };
+        }
+
+        function selectVarWeb(webId) {
+            selectedVarWebId = webId;
+            renderVarProducts();
+            renderVarEditor();
+        }
+
+        function renderVarProducts() {
+            const q = (document.getElementById('search-var-web').value || '').toLowerCase().trim();
+            const filtered = webProducts.filter(p => {
+                const cov = getVariantCoverage(p.id);
+                if (varFilter === 'uncovered' && cov.uncoveredMlas.length === 0) return false;
+                if (varFilter === 'multi' && cov.prodMlas.length < 2) return false;
+                if (varFilter === 'zero' && cov.zeroPriceVars === 0) return false;
+                if (varFilter === 'linked' && cov.prodMlas.length === 0) return false;
+                if (q) {
+                    const hay = `${p.title} ${p.id} ${p.shortId} ${p.category} ${cov.prodMlas.join(' ')}`.toLowerCase();
+                    if (!hay.includes(q)) return false;
+                }
+                return true;
+            });
+            document.getElementById('count-var-web').textContent = filtered.length;
+            const listEl = document.getElementById('list-var-web');
+            listEl.innerHTML = filtered.map(p => {
+                const cov = getVariantCoverage(p.id);
+                const isSel = selectedVarWebId === p.id;
+                const isDirty = dirtyVariantIds.has(p.id);
+                return `
+                    <div class="web-card ${isSel ? 'selected' : ''}" onclick="selectVarWeb('${esc(p.id)}')">
+                        <div class="web-top">
+                            <img class="web-thumb" src="/${esc(p.image || 'img/logo_provisional.png')}" onerror="this.src='/img/logo_provisional.png'" alt="">
+                            <div class="web-meta">
+                                <div class="web-title">${esc(p.title)} ${isDirty ? '<span style="color:#d97706;">●</span>' : ''}</div>
+                                <div class="web-sub">
+                                    ${p.shortId ? `<span class="badge badge-short">${esc(p.shortId)}</span>` : ''}
+                                    <span class="badge badge-id">${cov.totalVars} var.</span>
+                                    ${cov.uncoveredMlas.length > 0
+                                        ? `<span class="badge badge-warn">⚠ ${cov.uncoveredMlas.length} ML sin var.</span>`
+                                        : (cov.prodMlas.length > 0 ? `<span class="badge badge-ok">✔ ${cov.prodMlas.length} ML cubiertos</span>` : '')}
+                                    ${cov.zeroPriceVars > 0 ? `<span class="badge badge-warn">$0 (${cov.zeroPriceVars})</span>` : ''}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('') || '<div style="padding:2rem; text-align:center; color:#64748b;">No hay productos con ese filtro.</div>';
+        }
+
+        function suggestVariantName(mlTitle, prodTitle) {
+            if (!mlTitle) return 'Nueva variante';
+            // Intentar rescatar lo que está entre paréntesis o indicadores de combo (X2, X3, 60cm, etc.)
+            const parens = [...mlTitle.matchAll(/\(([^)]+)\)/g)].map(m => m[1].trim());
+            const comboMatch = mlTitle.match(/(combo\s*x?\s*\d+|x\s*\d+\s*un\.?|x\d+|\d+\s*juegos?[^)]*|\d+\s*unidades)/i);
+            if (parens.length > 0 || comboMatch) {
+                const parts = [...parens];
+                if (comboMatch && !parts.some(p => p.toLowerCase().includes(comboMatch[1].toLowerCase()))) {
+                    parts.push(comboMatch[1].trim());
+                }
+                return parts.join(' - ');
+            }
+            return mlTitle.slice(0, 48);
+        }
+
+        function markVariantDirty(webId) {
+            dirtyVariantIds.add(webId);
+            updateStats();
+            renderVarProducts();
+        }
+
+        function createVariantFromMl(webId, mlaId, gIdx) {
+            if (!acabadosByWebId[webId] || acabadosByWebId[webId].length === 0) {
+                acabadosByWebId[webId] = [{ acabado_name: 'Natural', hidden: false, medidas_variants: [] }];
+                gIdx = 0;
+            }
+            const grp = acabadosByWebId[webId][gIdx] || acabadosByWebId[webId][0];
+            const m = mlById[mlaId];
+            const p = webProducts.find(x => x.id === webId);
+            const suggested = suggestVariantName(m ? m.title : mlaId, p ? p.title : '');
+            const mlPrice = m && Number(m.price) > 0 ? Number(m.price) : '';
+            grp.medidas_variants.push({
+                medida: suggested,
+                price: mlPrice,
+                showPrice: !!mlPrice,
+                hidden: false,
+                default: grp.medidas_variants.length === 0,
+                link: `https://articulo.mercadolibre.com.ar/${mlaId.replace(/^MLA/, 'MLA-')}`,
+                mlIds: [mlaId]
+            });
+            markVariantDirty(webId);
+            renderVarEditor();
+            showToast(`➕ Variante "${suggested}" creada en ${grp.acabado_name}`);
+        }
+
+        function attachMlToExistingVar(webId, mlaId, targetKey) {
+            if (!targetKey) return;
+            const [gIdx, vIdx] = targetKey.split(':').map(Number);
+            const v = acabadosByWebId[webId]?.[gIdx]?.medidas_variants?.[vIdx];
+            if (!v) return;
+            if (!Array.isArray(v.mlIds)) v.mlIds = [];
+            if (!v.mlIds.includes(mlaId)) v.mlIds.push(mlaId);
+            if (!v.link) v.link = `https://articulo.mercadolibre.com.ar/${mlaId.replace(/^MLA/, 'MLA-')}`;
+            markVariantDirty(webId);
+            renderVarEditor();
+            showToast(`🔗 ${mlaId} asociado a "${v.medida}"`);
+        }
+
+        function detachMlFromVar(webId, gIdx, vIdx, mlaId) {
+            const v = acabadosByWebId[webId]?.[gIdx]?.medidas_variants?.[vIdx];
+            if (!v) return;
+            v.mlIds = (v.mlIds || []).filter(x => x !== mlaId);
+            markVariantDirty(webId);
+            renderVarEditor();
+        }
+
+        function releaseMlFromProduct(webId, mlaId) {
+            if (!webId || !mlaId) return;
+            // 1. Quitar del producto (queda liberado en la Pestaña 1 como "Sin asignar")
+            if (Array.isArray(linksByWebId[webId])) {
+                linksByWebId[webId] = linksByWebId[webId].filter(x => x !== mlaId);
+                dirtyIds.add(webId);
+            }
+            // 2. Si también estaba dentro de alguna variante de este producto, quitarlo de ahí
+            let touchedVar = false;
+            (acabadosByWebId[webId] || []).forEach(g => (g.medidas_variants || []).forEach(v => {
+                if (Array.isArray(v.mlIds) && v.mlIds.includes(mlaId)) {
+                    v.mlIds = v.mlIds.filter(x => x !== mlaId);
+                    touchedVar = true;
+                }
+            }));
+            if (touchedVar) dirtyVariantIds.add(webId);
+
+            renderWeb();
+            renderMl();
+            renderVarProducts();
+            renderVarEditor();
+            updateStats();
+            showToast(`🔓 ${mlaId} liberado (volvió a "Sin asignar" en Pestaña 1)`);
+        }
+
+        function addAcabado(webId) {
+            const name = prompt('Nombre del nuevo acabado / grupo (ej: Natural, Barnizado, Blanca, 60 cm):', 'Natural');
+            if (!name || !name.trim()) return;
+            if (!acabadosByWebId[webId]) acabadosByWebId[webId] = [];
+            acabadosByWebId[webId].push({ acabado_name: name.trim(), hidden: false, medidas_variants: [] });
+            markVariantDirty(webId);
+            renderVarEditor();
+        }
+
+        function removeAcabado(webId, gIdx) {
+            const grp = acabadosByWebId[webId]?.[gIdx];
+            if (!grp) return;
+            if (!confirm(`¿Eliminar el acabado "${grp.acabado_name}" y sus ${(grp.medidas_variants||[]).length} variante(s)?`)) return;
+            acabadosByWebId[webId].splice(gIdx, 1);
+            markVariantDirty(webId);
+            renderVarEditor();
+        }
+
+        function addManualVariant(webId, gIdx) {
+            const grp = acabadosByWebId[webId]?.[gIdx];
+            if (!grp) return;
+            grp.medidas_variants.push({
+                medida: 'Nueva medida / combo',
+                price: '',
+                showPrice: true,
+                hidden: false,
+                default: false,
+                link: '',
+                mlIds: []
+            });
+            markVariantDirty(webId);
+            renderVarEditor();
+        }
+
+        function removeVariant(webId, gIdx, vIdx) {
+            const grp = acabadosByWebId[webId]?.[gIdx];
+            if (!grp) return;
+            grp.medidas_variants.splice(vIdx, 1);
+            markVariantDirty(webId);
+            renderVarEditor();
+        }
+
+        function updateAcabadoName(webId, gIdx, val) {
+            const grp = acabadosByWebId[webId]?.[gIdx];
+            if (!grp) return;
+            grp.acabado_name = val;
+            markVariantDirty(webId);
+        }
+
+        function updateVarField(webId, gIdx, vIdx, field, val) {
+            const v = acabadosByWebId[webId]?.[gIdx]?.medidas_variants?.[vIdx];
+            if (!v) return;
+            if (field === 'price') {
+                v.price = val === '' ? '' : Number(val);
+                v.showPrice = typeof v.price === 'number' && v.price > 0;
+            } else if (field === 'hidden') {
+                v.hidden = !val; // checkbox es "Visible"
+            } else {
+                v[field] = val;
+            }
+            markVariantDirty(webId);
+            if (field === 'hidden') renderVarEditor();
+        }
+
+        function openProductEditor(prodId, shortId) {
+            if (!prodId) return;
+            if (window.parent && window.parent !== window) {
+                window.parent.postMessage({ action: 'openProductEditor', productId: String(prodId) }, '*');
+                return;
+            }
+            window.open(`/?view=admin&tab=catalog&editProd=${encodeURIComponent(prodId)}`, '_blank');
+        }
+
+        function renderVarEditor() {
+            const wrap = document.getElementById('var-editor-wrap');
+            if (!serverSupportsVariants) {
+                wrap.innerHTML = `<div style="padding:2rem; background:#fffbeb; border:2px solid #f59e0b; border-radius:12px; color:#92400e; font-weight:700; line-height:1.5;">
+                    ⚠️ <b>Falta reiniciar el servidor local (<code>iniciar.bat</code>)</b><br><br>
+                    El servidor que está corriendo en <code>localhost:7000</code> todavía es la versión anterior y no está enviando tus variantes actuales (por eso figuran todos con <code>0 var.</code>).<br><br>
+                    👉 Cerrá la ventana negra de <b>iniciar.bat</b>, volvela a abrir y apretá <b>F5</b> acá. Ahí van a aparecer todas tus variantes reales de La Tarima.
+                </div>`;
+                return;
+            }
+            const p = webProducts.find(x => x.id === selectedVarWebId);
+            if (!p) {
+                wrap.innerHTML = `<div style="padding:3rem; text-align:center; color:#64748b; font-weight:700;">👈 Elegí un producto de La Tarima a la izquierda para organizar sus Acabados, Variantes y Combos de Mercado Libre.</div>`;
+                return;
+            }
+            const groups = acabadosByWebId[p.id] || [];
+            const cov = getVariantCoverage(p.id);
+
+            // Lista plana de variantes existentes para el desplegable "Asignar a existente"
+            const existingOptions = [];
+            groups.forEach((g, gi) => (g.medidas_variants || []).forEach((v, vi) => {
+                existingOptions.push(`<option value="${gi}:${vi}">${esc(g.acabado_name)} › ${esc(v.medida || 'Sin nombre')}</option>`);
+            }));
+            const acabadoOptions = groups.length > 0
+                ? groups.map((g, gi) => `<option value="${gi}">${esc(g.acabado_name)}</option>`).join('')
+                : '<option value="0">Natural</option>';
+
+            const mlCardsHtml = cov.prodMlas.length > 0
+                ? cov.prodMlas.map(mlaId => {
+                    const m = mlById[mlaId];
+                    const coveredBy = cov.mlToVarName[mlaId];
+                    const mlUrl = `https://articulo.mercadolibre.com.ar/${mlaId.replace(/^MLA/, 'MLA-')}`;
+                    const isFree = m && (m.shipping || '').toLowerCase().includes('gratis');
+                    const selId = `sel-acab-${mlaId}`;
+                    return `
+                        <div class="ml-var-card ${coveredBy ? 'covered' : ''}">
+                            <div class="ml-var-info">
+                                <div class="ml-var-title">${esc(m ? m.title : 'Publicación ML (fuera del Excel activo)')}</div>
+                                <div class="ml-var-meta">
+                                    <span class="badge badge-ml">${esc(mlaId)}</span>
+                                    ${m && m.price ? `<span class="badge badge-price">ML: $${Number(m.price).toLocaleString('es-AR')}</span>` : ''}
+                                    ${isFree ? '<span class="badge badge-free">Envío Gratis ML</span>' : ''}
+                                    ${coveredBy
+                                        ? `<span class="badge badge-ok">✔ En variante: ${esc(coveredBy)}</span>`
+                                        : `<span class="badge badge-warn">⚠ Sin variante en La Tarima</span>`}
+                                    <a href="${mlUrl}" target="_blank" style="color:#0284c7; font-weight:800; text-decoration:none;">↗ Ver ML</a>
+                                </div>
+                            </div>
+                            <div class="ml-var-controls">
+                                ${groups.length > 1 ? `<select id="${selId}" class="sel-mini" title="Acabado destino">${acabadoOptions}</select>` : ''}
+                                <button type="button" class="btn-mini primary" onclick="createVariantFromMl('${esc(p.id)}','${esc(mlaId)}', ${groups.length > 1 ? `Number(document.getElementById('${selId}').value)` : '0'})">➕ Crear variante</button>
+                                ${existingOptions.length > 0 ? `
+                                    <select class="sel-mini" onchange="attachMlToExistingVar('${esc(p.id)}','${esc(mlaId)}', this.value); this.value='';">
+                                        <option value="">Asignar a existente...</option>
+                                        ${existingOptions.join('')}
+                                    </select>
+                                ` : ''}
+                                <button type="button" class="btn-mini" style="color:#dc2626; border-color:#fecaca; background:#fef2f2;" title="Quitar de este producto y liberar el link" onclick="releaseMlFromProduct('${esc(p.id)}','${esc(mlaId)}')">🔓 Quitar link</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('')
+                : '<div style="padding:10px; color:#64748b; font-size:0.8rem; background:#f8fafc; border-radius:8px;">Este producto no tiene links MLA vinculados todavía.</div>';
+
+            const acabadosHtml = groups.length > 0
+                ? groups.map((g, gi) => {
+                    const rows = (g.medidas_variants || []).map((v, vi) => {
+                        const isZero = !v.price || Number(v.price) <= 0;
+                        const mlPills = (v.mlIds || []).map(id => `
+                            <span class="var-ml-pill">${esc(id)} <button type="button" title="Quitar de esta variante" onclick="detachMlFromVar('${esc(p.id)}',${gi},${vi},'${esc(id)}')">&times;</button></span>
+                        `).join('') || '<span style="font-size:0.7rem; color:#94a3b8;">Sin link ML</span>';
+                        return `
+                            <div class="var-row ${v.hidden ? 'is-hidden' : ''}">
+                                <input type="text" class="var-in" value="${esc(v.medida || '')}" placeholder="Medida o combo..." onchange="updateVarField('${esc(p.id)}',${gi},${vi},'medida',this.value)">
+                                <input type="number" class="var-in ${isZero ? 'zero-warn' : ''}" value="${v.price === '' ? '' : esc(v.price)}" placeholder="Precio $" onchange="updateVarField('${esc(p.id)}',${gi},${vi},'price',this.value)">
+                                <div class="var-ml-chips">${mlPills}</div>
+                                <label style="display:flex; align-items:center; gap:4px; font-size:0.74rem; font-weight:700; color:#475569; cursor:pointer;" title="Mostrar u ocultar variante en la web">
+                                    <input type="checkbox" ${!v.hidden ? 'checked' : ''} onchange="updateVarField('${esc(p.id)}',${gi},${vi},'hidden',this.checked)"> Visible
+                                </label>
+                                <button type="button" class="chip-remove" title="Eliminar variante" onclick="removeVariant('${esc(p.id)}',${gi},${vi})">&times;</button>
+                            </div>
+                        `;
+                    }).join('') || '<div style="padding:10px 12px; color:#94a3b8; font-size:0.78rem;">Este acabado no tiene variantes. Usá "+ Agregar variante" o "➕ Crear variante" desde un link ML arriba.</div>';
+
+                    return `
+                        <div class="acabado-box">
+                            <div class="acabado-head">
+                                <div style="display:flex; align-items:center; gap:8px;">
+                                    <span style="font-size:0.75rem; font-weight:800; color:#64748b;">Acabado:</span>
+                                    <input type="text" class="acabado-name-in" value="${esc(g.acabado_name || '')}" onchange="updateAcabadoName('${esc(p.id)}',${gi},this.value)">
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button type="button" class="btn-mini primary" onclick="addManualVariant('${esc(p.id)}',${gi})">+ Agregar variante</button>
+                                    <button type="button" class="btn-mini" style="color:#dc2626; border-color:#fecaca;" onclick="removeAcabado('${esc(p.id)}',${gi})">🗑 Acabado</button>
+                                </div>
+                            </div>
+                            <div class="var-rows">${rows}</div>
+                        </div>
+                    `;
+                }).join('')
+                : '<div style="padding:14px; color:#64748b; background:#f8fafc; border-radius:10px; font-size:0.82rem;">Este producto todavía no tiene acabados ni variantes. Tocá <b>+ Nuevo Acabado</b> o apretá <b>➕ Crear variante</b> en cualquier link de Mercado Libre arriba.</div>';
+
+            wrap.innerHTML = `
+                <div class="var-prod-banner">
+                    <div style="display:flex; align-items:center; gap:12px;">
+                        <img class="web-thumb" src="/${esc(p.image || 'img/logo_provisional.png')}" onerror="this.src='/img/logo_provisional.png'" alt="">
+                        <div>
+                            <div style="font-weight:900; font-size:1rem; color:#0f172a;">${esc(p.title)}</div>
+                            <div class="web-sub">
+                                <span class="badge badge-id">ID: ${esc(p.id)}</span>
+                                ${p.shortId ? `<span class="badge badge-short">Short: ${esc(p.shortId)}</span>` : ''}
+                                <span>${esc(p.category)}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                        <button type="button" class="btn-edit-pub" onclick="openProductEditor('${esc(p.id)}', '${esc(p.shortId || '')}')">✏️ Editar publicación</button>
+                        <button type="button" class="btn-save" style="padding:7px 14px; font-size:0.8rem;" onclick="saveAllLinks()">💾 Guardar cambios</button>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="var-section-title">
+                        <span>🛒 Links de Mercado Libre de este producto (${cov.prodMlas.length})</span>
+                        <span style="font-size:0.74rem; color:#64748b; font-weight:700;">${cov.uncoveredMlas.length} sin variante asignada</span>
+                    </h3>
+                    <div class="ml-var-grid">${mlCardsHtml}</div>
+                </div>
+
+                <div>
+                    <h3 class="var-section-title">
+                        <span>🪵 Acabados y Variantes en La Tarima (${cov.totalVars})</span>
+                        <button type="button" class="btn-mini primary" onclick="addAcabado('${esc(p.id)}')">+ Nuevo Acabado</button>
+                    </h3>
+                    ${acabadosHtml}
+                </div>
+            `;
         }
 
         async function init() {
@@ -728,6 +1362,7 @@
                 return;
             }
             webProducts = data.webProducts || [];
+            serverSupportsVariants = webProducts.length === 0 || webProducts.some(p => Array.isArray(p.acabados_groups));
             const hiddenSet = getHiddenMlIds();
             mlItems = (data.mlItems || []).filter(m => !hiddenSet.has(String(m.item_id || '').toUpperCase()));
             mlById = {};
@@ -735,12 +1370,17 @@
             webProducts.forEach(p => {
                 // Solo mostrar MLA... (los MLAU... se conservan automáticamente en el servidor)
                 linksByWebId[p.id] = (p.mlIds || []).filter(x => /^MLA\d+$/i.test(x));
+                acabadosByWebId[p.id] = JSON.parse(JSON.stringify(p.acabados_groups || []));
             });
             renderWeb();
             renderMl();
+            renderVarProducts();
             updateStats();
         }
 
+        if (new URLSearchParams(window.location.search).get('embed') === '1') {
+            document.body.classList.add('is-embed');
+        }
         init();
     </script>
 </body>

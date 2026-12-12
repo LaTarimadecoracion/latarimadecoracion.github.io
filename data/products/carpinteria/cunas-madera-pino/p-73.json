@@ -5,27 +5,34 @@
   "image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "cover_image": "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp",
       "images_list": [
         "img/cunas/Eco-fija-100x50cm-Modelo-unico/1783750807676-imagen.webp"
       ],
       "medidas_variants": [
         {
-          "medida": "Unida medida",
-          "link": "",
-          "default": false,
+          "medida": "Cuna Fija De Madera",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4000621786",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 75000,
-          "cost_price": 50000,
+          "price": 125000,
+          "cost_price": 125000,
           "legend": "",
-          "showPrice": true
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA4000621786"
+            ]
+          }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [

@@ -14,85 +14,65 @@
       ],
       "medidas_variants": [
         {
-          "medida": "40 cm",
-          "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-40-cm/up/MLAU5146280044?pdp_filters=item_id:MLA3927660378",
+          "medida": "Palo De Amasar De Madera Mango Fijo 40 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3927660378",
           "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 10000,
-          "cost_price": 10000,
+          "price": 13500,
+          "cost_price": 13500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "volumeDiscounts": [
-            {
-              "minQty": 10,
-              "discountPercent": 25,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU5146280044"
+              "MLA3927660378"
             ]
           }
         },
         {
-          "medida": "30 Cm",
-          "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-30-cm/up/MLAU5146287732?pdp_filters=item_id:MLA3927660894",
+          "medida": "Palo De Amasar De Madera Mango Fijo 50 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2073267325",
           "default": false,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 9000,
-          "cost_price": 0,
+          "price": 15000,
+          "cost_price": 15000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "volumeDiscounts": [
-            {
-              "minQty": 10,
-              "discountPercent": 25,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU5146287732"
+              "MLA2073267325"
             ]
           }
         },
         {
-          "medida": "50 cm",
-          "link": "https://www.mercadolibre.com.ar/palo-de-amasar-de-madera-mango-fijo-50-cm/up/MLAU5145970482?pdp_filters=item_id:MLA2073267325",
+          "medida": "Palo De Amasar De Madera Mango Fijo 30 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3927660894",
           "default": false,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 12000,
-          "cost_price": 0,
+          "price": 12500,
+          "cost_price": 12500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "volumeDiscounts": [
-            {
-              "minQty": 10,
-              "discountPercent": 25,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU5145970482"
+              "MLA3927660894"
             ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [],

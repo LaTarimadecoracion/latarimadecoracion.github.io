@@ -5,7 +5,7 @@
   "image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "cover_image": "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
       "images_list": [
         "img/hogar/tabla-para-picada-mapa-argentina-regalos/1788917343556-imagen.webp",
@@ -14,33 +14,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Argentina!!!",
-          "link": "https://www.mercadolibre.com.ar/tabla-para-picada-mapa-argentina/up/MLAU5145322972?pdp_filters=item_id:MLA3926974000",
-          "default": false,
+          "medida": "Tabla Para Picada Mapa Argentina",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3926974000",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 17500,
-          "cost_price": 0,
+          "cost_price": 17500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "volumeDiscounts": [
-            {
-              "minQty": 10,
-              "discountPercent": 25,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU5145322972"
+              "MLA3926974000"
             ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [],

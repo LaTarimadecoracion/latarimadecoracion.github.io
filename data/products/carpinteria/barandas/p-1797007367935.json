@@ -1,0 +1,100 @@
+{
+  "id": "1797007367935",
+  "title": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+  "description": "La Tarima Decoración\n\n&quot;Baranda de seguridad para cama Infantil o Adultos&quot; (Desmontable)\n\nMedidas: Alto x Largo: 35 x 110 cm. Hacemos todo tipo de medidas, no dudes en consultarnos.\n\n• La publicación corresponde a 1 baranda en su estado natural/rústico: esto significa que no se entregará enmasillada, pintada ni barnizada.\n• Nuestra baranda es súper resistente y tiene un fuerte empalme a la cama.\n• La madera se encuentra cepillada, lijada y con los bordes contorneados o redondeados para que sea suave al tacto. Está diseñada para ser utilizada inmediatamente después de recibirla en su hogar.\n• El encastre estándar mide 10cm x 3,5cm. Sin embargo, hacemos los anchos de los encastres a medida, para adaptarnos a las medidas de su cama.\n\nUtilizamos madera de pino de 1x3 pulgadas, muy resistente y duradera. No usamos clavos ni remaches, las uniones se realizan con tornillos y cola vinílica para garantizar su resistencia.\n\nSI VA A RETIRAR LA BARANDA, NO ABONE ENVÍO.\nPuede retirarla en nuestro punto de entrega ubicado a 3 cuadras de la &quot;Estación Hurlingham del tren San Martin&quot;.\n\nGarantía del vendedor: 12 meses",
+  "image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "Barandas",
+  "categories": [
+    "Barandas",
+    "carpinteria-todos"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA1127872608",
+      "MLAU219874655"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 4,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "discountPercent": 15,
+  "quantityDiscounts": [
+    {
+      "minUnits": 1,
+      "discountPercent": 15,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1797007367935,
+  "last_modified": 1797007367935,
+  "lastPublicChangeAt": 1797007367935,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+      "images_list": [
+        "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007366789-1-imagen.webp",
+        "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367033-2-imagen.webp",
+        "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367305-3-imagen.webp",
+        "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367554-4-imagen.webp",
+        "img/baranda-de-seguridad-para-cama-infantil-mod-02/1797007367762-5-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "mod: 02",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1127872608",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 24999,
+          "cost_price": 24999,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1127872608"
+            ]
+          }
+        }
+      ],
+      "description": "",
+      "hidden": false
+    }
+  ],
+  "audit": {
+    "created": {
+      "timestamp": 1797007367935,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 13,
+      "minutes": 42,
+      "seconds": 47,
+      "date": "11/12/2026",
+      "time": "13:42:47",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
+  "rubro": "carpinteria",
+  "shortId": "78"
+}

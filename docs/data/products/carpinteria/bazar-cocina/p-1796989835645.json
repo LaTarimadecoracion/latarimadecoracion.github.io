@@ -51,24 +51,28 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
+          "medida": "Bandeja Para Desayunos De Cama Madera Patas Pleg",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2282184587",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
           "price": 20000,
-          "link": "https://www.mercadolibre.com.ar/bandeja-para-desayunos-de-cama-madera-patas-plegables/up/MLAU5834336379",
-          "linkLabel": "Ver en Mercado Libre",
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5834336379"
+              "MLA2282184587"
             ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "70"
 }

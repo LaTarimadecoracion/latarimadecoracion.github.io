@@ -6,7 +6,7 @@
   "image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "description": "",
       "cover_image": "img/pizarras-carteles/pizarra-pizarron-para-colgar-x3/1793479535513-imagenwebp.webp",
       "images_list": [
@@ -15,23 +15,22 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Pizzaron x3",
-          "link": "",
-          "default": false,
+          "medida": "X3",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3946726502",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 23000,
-          "cost_price": 20500,
+          "price": 23999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
-          "weight": 3
+          "external_ids": {
+            "ml": [
+              "MLA3946726502"
+            ]
+          }
         }
       ],
       "hidden": false

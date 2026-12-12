@@ -22,34 +22,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+          "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 32999,
-          "cost_price": 16500,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5925618433"
+              "MLA4219494356"
             ]
-          },
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ]
+          }
         }
       ],
       "hidden": false

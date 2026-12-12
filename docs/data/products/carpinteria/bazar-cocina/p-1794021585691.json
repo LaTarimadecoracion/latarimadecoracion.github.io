@@ -23,24 +23,26 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "price": 7500,
-          "cost_price": 3750,
-          "link": "https://www.mercadolibre.com.ar/tabla-de-madera-picada-sushi/up/MLAU5782447121",
-          "linkLabel": "Ver en Mercado Libre",
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
+          "medida": "Tabla De Madera Picada Sushi",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2268489155",
           "default": true,
           "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 15500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5782447121"
+              "MLA2268489155"
             ]
           }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
   "views": 1,

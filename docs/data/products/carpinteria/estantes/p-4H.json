@@ -16,24 +16,25 @@
       "medidas_variants": [
         {
           "medida": "75 x 60 x 15 cm",
-          "link": "https://www.mercadolibre.com.ar/repisa-biblioteca-estantes-montessori/up/MLAU4928059473",
-          "default": false,
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2036647219",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 37000,
-          "cost_price": 10000,
+          "price": 40000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
             "ml": [
-              "MLAU4928059473"
+              "MLA2036647219"
             ]
-          }
+          },
+          "logisticaEnabled": true
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [],

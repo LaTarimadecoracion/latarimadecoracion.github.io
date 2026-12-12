@@ -15,20 +15,20 @@
         {
           "medida": "(1 Unidad)",
           "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814-deck-base-macetas-madera-25-x-50-cm-_JM",
-          "default": false,
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2413115814"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "(Combo x2)",
@@ -39,14 +39,14 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416052694"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "(Combo x3)",
@@ -57,17 +57,90 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
             "ml": [
               "MLA2416026574"
             ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "25 X 50 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2413115814",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 17500,
+          "legend": "",
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2413115814"
+            ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "25 X 50 Cm - X2 Un",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2416052694",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 31000,
+          "legend": "",
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2416052694"
+            ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "25 X 50 Cm - X3 Un",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2416026574",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 55000,
+          "legend": "",
+          "showPrice": true,
+          "external_ids": {
+            "ml": [
+              "MLA2416026574"
+            ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "80 X 30 Cm",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2813675242",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 44000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA2813675242"
+            ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     },
     {
       "acabado_name": "30 x 40 cm",
@@ -86,14 +159,14 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3974458202"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "(2 Unidad)",
@@ -104,9 +177,12 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         },
         {
           "medida": "(3 Unidad)",
@@ -117,12 +193,16 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     },
     {
       "acabado_name": "30 x 80 cm",
@@ -141,14 +221,14 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
             "ml": [
               "MLAU3755092617"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "(Combo x2)",
@@ -159,9 +239,12 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         },
         {
           "medida": "(Combo x3)",
@@ -172,12 +255,16 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
-          "cost_price": 0,
           "legend": "",
-          "showPrice": false
+          "showPrice": false,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": []
+          }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [
@@ -267,7 +354,9 @@
       "MLA2413115814",
       "MLA2416052694",
       "MLA2416026574",
-      "MLA2813675242"
+      "MLA2813675242",
+      "MLAU3974458202",
+      "MLAU3755092617"
     ]
   }
 }

@@ -6,7 +6,7 @@
   "image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "description": "",
       "cover_image": "img/jardn-decks/fanal-madera-pino-por-tres-unidades/1793480381833-imagenwebp.webp",
       "images_list": [
@@ -16,15 +16,14 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Fanales",
+          "medida": "Fanal Madera Pino Por Tres Unidades",
           "link": "https://articulo.mercadolibre.com.ar/MLA-2164674452",
-          "default": false,
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 20000,
-          "cost_price": 24500,
+          "price": 24500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -82,8 +81,7 @@
   "rubro": "carpinteria",
   "external_ids": {
     "ml": [
-      "MLA2164674452",
-      "MLA1515072551"
+      "MLA2164674452"
     ]
   }
 }

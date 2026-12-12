@@ -17,25 +17,20 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/organizador--estante-de-banococina-pino/up/MLAU5835370576",
+          "medida": "Organizador  Estante De Baño/cocina Pino",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4171037596",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 33000,
-          "cost_price": 14000,
+          "price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5835370576"
+              "MLA4171037596"
             ]
           }
         }
@@ -64,69 +59,6 @@
   "quantityDiscounts": [],
   "createdAt": 1794021715927,
   "last_modified": 1796788817888,
-  "audit": {
-    "created": {
-      "timestamp": 1794021715927,
-      "day": 7,
-      "month": 11,
-      "year": 2026,
-      "hours": 0,
-      "minutes": 21,
-      "seconds": 55,
-      "date": "07/11/2026",
-      "time": "00:21:55",
-      "user": {
-        "nombre": "Registro previo",
-        "email": "",
-        "role": ""
-      },
-      "source": "Histórico"
-    },
-    "modifications": [
-      {
-        "timestamp": 1796788817888,
-        "day": 9,
-        "month": 12,
-        "year": 2026,
-        "hours": 1,
-        "minutes": 0,
-        "seconds": 17,
-        "date": "09/12/2026",
-        "time": "01:00:17",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Editor de Producto",
-        "changes": [
-          "Categorías",
-          "Fotos / Imágenes"
-        ]
-      },
-      {
-        "timestamp": 1796788785637,
-        "day": 9,
-        "month": 12,
-        "year": 2026,
-        "hours": 0,
-        "minutes": 59,
-        "seconds": 45,
-        "date": "09/12/2026",
-        "time": "00:59:45",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Editor de Producto",
-        "changes": [
-          "Categorías",
-          "Fotos / Imágenes"
-        ]
-      }
-    ]
-  },
   "lastPublicChangeAt": 1796788817888,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Organizadores",

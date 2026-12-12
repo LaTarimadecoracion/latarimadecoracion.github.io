@@ -22,34 +22,22 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pino/up/MLAU5925618433",
+          "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 32999,
-          "cost_price": 16500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5925618433"
+              "MLA4219494356"
             ]
-          },
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ]
+          }
         }
       ],
       "hidden": false
@@ -80,51 +68,6 @@
   ],
   "createdAt": 1796788368243,
   "last_modified": 1796790155087,
-  "audit": {
-    "created": {
-      "timestamp": 1796788368243,
-      "day": 9,
-      "month": 12,
-      "year": 2026,
-      "hours": 0,
-      "minutes": 52,
-      "seconds": 48,
-      "date": "09/12/2026",
-      "time": "00:52:48",
-      "user": {
-        "nombre": "Yonatan Orellana",
-        "email": "yonatanorellana1990@gmail.com",
-        "role": "superadmin"
-      },
-      "source": "Importador ML"
-    },
-    "modifications": [
-      {
-        "timestamp": 1796790155087,
-        "day": 9,
-        "month": 12,
-        "year": 2026,
-        "hours": 1,
-        "minutes": 22,
-        "seconds": 35,
-        "date": "09/12/2026",
-        "time": "01:22:35",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Editor de Producto",
-        "changes": [
-          "Categorías",
-          "Acabados",
-          "Envío",
-          "Medios de pago",
-          "Descuentos por cantidad"
-        ]
-      }
-    ]
-  },
   "lastPublicChangeAt": 1796790155087,
   "lastPublicChangeType": "oferta",
   "primaryCatId": "camas-madera-pino",

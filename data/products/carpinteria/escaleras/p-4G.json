@@ -16,28 +16,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "30 x 30",
-          "link": "https://www.mercadolibre.com.ar/banco-banquito-escalera-ninos-infantil/up/MLAU3294874194?pdp_filters=item_id:MLA2174447176",
-          "default": false,
+          "medida": "Banco Banquito Escalera Niños Infantil",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2174447176",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
-          "cost_price": 33000,
+          "price": 26999,
+          "cost_price": 26999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU3294874194"
+              "MLA2174447176"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

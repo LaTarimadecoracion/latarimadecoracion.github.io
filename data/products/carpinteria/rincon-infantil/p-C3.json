@@ -14,25 +14,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Chico",
-          "link": "https://www.mercadolibre.com.ar/silla-gervasoni-pino-natural-1-cuerpo-con-apoyabrazos-ninos/up/MLAU4284162507?pdp_filters=item_id:MLA3596352006",
-          "default": false,
+          "medida": "Silla Gervasoni Pino Natural 1 Cuerpo Con Apoyab",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3596352006",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 36000,
-          "cost_price": 18000,
+          "price": 40000,
+          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU4284162507"
+              "MLA3596352006"
             ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [

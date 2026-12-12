@@ -18,28 +18,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
-          "link": "https://www.mercadolibre.com.ar/pizarra-pizarron-cartel-para-colgar-95x54/up/MLAU5552344028",
+          "medida": "120x54",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-4081522126",
           "default": true,
           "hidden": false,
-          "linkLabel": "Ver en Mercado Libre",
+          "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
-          "cost_price": 10000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5552344028"
+              "MLA4081522126"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

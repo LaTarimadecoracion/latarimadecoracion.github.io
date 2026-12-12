@@ -6,7 +6,7 @@
   "image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
   "acabados_groups": [
     {
-      "acabado_name": "",
+      "acabado_name": "Base",
       "description": "",
       "cover_image": "img/percheros/Perchero 3 - Rustico/1784347711326-imagen.webp",
       "images_list": [
@@ -19,32 +19,20 @@
       ],
       "medidas_variants": [
         {
-          "medida": "3 Ganchos",
-          "link": "https://www.mercadolibre.com.ar/perchero-3-ganchos--rustico/up/MLAU4386927211",
-          "default": false,
+          "medida": "Perchero 3 Ganchos - Rustico",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3651569406",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 30000,
-          "cost_price": 10500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU4386927211"
+              "MLA3651569406"
             ]
           }
         }

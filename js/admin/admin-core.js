@@ -71,6 +71,7 @@ const ADMIN_MASTER_AREAS = {
             { key: 'bulk-edit', label: 'Editor Masivo', icon: 'table_chart' },
             { key: 'offers', label: 'Ofertas & Combos', icon: 'local_offer' },
             { key: 'ml-importer', label: 'Importar ML', icon: 'storefront' },
+            { key: 'ml-matcher', label: 'Vincular ML', icon: 'link' },
             { key: 'id-registry', label: 'Base de IDs', icon: 'fingerprint' },
             { key: 'tnube', label: 'Tiendanube', icon: 'cloud_upload' }
         ]
@@ -120,6 +121,7 @@ const ADMIN_TAB_TO_MASTER = {
     'bulk-edit': 'catalog',
     offers: 'catalog',
     'ml-importer': 'catalog',
+    'ml-matcher': 'catalog',
     'id-registry': 'catalog',
     tnube: 'catalog',
     cortes: 'workshop',
@@ -196,6 +198,18 @@ window.switchAdminTab = async function(targetTab) {
     }
 
     renderAdminUX();
+
+    // Si vino un ?editProd=ID en la URL (ej: desde el botón "Editar publicación" del Vinculador ML)
+    try {
+        const params = new URLSearchParams(window.location.search);
+        const editProdId = params.get('editProd');
+        if (editProdId && typeof window.openProductEditorById === 'function') {
+            params.delete('editProd');
+            const newQs = params.toString();
+            window.history.replaceState({}, '', window.location.pathname + (newQs ? '?' + newQs : ''));
+            setTimeout(() => window.openProductEditorById(editProdId), 250);
+        }
+    } catch (_) {}
 };
 
 
@@ -680,6 +694,7 @@ function renderAdminUX() {
         'bulk-edit': { title: 'Editor Masivo de Precios & Productos', icon: 'table_chart' },
         offers: { title: 'Ofertas & Combos', icon: 'local_offer' },
         'ml-importer': { title: 'Importador de Mercado Libre', icon: 'storefront' },
+        'ml-matcher': { title: 'Vinculador Visual ML & Variantes', icon: 'link' },
         'id-registry': { title: 'Base de IDs Multi-Plataforma', icon: 'fingerprint' },
         tnube: { title: 'Exportador Tiendanube', icon: 'cloud_upload' },
         cortes: { title: 'Cortes de Madera & Precios', icon: 'carpenter' },
@@ -704,6 +719,7 @@ function renderAdminUX() {
             settings: 'admin-settings-view',
             catalog: 'admin-catalog-view',
             'ml-importer': 'admin-ml-importer-view',
+            'ml-matcher': 'admin-ml-matcher-view',
             'id-registry': 'admin-id-registry-view',
             'tnube': 'admin-tnube-view',
             'bulk-edit': 'admin-bulk-edit-view',
@@ -783,6 +799,10 @@ function renderAdminUX() {
             if (typeof window.initIdRegistryAdmin === 'function') {
                 window.initIdRegistryAdmin();
             }
+        } else if (currentAdminTab === 'ml-matcher') {
+            if (typeof window.initMlMatcherAdmin === 'function') {
+                window.initMlMatcherAdmin();
+            }
         } else if (currentAdminTab === 'tnube' && window.AdminTnubeModule) {
             window.AdminTnubeModule.init();
         } else if (currentAdminTab === 'notifications') {
@@ -856,6 +876,12 @@ function renderAdminUX() {
             }
             return;
         }
+        if (e.data && e.data.action === 'openProductEditor' && e.data.productId) {
+            if (typeof window.openProductEditorById === 'function') {
+                window.openProductEditorById(e.data.productId);
+            }
+            return;
+        }
         if (e.data && e.data.action === 'scrollOrdersToTop') {
             const adminMain = document.querySelector('.admin-main');
             const ordersSection = document.getElementById('admin-orders-view');
@@ -868,4 +894,87 @@ function renderAdminUX() {
             }
         }
     });
+
+    window.initMlMatcherAdmin = function(forceReload) {
+        let viewEl = document.getElementById('admin-ml-matcher-view');
+        if (!viewEl) {
+            const mainContainer = document.getElementById('admin-main-container');
+            if (mainContainer) {
+                const tpl = document.createElement('div');
+                tpl.innerHTML = `
+                    <div id="admin-ml-matcher-view" class="admin-section-view" style="display: block; padding: 0;">
+                        <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 8px;">
+                            <button type="button" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.35rem 0.75rem; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 4px;" onclick="window.reloadMlMatcherIframe && window.reloadMlMatcherIframe()">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">refresh</span>
+                                <span>Recargar datos</span>
+                            </button>
+                            <a href="/apps/ml-matcher.html" target="_blank" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.35rem 0.75rem; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 4px; text-decoration: none;">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">open_in_new</span>
+                                <span>Pantalla completa</span>
+                            </a>
+                        </div>
+                        <div id="admin-ml-matcher-local-warning" style="display: none; padding: 1.4rem; background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 12px; color: #92400e; font-size: 0.9rem; line-height: 1.5;">
+                            <strong>⚠️ Herramienta de uso local:</strong> el Vinculador Visual ML lee el Excel local y guarda directo en <code>products-data.js</code> a través de <code>iniciar.bat</code>. Abrí el panel desde <code>http://localhost:7000</code> para usarlo.
+                        </div>
+                        <div id="admin-ml-matcher-frame-wrap" style="border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; background: #f1f5f9;">
+                            <iframe id="admin-ml-matcher-iframe"
+                                    title="Vinculador Visual La Tarima - Mercado Libre"
+                                    style="width: 100%; height: calc(100vh - 115px); min-height: 820px; border: none; display: block; background: #f1f5f9;"></iframe>
+                        </div>
+                    </div>
+                `;
+                viewEl = tpl.firstElementChild;
+                mainContainer.appendChild(viewEl);
+            }
+        }
+        if (viewEl) viewEl.style.display = 'block';
+
+        const iframe = document.getElementById('admin-ml-matcher-iframe');
+        const wrap = document.getElementById('admin-ml-matcher-frame-wrap');
+        const warn = document.getElementById('admin-ml-matcher-local-warning');
+        if (!iframe || !wrap) return;
+
+        const host = window.location.hostname || '';
+        const isLocal = host === 'localhost' || host === '127.0.0.1' || host.startsWith('192.168.') || host.startsWith('10.');
+        if (!isLocal) {
+            wrap.style.display = 'none';
+            if (warn) warn.style.display = 'block';
+            return;
+        }
+        if (warn) warn.style.display = 'none';
+        wrap.style.display = 'block';
+        if (forceReload || !iframe.getAttribute('src')) {
+            iframe.setAttribute('src', '/apps/ml-matcher.html?embed=1&t=' + Date.now());
+        }
+    };
+
+    window.reloadMlMatcherIframe = function() {
+        window.initMlMatcherAdmin(true);
+    };
+
+    window.openProductEditorById = async function(productId) {
+        if (!productId) return;
+        if (typeof window.ensureAdminAreaLoaded === 'function') {
+            await window.ensureAdminAreaLoaded('catalog');
+        }
+        const cats = window.sessionProducts || (typeof productsData !== 'undefined' ? productsData : []);
+        const targetId = String(productId).trim();
+        let foundCatIdx = -1;
+        let foundProd = null;
+        for (let i = 0; i < cats.length; i++) {
+            const prods = cats[i] && Array.isArray(cats[i].products) ? cats[i].products : [];
+            const match = prods.find(p => p && String(p.id).trim() === targetId);
+            if (match) {
+                foundCatIdx = i;
+                foundProd = match;
+                break;
+            }
+        }
+        if (foundProd && typeof window.openProductForm === 'function') {
+            window.openProductForm(foundCatIdx, foundProd);
+        } else if (typeof window.showToast === 'function') {
+            window.showToast('No se encontró el producto para editar (ID: ' + targetId + ')');
+        }
+    };
+
 

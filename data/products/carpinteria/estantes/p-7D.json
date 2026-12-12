@@ -16,21 +16,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Casita X 3",
-          "link": "",
-          "default": false,
+          "medida": "X 3 Un",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3951482074",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 20000,
-          "cost_price": 20000,
+          "price": 37000,
+          "cost_price": 37000,
           "legend": "",
           "showPrice": true,
-          "logisticaEnabled": true
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA3951482074"
+            ]
+          }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [],

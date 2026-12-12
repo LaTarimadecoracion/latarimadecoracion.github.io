@@ -16,32 +16,20 @@
       ],
       "medidas_variants": [
         {
-          "medida": "9 Vinos",
-          "link": "https://www.mercadolibre.com.ar/vinoteca-cava-bodega-madera-mueble-9-vinos-rustica-campo/up/MLAU3969313254",
+          "medida": "Vinoteca Cava Bodega Madera Mueble 9 Vinos Rusti",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1786260171",
           "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 135000,
-          "cost_price": 27000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
-          "volumeDiscounts": [
-            {
-              "minQty": 1,
-              "discountPercent": 15,
-              "shippingDiscountPercent": 0
-            }
-          ],
           "external_ids": {
             "ml": [
-              "MLAU3969313254"
+              "MLA1786260171"
             ]
           }
         }

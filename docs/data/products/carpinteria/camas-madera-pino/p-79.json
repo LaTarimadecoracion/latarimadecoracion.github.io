@@ -12,27 +12,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "80 cm",
-          "link": "https://www.mercadolibre.com.ar/banco-romano--pie-de-cama--80-cm-de-ancho/up/MLAU4772479312",
-          "default": false,
+          "medida": "Banco Romano - Pie De Cama - 80 Cm De Ancho",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3799590602",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
-          "cost_price": 40000,
           "legend": "",
           "showPrice": true,
-          "stock": 0,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU4772479312"
+              "MLA3799590602"
             ]
           }
         }
       ],
       "hidden": false,
-      "stock": 0
+      "stock": 0,
+      "description": ""
     }
   ],
   "tags": [

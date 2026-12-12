@@ -16,21 +16,20 @@
       ],
       "medidas_variants": [
         {
-          "medida": "(Combo 1)",
-          "link": "https://www.mercadolibre.com.ar/mesa-y-2-sillas-infantil-excelente-calidad/up/MLAU4772559126",
-          "default": false,
+          "medida": "excelente Calidad",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1998800625",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 100000,
-          "cost_price": 40000,
+          "price": 140000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU4772559126"
+              "MLA1998800625"
             ]
           }
         }

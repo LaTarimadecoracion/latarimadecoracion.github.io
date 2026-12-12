@@ -1089,6 +1089,17 @@
                     }
                 ]
             };
+            // Generar shortId único de La Tarima por defecto también desde el Importador ML
+            (function assignImporterShortId(prod) {
+                const used = new Set();
+                (window.sessionProducts || []).forEach(c => (c.products || []).forEach(p => {
+                    if (p && p.shortId) used.add(String(p.shortId).trim().toUpperCase());
+                }));
+                let seq = 140;
+                let cand = seq.toString(36).toUpperCase();
+                while (used.has(cand)) { seq++; cand = seq.toString(36).toUpperCase(); }
+                prod.shortId = cand;
+            })(newProd);
             if (window.ProductAudit && typeof window.ProductAudit.stampCreated === 'function') {
                 window.ProductAudit.stampCreated(newProd, 'Importador ML', newProd.createdAt);
             }

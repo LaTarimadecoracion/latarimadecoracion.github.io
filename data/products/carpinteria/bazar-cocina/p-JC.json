@@ -15,28 +15,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Porta Rollo",
-          "link": "https://www.mercadolibre.com.ar/porta-rollo-de-cocina-con-base-madera/up/MLAU5309185446?pdp_filters=item_id:MLA3995248568",
-          "default": false,
+          "medida": "Porta Rollo De Cocina Con Base Madera",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3995248568",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 8000,
-          "cost_price": 8000,
+          "price": 10000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU5309185446"
+              "MLA3995248568"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

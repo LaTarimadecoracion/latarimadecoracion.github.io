@@ -1,5 +1,22 @@
 [
   {
+    "id": "log_1797007367935_mrws",
+    "timestamp": 1797007367935,
+    "date": "11/12/2026",
+    "time": "13:42:47",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Baranda De Seguridad Para Cama Infantil (mod: 02)",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1796990609673_99rj",
     "timestamp": 1796990609673,
     "date": "11/12/2026",

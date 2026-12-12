@@ -52,24 +52,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Estándar",
+          "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
           "price": 60000,
-          "cost_price": 30000,
-          "link": "https://www.mercadolibre.com.ar/canasta-cesta-organizador-de-mimbre-con-tapa/up/MLAU5570386362",
-          "linkLabel": "Ver en Mercado Libre",
+          "cost_price": 60000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU5570386362"
+              "MLA2201713179"
             ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
+          }
         }
-      ]
+      ],
+      "description": "",
+      "hidden": false
     }
   ],
   "audit": {
@@ -92,5 +95,6 @@
     },
     "modifications": []
   },
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "shortId": "71"
 }

@@ -1,0 +1,24 @@
+<!-- partials/admin/view-ml-matcher.html -->
+<!-- VINCULADOR VISUAL LA TARIMA <-> MERCADO LIBRE + GESTOR DE VARIANTES Y COMBOS -->
+<div id="admin-ml-matcher-view" class="admin-section-view" style="display: none; padding: 0;">
+    <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 8px;">
+        <button type="button" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.35rem 0.75rem; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 4px;" onclick="window.reloadMlMatcherIframe && window.reloadMlMatcherIframe()">
+            <span class="material-symbols-outlined" style="font-size: 16px;">refresh</span>
+            <span>Recargar datos</span>
+        </button>
+        <a href="/apps/ml-matcher.html" target="_blank" class="btn-outline" style="width: auto; max-width: none; white-space: nowrap; padding: 0.35rem 0.75rem; font-size: 0.76rem; display: inline-flex; align-items: center; gap: 4px; text-decoration: none;">
+            <span class="material-symbols-outlined" style="font-size: 16px;">open_in_new</span>
+            <span>Pantalla completa</span>
+        </a>
+    </div>
+
+    <div id="admin-ml-matcher-local-warning" style="display: none; padding: 1.4rem; background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 12px; color: #92400e; font-size: 0.9rem; line-height: 1.5;">
+        <strong>⚠️ Herramienta de uso local:</strong> el Vinculador Visual ML lee el Excel local y guarda directo en <code>products-data.js</code> a través de <code>iniciar.bat</code>. Abrí el panel desde <code>http://localhost:7000</code> para usarlo.
+    </div>
+
+    <div id="admin-ml-matcher-frame-wrap" style="border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; background: #f1f5f9;">
+        <iframe id="admin-ml-matcher-iframe"
+                title="Vinculador Visual La Tarima - Mercado Libre"
+                style="width: 100%; height: calc(100vh - 115px); min-height: 820px; border: none; display: block; background: #f1f5f9;"></iframe>
+    </div>
+</div>

@@ -13,27 +13,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "Doble",
-          "link": "https://www.mercadolibre.com.ar/banquito-de-plaza-para-ninos-montessori/up/MLAU3378028588",
-          "default": false,
+          "medida": "Banquito De Plaza Para Niños Montessori",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2278051678",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 35000,
-          "cost_price": 33000,
+          "price": 45000,
           "legend": "",
           "showPrice": true,
-          "stock": 0,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU3378028588"
+              "MLA2278051678"
             ]
           }
         }
       ],
       "hidden": false,
-      "stock": 0
+      "stock": 0,
+      "description": ""
     }
   ],
   "tags": [

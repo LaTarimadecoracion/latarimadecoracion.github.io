@@ -447,6 +447,85 @@ function scheduleAutoBuild(reason = 'change') {
     }, 800);
 }
 
+// Helper global: garantiza que todo producto de La Tarima tenga un shortId único (prioridad ID WEB)
+function ensureUniqueShortIdForProduct(product) {
+    if (!product || !product.id) return;
+    const pid = String(product.id).trim();
+    const indexPath = path.join(ROOT_DIR, 'data', 'catalog-index.json');
+    const used = new Set();
+    let existingForSelf = '';
+
+    if (fs.existsSync(indexPath)) {
+        try {
+            const list = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+            if (Array.isArray(list)) {
+                list.forEach(item => {
+                    if (!item || !item.shortId) return;
+                    const s = String(item.shortId).trim().toUpperCase();
+                    if (String(item.id).trim() === pid) existingForSelf = s;
+                    else if (s) used.add(s);
+                });
+            }
+        } catch (_) {}
+    }
+
+    const incoming = product.shortId ? String(product.shortId).trim().toUpperCase() : '';
+    if (incoming && /^[A-Z0-9]{1,6}$/.test(incoming) && !used.has(incoming)) {
+        product.shortId = incoming;
+        return;
+    }
+    if (existingForSelf && /^[A-Z0-9]{1,6}$/.test(existingForSelf) && !used.has(existingForSelf)) {
+        product.shortId = existingForSelf;
+        return;
+    }
+
+    let seq = 140;
+    let candidate = seq.toString(36).toUpperCase();
+    while (used.has(candidate)) {
+        seq++;
+        candidate = seq.toString(36).toUpperCase();
+    }
+    product.shortId = candidate;
+}
+
+function ensureUniqueShortIdsInCatalog(productsArray) {
+    if (!Array.isArray(productsArray)) return;
+    const used = new Set();
+    const assigned = new Map();
+    productsArray.forEach(cat => {
+        if (!cat || !Array.isArray(cat.products)) return;
+        cat.products.forEach(p => {
+            if (!p || !p.id) return;
+            const pid = String(p.id).trim();
+            if (assigned.has(pid)) return;
+            const s = p.shortId ? String(p.shortId).trim().toUpperCase() : '';
+            if (s && /^[A-Z0-9]{1,6}$/.test(s) && !used.has(s)) {
+                used.add(s);
+                assigned.set(pid, s);
+            } else {
+                assigned.set(pid, null);
+            }
+        });
+    });
+    let seq = 140;
+    const nextShort = () => {
+        let c = seq.toString(36).toUpperCase();
+        while (used.has(c)) { seq++; c = seq.toString(36).toUpperCase(); }
+        used.add(c);
+        seq++;
+        return c;
+    };
+    productsArray.forEach(cat => {
+        if (!cat || !Array.isArray(cat.products)) return;
+        cat.products.forEach(p => {
+            if (!p || !p.id) return;
+            const pid = String(p.id).trim();
+            if (!assigned.get(pid)) assigned.set(pid, nextShort());
+            p.shortId = assigned.get(pid);
+        });
+    });
+}
+
 // API Endpoint para guardar un producto individual de forma desacoplada
 app.post('/api/save-product-single', (req, res) => {
     try {
@@ -456,6 +535,8 @@ app.post('/api/save-product-single', (req, res) => {
         }
 
         const pid = String(product.id).trim();
+        // Garantizar shortId único por defecto (venga de formulario manual o Importador ML)
+        ensureUniqueShortIdForProduct(product);
         // Auto-hidratar IDs externos desde links (ML / TN) sin pisar IDs manuales
         idRegistryLib.hydrateProductExternalIds(product);
 
@@ -921,7 +1002,8 @@ app.post('/api/save-products', (req, res) => {
             return res.status(400).json({ success: false, message: 'El payload debe ser un array.' });
         }
 
-        // Auto-hidratar external_ids en todas las categorías antes de guardar
+        // Garantizar shortId único + auto-hidratar external_ids en todas las categorías antes de guardar
+        ensureUniqueShortIdsInCatalog(productsArray);
         productsArray.forEach(cat => {
             if (cat && Array.isArray(cat.products)) {
                 cat.products.forEach(p => idRegistryLib.hydrateProductExternalIds(p));
@@ -1731,6 +1813,30 @@ app.get('/api/ml-matcher/data', (req, res) => {
                 }));
                 if (minPrice === Infinity && Number(p.price) > 0) minPrice = Number(p.price);
 
+                const acabados = (Array.isArray(p.acabados_groups) ? p.acabados_groups : []).map(g => ({
+                    acabado_name: g.acabado_name || g.name || 'Base',
+                    hidden: !!g.hidden,
+                    medidas_variants: (Array.isArray(g.medidas_variants) ? g.medidas_variants : []).map(v => {
+                        const vMlas = (v.external_ids && Array.isArray(v.external_ids.ml))
+                            ? v.external_ids.ml.map(x => String(x || '').trim().toUpperCase()).filter(Boolean)
+                            : [];
+                        // También detectar MLA dentro de v.link si external_ids.ml está vacío
+                        if (vMlas.length === 0 && typeof v.link === 'string') {
+                            const mLink = v.link.match(/MLA-?(\d+)/i);
+                            if (mLink) vMlas.push('MLA' + mLink[1]);
+                        }
+                        return {
+                            medida: v.medida || v.label || v.name || '',
+                            price: (v.price === '' || v.price === null || v.price === undefined) ? '' : Number(v.price),
+                            showPrice: v.showPrice !== false,
+                            hidden: !!v.hidden,
+                            default: !!v.default,
+                            link: v.link || '',
+                            mlIds: [...new Set(vMlas)]
+                        };
+                    })
+                }));
+
                 seen.set(String(p.id), {
                     id: String(p.id),
                     shortId: p.shortId || '',
@@ -1738,7 +1844,8 @@ app.get('/api/ml-matcher/data', (req, res) => {
                     category: p.primaryCatId || catLabel,
                     image: typeof p.image === 'string' ? p.image : (Array.isArray(p.image) ? p.image[0] : 'img/logo_provisional.png'),
                     price: minPrice === Infinity ? 0 : minPrice,
-                    mlIds: [...mlIds]
+                    mlIds: [...mlIds],
+                    acabados_groups: acabados
                 });
             });
         });
@@ -1865,6 +1972,130 @@ app.post('/api/ml-matcher/delete-ml', (req, res) => {
         res.json({ success: true, removedCount, remaining: filtered.length });
     } catch (e) {
         console.error('❌ Error en /api/ml-matcher/delete-ml:', e);
+        res.status(500).json({ success: false, error: e.message });
+    }
+});
+
+app.post('/api/ml-matcher/save-variants', async (req, res) => {
+    try {
+        const variantsByWebId = (req.body && req.body.variantsByWebId) || {};
+        const prodJsPath = path.join(ROOT_DIR, 'js', 'data', 'products-data.js');
+        const rawJs = fs.readFileSync(prodJsPath, 'utf8');
+        const cats = (new Function(rawJs + '; return productsData;'))();
+
+        const mergeAcabados = (existingGroups, incomingGroups, productCover) => {
+            const oldGroups = Array.isArray(existingGroups) ? existingGroups : [];
+            const defaultCover = (oldGroups[0] && oldGroups[0].cover_image) || productCover || 'img/logo_provisional.png';
+            const defaultImages = (oldGroups[0] && Array.isArray(oldGroups[0].images_list) && oldGroups[0].images_list.length)
+                ? [...oldGroups[0].images_list]
+                : [defaultCover];
+
+            return (Array.isArray(incomingGroups) ? incomingGroups : []).map((incG, gIdx) => {
+                const matchOldG = oldGroups.find(og => (og.acabado_name || og.name || '') === incG.acabado_name) || oldGroups[gIdx] || {};
+                const oldVars = Array.isArray(matchOldG.medidas_variants) ? matchOldG.medidas_variants : [];
+
+                const mergedVars = (Array.isArray(incG.medidas_variants) ? incG.medidas_variants : []).map((incV, vIdx) => {
+                    const cleanMlas = Array.isArray(incV.mlIds)
+                        ? [...new Set(incV.mlIds.map(x => String(x || '').trim().toUpperCase()).filter(Boolean))]
+                        : [];
+                    const primaryMla = cleanMlas.find(x => /^MLA\d+$/i.test(x)) || '';
+                    const matchOldV = oldVars.find(ov => (ov.medida || ov.label || '') === incV.medida)
+                        || (primaryMla ? oldVars.find(ov => ov.external_ids && Array.isArray(ov.external_ids.ml) && ov.external_ids.ml.includes(primaryMla)) : null)
+                        || {};
+
+                    const priceVal = (incV.price === '' || incV.price === null || incV.price === undefined)
+                        ? ''
+                        : (Number(incV.price) || 0);
+                    const linkVal = incV.link
+                        || matchOldV.link
+                        || (primaryMla ? `https://articulo.mercadolibre.com.ar/${primaryMla.replace(/^MLA/, 'MLA-')}` : '');
+
+                    return {
+                        ...matchOldV,
+                        medida: String(incV.medida || '').trim() || 'Estándar',
+                        link: linkVal,
+                        default: !!incV.default || (gIdx === 0 && vIdx === 0 && !incG.medidas_variants.some(x => x.default)),
+                        hidden: !!incV.hidden,
+                        linkLabel: matchOldV.linkLabel || '',
+                        iconType: matchOldV.iconType || 'local_shipping',
+                        highlight: !!matchOldV.highlight,
+                        price: priceVal,
+                        cost_price: Number(matchOldV.cost_price) || (typeof priceVal === 'number' ? priceVal : 0),
+                        legend: matchOldV.legend || '',
+                        showPrice: typeof priceVal === 'number' && priceVal > 0 ? (incV.showPrice !== false) : false,
+                        logisticaEnabled: matchOldV.logisticaEnabled !== false,
+                        external_ids: {
+                            ...(matchOldV.external_ids || {}),
+                            ml: cleanMlas
+                        }
+                    };
+                });
+
+                return {
+                    ...matchOldG,
+                    acabado_name: String(incG.acabado_name || 'Natural').trim() || 'Natural',
+                    description: matchOldG.description || '',
+                    cover_image: matchOldG.cover_image || defaultCover,
+                    images_list: (Array.isArray(matchOldG.images_list) && matchOldG.images_list.length) ? matchOldG.images_list : defaultImages,
+                    hidden: !!incG.hidden,
+                    medidas_variants: mergedVars
+                };
+            });
+        };
+
+        const updatedIds = new Set();
+        cats.forEach(cat => {
+            if (!cat || !Array.isArray(cat.products)) return;
+            cat.products.forEach(p => {
+                if (!p || !p.id) return;
+                const pid = String(p.id);
+                if (!Object.prototype.hasOwnProperty.call(variantsByWebId, pid)) return;
+                const cover = typeof p.image === 'string' ? p.image : (Array.isArray(p.image) ? p.image[0] : 'img/logo_provisional.png');
+                p.acabados_groups = mergeAcabados(p.acabados_groups, variantsByWebId[pid], cover);
+                // Asegurar que p.external_ids.ml incluya todos los MLA presentes en sus variantes
+                const allMlas = new Set((p.external_ids && Array.isArray(p.external_ids.ml)) ? p.external_ids.ml : []);
+                p.acabados_groups.forEach(g => (g.medidas_variants || []).forEach(v => {
+                    (v.external_ids && Array.isArray(v.external_ids.ml) ? v.external_ids.ml : []).forEach(id => allMlas.add(id));
+                }));
+                if (!p.external_ids) p.external_ids = {};
+                p.external_ids.ml = [...allMlas];
+                updatedIds.add(pid);
+            });
+        });
+
+        await writeFileWithRetry(prodJsPath, 'const productsData = ' + JSON.stringify(cats, null, 4) + ';\n');
+
+        let jsonUpdated = 0;
+        const walkProducts = async (dir) => {
+            if (!fs.existsSync(dir)) return;
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) await walkProducts(full);
+                else if (entry.name.endsWith('.json')) {
+                    try {
+                        const d = JSON.parse(fs.readFileSync(full, 'utf8'));
+                        if (d && d.id && Object.prototype.hasOwnProperty.call(variantsByWebId, String(d.id))) {
+                            const cover = typeof d.image === 'string' ? d.image : (Array.isArray(d.image) ? d.image[0] : 'img/logo_provisional.png');
+                            d.acabados_groups = mergeAcabados(d.acabados_groups, variantsByWebId[String(d.id)], cover);
+                            const allMlas = new Set((d.external_ids && Array.isArray(d.external_ids.ml)) ? d.external_ids.ml : []);
+                            d.acabados_groups.forEach(g => (g.medidas_variants || []).forEach(v => {
+                                (v.external_ids && Array.isArray(v.external_ids.ml) ? v.external_ids.ml : []).forEach(id => allMlas.add(id));
+                            }));
+                            if (!d.external_ids) d.external_ids = {};
+                            d.external_ids.ml = [...allMlas];
+                            await writeFileWithRetry(full, JSON.stringify(d, null, 2));
+                            jsonUpdated++;
+                        }
+                    } catch (_) {}
+                }
+            }
+        };
+        await walkProducts(path.join(ROOT_DIR, 'data', 'products'));
+
+        console.log(`🧩 [ML Matcher] Variantes guardadas para ${updatedIds.size} productos (${jsonUpdated} fichas JSON).`);
+        res.json({ success: true, updatedProducts: updatedIds.size, jsonUpdated });
+    } catch (e) {
+        console.error('❌ Error en /api/ml-matcher/save-variants:', e);
         res.status(500).json({ success: false, error: e.message });
     }
 });

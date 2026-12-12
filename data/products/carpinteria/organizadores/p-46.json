@@ -18,28 +18,23 @@
       ],
       "medidas_variants": [
         {
-          "medida": "60 x 45 x 30 cm",
-          "link": "https://www.mercadolibre.com.ar/mueble-multifuncion--estilo-nordico/up/MLAU3500170200",
-          "default": false,
+          "medida": "Mueble Multifunción - Estilo Nórdico",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2461129114",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 30000,
-          "cost_price": 6500,
+          "price": 72000,
+          "cost_price": 72000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": "",
           "external_ids": {
             "ml": [
-              "MLAU3500170200"
+              "MLA2461129114"
             ]
-          },
-          "weight": 3
+          }
         }
       ],
       "hidden": false

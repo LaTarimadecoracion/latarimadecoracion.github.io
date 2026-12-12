@@ -21,14 +21,14 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 12500,
-          "cost_price": 6500,
           "legend": "",
           "showPrice": true,
           "external_ids": {
             "ml": [
               "MLAU3618805830"
             ]
-          }
+          },
+          "logisticaEnabled": true
         },
         {
           "medida": "28 Diam x 17 Alto",
@@ -39,17 +39,36 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 12500,
-          "cost_price": 7000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
             "ml": [
               "MLAU3610970883"
             ]
+          },
+          "logisticaEnabled": true
+        },
+        {
+          "medida": "Posa Torta De Madera Torneado Candy Bar 22 Diam",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-1590370469",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 20000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "external_ids": {
+            "ml": [
+              "MLA1590370469"
+            ]
           }
         }
       ],
-      "hidden": false
+      "hidden": false,
+      "description": ""
     }
   ],
   "tags": [
@@ -90,7 +109,9 @@
   "shortId": "42",
   "external_ids": {
     "ml": [
-      "MLA1590370469"
+      "MLA1590370469",
+      "MLAU3618805830",
+      "MLAU3610970883"
     ]
   }
 }

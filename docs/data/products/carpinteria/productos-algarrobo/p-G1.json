@@ -14,27 +14,27 @@
       ],
       "medidas_variants": [
         {
-          "medida": "20 cm",
-          "link": "https://www.mercadolibre.com.ar/platos-asado-madera-algarrobo-tablita-redonda-calada-20-cm/up/MLAU4328185506?pdp_filters=item_id:MLA3608096788",
-          "default": false,
+          "medida": "Platos Asado Madera Algarrobo Tablita Redonda Ca",
+          "link": "https://articulo.mercadolibre.com.ar/MLA-3608096788",
+          "default": true,
           "hidden": false,
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 9000,
-          "cost_price": 4500,
+          "price": 12000,
           "legend": "",
           "showPrice": true,
-          "stock": 2,
+          "logisticaEnabled": true,
           "external_ids": {
             "ml": [
-              "MLAU4328185506"
+              "MLA3608096788"
             ]
           }
         }
       ],
       "hidden": false,
-      "stock": 2
+      "stock": 2,
+      "description": ""
     }
   ],
   "tags": [
