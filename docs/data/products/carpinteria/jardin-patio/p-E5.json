@@ -23,8 +23,7 @@
           "highlight": false,
           "price": 55000,
           "legend": "",
-          "showPrice": true,
-          "cost_price": 0
+          "showPrice": true
         }
       ],
       "hidden": false
@@ -48,8 +47,7 @@
           "highlight": false,
           "price": 85000,
           "legend": "",
-          "showPrice": true,
-          "cost_price": 0
+          "showPrice": true
         }
       ],
       "hidden": false
