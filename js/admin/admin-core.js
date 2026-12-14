@@ -70,6 +70,7 @@ const ADMIN_MASTER_AREAS = {
             { key: 'catalog', label: 'Catálogo', icon: 'inventory_2' },
             { key: 'bulk-edit', label: 'Editor Masivo', icon: 'table_chart' },
             { key: 'offers', label: 'Ofertas & Combos', icon: 'local_offer' },
+            { key: 'reviews', label: 'Opiniones', icon: 'reviews' },
             { key: 'ml-importer', label: 'Importar ML', icon: 'storefront' },
             { key: 'ml-matcher', label: 'Vincular ML', icon: 'link' },
             { key: 'id-registry', label: 'Base de IDs', icon: 'fingerprint' },
@@ -120,6 +121,7 @@ const ADMIN_TAB_TO_MASTER = {
     catalog: 'catalog',
     'bulk-edit': 'catalog',
     offers: 'catalog',
+    reviews: 'catalog',
     'ml-importer': 'catalog',
     'ml-matcher': 'catalog',
     'id-registry': 'catalog',
@@ -724,6 +726,7 @@ function renderAdminUX() {
             'tnube': 'admin-tnube-view',
             'bulk-edit': 'admin-bulk-edit-view',
             offers: 'admin-offers-view',
+            reviews: 'admin-reviews-view',
             shipping: 'admin-shipping-view',
             cortes: 'admin-cortes-view',
             cajones: 'admin-cajones-view',
@@ -757,6 +760,10 @@ function renderAdminUX() {
             if (typeof window.renderAdminOffers === 'function') {
                 window.renderAdminOffers();
             }
+        } else if (currentAdminTab === 'reviews') {
+            if (typeof window.renderAdminReviews === 'function') {
+                window.renderAdminReviews();
+            }
         } else if (currentAdminTab === 'shipping') {
             if (typeof window.renderAdminShipping === 'function') {
                 window.renderAdminShipping();
@@ -774,6 +781,12 @@ function renderAdminUX() {
                 window.renderAdminPayments();
             }
         } else if (currentAdminTab === 'orders') {
+            try {
+                const ordIframe = document.getElementById('admin-orders-iframe');
+                if (ordIframe && ordIframe.contentWindow && typeof ordIframe.contentWindow.refreshOrdersFromCloud === 'function') {
+                    ordIframe.contentWindow.refreshOrdersFromCloud();
+                }
+            } catch (_) {}
             if (typeof window.initOrdersIframeAutoHeight === 'function') {
                 setTimeout(window.initOrdersIframeAutoHeight, 100);
                 setTimeout(window.initOrdersIframeAutoHeight, 500);

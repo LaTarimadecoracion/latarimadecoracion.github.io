@@ -35,7 +35,7 @@
     }
   ],
   "createdAt": 1796990573326,
-  "last_modified": 1796990573326,
+  "last_modified": 1797181423727,
   "lastPublicChangeAt": 1796990573326,
   "lastPublicChangeType": "nuevo",
   "acabados_groups": [
@@ -52,7 +52,7 @@
       "medidas_variants": [
         {
           "medida": "Estándar",
-          "price": 45000,
+          "price": 50000,
           "cost_price": 22500,
           "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
           "linkLabel": "Ver en Mercado Libre",
@@ -92,5 +92,6 @@
     "modifications": []
   },
   "rubro": "carpinteria",
-  "shortId": "76"
+  "shortId": "76",
+  "views": 0
 }

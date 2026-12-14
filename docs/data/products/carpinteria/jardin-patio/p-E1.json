@@ -21,6 +21,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -39,6 +40,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -57,6 +59,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -75,6 +78,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 17500,
+          "cost_price": 17500,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -93,6 +97,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 31000,
+          "cost_price": 31000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -111,6 +116,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 55000,
+          "cost_price": 55000,
           "legend": "",
           "showPrice": true,
           "external_ids": {
@@ -129,6 +135,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 44000,
+          "cost_price": 44000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -159,6 +166,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -177,6 +185,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -193,6 +202,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -221,6 +231,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "external_ids": {
@@ -239,6 +250,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,
@@ -255,6 +267,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": false,
           "logisticaEnabled": true,

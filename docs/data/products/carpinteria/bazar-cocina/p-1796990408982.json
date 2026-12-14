@@ -42,6 +42,7 @@
         {
           "medida": "Estándar",
           "price": 33000,
+          "cost_price": 16500,
           "link": "https://articulo.mercadolibre.com.ar/MLA-2591666548-tabla-de-asado-con-4-platos-con-accesorios-_JM",
           "linkLabel": "Ver en Mercado Libre",
           "external_ids": {
@@ -59,6 +60,27 @@
       ]
     }
   ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990408982,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 0,
+      "seconds": 8,
+      "date": "11/12/2026",
+      "time": "09:00:08",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
   "rubro": "carpinteria",
-  "shortId": "74"
+  "shortId": "74",
+  "views": 0
 }

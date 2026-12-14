@@ -56,10 +56,8 @@
             }
         }
 
-        if (isBack) {
-            const viewDetail = document.getElementById('view-product-detail');
-            if (viewDetail) viewDetail.dataset.productId = product.id;
-        }
+        const viewDetailEl = document.getElementById('view-product-detail');
+        if (viewDetailEl) viewDetailEl.dataset.productId = String(product.id);
 
         if (window.navigateToView) {
             window.navigateToView('view-product-detail', {
@@ -67,6 +65,18 @@
                 category: categoryName,
                 productId: product.id
             }, isBack);
+        }
+
+        if (window.ProductReviews && typeof window.ProductReviews.loadSummaryForProduct === 'function') {
+            window.ProductReviews.loadSummaryForProduct(product);
+            try {
+                const curUrl = new URL(window.location.href);
+                if (curUrl.searchParams.get('openReviews') === '1') {
+                    curUrl.searchParams.delete('openReviews');
+                    window.history.replaceState({}, '', curUrl.toString());
+                    setTimeout(() => window.ProductReviews.openModal(product), 200);
+                }
+            } catch (_) {}
         }
         
         // Asignar título y categoría principal en el cuerpo

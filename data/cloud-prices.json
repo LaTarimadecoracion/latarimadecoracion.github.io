@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796990504459,
+  "updatedAt": 1797262988677,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -524,22 +524,21 @@
       }
     },
     "44": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1797262945501,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
       "variants": {
         "Natural::Chico": {
-          "price": 13000,
+          "price": 18000,
           "cost_price": 20000,
           "showPrice": true,
           "hidden": false
         },
         "Chico": {
-          "price": 13000,
+          "price": 18000,
           "cost_price": 20000,
           "showPrice": true,
           "hidden": false
@@ -4154,6 +4153,7 @@
       "price": 0,
       "cost_price": 0,
       "showPrice": true,
+      "replaceVariants": true,
       "variants": {
         "Estándar::Estándar": {
           "price": 25000,
@@ -4164,6 +4164,73 @@
         "Estándar": {
           "price": 25000,
           "cost_price": 12500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1796990609673": {
+      "updatedAt": 1797262985569,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 55000,
+          "cost_price": 22500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 55000,
+          "cost_price": 22500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1796990573326": {
+      "updatedAt": 1797181423727,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "replaceVariants": true,
+      "variants": {
+        "Estándar::Estándar": {
+          "price": 50000,
+          "cost_price": 22500,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Estándar": {
+          "price": 50000,
+          "cost_price": 22500,
+          "showPrice": true,
+          "hidden": false
+        }
+      }
+    },
+    "1796990330998": {
+      "updatedAt": 1797262908659,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Estándar::Organizador Verdulero Frutero Canasta Pino 3 Est": {
+          "price": 55000,
+          "cost_price": 32999,
+          "showPrice": true,
+          "hidden": false
+        },
+        "Organizador Verdulero Frutero Canasta Pino 3 Est": {
+          "price": 55000,
+          "cost_price": 32999,
           "showPrice": true,
           "hidden": false
         }

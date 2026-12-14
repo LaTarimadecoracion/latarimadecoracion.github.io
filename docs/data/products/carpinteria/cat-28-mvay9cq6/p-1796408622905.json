@@ -37,6 +37,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 32999,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -52,7 +53,7 @@
     }
   ],
   "price": 33000,
-  "views": 1,
+  "views": 4,
   "shortId": "3W",
   "rubro": "carpinteria"
 }

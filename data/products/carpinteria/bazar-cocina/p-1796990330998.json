@@ -1,39 +1,18 @@
 {
   "id": "1796990330998",
-  "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-  "description": "",
-  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-  "order": 0,
-  "visible": true,
-  "primaryCatId": "bazar-cocina",
-  "categories": [
-    "carpinteria-todos",
-    "Organizadores",
-    "bazar-cocina"
-  ],
+  "shortId": "73",
   "external_ids": {
     "ml": [
       "MLA1508958407"
     ]
   },
-  "shippingConfig": {
-    "logisticaEnabled": false,
-    "logisticaCost": 0,
-    "logisticaMaxUnits": 2,
-    "fleteEnabled": true,
-    "fleteCost": 0,
-    "otroEnabled": false,
-    "otroLabel": "A convenir",
-    "otroCost": 0,
-    "isFreeShipping": false
-  },
-  "createdAt": 1796990330998,
-  "last_modified": 1796990330998,
-  "lastPublicChangeAt": 1796990330998,
-  "lastPublicChangeType": "nuevo",
+  "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+  "description": "",
+  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
+      "description": "",
       "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
       "images_list": [
         "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
@@ -50,11 +29,15 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 32999,
+          "price": 55000,
           "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1508958407"
@@ -62,10 +45,29 @@
           }
         }
       ],
-      "description": "",
       "hidden": false
     }
   ],
+  "tags": [],
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 2,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [],
+  "createdAt": 1796990330998,
+  "last_modified": 1797262924460,
   "audit": {
     "created": {
       "timestamp": 1796990330998,
@@ -84,8 +86,100 @@
       },
       "source": "Importador ML"
     },
-    "modifications": []
+    "modifications": [
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262908659,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 41,
+        "seconds": 48,
+        "date": "14/12/2026",
+        "time": "12:41:48",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Medios de pago"
+        ]
+      }
+    ]
   },
-  "rubro": "carpinteria",
-  "shortId": "73"
+  "lastPublicChangeAt": 1797262908659,
+  "lastPublicChangeType": "precio",
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "carpinteria-todos",
+    "Organizadores",
+    "bazar-cocina"
+  ],
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria"
 }

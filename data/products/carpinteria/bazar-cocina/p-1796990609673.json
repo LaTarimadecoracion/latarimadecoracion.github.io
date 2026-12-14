@@ -1,20 +1,61 @@
 {
   "id": "1796990609673",
-  "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-  "description": "",
-  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-  "order": 0,
-  "visible": true,
-  "primaryCatId": "bazar-cocina",
-  "categories": [
-    "carpinteria-todos",
-    "bazar-cocina"
-  ],
+  "shortId": "77",
   "external_ids": {
     "ml": [
       "MLA2107005005"
     ]
   },
+  "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+  "description": "",
+  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "description": "",
+      "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+      "images_list": [
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+          "default": true,
+          "hidden": false,
+          "linkLabel": "Ver en Mercado Libre",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 55000,
+          "cost_price": 22500,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
+          "external_ids": {
+            "ml": [
+              "MLA2107005005"
+            ]
+          },
+          "volumeDiscounts": [
+            {
+              "minQty": 1,
+              "discountPercent": 10,
+              "shippingDiscountPercent": 0
+            }
+          ]
+        }
+      ],
+      "hidden": false
+    }
+  ],
+  "tags": [],
   "shippingConfig": {
     "logisticaEnabled": false,
     "logisticaCost": 0,
@@ -26,7 +67,11 @@
     "otroCost": 0,
     "isFreeShipping": false
   },
-  "discountPercent": 10,
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
   "quantityDiscounts": [
     {
       "minUnits": 1,
@@ -35,41 +80,7 @@
     }
   ],
   "createdAt": 1796990609673,
-  "last_modified": 1796990609673,
-  "lastPublicChangeAt": 1796990609673,
-  "lastPublicChangeType": "nuevo",
-  "acabados_groups": [
-    {
-      "acabado_name": "Estándar",
-      "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-      "images_list": [
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
-      ],
-      "medidas_variants": [
-        {
-          "medida": "Estándar",
-          "price": 45000,
-          "cost_price": 22500,
-          "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-          "linkLabel": "Ver en Mercado Libre",
-          "external_ids": {
-            "ml": [
-              "MLA2107005005"
-            ]
-          },
-          "iconType": "local_shipping",
-          "stock": 5,
-          "showPrice": true,
-          "highlight": false,
-          "default": true,
-          "hidden": false
-        }
-      ]
-    }
-  ],
+  "last_modified": 1797262985569,
   "audit": {
     "created": {
       "timestamp": 1796990609673,
@@ -88,8 +99,40 @@
       },
       "source": "Importador ML"
     },
-    "modifications": []
+    "modifications": [
+      {
+        "timestamp": 1797262985569,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 43,
+        "seconds": 5,
+        "date": "14/12/2026",
+        "time": "12:43:05",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Título",
+          "Categorías",
+          "Acabados",
+          "Medios de pago"
+        ]
+      }
+    ]
   },
-  "rubro": "carpinteria",
-  "shortId": "77"
+  "lastPublicChangeAt": 1796990609673,
+  "lastPublicChangeType": "nuevo",
+  "primaryCatId": "bazar-cocina",
+  "categories": [
+    "carpinteria-todos",
+    "bazar-cocina"
+  ],
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria"
 }

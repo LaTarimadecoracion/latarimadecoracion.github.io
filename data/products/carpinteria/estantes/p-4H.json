@@ -22,7 +22,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 40000,
+          "price": 37000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -39,9 +39,9 @@
     }
   ],
   "tags": [],
-  "last_modified": 1796697430858,
+  "last_modified": 1797207781605,
   "primaryCatId": "Estantes",
-  "views": 2,
+  "views": 5,
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,

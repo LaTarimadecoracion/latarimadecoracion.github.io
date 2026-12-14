@@ -62,7 +62,7 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 1,
+                "views": 4,
                 "shortId": "3W",
                 "rubro": "carpinteria"
             },
@@ -1975,7 +1975,7 @@ const productsData = [
                 "tags": [],
                 "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
-                "views": 1,
+                "views": 2,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -2562,7 +2562,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15,
+                "views": 20,
                 "external_ids": {
                     "ml": [
                         "MLA1493678535",
@@ -2602,7 +2602,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
+                                "price": 37000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -2619,9 +2619,9 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1796697430858,
+                "last_modified": 1797207781605,
                 "primaryCatId": "Estantes",
-                "views": 2,
+                "views": 5,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -3641,7 +3641,7 @@ const productsData = [
                 "tags": [],
                 "last_modified": 1795719905445,
                 "primaryCatId": "camas-madera-pino",
-                "views": 0,
+                "views": 1,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -3764,7 +3764,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
-                "views": 4,
+                "views": 6,
                 "categories": [
                     "carpinteria-todos",
                     "bazar-cocina"
@@ -6055,7 +6055,7 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15,
+                "views": 16,
                 "external_ids": {
                     "ml": [
                         "MLA2015388606"
@@ -6495,7 +6495,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
-                "views": 7,
+                "views": 8,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -7872,7 +7872,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18,
+                "views": 24,
                 "external_ids": {
                     "ml": [
                         "MLA3596352192"
@@ -8923,7 +8923,7 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 9,
+                "views": 10,
                 "visible": true,
                 "rubro": "carpinteria"
             },
@@ -10299,7 +10299,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
                     }
                 ],
-                "views": 5,
+                "views": 6,
                 "visible": true,
                 "rubro": "carpinteria"
             },
@@ -10425,7 +10425,9 @@ const productsData = [
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
-                                    "ml": []
+                                    "ml": [
+                                        "MLA3936801982"
+                                    ]
                                 }
                             },
                             {
@@ -10442,7 +10444,9 @@ const productsData = [
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
-                                    "ml": []
+                                    "ml": [
+                                        "MLA3936801982"
+                                    ]
                                 }
                             }
                         ],
@@ -13106,7 +13110,8 @@ const productsData = [
                         "MLA4171037596"
                     ]
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 4
             },
             {
                 "id": "1796788368243",
@@ -13234,7 +13239,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "1796989835645",
@@ -13333,7 +13339,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "70"
+                "shortId": "70",
+                "views": 0
             },
             {
                 "id": "1796989923006",
@@ -13433,7 +13440,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "71"
+                "shortId": "71",
+                "views": 0
             },
             {
                 "id": "1796990094746",
@@ -13532,44 +13540,24 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "72"
+                "shortId": "72",
+                "views": 0
             },
             {
                 "id": "1796990330998",
-                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-                "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "Organizadores",
-                    "carpinteria-todos"
-                ],
+                "shortId": "73",
                 "external_ids": {
                     "ml": [
                         "MLA1508958407"
                     ]
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "createdAt": 1796990330998,
-                "last_modified": 1796990330998,
-                "lastPublicChangeAt": 1796990330998,
-                "lastPublicChangeType": "nuevo",
+                "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
+                        "description": "",
                         "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
@@ -13586,11 +13574,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 32999,
+                                "price": 55000,
                                 "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1508958407"
@@ -13598,10 +13590,29 @@ const productsData = [
                                 }
                             }
                         ],
-                        "description": "",
                         "hidden": false
                     }
                 ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1796990330998,
+                "last_modified": 1797262924460,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -13620,10 +13631,101 @@ const productsData = [
                         },
                         "source": "Importador ML"
                     },
-                    "modifications": []
+                    "modifications": [
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262908659,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 41,
+                            "seconds": 48,
+                            "date": "14/12/2026",
+                            "time": "12:41:48",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
                 },
-                "rubro": "carpinteria",
-                "shortId": "73"
+                "lastPublicChangeAt": 1797262908659,
+                "lastPublicChangeType": "precio",
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true
             },
             {
                 "id": "1796990408982",
@@ -13708,7 +13810,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "74"
+                "shortId": "74",
+                "views": 0
             },
             {
                 "id": "1796990445275",
@@ -13803,7 +13906,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "75"
+                "shortId": "75",
+                "views": 0
             },
             {
                 "id": "JK",
@@ -13881,7 +13985,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990502940,
-                "last_modified": 1796990502940,
+                "last_modified": 1797207781606,
                 "lastPublicChangeAt": 1796990502940,
                 "lastPublicChangeType": "nuevo",
                 "audit": {
@@ -13910,7 +14014,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true,
+                "views": 0
             },
             {
                 "id": "1796990573326",
@@ -13949,7 +14055,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990573326,
-                "last_modified": 1796990573326,
+                "last_modified": 1797181423727,
                 "lastPublicChangeAt": 1796990573326,
                 "lastPublicChangeType": "nuevo",
                 "acabados_groups": [
@@ -13966,7 +14072,7 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "Estándar",
-                                "price": 45000,
+                                "price": 50000,
                                 "cost_price": 22500,
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
                                 "linkLabel": "Ver en Mercado Libre",
@@ -14006,25 +14112,67 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "76"
+                "shortId": "76",
+                "views": 0
             },
             {
                 "id": "1796990609673",
-                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-                "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "carpinteria-todos"
-                ],
+                "shortId": "77",
                 "external_ids": {
                     "ml": [
                         "MLA2107005005"
                     ]
                 },
+                "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 55000,
+                                "cost_price": 22500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
                 "shippingConfig": {
                     "logisticaEnabled": false,
                     "logisticaCost": 0,
@@ -14036,7 +14184,11 @@ const productsData = [
                     "otroCost": 0,
                     "isFreeShipping": false
                 },
-                "discountPercent": 10,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
                 "quantityDiscounts": [
                     {
                         "minUnits": 1,
@@ -14045,41 +14197,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990609673,
-                "last_modified": 1796990609673,
-                "lastPublicChangeAt": 1796990609673,
-                "lastPublicChangeType": "nuevo",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Estándar",
-                                "price": 45000,
-                                "cost_price": 22500,
-                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2107005005"
-                                    ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
-                            }
-                        ]
-                    }
-                ],
+                "last_modified": 1797262985569,
                 "audit": {
                     "created": {
                         "timestamp": 1796990609673,
@@ -14098,10 +14216,42 @@ const productsData = [
                         },
                         "source": "Importador ML"
                     },
-                    "modifications": []
+                    "modifications": [
+                        {
+                            "timestamp": 1797262985569,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 43,
+                            "seconds": 5,
+                            "date": "14/12/2026",
+                            "time": "12:43:05",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Título",
+                                "Categorías",
+                                "Acabados",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
                 },
-                "rubro": "carpinteria",
-                "shortId": "77"
+                "lastPublicChangeAt": 1796990609673,
+                "lastPublicChangeType": "nuevo",
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "1797007367935",
@@ -14201,7 +14351,164 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "78"
+                "shortId": "78",
+                "views": 6
+            },
+            {
+                "id": "44",
+                "shortId": "6V",
+                "title": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
+                "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981525-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355150-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355270-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1782439355394-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887949991-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Chico",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1508818173-organizador-verdulero-frutero-pino-2-estantes-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 18000,
+                                "cost_price": 20000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1508818173"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "verdulero",
+                    "verduras",
+                    "organizar",
+                    "mueble de cocina",
+                    "cosina",
+                    "frutas",
+                    "frutero",
+                    "candry",
+                    "bar",
+                    "verduleros",
+                    "verdulero mesada",
+                    "verdulero mini",
+                    "verdulero madera",
+                    "verdulero pino",
+                    "cocina",
+                    "cajones",
+                    "organizador cocina",
+                    "mueble cocina",
+                    "panera",
+                    "berdulero",
+                    "berdulería",
+                    "verdulero de pino",
+                    "verdulero de madera",
+                    "verdulería de cocina",
+                    "cesta de verduras",
+                    "cajonera de pino",
+                    "carro de cocina",
+                    "mueble para verduras",
+                    "cajon verdulero",
+                    "organizacion de alimentos",
+                    "despensa de pino",
+                    "verdulero rustico",
+                    "verdulero con cajones",
+                    "cesta de frutas",
+                    "panera de madera",
+                    "panera de pino"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1782439355150,
+                "last_modified": 1797262945501,
+                "audit": {
+                    "created": {
+                        "timestamp": 1782439355150,
+                        "day": 25,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 2,
+                        "seconds": 35,
+                        "date": "25/06/2026",
+                        "time": "23:02:35",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797262945501,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 25,
+                            "date": "14/12/2026",
+                            "time": "12:42:25",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Título",
+                                "Categorías",
+                                "Acabados"
+                            ]
+                        }
+                    ]
+                },
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -14601,7 +14908,7 @@ const productsData = [
                         "detail": "Costo: $40.000 ➔ $31.000"
                     }
                 ],
-                "views": 9,
+                "views": 10,
                 "visible": true,
                 "rubro": "carpinteria"
             },
@@ -15087,7 +15394,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "72"
+                "shortId": "72",
+                "views": 0
             }
         ]
     },
@@ -15419,7 +15727,7 @@ const productsData = [
                 ],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15,
+                "views": 16,
                 "external_ids": {
                     "ml": [
                         "MLA2015388606"
@@ -15935,7 +16243,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430857,
                 "primaryCatId": "Percheros",
-                "views": 6,
+                "views": 8,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -19278,7 +19586,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 4
+                "views": 5
             },
             {
                 "id": "57",
@@ -19681,7 +19989,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "78"
+                "shortId": "78",
+                "views": 6
             }
         ]
     },
@@ -19747,7 +20056,7 @@ const productsData = [
                     }
                 ],
                 "price": 33000,
-                "views": 1,
+                "views": 4,
                 "shortId": "3W",
                 "rubro": "carpinteria"
             },
@@ -21533,7 +21842,8 @@ const productsData = [
                         "MLA4171037596"
                     ]
                 },
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 4
             },
             {
                 "id": "45",
@@ -21841,7 +22151,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 1,
+                "views": 2,
                 "visible": true
             },
             {
@@ -22373,7 +22683,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 28,
+                "views": 29,
                 "visible": true,
                 "rubro": "carpinteria"
             },
@@ -22504,40 +22814,19 @@ const productsData = [
             },
             {
                 "id": "1796990330998",
-                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-                "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "Organizadores",
-                    "carpinteria-todos"
-                ],
+                "shortId": "73",
                 "external_ids": {
                     "ml": [
                         "MLA1508958407"
                     ]
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "createdAt": 1796990330998,
-                "last_modified": 1796990330998,
-                "lastPublicChangeAt": 1796990330998,
-                "lastPublicChangeType": "nuevo",
+                "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
+                        "description": "",
                         "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
@@ -22554,11 +22843,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 32999,
+                                "price": 55000,
                                 "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1508958407"
@@ -22566,10 +22859,29 @@ const productsData = [
                                 }
                             }
                         ],
-                        "description": "",
                         "hidden": false
                     }
                 ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1796990330998,
+                "last_modified": 1797262924460,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -22588,10 +22900,101 @@ const productsData = [
                         },
                         "source": "Importador ML"
                     },
-                    "modifications": []
+                    "modifications": [
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262908659,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 41,
+                            "seconds": 48,
+                            "date": "14/12/2026",
+                            "time": "12:41:48",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
                 },
-                "rubro": "carpinteria",
-                "shortId": "73"
+                "lastPublicChangeAt": 1797262908659,
+                "lastPublicChangeType": "precio",
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true
             }
         ]
     },
@@ -23104,7 +23507,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
+                                "price": 37000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -23122,9 +23525,9 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1796697430858,
+                "last_modified": 1797207781607,
                 "primaryCatId": "Estantes",
-                "views": 2,
+                "views": 5,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -23782,7 +24185,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15,
+                "views": 20,
                 "external_ids": {
                     "ml": [
                         "MLA1493678535",
@@ -24573,7 +24976,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "Organizadores",
                 "history": [],
-                "views": 28,
+                "views": 29,
                 "visible": true,
                 "rubro": "carpinteria"
             },
@@ -26134,7 +26537,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 21,
+                "views": 22,
                 "visible": true,
                 "external_ids": {
                     "ml": [
@@ -26233,7 +26636,7 @@ const productsData = [
                 "tags": [],
                 "last_modified": 1795719905445,
                 "primaryCatId": "camas-madera-pino",
-                "views": 0,
+                "views": 1,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -26974,7 +27377,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             },
             {
                 "id": "1796989923006",
@@ -27074,7 +27478,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "71"
+                "shortId": "71",
+                "views": 0
             }
         ]
     },
@@ -27327,7 +27732,7 @@ const productsData = [
                 "tags": [],
                 "last_modified": 1796697430858,
                 "primaryCatId": "muebles",
-                "views": 1,
+                "views": 2,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -28339,7 +28744,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 15,
+                "views": 20,
                 "external_ids": {
                     "ml": [
                         "MLA1493678535",
@@ -28379,7 +28784,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 40000,
+                                "price": 37000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -28396,9 +28801,9 @@ const productsData = [
                     }
                 ],
                 "tags": [],
-                "last_modified": 1796697430858,
+                "last_modified": 1797207781607,
                 "primaryCatId": "Estantes",
-                "views": 2,
+                "views": 5,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -30415,7 +30820,9 @@ const productsData = [
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
-                                    "ml": []
+                                    "ml": [
+                                        "MLA3936801982"
+                                    ]
                                 }
                             },
                             {
@@ -30432,7 +30839,9 @@ const productsData = [
                                 "showPrice": true,
                                 "logisticaEnabled": true,
                                 "external_ids": {
-                                    "ml": []
+                                    "ml": [
+                                        "MLA3936801982"
+                                    ]
                                 }
                             }
                         ],
@@ -30717,7 +31126,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 1
             }
         ]
     },
@@ -31150,7 +31560,7 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
                     }
                 ],
-                "views": 5,
+                "views": 6,
                 "order": 4,
                 "visible": true,
                 "rubro": "carpinteria"
@@ -32407,7 +32817,7 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 1,
+                "views": 2,
                 "visible": true
             }
         ]
@@ -32798,7 +33208,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18,
+                "views": 24,
                 "external_ids": {
                     "ml": [
                         "MLA3596352192"
@@ -33210,7 +33620,7 @@ const productsData = [
             {
                 "id": "44",
                 "shortId": "6V",
-                "title": "Organizador Verdulero Frutero Pino 2 Estantes",
+                "title": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
                 "description": "Soluciones inteligentes para mantener cada rincón en su lugar.",
                 "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
                 "acabados_groups": [
@@ -33235,7 +33645,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 13000,
+                                "price": 18000,
                                 "cost_price": 20000,
                                 "legend": "",
                                 "showPrice": true,
@@ -33248,8 +33658,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1508818173"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -33310,12 +33719,59 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1782439355150,
+                "last_modified": 1797262945501,
+                "audit": {
+                    "created": {
+                        "timestamp": 1782439355150,
+                        "day": 25,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 2,
+                        "seconds": 35,
+                        "date": "25/06/2026",
+                        "time": "23:02:35",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797262945501,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 25,
+                            "date": "14/12/2026",
+                            "time": "12:42:25",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Título",
+                                "Categorías",
+                                "Acabados"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
                 "history": [],
-                "rubro": "carpinteria",
-                "views": 6,
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "4A",
@@ -33500,7 +33956,7 @@ const productsData = [
                 "history": [],
                 "rubro": "carpinteria",
                 "price": 0,
-                "views": 3,
+                "views": 4,
                 "visible": true,
                 "external_ids": {
                     "ml": [
@@ -33612,7 +34068,7 @@ const productsData = [
                 "last_modified": 1796697430858,
                 "primaryCatId": "bazar-cocina",
                 "history": [],
-                "views": 4,
+                "views": 6,
                 "categories": [
                     "carpinteria-todos",
                     "bazar-cocina"
@@ -34088,7 +34544,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 18,
+                "views": 24,
                 "external_ids": {
                     "ml": [
                         "MLA3596352192"
@@ -34303,7 +34759,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "70"
+                "shortId": "70",
+                "views": 0
             },
             {
                 "id": "1796989923006",
@@ -34403,7 +34860,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "71"
+                "shortId": "71",
+                "views": 0
             },
             {
                 "id": "1796990094746",
@@ -34502,44 +34960,24 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "72"
+                "shortId": "72",
+                "views": 0
             },
             {
                 "id": "1796990330998",
-                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-                "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "Organizadores",
-                    "carpinteria-todos"
-                ],
+                "shortId": "73",
                 "external_ids": {
                     "ml": [
                         "MLA1508958407"
                     ]
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "createdAt": 1796990330998,
-                "last_modified": 1796990330998,
-                "lastPublicChangeAt": 1796990330998,
-                "lastPublicChangeType": "nuevo",
+                "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
+                        "description": "",
                         "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
@@ -34556,11 +34994,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 32999,
+                                "price": 55000,
                                 "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1508958407"
@@ -34568,10 +35010,29 @@ const productsData = [
                                 }
                             }
                         ],
-                        "description": "",
                         "hidden": false
                     }
                 ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1796990330998,
+                "last_modified": 1797262924460,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -34590,10 +35051,101 @@ const productsData = [
                         },
                         "source": "Importador ML"
                     },
-                    "modifications": []
+                    "modifications": [
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262924460,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 42,
+                            "seconds": 4,
+                            "date": "14/12/2026",
+                            "time": "12:42:04",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Modo Dios",
+                            "changes": [
+                                "Título"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797262908659,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 41,
+                            "seconds": 48,
+                            "date": "14/12/2026",
+                            "time": "12:41:48",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
                 },
-                "rubro": "carpinteria",
-                "shortId": "73"
+                "lastPublicChangeAt": 1797262908659,
+                "lastPublicChangeType": "precio",
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true
             },
             {
                 "id": "1796990408982",
@@ -34678,7 +35230,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "74"
+                "shortId": "74",
+                "views": 0
             },
             {
                 "id": "1796990445275",
@@ -34773,7 +35326,8 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "75"
+                "shortId": "75",
+                "views": 0
             },
             {
                 "id": "JK",
@@ -34851,7 +35405,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990502940,
-                "last_modified": 1796990502940,
+                "last_modified": 1797207781607,
                 "lastPublicChangeAt": 1796990502940,
                 "lastPublicChangeType": "nuevo",
                 "audit": {
@@ -34880,7 +35434,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "visible": true,
+                "views": 0
             },
             {
                 "id": "1796990573326",
@@ -34919,7 +35475,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990573326,
-                "last_modified": 1796990573326,
+                "last_modified": 1797181423727,
                 "lastPublicChangeAt": 1796990573326,
                 "lastPublicChangeType": "nuevo",
                 "acabados_groups": [
@@ -34936,7 +35492,7 @@ const productsData = [
                         "medidas_variants": [
                             {
                                 "medida": "Estándar",
-                                "price": 45000,
+                                "price": 50000,
                                 "cost_price": 22500,
                                 "link": "https://articulo.mercadolibre.com.ar/MLA-2282264075-exhibidor-organizador-4-estantes-de-madera-120-de-altura-_JM",
                                 "linkLabel": "Ver en Mercado Libre",
@@ -34976,25 +35532,67 @@ const productsData = [
                     "modifications": []
                 },
                 "rubro": "carpinteria",
-                "shortId": "76"
+                "shortId": "76",
+                "views": 0
             },
             {
                 "id": "1796990609673",
-                "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
-                "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "carpinteria-todos"
-                ],
+                "shortId": "77",
                 "external_ids": {
                     "ml": [
                         "MLA2107005005"
                     ]
                 },
+                "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+                "description": "",
+                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "Ver en Mercado Libre",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 55000,
+                                "cost_price": 22500,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2107005005"
+                                    ]
+                                },
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 1,
+                                        "discountPercent": 10,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
                 "shippingConfig": {
                     "logisticaEnabled": false,
                     "logisticaCost": 0,
@@ -35006,7 +35604,11 @@ const productsData = [
                     "otroCost": 0,
                     "isFreeShipping": false
                 },
-                "discountPercent": 10,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
                 "quantityDiscounts": [
                     {
                         "minUnits": 1,
@@ -35015,41 +35617,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990609673,
-                "last_modified": 1796990609673,
-                "lastPublicChangeAt": 1796990609673,
-                "lastPublicChangeType": "nuevo",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609029-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609287-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990609507-4-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Estándar",
-                                "price": 45000,
-                                "cost_price": 22500,
-                                "link": "https://www.mercadolibre.com.ar/organizador-verdulero-frutero-canasta-pino-3-estantes-madera-pino/p/MLA2107005005",
-                                "linkLabel": "Ver en Mercado Libre",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2107005005"
-                                    ]
-                                },
-                                "iconType": "local_shipping",
-                                "stock": 5,
-                                "showPrice": true,
-                                "highlight": false,
-                                "default": true,
-                                "hidden": false
-                            }
-                        ]
-                    }
-                ],
+                "last_modified": 1797262985569,
                 "audit": {
                     "created": {
                         "timestamp": 1796990609673,
@@ -35068,10 +35636,42 @@ const productsData = [
                         },
                         "source": "Importador ML"
                     },
-                    "modifications": []
+                    "modifications": [
+                        {
+                            "timestamp": 1797262985569,
+                            "day": 14,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 43,
+                            "seconds": 5,
+                            "date": "14/12/2026",
+                            "time": "12:43:05",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Título",
+                                "Categorías",
+                                "Acabados",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
                 },
-                "rubro": "carpinteria",
-                "shortId": "77"
+                "lastPublicChangeAt": 1796990609673,
+                "lastPublicChangeType": "nuevo",
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "carpinteria-todos",
+                    "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },

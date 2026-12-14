@@ -22,6 +22,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 33000,
+          "cost_price": 33000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -39,7 +40,7 @@
   "tags": [],
   "last_modified": 1796697430858,
   "primaryCatId": "muebles",
-  "views": 1,
+  "views": 2,
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,

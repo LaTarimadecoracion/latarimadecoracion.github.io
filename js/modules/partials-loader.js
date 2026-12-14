@@ -291,7 +291,8 @@ window.ensureAdminAreaLoaded = function(masterKey) {
                 'js/admin/admin-id-registry.js?v=2',
                 'js/admin/admin-tnube.js?v=2',
                 'js/admin/admin-bulk-edit.js?v=3',
-                'js/admin/admin-offers.js?v=2'
+                'js/admin/admin-offers.js?v=2',
+                'js/admin/admin-reviews.js?v=1'
             ]);
             if (typeof window.initCategoriesFormAdmin === 'function') window.initCategoriesFormAdmin();
             if (typeof window.initProductsAdmin === 'function') window.initProductsAdmin();

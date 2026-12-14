@@ -23,6 +23,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 10000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -60,7 +61,7 @@
   "history": [],
   "rubro": "carpinteria",
   "price": 0,
-  "views": 3,
+  "views": 4,
   "visible": true,
   "external_ids": {
     "ml": [

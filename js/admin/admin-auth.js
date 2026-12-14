@@ -38,6 +38,7 @@
         tnube: 'catalog',
         'inventory-v3': 'catalog',
         offers: 'offers',
+        reviews: 'catalog',
         cortes: 'workshop',
         cajones: 'workshop',
         pages: 'design',

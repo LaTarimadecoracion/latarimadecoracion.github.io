@@ -11,7 +11,7 @@ export default {
     const corsHeaders = {
       'Access-Control-Allow-Origin': '*',
       'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Admin-Token'
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Admin-Token, X-Admin-Email'
     };
 
     if (request.method === 'OPTIONS') {
@@ -930,7 +930,7 @@ export default {
       // -------------------------------------------------------------
       // 6. POST / (o /crear-pago) — Crear Preferencia de Mercado Pago + Guardar en KV
       // -------------------------------------------------------------
-      if (request.method === 'POST') {
+      if (request.method === 'POST' && !path.startsWith('/reviews') && !path.startsWith('/admin/reviews')) {
         const body = await request.json();
         const secretToken = env.MP_ACCESS_TOKEN;
 
@@ -1065,6 +1065,621 @@ export default {
           status: 200,
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }
         });
+      }
+
+      // -------------------------------------------------------------
+      // SISTEMA DE OPINIONES Y RESEÑAS DE PRODUCTOS (5 ESTRELLAS + MODERACIÓN)
+      // -------------------------------------------------------------
+      if (path === '/reviews' || path.startsWith('/reviews/') || path.startsWith('/admin/reviews')) {
+        const reviewsNoStoreHeaders = {
+          ...corsHeaders,
+          'Content-Type': 'application/json',
+          'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0',
+          'Pragma': 'no-cache'
+        };
+
+        if (!env.ORDERS_KV) {
+          return new Response(JSON.stringify({ success: false, message: 'KV no configurado' }), {
+            status: 500,
+            headers: reviewsNoStoreHeaders
+          });
+        }
+
+        const REVIEWS_KV_KEY = 'reviews:all';
+
+        const loadAllReviews = async () => {
+          const raw = await env.ORDERS_KV.get(REVIEWS_KV_KEY);
+          if (!raw) return [];
+          try {
+            const parsed = JSON.parse(raw);
+            return Array.isArray(parsed) ? parsed : [];
+          } catch (_) {
+            return [];
+          }
+        };
+
+        const saveAllReviews = async (list) => {
+          await env.ORDERS_KV.put(REVIEWS_KV_KEY, JSON.stringify(list));
+        };
+
+        const verifyAdminByEmail = async (rawEmail) => {
+          const clean = String(rawEmail || '').trim().toLowerCase();
+          if (!clean) return null;
+          if (clean === 'yonatanorellana1990@gmail.com') {
+            return { email: clean, role: 'superadmin' };
+          }
+          try {
+            const rawUsers = await env.ORDERS_KV.get('admin:users');
+            const users = rawUsers ? JSON.parse(rawUsers) : [];
+            const found = users.find(u =>
+              u &&
+              String(u.email || '').trim().toLowerCase() === clean &&
+              (u.role === 'superadmin' || u.role === 'colaborador') &&
+              u.status !== 'suspendido'
+            );
+            return found ? { email: clean, role: found.role, nombre: found.nombre || '' } : null;
+          } catch (_) {
+            return null;
+          }
+        };
+
+        const parseOptionalStars = (v) => {
+          if (v === null || v === undefined || v === '') return null;
+          const n = Math.round(Number(v));
+          return (Number.isFinite(n) && n >= 1 && n <= 5) ? n : null;
+        };
+
+        const getMissingReviewFields = (r) => {
+          const missing = [];
+          if (!parseOptionalStars(r && r.rating)) missing.push('rating');
+          if (!parseOptionalStars(r && r.serviceRating)) missing.push('serviceRating');
+          if (!parseOptionalStars(r && r.storeRating)) missing.push('storeRating');
+          if (!String((r && r.comment) || '').trim()) missing.push('comment');
+          return missing;
+        };
+
+        // Sanitizador estricto para vista pública: NUNCA expone autor, email, foto ni plataforma de origen
+        const toPublicReview = (r) => ({
+          id: r.id,
+          rating: parseOptionalStars(r.rating),
+          serviceRating: parseOptionalStars(r.serviceRating),
+          storeRating: parseOptionalStars(r.storeRating),
+          comment: String(r.comment || ''),
+          createdAt: Number(r.createdAt) || Date.now(),
+          reply: (r.reply && r.reply.text) ? {
+            text: String(r.reply.text),
+            repliedAt: Number(r.reply.repliedAt) || Number(r.updatedAt) || Date.now()
+          } : null
+        });
+
+        // Helper: verificar elegibilidad (1 reseña por compra entregada + campos faltantes completables de un solo uso)
+        const checkPurchaseEligibility = async (cleanEmail, targetProductId, allReviews) => {
+          const deletedMap = await getDeletedOrdersMap();
+          const list = await env.ORDERS_KV.list({ prefix: 'order:' });
+          const deliveredOrderIds = [];
+          let foundUndeliveredOrderId = null;
+
+          for (const key of list.keys) {
+            const rawOrd = await env.ORDERS_KV.get(key.name);
+            if (!rawOrd) continue;
+            try {
+              const ord = JSON.parse(rawOrd);
+              if (!ord || !ord.id) continue;
+              const delTs = deletedMap[String(ord.id)] || deletedMap[String(ord.id).toUpperCase()] || 0;
+              const ordTs = Number(ord.updatedAt || ord.createdAt || 0);
+              if (delTs && delTs >= ordTs) continue;
+
+              const ordEmail = String(ord.clientEmail || '').trim().toLowerCase();
+              if (ordEmail !== cleanEmail) continue;
+
+              // Verificar si el pedido contiene el producto (compra directa, producto asociado de pedido personalizado o carrito)
+              let matchesProduct =
+                String(ord.productId || '').trim() === targetProductId ||
+                String(ord.associatedProductId || '').trim() === targetProductId;
+              if (!matchesProduct && Array.isArray(ord.cartItems)) {
+                matchesProduct = ord.cartItems.some(item => {
+                  if (!item) return false;
+                  const itemPid = String(item.productId || item.id || '').trim();
+                  return itemPid === targetProductId;
+                });
+              }
+              if (!matchesProduct) continue;
+
+              const st = String(ord.status || '').toLowerCase();
+              if (st.includes('entregado') || st.includes('completado')) {
+                deliveredOrderIds.push(String(ord.id));
+              } else if (!foundUndeliveredOrderId) {
+                foundUndeliveredOrderId = String(ord.id);
+              }
+            } catch (_) {}
+          }
+
+          if (deliveredOrderIds.length > 0) {
+            const userProductReviews = (Array.isArray(allReviews) ? allReviews : []).filter(r =>
+              r &&
+              String(r.productId) === targetProductId &&
+              String(r.authorEmail || '').toLowerCase() === cleanEmail &&
+              r.status !== 'rejected'
+            );
+            const usedOrderIds = new Set(
+              userProductReviews.map(r => String(r.verifiedOrderId || '').trim()).filter(Boolean)
+            );
+            const unusedOrderId = deliveredOrderIds.find(oid => !usedOrderIds.has(oid));
+
+            if (unusedOrderId && userProductReviews.length < deliveredOrderIds.length) {
+              return {
+                eligible: true,
+                mode: 'new',
+                reason: 'delivered_purchase',
+                orderId: unusedOrderId,
+                reviewId: null,
+                missingFields: ['rating', 'serviceRating', 'storeRating', 'comment'],
+                existingValues: { rating: null, serviceRating: null, storeRating: null, hasComment: false },
+                remaining: deliveredOrderIds.length - userProductReviews.length
+              };
+            }
+
+            // Si ya inició reseña(s) para sus compras pero dejó campos sin calificar, permitir completarlos (un solo uso por campo)
+            const partialReview = userProductReviews.find(r => getMissingReviewFields(r).length > 0);
+            if (partialReview) {
+              return {
+                eligible: true,
+                mode: 'complete',
+                reason: 'can_complete_fields',
+                orderId: partialReview.verifiedOrderId || null,
+                reviewId: partialReview.id,
+                missingFields: getMissingReviewFields(partialReview),
+                existingValues: {
+                  rating: parseOptionalStars(partialReview.rating),
+                  serviceRating: parseOptionalStars(partialReview.serviceRating),
+                  storeRating: parseOptionalStars(partialReview.storeRating),
+                  hasComment: !!String(partialReview.comment || '').trim()
+                },
+                remaining: 0
+              };
+            }
+
+            return { eligible: false, mode: 'none', reason: 'already_reviewed', orderId: null };
+          }
+
+          if (foundUndeliveredOrderId) {
+            return { eligible: false, mode: 'none', reason: 'order_not_delivered', orderId: foundUndeliveredOrderId };
+          }
+          return { eligible: false, mode: 'none', reason: 'not_purchased', orderId: null };
+        };
+
+        // 1b) GET /reviews/can-review?productId=XXX&email=YYY — Verificar si el usuario puede opinar o completar campos faltantes
+        if (request.method === 'GET' && path === '/reviews/can-review') {
+          const productId = String(url.searchParams.get('productId') || '').trim();
+          const email = String(url.searchParams.get('email') || '').trim().toLowerCase();
+          if (!productId || !email) {
+            return new Response(JSON.stringify({ success: false, canReview: false, reason: 'missing_params' }), {
+              status: 400,
+              headers: reviewsNoStoreHeaders
+            });
+          }
+
+          const adminCheck = await verifyAdminByEmail(email);
+          if (adminCheck) {
+            return new Response(JSON.stringify({
+              success: true,
+              canReview: true,
+              isAdmin: true,
+              mode: 'admin',
+              reason: 'admin',
+              missingFields: ['rating', 'serviceRating', 'storeRating', 'comment']
+            }), {
+              status: 200,
+              headers: reviewsNoStoreHeaders
+            });
+          }
+
+          const all = await loadAllReviews();
+          const check = await checkPurchaseEligibility(email, productId, all);
+          return new Response(JSON.stringify({
+            success: true,
+            canReview: check.eligible,
+            mode: check.mode || 'none',
+            reason: check.reason,
+            orderId: check.orderId,
+            reviewId: check.reviewId || null,
+            missingFields: check.missingFields || [],
+            existingValues: check.existingValues || null,
+            remaining: check.remaining || 0
+          }), {
+            status: 200,
+            headers: reviewsNoStoreHeaders
+          });
+        }
+
+        // 1) GET /reviews?productId=XXX — Opiniones públicas aprobadas (estrellas del producto separadas de Atención/Tienda)
+        if (request.method === 'GET' && path === '/reviews') {
+          const productId = String(url.searchParams.get('productId') || '').trim();
+          const all = await loadAllReviews();
+
+          if (!productId) {
+            // Resumen compacto por producto (solo aprobadas y SOLO estrellas de producto)
+            const summary = {};
+            for (const r of all) {
+              if (!r || r.status !== 'approved' || !r.productId) continue;
+              const pRating = parseOptionalStars(r.rating);
+              if (!pRating) continue;
+              const pid = String(r.productId);
+              if (!summary[pid]) summary[pid] = { count: 0, sum: 0 };
+              summary[pid].count += 1;
+              summary[pid].sum += pRating;
+            }
+            const out = {};
+            for (const [pid, s] of Object.entries(summary)) {
+              out[pid] = {
+                count: s.count,
+                average: s.count > 0 ? Math.round((s.sum / s.count) * 10) / 10 : 0
+              };
+            }
+            return new Response(JSON.stringify({ success: true, summary: out }), {
+              status: 200,
+              headers: reviewsNoStoreHeaders
+            });
+          }
+
+          const approved = all
+            .filter(r => r && String(r.productId) === productId && r.status === 'approved')
+            .sort((a, b) => (Number(b.createdAt) || 0) - (Number(a.createdAt) || 0));
+
+          const distribution = { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0 };
+          let prodSum = 0;
+          let prodCount = 0;
+          let serviceSum = 0;
+          let serviceCount = 0;
+          let storeSum = 0;
+          let storeCount = 0;
+
+          for (const r of approved) {
+            const st = parseOptionalStars(r.rating);
+            if (st) {
+              distribution[st] = (distribution[st] || 0) + 1;
+              prodSum += st;
+              prodCount += 1;
+            }
+            const srv = parseOptionalStars(r.serviceRating);
+            if (srv) {
+              serviceSum += srv;
+              serviceCount += 1;
+            }
+            const str = parseOptionalStars(r.storeRating);
+            if (str) {
+              storeSum += str;
+              storeCount += 1;
+            }
+          }
+
+          const total = prodCount;
+          const average = prodCount > 0 ? Math.round((prodSum / prodCount) * 10) / 10 : 0;
+          const serviceAverage = serviceCount > 0 ? Math.round((serviceSum / serviceCount) * 10) / 10 : 0;
+          const storeAverage = storeCount > 0 ? Math.round((storeSum / storeCount) * 10) / 10 : 0;
+
+          return new Response(JSON.stringify({
+            success: true,
+            productId,
+            total,
+            average,
+            distribution,
+            serviceAverage,
+            serviceCount,
+            storeAverage,
+            storeCount,
+            reviews: approved.map(toPublicReview)
+          }), {
+            status: 200,
+            headers: reviewsNoStoreHeaders
+          });
+        }
+
+        // 2) POST /reviews — Cliente envía calificación nueva o completa campos faltantes (un solo uso por campo, entra en 'pending')
+        if (request.method === 'POST' && path === '/reviews') {
+          const body = await request.json();
+          const productId = String(body && body.productId || '').trim();
+          const productTitle = String(body && body.productTitle || '').trim().slice(0, 180);
+          const rating = parseOptionalStars(body && body.rating);
+          const serviceRating = parseOptionalStars(body && body.serviceRating);
+          const storeRating = parseOptionalStars(body && body.storeRating);
+          const comment = String(body && body.comment || '').trim();
+          const authorEmail = String(body && body.authorEmail || '').trim().toLowerCase();
+          const authorName = String(body && body.authorName || '').trim().slice(0, 120);
+          const authorUid = String(body && body.authorUid || '').trim().slice(0, 128);
+          const authorPicture = String(body && body.authorPicture || '').trim().slice(0, 400);
+
+          if (!productId) {
+            return new Response(JSON.stringify({ success: false, message: 'Falta el ID del producto.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+          if (!authorEmail || !authorEmail.includes('@')) {
+            return new Response(JSON.stringify({ success: false, message: 'Debés iniciar sesión con tu cuenta de Google para opinar.' }), { status: 401, headers: reviewsNoStoreHeaders });
+          }
+          if (comment.length > 1000) {
+            return new Response(JSON.stringify({ success: false, message: 'El comentario no puede superar los 1000 caracteres.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+          if (!rating && !serviceRating && !storeRating && !comment) {
+            return new Response(JSON.stringify({ success: false, message: 'Calificá con al menos una estrella o escribí un comentario.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+
+          const all = await loadAllReviews();
+          const adminCheck = await verifyAdminByEmail(authorEmail);
+          let verifiedOrderId = null;
+
+          // Clientes comunes: 1 reseña por compra entregada + completado de campos faltantes (un solo uso)
+          if (!adminCheck) {
+            const purchaseCheck = await checkPurchaseEligibility(authorEmail, productId, all);
+            if (!purchaseCheck.eligible) {
+              let errMsg = 'Solo los clientes que compraron este producto por la web y recibieron su pedido pueden dejar una opinión.';
+              let statusCode = 403;
+              if (purchaseCheck.reason === 'already_reviewed') {
+                errMsg = 'Ya completaste toda tu calificación para tus compras entregadas de este producto. ¡Gracias por participar!';
+                statusCode = 409;
+              } else if (purchaseCheck.reason === 'order_not_delivered') {
+                errMsg = 'Tu pedido de este producto todavía no figura como Entregado. Vas a poder opinar apenas lo recibas.';
+              }
+              return new Response(JSON.stringify({
+                success: false,
+                reason: purchaseCheck.reason,
+                message: errMsg
+              }), { status: statusCode, headers: reviewsNoStoreHeaders });
+            }
+
+            // Modo completar campos faltantes en una reseña ya iniciada (estrictamente 1 solo uso por campo)
+            if (purchaseCheck.mode === 'complete' && purchaseCheck.reviewId) {
+              const idx = all.findIndex(r => r && r.id === purchaseCheck.reviewId);
+              if (idx === -1) {
+                return new Response(JSON.stringify({ success: false, message: 'No se encontró tu calificación previa.' }), { status: 404, headers: reviewsNoStoreHeaders });
+              }
+              const target = all[idx];
+              let updatedAny = false;
+
+              if (!parseOptionalStars(target.rating) && rating) {
+                target.rating = rating;
+                updatedAny = true;
+              }
+              if (!parseOptionalStars(target.serviceRating) && serviceRating) {
+                target.serviceRating = serviceRating;
+                updatedAny = true;
+              }
+              if (!parseOptionalStars(target.storeRating) && storeRating) {
+                target.storeRating = storeRating;
+                updatedAny = true;
+              }
+              if (!String(target.comment || '').trim() && comment) {
+                target.comment = comment;
+                updatedAny = true;
+              }
+
+              if (!updatedAny) {
+                return new Response(JSON.stringify({
+                  success: false,
+                  message: 'Seleccioná al menos un campo pendiente para completar (los campos ya enviados no se pueden modificar).'
+                }), { status: 400, headers: reviewsNoStoreHeaders });
+              }
+
+              target.status = 'pending';
+              target.updatedAt = Date.now();
+              all[idx] = target;
+              await saveAllReviews(all);
+
+              return new Response(JSON.stringify({
+                success: true,
+                id: target.id,
+                status: 'pending',
+                missingFields: getMissingReviewFields(target),
+                message: '¡Gracias! Se guardaron los campos completados y quedaron pendientes de revisión.'
+              }), { status: 200, headers: reviewsNoStoreHeaders });
+            }
+
+            verifiedOrderId = purchaseCheck.orderId;
+          }
+
+          const now = Date.now();
+          const newReview = {
+            id: 'rev_' + now + '_' + Math.random().toString(36).slice(2, 7),
+            productId,
+            productTitle,
+            rating,
+            serviceRating,
+            storeRating,
+            comment,
+            status: 'pending',
+            authorName: authorName || 'Usuario Google',
+            authorEmail,
+            authorUid,
+            authorPicture,
+            verifiedOrderId,
+            isAdminCreated: false,
+            internalSource: verifiedOrderId ? ('Compra verificada #' + verifiedOrderId) : 'Web (Google)',
+            reply: null,
+            createdAt: now,
+            updatedAt: now
+          };
+
+          all.unshift(newReview);
+          await saveAllReviews(all);
+
+          return new Response(JSON.stringify({
+            success: true,
+            id: newReview.id,
+            status: 'pending',
+            missingFields: getMissingReviewFields(newReview),
+            message: '¡Gracias por tu calificación! Será publicada una vez que sea revisada.'
+          }), { status: 200, headers: reviewsNoStoreHeaders });
+        }
+
+        // Rutas protegidas de administración (/admin/reviews*)
+        const adminEmailHeader = request.headers.get('X-Admin-Email') || url.searchParams.get('adminEmail') || '';
+        const verifiedAdmin = await verifyAdminByEmail(adminEmailHeader);
+        if (!verifiedAdmin) {
+          return new Response(JSON.stringify({ success: false, message: 'No autorizado (solo administradores).' }), {
+            status: 403,
+            headers: reviewsNoStoreHeaders
+          });
+        }
+
+        // 3) GET /admin/reviews — Listado completo para moderación (con datos de cuenta Google)
+        if (request.method === 'GET' && path === '/admin/reviews') {
+          const all = await loadAllReviews();
+          all.sort((a, b) => (Number(b.createdAt) || 0) - (Number(a.createdAt) || 0));
+
+          const counts = { total: all.length, pending: 0, approved: 0, rejected: 0 };
+          for (const r of all) {
+            if (r && r.status === 'pending') counts.pending++;
+            else if (r && r.status === 'approved') counts.approved++;
+            else if (r && r.status === 'rejected') counts.rejected++;
+          }
+
+          return new Response(JSON.stringify({
+            success: true,
+            counts,
+            reviews: all
+          }), { status: 200, headers: reviewsNoStoreHeaders });
+        }
+
+        // 4) POST /admin/reviews/create — Admin crea opiniones ilimitadas (aprobadas al instante, comentario opcional)
+        if (request.method === 'POST' && path === '/admin/reviews/create') {
+          const body = await request.json();
+          const productId = String(body && body.productId || '').trim();
+          const productTitle = String(body && body.productTitle || '').trim().slice(0, 180);
+          const rating = parseOptionalStars(body && body.rating);
+          const serviceRating = parseOptionalStars(body && body.serviceRating);
+          const storeRating = parseOptionalStars(body && body.storeRating);
+          const comment = String(body && body.comment || '').trim();
+          const internalSource = String(body && body.internalSource || 'Cargado por Admin').trim().slice(0, 80);
+          const replyText = String(body && body.replyText || '').trim().slice(0, 1000);
+          const customCreatedAt = body && body.createdAt ? Number(body.createdAt) : Date.now();
+
+          if (!productId) {
+            return new Response(JSON.stringify({ success: false, message: 'Seleccioná un producto.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+          if (!rating && !serviceRating && !storeRating) {
+            return new Response(JSON.stringify({ success: false, message: 'Elegí al menos una calificación de 1 a 5 estrellas.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+          if (comment.length > 1000) {
+            return new Response(JSON.stringify({ success: false, message: 'El comentario no puede superar los 1000 caracteres.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+
+          const all = await loadAllReviews();
+          const now = Date.now();
+          const safeCreatedAt = (Number.isFinite(customCreatedAt) && customCreatedAt > 0) ? customCreatedAt : now;
+
+          const newReview = {
+            id: 'rev_' + now + '_' + Math.random().toString(36).slice(2, 7),
+            productId,
+            productTitle,
+            rating,
+            serviceRating,
+            storeRating,
+            comment,
+            status: 'approved',
+            authorName: verifiedAdmin.nombre || 'Administrador',
+            authorEmail: verifiedAdmin.email,
+            authorUid: '',
+            authorPicture: '',
+            isAdminCreated: true,
+            createdByAdminEmail: verifiedAdmin.email,
+            internalSource,
+            reply: replyText ? {
+              text: replyText,
+              repliedAt: now,
+              repliedBy: verifiedAdmin.email
+            } : null,
+            createdAt: safeCreatedAt,
+            updatedAt: now,
+            moderatedBy: verifiedAdmin.email,
+            moderatedAt: now
+          };
+
+          all.unshift(newReview);
+          await saveAllReviews(all);
+
+          return new Response(JSON.stringify({
+            success: true,
+            review: newReview,
+            message: 'Opinión publicada correctamente.'
+          }), { status: 200, headers: reviewsNoStoreHeaders });
+        }
+
+        // 5) POST /admin/reviews/moderate — Aprobar, rechazar, editar o responder como La Tarima
+        if (request.method === 'POST' && path === '/admin/reviews/moderate') {
+          const body = await request.json();
+          const id = String(body && body.id || '').trim();
+          if (!id) {
+            return new Response(JSON.stringify({ success: false, message: 'Falta ID de la opinión.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+
+          const all = await loadAllReviews();
+          const idx = all.findIndex(r => r && r.id === id);
+          if (idx === -1) {
+            return new Response(JSON.stringify({ success: false, message: 'Opinión no encontrada.' }), { status: 404, headers: reviewsNoStoreHeaders });
+          }
+
+          const target = all[idx];
+          const now = Date.now();
+
+          if (body.status && ['pending', 'approved', 'rejected'].includes(body.status)) {
+            target.status = body.status;
+            target.moderatedBy = verifiedAdmin.email;
+            target.moderatedAt = now;
+          }
+          if (typeof body.rating !== 'undefined') {
+            const rNum = Math.round(Number(body.rating));
+            if (rNum >= 1 && rNum <= 5) target.rating = rNum;
+          }
+          if (typeof body.comment === 'string' && body.comment.trim().length >= 3) {
+            target.comment = body.comment.trim().slice(0, 1000);
+          }
+          if (typeof body.internalSource === 'string') {
+            target.internalSource = body.internalSource.trim().slice(0, 80);
+          }
+          if (body.createdAt && Number.isFinite(Number(body.createdAt))) {
+            target.createdAt = Number(body.createdAt);
+          }
+          if (typeof body.replyText === 'string') {
+            const cleanReply = body.replyText.trim().slice(0, 1000);
+            if (cleanReply) {
+              target.reply = {
+                text: cleanReply,
+                repliedAt: now,
+                repliedBy: verifiedAdmin.email
+              };
+            } else {
+              target.reply = null;
+            }
+          }
+
+          target.updatedAt = now;
+          all[idx] = target;
+          await saveAllReviews(all);
+
+          return new Response(JSON.stringify({
+            success: true,
+            review: target
+          }), { status: 200, headers: reviewsNoStoreHeaders });
+        }
+
+        // 6) POST /admin/reviews/delete — Eliminar opinión definitivamente
+        if (request.method === 'POST' && path === '/admin/reviews/delete') {
+          const body = await request.json();
+          const id = String(body && body.id || '').trim();
+          if (!id) {
+            return new Response(JSON.stringify({ success: false, message: 'Falta ID de la opinión.' }), { status: 400, headers: reviewsNoStoreHeaders });
+          }
+
+          const all = await loadAllReviews();
+          const next = all.filter(r => r && r.id !== id);
+          if (next.length === all.length) {
+            return new Response(JSON.stringify({ success: false, message: 'Opinión no encontrada.' }), { status: 404, headers: reviewsNoStoreHeaders });
+          }
+
+          await saveAllReviews(next);
+          return new Response(JSON.stringify({ success: true, deletedId: id }), {
+            status: 200,
+            headers: reviewsNoStoreHeaders
+          });
+        }
       }
 
       return new Response(JSON.stringify({ success: false, message: 'Ruta no encontrada' }), {

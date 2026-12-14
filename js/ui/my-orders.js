@@ -473,7 +473,26 @@
         const displayId = order.id || cleanId;
         const dateStr = formatDate(order.createdAt || order.creationDate || order.startDate);
         const productTitle = order.productName || order.title || (Array.isArray(order.cartItems) && order.cartItems[0]?.title) || 'Pedido La Tarima';
-        const imgSrc = order.image || (Array.isArray(order.cartItems) && order.cartItems[0]?.image) || 'img/logo_provisional.png';
+        const resolveLiveCatalogImage = (ord) => {
+            const targetPid = ord && (ord.productId || ord.associatedProductId);
+            if (!targetPid || !Array.isArray(window.sessionProducts)) return '';
+            for (const cat of window.sessionProducts) {
+                const found = (cat && Array.isArray(cat.products))
+                    ? cat.products.find(p => p && String(p.id) === String(targetPid))
+                    : null;
+                if (found) {
+                    if (Array.isArray(found.acabados_groups) && found.acabados_groups[0]?.cover_image) {
+                        return found.acabados_groups[0].cover_image;
+                    }
+                    return Array.isArray(found.image) ? (found.image[0] || '') : (found.image || '');
+                }
+            }
+            return '';
+        };
+        const rawImgSrc = order.image || (Array.isArray(order.cartItems) && order.cartItems[0]?.image) || '';
+        const liveCatalogImg = resolveLiveCatalogImage(order);
+        const isLegacyPath = rawImgSrc && !rawImgSrc.startsWith('http') && !rawImgSrc.startsWith('data:') && rawImgSrc.startsWith('img/') && !rawImgSrc.startsWith('img/carpinteria/') && !rawImgSrc.startsWith('img/herrajes/') && !rawImgSrc.startsWith('img/pedidos/');
+        const imgSrc = (isLegacyPath && liveCatalogImg) ? liveCatalogImg : (rawImgSrc || liveCatalogImg || 'img/logo_provisional.png');
         const finish = order.selectedFinish || (Array.isArray(order.cartItems) && order.cartItems[0]?.finish) || '';
         const measure = order.selectedMeasure || (Array.isArray(order.cartItems) && order.cartItems[0]?.measure) || '';
         const detailLine = [finish, measure].filter(Boolean).join(' • ');
@@ -551,7 +570,65 @@
                 </div>
             `;
 
+        const openProductToRebuy = (pid, finish = '', measure = '') => {
+            const cleanPid = String(pid || '').trim();
+            if (!cleanPid) return;
+            let foundProd = null;
+            let foundCatName = '';
+            if (Array.isArray(window.sessionProducts)) {
+                for (const cat of window.sessionProducts) {
+                    const p = (cat && Array.isArray(cat.products))
+                        ? cat.products.find(item => item && String(item.id) === cleanPid)
+                        : null;
+                    if (p) {
+                        foundProd = p;
+                        foundCatName = cat.name || '';
+                        break;
+                    }
+                }
+            }
+            if (!foundProd && typeof window.findProductById === 'function') {
+                const res = window.findProductById(cleanPid);
+                if (res) {
+                    foundProd = res.product || res;
+                    foundCatName = res.categoryName || res.catName || '';
+                }
+            }
+            if (foundProd && typeof window.showProductDetail === 'function') {
+                window.showProductDetail(foundProd, foundCatName, finish || '', measure || '');
+                return;
+            }
+            window.location.href = `?p=${encodeURIComponent(cleanPid)}`;
+        };
+
         const waMsg = encodeURIComponent(`¡Hola La Tarima! Consulto por el seguimiento de mi pedido #${displayId} (${productTitle}).`);
+
+        const isDeliveredOrder = (() => {
+            const stLow = String(order.status || '').toLowerCase();
+            return stLow.includes('entregado') || stLow.includes('completado');
+        })();
+        const reviewProductId = String(
+            order.associatedProductId
+            || order.productId
+            || (Array.isArray(order.cartItems) && order.cartItems[0] ? (order.cartItems[0].productId || order.cartItems[0].id || '') : '')
+            || ''
+        ).trim();
+        const reviewProductTitle = order.associatedProductTitle || productTitle || 'Producto La Tarima';
+        const reviewCtaHtml = (isDeliveredOrder && reviewProductId) ? `
+            <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #fcd34d; border-radius: 16px; padding: 1rem 1.2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+                <div style="display: flex; align-items: center; gap: 10px; min-width: 220px; flex: 1;">
+                    <span class="material-symbols-outlined" style="font-size: 26px; color: #d97706;">star</span>
+                    <div>
+                        <div style="font-size: 0.92rem; font-weight: 800; color: #78350f;">¡Tu pedido ya fue entregado!</div>
+                        <div style="font-size: 0.8rem; color: #92400e;">Contanos qué te pareció el producto (tu nombre nunca se muestra públicamente).</div>
+                    </div>
+                </div>
+                <button type="button" id="btn-order-detail-review" data-product-id="${escapeHtml(reviewProductId)}" data-product-title="${escapeHtml(reviewProductTitle)}" style="background: linear-gradient(135deg, #d97706, #f59e0b); color: #ffffff; border: none; border-radius: 50px; padding: 0.72rem 1.35rem; font-weight: 800; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28);">
+                    <span class="material-symbols-outlined" style="font-size: 19px;">rate_review</span>
+                    <span>Comentar sobre el producto</span>
+                </button>
+            </div>
+        ` : '';
 
         container.innerHTML = `
             <div style="max-width: 920px; margin: 0 auto; padding: 1.25rem 1rem 3rem;">
@@ -605,12 +682,22 @@
                             </div>
                         </div>
 
+                        ${reviewCtaHtml}
+
                         <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding-top: 0.25rem;">
                             <span style="font-size: 0.82rem; color: #64748b;">¿Tenés alguna duda o querés coordinar el retiro/envío?</span>
-                            <a href="https://wa.me/5491167007723?text=${waMsg}" target="_blank" rel="noopener" style="background: #16a34a; color: #ffffff; border: none; border-radius: 50px; padding: 0.7rem 1.35rem; font-weight: 700; font-size: 0.88rem; text-decoration: none; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(22, 163, 74, 0.22);">
-                                <span class="material-symbols-outlined" style="font-size: 19px;">chat</span>
-                                <span>Consultar por WhatsApp</span>
-                            </a>
+                            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                ${reviewProductId ? `
+                                    <button type="button" id="btn-order-detail-rebuy" data-product-id="${escapeHtml(reviewProductId)}" data-finish="${escapeHtml(order.selectedFinish || '')}" data-measure="${escapeHtml(order.selectedMeasure || '')}" style="background: #0f172a; color: #ffffff; border: none; border-radius: 50px; padding: 0.7rem 1.3rem; font-weight: 700; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);">
+                                        <span class="material-symbols-outlined" style="font-size: 19px;">replay</span>
+                                        <span>Volver a comprar</span>
+                                    </button>
+                                ` : ''}
+                                <a href="https://wa.me/5491167007723?text=${waMsg}" target="_blank" rel="noopener" style="background: #16a34a; color: #ffffff; border: none; border-radius: 50px; padding: 0.7rem 1.35rem; font-weight: 700; font-size: 0.88rem; text-decoration: none; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 12px rgba(22, 163, 74, 0.22);">
+                                    <span class="material-symbols-outlined" style="font-size: 19px;">chat</span>
+                                    <span>Consultar por WhatsApp</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -618,6 +705,22 @@
         `;
 
         container.querySelector('#btn-back-to-myorders')?.addEventListener('click', goBackToOrdersList);
+        container.querySelector('#btn-order-detail-rebuy')?.addEventListener('click', (e) => {
+            const btn = e.currentTarget;
+            openProductToRebuy(
+                btn.getAttribute('data-product-id'),
+                btn.getAttribute('data-finish') || '',
+                btn.getAttribute('data-measure') || ''
+            );
+        });
+        container.querySelector('#btn-order-detail-review')?.addEventListener('click', (e) => {
+            const btn = e.currentTarget;
+            const pid = btn.getAttribute('data-product-id');
+            const ptitle = btn.getAttribute('data-product-title') || 'Producto';
+            if (pid && window.ProductReviews && typeof window.ProductReviews.openModal === 'function') {
+                window.ProductReviews.openModal({ id: pid, title: ptitle });
+            }
+        });
     }
 
     function openTrackingForOrder(orderId) {
@@ -711,7 +814,21 @@
         if (orders.length > 0) {
             ordersHtml = orders.map(o => {
                 const st = getStatusMeta(o.status);
-                const imgSrc = o.image || 'img/logo_provisional.png';
+                const rawCardImg = o.image || '';
+                const isLegacyCardImg = rawCardImg && !rawCardImg.startsWith('http') && !rawCardImg.startsWith('data:') && rawCardImg.startsWith('img/') && !rawCardImg.startsWith('img/carpinteria/') && !rawCardImg.startsWith('img/herrajes/') && !rawCardImg.startsWith('img/pedidos/');
+                let fallbackCardImg = '';
+                if ((isLegacyCardImg || !rawCardImg) && (o.productId || o.associatedProductId) && Array.isArray(window.sessionProducts)) {
+                    const pid = String(o.productId || o.associatedProductId);
+                    for (const cat of window.sessionProducts) {
+                        const found = (cat && Array.isArray(cat.products)) ? cat.products.find(p => p && String(p.id) === pid) : null;
+                        if (found) {
+                            fallbackCardImg = (Array.isArray(found.acabados_groups) && found.acabados_groups[0]?.cover_image)
+                                || (Array.isArray(found.image) ? found.image[0] : found.image) || '';
+                            break;
+                        }
+                    }
+                }
+                const imgSrc = (isLegacyCardImg && fallbackCardImg) ? fallbackCardImg : (rawCardImg || fallbackCardImg || 'img/logo_provisional.png');
                 const dateStr = formatDate(o.createdAt);
                 const payLabel = o.paymentMethod === 'mercadopago' ? 'Mercado Pago' : 'Transferencia Bancaria';
                 const shipText = o.shippingMethod === 'envio'
@@ -720,6 +837,17 @@
                 const detailsParts = [o.selectedFinish, o.selectedMeasure].filter(Boolean);
                 const detailsText = detailsParts.length > 0 ? detailsParts.join(' • ') : '';
                 const waMsg = encodeURIComponent(`¡Hola La Tarima! Consulto por mi pedido #${o.id} (${o.title || 'Compra web'}).`);
+                const isCardDelivered = (() => {
+                    const stRaw = String(o.status || '').toLowerCase();
+                    return stRaw.includes('entregado') || stRaw.includes('completado');
+                })();
+                const cardReviewPid = String(
+                    o.associatedProductId
+                    || o.productId
+                    || (Array.isArray(o.cartItems) && o.cartItems[0] ? (o.cartItems[0].productId || o.cartItems[0].id || '') : '')
+                    || ''
+                ).trim();
+                const cardReviewTitle = o.associatedProductTitle || o.title || o.productName || 'Producto La Tarima';
 
                 return `
                     <article class="my-order-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04); margin-bottom: 1rem;">
@@ -752,6 +880,18 @@
                             </div>
 
                             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                ${(isCardDelivered && cardReviewPid) ? `
+                                    <button type="button" class="btn-review-myorder" data-product-id="${escapeHtml(cardReviewPid)}" data-product-title="${escapeHtml(cardReviewTitle)}" style="background: linear-gradient(135deg, #d97706, #f59e0b); color: #ffffff; border: none; border-radius: 10px; padding: 0.6rem 1.05rem; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(217, 119, 6, 0.22);">
+                                        <span class="material-symbols-outlined" style="font-size: 17px;">rate_review</span>
+                                        <span>Comentar sobre el producto</span>
+                                    </button>
+                                ` : ''}
+                                ${cardReviewPid ? `
+                                    <button type="button" class="btn-rebuy-myorder" data-product-id="${escapeHtml(cardReviewPid)}" data-finish="${escapeHtml(o.selectedFinish || '')}" data-measure="${escapeHtml(o.selectedMeasure || '')}" style="background: #0f172a; color: #ffffff; border: none; border-radius: 10px; padding: 0.6rem 1.05rem; font-weight: 700; font-size: 0.84rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                                        <span class="material-symbols-outlined" style="font-size: 17px;">replay</span>
+                                        <span>Volver a comprar</span>
+                                    </button>
+                                ` : ''}
                                 <button type="button" class="btn-track-myorder" data-order-id="${o.id}" style="background: var(--primary-color, #A0715B); color: #ffffff; border: none; border-radius: 10px; padding: 0.6rem 1.05rem; font-weight: 700; font-size: 0.84rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
                                     <span class="material-symbols-outlined" style="font-size: 17px;">local_shipping</span>
                                     <span>Ver seguimiento</span>
@@ -818,6 +958,51 @@
         renderDiscoverySections(discoveryHost);
 
         // Eventos
+        container.querySelectorAll('.btn-rebuy-myorder').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const cleanPid = String(btn.getAttribute('data-product-id') || '').trim();
+                const finish = btn.getAttribute('data-finish') || '';
+                const measure = btn.getAttribute('data-measure') || '';
+                if (!cleanPid) return;
+                let foundProd = null;
+                let foundCatName = '';
+                if (Array.isArray(window.sessionProducts)) {
+                    for (const cat of window.sessionProducts) {
+                        const p = (cat && Array.isArray(cat.products))
+                            ? cat.products.find(item => item && String(item.id) === cleanPid)
+                            : null;
+                        if (p) {
+                            foundProd = p;
+                            foundCatName = cat.name || '';
+                            break;
+                        }
+                    }
+                }
+                if (!foundProd && typeof window.findProductById === 'function') {
+                    const res = window.findProductById(cleanPid);
+                    if (res) {
+                        foundProd = res.product || res;
+                        foundCatName = res.categoryName || res.catName || '';
+                    }
+                }
+                if (foundProd && typeof window.showProductDetail === 'function') {
+                    window.showProductDetail(foundProd, foundCatName, finish, measure);
+                } else {
+                    window.location.href = `?p=${encodeURIComponent(cleanPid)}`;
+                }
+            });
+        });
+
+        container.querySelectorAll('.btn-review-myorder').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const pid = btn.getAttribute('data-product-id');
+                const ptitle = btn.getAttribute('data-product-title') || 'Producto';
+                if (pid && window.ProductReviews && typeof window.ProductReviews.openModal === 'function') {
+                    window.ProductReviews.openModal({ id: pid, title: ptitle });
+                }
+            });
+        });
+
         container.querySelectorAll('.btn-myorders-auth-trigger').forEach(btn => {
             btn.addEventListener('click', async () => {
                 if (window.DesktopHeader && typeof window.DesktopHeader.triggerClientLogin === 'function') {

@@ -52,6 +52,7 @@
         {
           "medida": "Estándar",
           "price": 60000,
+          "cost_price": 30000,
           "link": "https://articulo.mercadolibre.com.ar/MLA-4081253210-canasto-ramilleroparaguero-de-mimbre-madera-_JM",
           "linkLabel": "Ver en Mercado Libre",
           "external_ids": {
@@ -69,6 +70,27 @@
       ]
     }
   ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990445275,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 0,
+      "seconds": 45,
+      "date": "11/12/2026",
+      "time": "09:00:45",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
   "rubro": "carpinteria",
-  "shortId": "75"
+  "shortId": "75",
+  "views": 0
 }

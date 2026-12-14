@@ -959,7 +959,9 @@
                             totalAmount: Number(co.totalAmount !== undefined ? co.totalAmount : (co.amount || 0)),
                             paidAmount: co.paidAmount !== undefined ? Number(co.paidAmount) : (co.paymentStatus === 'approved' ? (Number(co.amount) || 0) : 0),
                             paidStatus: co.paidStatus || (co.paymentStatus === 'approved' ? 'total' : 'pendiente'),
-                            status: (co.status === 'pago_confirmado' || co.paymentStatus === 'approved') ? 'pendiente' : (co.status || 'pendiente'),
+                            status: (co.status === 'pago_confirmado' || (!co.status && co.paymentStatus === 'approved')) ? 'pendiente' : (co.status || 'pendiente'),
+                            associatedProductId: co.associatedProductId || '',
+                            associatedProductTitle: co.associatedProductTitle || '',
                             image: resolvedImg,
                             selectedFinish: resolvedFinish,
                             selectedMeasure: resolvedMeasure,
@@ -1190,6 +1192,34 @@
                         
                         ${extraDaysNoticeHtml}
 
+                        ${(() => {
+                            const stLow = String(order.status || '').toLowerCase();
+                            const isDeliv = stLow.includes('entregado') || stLow.includes('completado');
+                            const revPid = String(
+                                order.associatedProductId
+                                || order.productId
+                                || (Array.isArray(order.cartItems) && order.cartItems[0] ? (order.cartItems[0].productId || order.cartItems[0].id || '') : '')
+                                || ''
+                            ).trim();
+                            if (!isDeliv || !revPid) return '';
+                            const revTitle = order.associatedProductTitle || order.productName || order.title || 'Producto La Tarima';
+                            return `
+                                <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #fcd34d; border-radius: 14px; padding: 0.95rem 1.15rem; margin-top: 1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; flex-wrap: wrap;">
+                                    <div style="display: flex; align-items: center; gap: 10px; min-width: 220px; flex: 1;">
+                                        <span class="material-symbols-outlined" style="color: #d97706; font-size: 26px; flex-shrink: 0;">star</span>
+                                        <div style="font-size: 0.84rem; color: #78350f; line-height: 1.4;">
+                                            <strong>¡Tu pedido ya fue entregado!</strong><br>
+                                            Contanos qué te pareció el producto (tu nombre nunca será visible públicamente).
+                                        </div>
+                                    </div>
+                                    <button type="button" id="btn-tracking-review-product" data-product-id="${escapeHtml(revPid)}" data-product-title="${escapeHtml(revTitle)}" style="background: linear-gradient(135deg, #d97706, #f59e0b); color: #ffffff; border: none; border-radius: 999px; padding: 0.65rem 1.25rem; font-size: 0.85rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.28); flex-shrink: 0;">
+                                        <span class="material-symbols-outlined" style="font-size: 18px;">rate_review</span>
+                                        <span>Comentar sobre el producto</span>
+                                    </button>
+                                </div>
+                            `;
+                        })()}
+
                         <div style="background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%); border: 1.5px solid #86efac; border-radius: 14px; padding: 0.85rem 1.1rem; margin-top: 1rem; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; flex-wrap: wrap;">
                             <div style="display: flex; align-items: center; gap: 10px; min-width: 220px; flex: 1;">
                                 <span class="material-symbols-outlined" style="color: #16a34a; font-size: 24px; flex-shrink: 0;">cloud_sync</span>
@@ -1236,6 +1266,23 @@
             `;
 
             renderTimeline(order, milestonesCfg);
+
+            const reviewBtn = document.getElementById('btn-tracking-review-product');
+            if (reviewBtn) {
+                reviewBtn.addEventListener('click', () => {
+                    const pid = reviewBtn.getAttribute('data-product-id');
+                    const ptitle = reviewBtn.getAttribute('data-product-title') || 'Producto';
+                    if (!pid) return;
+                    try {
+                        if (window.parent && window.parent !== window && window.parent.ProductReviews && typeof window.parent.ProductReviews.openModal === 'function') {
+                            if (typeof window.parent.closeTrackingSheet === 'function') window.parent.closeTrackingSheet();
+                            window.parent.ProductReviews.openModal({ id: pid, title: ptitle });
+                            return;
+                        }
+                    } catch (_) {}
+                    window.location.href = `../?p=${encodeURIComponent(pid)}&openReviews=1`;
+                });
+            }
         }
 
         function renderTimeline(order, milestonesCfg) {

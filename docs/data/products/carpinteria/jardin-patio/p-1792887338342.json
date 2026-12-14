@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -72,7 +73,7 @@
       "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
     }
   ],
-  "views": 5,
+  "views": 6,
   "visible": true,
   "rubro": "carpinteria",
   "categories": [

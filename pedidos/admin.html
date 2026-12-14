@@ -1168,6 +1168,65 @@
             letter-spacing: -0.2px !important;
         }
 
+        /* Solapas Catálogo vs Pedido Personalizado */
+        .product-mode-tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            padding: 4px;
+            background: #f1f5f9;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            border: 1px solid #e2e8f0;
+        }
+        .product-mode-tab {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 9px 12px;
+            border-radius: 9px;
+            border: none;
+            background: transparent;
+            color: #475569;
+            font-weight: 700;
+            font-size: 0.84rem;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            font-family: inherit;
+        }
+        .product-mode-tab:hover { color: #0f172a; }
+        .product-mode-tab.active {
+            background: #ffffff;
+            color: #0f172a;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+        }
+        .product-mode-tab.active.custom-tab {
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            color: #92400e;
+            border: 1px solid #fde68a;
+        }
+        .associated-product-box {
+            margin-top: 12px;
+            padding: 12px 13px;
+            border-radius: 12px;
+            background: #fffbeb;
+            border: 1.5px dashed #fbbf24;
+            position: relative;
+        }
+        .associated-product-box label {
+            color: #92400e !important;
+            font-weight: 800 !important;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .associated-product-help {
+            font-size: 0.75rem;
+            color: #78350f;
+            margin: 6px 0 0;
+            line-height: 1.38;
+        }
     </style>
 </head>
 <body>
@@ -1383,6 +1442,13 @@
                                     <input type="tel" id="order-client-phone" class="form-control" placeholder="ej: 1167007723">
                                 </div>
                             </div>
+                            <div class="form-group" style="margin-top: 0.85rem; margin-bottom: 0;">
+                                <label for="order-client-email" style="display: flex; align-items: center; justify-content: space-between;">
+                                    <span>Email de Google del Cliente (opcional)</span>
+                                    <span style="font-size: 0.72rem; color: #0284c7; font-weight: 700;">Habilita opiniones al entregar</span>
+                                </label>
+                                <input type="email" id="order-client-email" class="form-control" placeholder="ej: cliente@gmail.com">
+                            </div>
                             <div class="form-row" style="margin-top: 0.85rem;">
                                 <div class="form-group" style="margin-bottom: 0;">
                                     <label for="order-client-address">Dirección (Calle, Altura, Piso, Dpto)</label>
@@ -1424,26 +1490,52 @@
                                 <span class="material-symbols-outlined">inventory_2</span>
                                 2. Producto y Especificaciones
                             </div>
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="order-product-type">Origen del Producto</label>
-                                    <select id="order-product-type" class="form-control">
-                                        <option value="catalog">Elegir del Catálogo</option>
-                                        <option value="custom">Personalizado (A Medida)</option>
-                                    </select>
+                            <div class="product-mode-tabs" role="tablist" aria-label="Tipo de pedido">
+                                <button type="button" class="product-mode-tab active" id="tab-product-catalog" data-mode="catalog" role="tab">
+                                    <span class="material-symbols-outlined" style="font-size: 18px;">inventory_2</span>
+                                    <span>Catálogo</span>
+                                </button>
+                                <button type="button" class="product-mode-tab custom-tab" id="tab-product-custom" data-mode="custom" role="tab">
+                                    <span class="material-symbols-outlined" style="font-size: 18px;">handyman</span>
+                                    <span>Pedido Personalizado</span>
+                                </button>
+                            </div>
+                            <select id="order-product-type" class="form-control" style="display: none;">
+                                <option value="catalog">Elegir del Catálogo</option>
+                                <option value="custom">Personalizado (A Medida)</option>
+                            </select>
+
+                            <div class="form-group" id="group-product-catalog-wrap" style="position: relative;">
+                                <label for="order-product-search">Buscar / Seleccionar Producto del Catálogo *</label>
+                                <div style="position: relative;">
+                                    <input type="text" id="order-product-search" class="form-control" placeholder="🔍 Escribe para buscar en el catálogo..." autocomplete="off">
+                                    <span class="material-symbols-outlined" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #94a3b8; pointer-events: none; font-size: 20px;">search</span>
                                 </div>
-                                <div class="form-group" id="group-product-catalog-wrap" style="position: relative;">
-                                    <label for="order-product-search">Buscar / Seleccionar Producto del Catálogo *</label>
-                                    <div style="position: relative;">
-                                        <input type="text" id="order-product-search" class="form-control" placeholder="🔍 Escribe para buscar en el catálogo..." autocomplete="off">
-                                        <span class="material-symbols-outlined" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); color: #94a3b8; pointer-events: none; font-size: 20px;">search</span>
+                                <input type="hidden" id="order-product-catalog">
+                                <div id="catalog-search-results" class="catalog-search-results"></div>
+                            </div>
+
+                            <div id="group-product-custom-wrap" style="display: none;">
+                                <div class="form-group" style="margin-bottom: 0;">
+                                    <label for="order-product-custom">Título / Nombre del Producto Personalizado *</label>
+                                    <input type="text" id="order-product-custom" class="form-control" placeholder="ej: Baranda personalizada 125x50cm en petiribí...">
+                                </div>
+
+                                <div class="associated-product-box" id="group-custom-associated-product">
+                                    <label for="order-associated-product-search">
+                                        <span class="material-symbols-outlined" style="font-size: 17px; color: #d97706;">link</span>
+                                        <span>Asociar a un producto del catálogo (para opiniones)</span>
+                                    </label>
+                                    <div style="position: relative; margin-top: 6px; display: flex; gap: 6px; align-items: center;">
+                                        <div style="position: relative; flex: 1;">
+                                            <input type="text" id="order-associated-product-search" class="form-control" placeholder="🔍 Ej: Baranda desmontable 110x45cm..." autocomplete="off">
+                                            <span class="material-symbols-outlined" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: #94a3b8; pointer-events: none; font-size: 19px;">search</span>
+                                        </div>
+                                        <button type="button" id="btn-clear-associated-product" title="Quitar asociación" style="display: none; padding: 8px 10px; border-radius: 8px; border: 1px solid #fca5a5; background: #fef2f2; color: #b91c1c; font-weight: 700; cursor: pointer; font-size: 0.78rem;">Quitar</button>
                                     </div>
-                                    <input type="hidden" id="order-product-catalog">
-                                    <div id="catalog-search-results" class="catalog-search-results"></div>
-                                </div>
-                                <div class="form-group" id="group-product-custom-wrap" style="display: none;">
-                                    <label for="order-product-custom">Título / Nombre del Producto a Medida *</label>
-                                    <input type="text" id="order-product-custom" class="form-control" placeholder="ej: Biblioteca Casita con estantes especiales...">
+                                    <input type="hidden" id="order-associated-product-id">
+                                    <div id="associated-catalog-search-results" class="catalog-search-results"></div>
+                                    <p class="associated-product-help">Si asociás este pedido personalizado a un producto de la web, cuando figure como <strong>Entregado</strong> el cliente podrá dejar su opinión en ese producto.</p>
                                 </div>
                             </div>
 
@@ -1951,6 +2043,13 @@
             if (btnSaveOrder) btnSaveOrder.addEventListener('click', saveOrder);
             
             document.getElementById('order-product-type').addEventListener('change', toggleProductFields);
+            document.querySelectorAll('.product-mode-tab').forEach(tabBtn => {
+                tabBtn.addEventListener('click', () => {
+                    const mode = tabBtn.dataset.mode || 'catalog';
+                    document.getElementById('order-product-type').value = mode;
+                    toggleProductFields();
+                });
+            });
             document.getElementById('order-delivery').addEventListener('change', toggleDeliveryFields);
             document.getElementById('order-dispatch-courier').addEventListener('change', toggleDeliveryFields);
             
@@ -1962,11 +2061,33 @@
                     renderCatalogSearchResults(searchInput.value);
                 });
             }
+            const assocSearchInput = document.getElementById('order-associated-product-search');
+            const btnClearAssoc = document.getElementById('btn-clear-associated-product');
+            if (assocSearchInput) {
+                assocSearchInput.addEventListener('focus', () => renderAssociatedCatalogSearchResults(assocSearchInput.value));
+                assocSearchInput.addEventListener('input', () => {
+                    document.getElementById('order-associated-product-id').value = '';
+                    if (btnClearAssoc) btnClearAssoc.style.display = 'none';
+                    renderAssociatedCatalogSearchResults(assocSearchInput.value);
+                });
+            }
+            if (btnClearAssoc) {
+                btnClearAssoc.addEventListener('click', () => {
+                    document.getElementById('order-associated-product-id').value = '';
+                    if (assocSearchInput) assocSearchInput.value = '';
+                    btnClearAssoc.style.display = 'none';
+                });
+            }
             document.addEventListener('click', (e) => {
                 const wrap = document.getElementById('group-product-catalog-wrap');
                 const results = document.getElementById('catalog-search-results');
                 if (wrap && results && !wrap.contains(e.target)) {
                     results.style.display = 'none';
+                }
+                const assocWrap = document.getElementById('group-custom-associated-product');
+                const assocResults = document.getElementById('associated-catalog-search-results');
+                if (assocWrap && assocResults && !assocWrap.contains(e.target)) {
+                    assocResults.style.display = 'none';
                 }
             });
             
@@ -1988,6 +2109,20 @@
             
             // Publicar en GitHub
             document.getElementById('btn-publish-github').addEventListener('click', publishToGitHub);
+
+            // Auto-actualizar pedidos en vivo al volver a la pestaña o cuando el panel padre lo solicita
+            let lastAutoRefreshAt = Date.now();
+            const safeRefreshOrders = () => {
+                const now = Date.now();
+                if (now - lastAutoRefreshAt < 4000) return;
+                lastAutoRefreshAt = now;
+                loadOrders();
+            };
+            window.refreshOrdersFromCloud = safeRefreshOrders;
+            window.addEventListener('focus', safeRefreshOrders);
+            document.addEventListener('visibilitychange', () => {
+                if (document.visibilityState === 'visible') safeRefreshOrders();
+            });
         });
         
         function showToast(message) {
@@ -2036,6 +2171,45 @@
             updateFinishesDropdown();
         }
 
+        function renderAssociatedCatalogSearchResults(query = '') {
+            const resultsContainer = document.getElementById('associated-catalog-search-results');
+            if (!resultsContainer) return;
+            resultsContainer.innerHTML = '';
+
+            const q = query.trim().toLowerCase();
+            const filtered = catalogProducts.filter(p => p.title.toLowerCase().includes(q));
+
+            if (filtered.length === 0) {
+                resultsContainer.innerHTML = '<div class="catalog-search-item" style="color: #94a3b8; cursor: default;">No se encontraron productos</div>';
+                resultsContainer.style.display = 'block';
+                return;
+            }
+
+            filtered.forEach(p => {
+                const item = document.createElement('div');
+                item.className = 'catalog-search-item';
+                const imgPath = p.image ? (p.image.startsWith('http') || p.image.startsWith('../') ? p.image : '../' + p.image) : '';
+                const imgHtml = imgPath ? `<img src="${imgPath}" alt="${p.title}">` : `<div style="width:32px;height:32px;border-radius:6px;background:#e2e8f0;display:flex;align-items:center;justify-content:center;"><span class="material-symbols-outlined" style="font-size:16px;color:#64748b;">inventory_2</span></div>`;
+                item.innerHTML = `${imgHtml}<span>${p.title}</span>`;
+                item.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    selectAssociatedCatalogProduct(p.id, p.title);
+                });
+                resultsContainer.appendChild(item);
+            });
+
+            resultsContainer.style.display = 'block';
+        }
+
+        function selectAssociatedCatalogProduct(id, title) {
+            document.getElementById('order-associated-product-id').value = id;
+            document.getElementById('order-associated-product-search').value = title;
+            const resBox = document.getElementById('associated-catalog-search-results');
+            if (resBox) resBox.style.display = 'none';
+            const clearBtn = document.getElementById('btn-clear-associated-product');
+            if (clearBtn) clearBtn.style.display = id ? 'inline-block' : 'none';
+        }
+
         function loadCatalogDropdown() {
             catalogProducts = [];
             let flatProducts = [];
@@ -2070,6 +2244,11 @@
             const customInput = document.getElementById('order-product-custom');
             const groupFinish = document.getElementById('group-product-finish');
             const groupMeasure = document.getElementById('group-product-measure');
+            const tabCat = document.getElementById('tab-product-catalog');
+            const tabCust = document.getElementById('tab-product-custom');
+
+            if (tabCat) tabCat.classList.toggle('active', type === 'catalog');
+            if (tabCust) tabCust.classList.toggle('active', type !== 'catalog');
             
             if (type === 'catalog') {
                 if (searchWrap) searchWrap.style.display = 'block';
@@ -2238,19 +2417,32 @@
                 if (!foundProd && titleToSearch) {
                     foundProd = prodsList.find(p => titleToSearch.toLowerCase().includes((p.title || '').toLowerCase()));
                 }
-                if (foundProd && (!resolvedImg || resolvedImg.includes('logo'))) {
+                const isLegacyBrokenPath = (imgStr) => {
+                    if (!imgStr) return true;
+                    const s = String(imgStr).trim();
+                    if (!s || s.includes('logo')) return true;
+                    if (s.startsWith('http') || s.startsWith('data:')) return false;
+                    // Rutas viejas pre-migración (ej: img/barandas-para-cama/...) que ya no existen en disco
+                    if (s.startsWith('img/') && !s.startsWith('img/carpinteria/') && !s.startsWith('img/herrajes/') && !s.startsWith('img/pedidos/')) {
+                        return true;
+                    }
+                    return false;
+                };
+                if (foundProd && isLegacyBrokenPath(resolvedImg)) {
+                    let catalogImg = '';
                     if (resolvedFinish && foundProd.acabados_groups && Array.isArray(foundProd.acabados_groups)) {
                         const grp = foundProd.acabados_groups.find(g => (g.acabado_name || '').toLowerCase() === resolvedFinish.toLowerCase());
-                        if (grp && grp.cover_image) resolvedImg = grp.cover_image;
-                        else if (grp && grp.images_list && grp.images_list[0]) resolvedImg = grp.images_list[0];
+                        if (grp && grp.cover_image) catalogImg = grp.cover_image;
+                        else if (grp && grp.images_list && grp.images_list[0]) catalogImg = grp.images_list[0];
                     }
-                    if (!resolvedImg) {
+                    if (!catalogImg) {
                         if (foundProd.acabados_groups && foundProd.acabados_groups[0]?.cover_image) {
-                            resolvedImg = foundProd.acabados_groups[0].cover_image;
+                            catalogImg = foundProd.acabados_groups[0].cover_image;
                         } else if (foundProd.image) {
-                            resolvedImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
+                            catalogImg = Array.isArray(foundProd.image) ? foundProd.image[0] : foundProd.image;
                         }
                     }
+                    if (catalogImg) resolvedImg = catalogImg;
                 }
             }
 
@@ -2259,7 +2451,7 @@
                 ? Number(co.paidAmount)
                 : (co.paymentStatus === 'approved' ? totalAmt : 0);
             const paidSt = co.paidStatus || (co.paymentStatus === 'approved' ? 'total' : 'pendiente');
-            const normStatus = (co.status === 'pago_confirmado' || co.paymentStatus === 'approved')
+            const normStatus = (co.status === 'pago_confirmado' || (!co.status && co.paymentStatus === 'approved'))
                 ? 'pendiente'
                 : (co.status || 'pendiente');
 
@@ -2268,6 +2460,8 @@
                 id: String(co.id),
                 productType: co.productType || (co.productId ? 'catalog' : 'custom'),
                 productId: co.productId || '',
+                associatedProductId: co.associatedProductId || '',
+                associatedProductTitle: co.associatedProductTitle || '',
                 shortCode: co.shortCode || '',
                 clientName: co.clientName || 'Cliente Online',
                 clientPhone: co.clientPhone || '',
@@ -2452,18 +2646,20 @@
                     order.id.toLowerCase().includes(searchQuery) ||
                     order.clientName.toLowerCase().includes(searchQuery) ||
                     order.productName.toLowerCase().includes(searchQuery);
-                const matchesStatus = statusFilter === 'all' || order.status === statusFilter;
+                const matchesStatus = statusFilter === 'all'
+                    || (statusFilter === 'pendiente' && order.status !== 'listo' && order.status !== 'entregado')
+                    || order.status === statusFilter;
                 return matchesSearch && matchesStatus;
             });
 
             // Separar en tres grupos
-            // "Activos" = todo lo que NO sea listo ni entregado (pendiente, en fabricación, etc.)
+            // "Activos" = todo lo que NO sea listo ni entregado (pendiente, pendiente_de_confirmacion, en fabricación, etc.)
             const activeOrders    = filtered.filter(o => o.status !== 'listo' && o.status !== 'entregado');
             const listoOrders     = filtered.filter(o => o.status === 'listo');
             const entregadoOrders = filtered.filter(o => o.status === 'entregado');
 
-            // Ordenar: los más recientes primero (usando el ID numérico como timestamp, mayor = más nuevo)
-            const sortNewestFirst = (a, b) => Number(b.id) - Number(a.id);
+            // Ordenar: los más recientes primero por timestamp real (soporta IDs LT-xxxxx y numéricos)
+            const sortNewestFirst = (a, b) => getOrderTimestamp(b) - getOrderTimestamp(a);
             activeOrders.sort(sortNewestFirst);
             listoOrders.sort(sortNewestFirst);
             entregadoOrders.sort(sortNewestFirst);
@@ -2555,8 +2751,34 @@
                     if (order.status === 'listo') statusLabel = 'Listo';
                     if (order.status === 'entregado') statusLabel = 'Entregado';
                     
-                    // Imagen del producto
-                    const imgSrc = order.image ? (order.image.startsWith('http') || order.image.startsWith('data:') ? order.image : (order.image.startsWith('../') ? order.image : '../' + order.image)) : '../img/logo_provisional.png';
+                    // Imagen del producto (con resolución en vivo del catálogo y fallback seguro)
+                    const resolveLiveCatalogThumb = (ord) => {
+                        const targetPid = ord.productId || ord.associatedProductId;
+                        if (!targetPid || !Array.isArray(catalogProducts)) return '';
+                        const p = catalogProducts.find(item => String(item.id) === String(targetPid));
+                        if (!p) return '';
+                        let raw = '';
+                        if (ord.selectedFinish && Array.isArray(p.acabados_groups)) {
+                            const g = p.acabados_groups.find(gr => (gr.acabado_name || '').toLowerCase() === String(ord.selectedFinish).toLowerCase());
+                            if (g && g.cover_image) raw = g.cover_image;
+                            else if (g && g.images_list && g.images_list[0]) raw = g.images_list[0];
+                        }
+                        if (!raw && Array.isArray(p.acabados_groups) && p.acabados_groups[0]?.cover_image) raw = p.acabados_groups[0].cover_image;
+                        if (!raw && p.image) raw = Array.isArray(p.image) ? p.image[0] : p.image;
+                        if (!raw) return '';
+                        return (raw.startsWith('http') || raw.startsWith('data:') || raw.startsWith('../')) ? raw : ('../' + raw);
+                    };
+                    const normalizeOrderImgSrc = (raw) => {
+                        if (!raw) return '';
+                        return (raw.startsWith('http') || raw.startsWith('data:') || raw.startsWith('../')) ? raw : ('../' + raw);
+                    };
+                    const liveCatalogThumb = resolveLiveCatalogThumb(order);
+                    const rawOrderImg = order.image || (Array.isArray(order.cartItems) && order.cartItems[0]?.image) || '';
+                    const isLegacyOrderImg = rawOrderImg && !rawOrderImg.startsWith('http') && !rawOrderImg.startsWith('data:') && rawOrderImg.startsWith('img/') && !rawOrderImg.startsWith('img/carpinteria/') && !rawOrderImg.startsWith('img/herrajes/') && !rawOrderImg.startsWith('img/pedidos/');
+                    const imgSrc = (isLegacyOrderImg && liveCatalogThumb)
+                        ? liveCatalogThumb
+                        : (normalizeOrderImgSrc(rawOrderImg) || liveCatalogThumb || '../img/logo_provisional.png');
+                    const fallbackThumb = liveCatalogThumb || '../img/logo_provisional.png';
 
                     let basePath = '/';
                     if (window.location.pathname.includes('/latarimadecoracion.github.io/')) {
@@ -2631,7 +2853,7 @@
                         <div class="order-card-collapsible-wrapper">
                         <div class="order-card-body">
                             <div style="display: flex; align-items: center; gap: 12px; flex: 2; min-width: 250px;">
-                                <div style="width: 52px; height: 52px; border-radius: 10px; background-image: url('${imgSrc}'); background-size: cover; background-position: center; border: 1px solid #e2e8f0; flex-shrink: 0;"></div>
+                                <img src="${imgSrc}" alt="${escapeHtml(order.productName || 'Producto')}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackThumb}';}else{this.onerror=null;this.src='../img/logo_provisional.png';}" style="width: 52px; height: 52px; border-radius: 10px; object-fit: cover; border: 1px solid #e2e8f0; background: #faf9f6; flex-shrink: 0;">
                                 <div>
                                     <strong style="font-size: 0.98rem; color: #1e293b; display: block;">${order.productName}</strong>
                                     ${order.selectedFinish || order.selectedMeasure ? `
@@ -2809,6 +3031,8 @@
                 
                 document.getElementById('order-client').value = order.clientName || '';
                 document.getElementById('order-client-phone').value = order.clientPhone ? decodeClientPhone(order.clientPhone) : '';
+                const emailInputEdit = document.getElementById('order-client-email');
+                if (emailInputEdit) emailInputEdit.value = order.clientEmail || '';
                 document.getElementById('order-client-address').value = order.address || '';
                 document.getElementById('order-client-locality').value = order.locality || '';
                 document.getElementById('order-client-zip').value = order.zipCode || '';
@@ -2819,11 +3043,21 @@
                     document.getElementById('order-product-catalog').value = order.productId || '';
                     const prodObj = catalogProducts.find(p => p.id === order.productId);
                     document.getElementById('order-product-search').value = prodObj ? prodObj.title : (order.productName || '');
+                    document.getElementById('order-associated-product-id').value = '';
+                    document.getElementById('order-associated-product-search').value = '';
+                    const clrBtn = document.getElementById('btn-clear-associated-product');
+                    if (clrBtn) clrBtn.style.display = 'none';
                     updateFinishesDropdown(order.selectedFinish || '', order.selectedMeasure || '');
                 } else {
                     document.getElementById('order-product-custom').value = order.productName;
                     document.getElementById('order-product-catalog').value = '';
                     document.getElementById('order-product-search').value = '';
+                    const assocId = order.associatedProductId || '';
+                    const assocObj = assocId ? catalogProducts.find(p => String(p.id) === String(assocId)) : null;
+                    document.getElementById('order-associated-product-id').value = assocId;
+                    document.getElementById('order-associated-product-search').value = assocObj ? assocObj.title : (order.associatedProductTitle || '');
+                    const clrBtn = document.getElementById('btn-clear-associated-product');
+                    if (clrBtn) clrBtn.style.display = assocId ? 'inline-block' : 'none';
                     document.getElementById('group-product-finish').style.display = 'none';
                     document.getElementById('group-product-measure').style.display = 'none';
                 }
@@ -2867,13 +3101,20 @@
                 document.getElementById('modal-title').textContent = 'Crear Nuevo Pedido';
                 document.getElementById('order-form-id').value = '';
                 document.getElementById('order-client-phone').value = '';
+                const emailInputNew = document.getElementById('order-client-email');
+                if (emailInputNew) emailInputNew.value = '';
                 document.getElementById('order-client-address').value = '';
                 document.getElementById('order-client-locality').value = '';
                 document.getElementById('order-client-zip').value = '';
                 document.getElementById('order-estimated-weight').value = 1;
                 document.getElementById('order-observations').value = '';
+                document.getElementById('order-product-type').value = 'catalog';
                 document.getElementById('order-product-catalog').value = '';
                 document.getElementById('order-product-search').value = '';
+                document.getElementById('order-associated-product-id').value = '';
+                document.getElementById('order-associated-product-search').value = '';
+                const clrBtnNew = document.getElementById('btn-clear-associated-product');
+                if (clrBtnNew) clrBtnNew.style.display = 'none';
                 document.getElementById('order-form-creation').value = '';
                 document.getElementById('order-form-start').value = '';
                 document.getElementById('order-form-ready').value = '';
@@ -3063,6 +3304,26 @@
             const rawPhoneInput = document.getElementById('order-client-phone').value.trim();
             const encodedPhone = encodeClientPhone(rawPhoneInput);
 
+            let associatedProductId = '';
+            let associatedProductTitle = '';
+            if (productType === 'custom') {
+                associatedProductId = (document.getElementById('order-associated-product-id')?.value || '').trim();
+                const assocSearchTxt = (document.getElementById('order-associated-product-search')?.value || '').trim();
+                if (!associatedProductId && assocSearchTxt) {
+                    const matchedAssoc = catalogProducts.find(p => p.title.toLowerCase() === assocSearchTxt.toLowerCase());
+                    if (matchedAssoc) {
+                        associatedProductId = String(matchedAssoc.id);
+                        associatedProductTitle = matchedAssoc.title;
+                    }
+                } else if (associatedProductId) {
+                    const matchedAssoc = catalogProducts.find(p => String(p.id) === String(associatedProductId));
+                    associatedProductTitle = matchedAssoc ? matchedAssoc.title : assocSearchTxt;
+                }
+            }
+
+            const emailFieldVal = (document.getElementById('order-client-email')?.value || '').trim().toLowerCase();
+            const resolvedClientEmail = emailFieldVal || ((!isNew && allOrders[existingIdx]?.clientEmail) ? allOrders[existingIdx].clientEmail : '');
+
             const orderObj = {
                 id,
                 clientName,
@@ -3073,6 +3334,8 @@
                 estimatedWeight: Number(document.getElementById('order-estimated-weight').value || 1),
                 productType,
                 productId,
+                associatedProductId,
+                associatedProductTitle,
                 productName,
                 selectedFinish,
                 selectedMeasure,
@@ -3094,7 +3357,7 @@
                 image: uploadedImg || defaultImage,
                 startDate: document.getElementById('order-form-start').value || null,
                 estimatedReadyDate: document.getElementById('order-form-ready').value || null,
-                clientEmail: (!isNew && allOrders[existingIdx]?.clientEmail) ? allOrders[existingIdx].clientEmail : '',
+                clientEmail: resolvedClientEmail,
                 updatedAt: Date.now()
             };
             

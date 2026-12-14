@@ -74,7 +74,7 @@
     }
   ],
   "createdAt": 1796990502940,
-  "last_modified": 1796990502940,
+  "last_modified": 1797207781606,
   "lastPublicChangeAt": 1796990502940,
   "lastPublicChangeType": "nuevo",
   "audit": {
@@ -103,5 +103,7 @@
     "bazar-cocina"
   ],
   "history": [],
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "visible": true,
+  "views": 0
 }

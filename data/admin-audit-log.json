@@ -1,5 +1,117 @@
 [
   {
+    "id": "log_1797262985569_7qte",
+    "timestamp": 1797262985569,
+    "date": "14/12/2026",
+    "time": "12:43:05",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Título",
+      "Categorías",
+      "Acabados",
+      "Medios de pago"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797262945501_utrq",
+    "timestamp": 1797262945501,
+    "date": "14/12/2026",
+    "time": "12:42:25",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
+    "details": [
+      "Título",
+      "Categorías",
+      "Acabados"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797262936107_9vu1",
+    "timestamp": 1797262936107,
+    "date": "14/12/2026",
+    "time": "12:42:16",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Título",
+      "Categorías",
+      "Acabados",
+      "Medios de pago"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797262924460_xemb",
+    "timestamp": 1797262924460,
+    "date": "14/12/2026",
+    "time": "12:42:04",
+    "module": "Productos",
+    "action": "Modo Dios",
+    "target": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Título"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797262908659_syer",
+    "timestamp": 1797262908659,
+    "date": "14/12/2026",
+    "time": "12:41:48",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Medios de pago"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797080039986_qi6p",
+    "timestamp": 1797080039986,
+    "date": "12/12/2026",
+    "time": "09:53:59",
+    "module": "Publicación",
+    "action": "Web compilada y subida a GitHub",
+    "target": "GitHub Pages",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1797079990671_et9b",
     "timestamp": 1797079990671,
     "date": "12/12/2026",

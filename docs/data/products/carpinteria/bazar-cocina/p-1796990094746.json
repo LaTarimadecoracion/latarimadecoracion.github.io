@@ -59,6 +59,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -73,6 +74,27 @@
       "hidden": false
     }
   ],
+  "audit": {
+    "created": {
+      "timestamp": 1796990094746,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 8,
+      "minutes": 54,
+      "seconds": 54,
+      "date": "11/12/2026",
+      "time": "08:54:54",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
   "rubro": "carpinteria",
-  "shortId": "72"
+  "shortId": "72",
+  "views": 0
 }

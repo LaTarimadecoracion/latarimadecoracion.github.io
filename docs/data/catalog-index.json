@@ -1242,11 +1242,11 @@
       "Juguetes"
     ],
     "subcategoria": "",
-    "price": 40000,
+    "price": 37000,
     "image": "img/carpinteria/categorias/estantes-repisas/repisa-biblioteca-estantes-montessori/1787709158727-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797207781605,
     "file": "data/products/carpinteria/estantes/p-4H.json"
   },
   {
@@ -4587,7 +4587,7 @@
   {
     "id": "1796990330998",
     "shortId": "73",
-    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
     "categories": [
@@ -4596,11 +4596,11 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 32999,
+    "price": 55000,
     "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796990330998,
+    "last_modified": 1797262924460,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990330998.json"
   },
   {
@@ -4654,7 +4654,7 @@
     "image": "https://http2.mlstatic.com/D_NQ_NP_2X_931066-MLA121319678755_112026-F.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796990502940,
+    "last_modified": 1797207781606,
     "file": "data/products/carpinteria/bazar-cocina/p-JK.json"
   },
   {
@@ -4668,17 +4668,17 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 45000,
+    "price": 50000,
     "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-4-estantes-de-madera-120-de-al/1796990571928-1-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796990573326,
+    "last_modified": 1797181423727,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990573326.json"
   },
   {
     "id": "1796990609673",
     "shortId": "77",
-    "title": "Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
     "categories": [
@@ -4686,11 +4686,11 @@
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 45000,
+    "price": 55000,
     "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796990609673,
+    "last_modified": 1797262985569,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990609673.json"
   },
   {
@@ -5632,14 +5632,15 @@
   {
     "id": "44",
     "shortId": "6V",
-    "title": "Organizador Verdulero Frutero Pino 2 Estantes",
+    "title": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
     "rubro": "carpinteria",
     "primaryCatId": "bazar-cocina",
     "categories": [
+      "carpinteria-todos",
       "bazar-cocina"
     ],
     "subcategoria": "",
-    "price": 13000,
+    "price": 18000,
     "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
     "tags": [
       "verdulero",
@@ -5680,7 +5681,7 @@
       "panera de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797262945501,
     "file": "data/products/carpinteria/bazar-cocina/p-44.json"
   },
   {
