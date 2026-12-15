@@ -1598,6 +1598,16 @@
                                     <span class="material-symbols-outlined" style="font-size: 18px;">local_shipping</span>
                                     Datos del Despacho / Empresa de Transporte
                                 </div>
+                                <div style="padding: 8px 12px; margin-bottom: 0.85rem; border-radius: 9px; background: #f0fdf4; border: 1.5px solid #86efac;">
+                                    <label for="order-free-shipping" style="display: flex; align-items: center; gap: 8px; color: #166534; font-weight: 800; font-size: 0.84rem; cursor: pointer; margin: 0;">
+                                        <input type="checkbox" id="order-free-shipping" style="width: 17px; height: 17px; accent-color: #16a34a; cursor: pointer;">
+                                        <span>🎁 Envío Bonificado (Sin cargo para el cliente)</span>
+                                    </label>
+                                    <div id="group-bonified-shipping-cost" style="display: none; align-items: center; gap: 8px; margin-top: 8px; padding-left: 25px; flex-wrap: wrap;">
+                                        <label for="order-bonified-shipping-cost" style="font-size: 0.76rem; font-weight: 700; color: #15803d; margin: 0;">Valor real del envío a mostrar tachado ($):</label>
+                                        <input type="number" id="order-bonified-shipping-cost" class="form-control" min="0" step="100" placeholder="ej: 25000" style="width: 130px; padding: 5px 8px; font-weight: 700;">
+                                    </div>
+                                </div>
                                 <div class="form-row">
                                     <div class="form-group">
                                         <label for="order-dispatch-courier">Empresa de Transporte</label>
@@ -2050,7 +2060,37 @@
                     toggleProductFields();
                 });
             });
+            const autoFillBonifiedCostFromZip = (forceIfEmpty = true) => {
+                const freeChk = document.getElementById('order-free-shipping');
+                const costIn = document.getElementById('order-bonified-shipping-cost');
+                if (!freeChk || !freeChk.checked || !costIn) return;
+                if (forceIfEmpty && Number(costIn.value || 0) > 0) return;
+                const zipVal = (document.getElementById('order-client-zip')?.value || '').trim();
+                const locVal = (document.getElementById('order-client-locality')?.value || '').trim();
+                const query = zipVal || locVal;
+                if (!query || typeof window.lookupPostalCode !== 'function') return;
+                const pRes = window.lookupPostalCode(query);
+                if (!pRes) return;
+                const courierVal = document.getElementById('order-dispatch-courier')?.value || '';
+                const weightVal = Number(document.getElementById('order-estimated-weight')?.value || 1);
+                const preferFlete = (courierVal === 'envio_personal' || weightVal >= 20);
+                const fleteCost = Number(pRes.flete && pRes.flete.cost) || 0;
+                const logCost = Number(pRes.logistica && pRes.logistica.cost) || 0;
+                const suggested = preferFlete ? (fleteCost || logCost) : (logCost || fleteCost);
+                if (suggested > 0) {
+                    costIn.value = Math.round(suggested);
+                }
+            };
+            window._autoFillBonifiedCostFromZip = autoFillBonifiedCostFromZip;
+
             document.getElementById('order-delivery').addEventListener('change', toggleDeliveryFields);
+            document.getElementById('order-free-shipping')?.addEventListener('change', (e) => {
+                const wrap = document.getElementById('group-bonified-shipping-cost');
+                if (wrap) wrap.style.display = e.target.checked ? 'flex' : 'none';
+                if (e.target.checked) autoFillBonifiedCostFromZip(true);
+            });
+            document.getElementById('order-client-zip')?.addEventListener('change', () => autoFillBonifiedCostFromZip(true));
+            document.getElementById('order-dispatch-courier')?.addEventListener('change', () => autoFillBonifiedCostFromZip(true));
             document.getElementById('order-dispatch-courier').addEventListener('change', toggleDeliveryFields);
             
             const searchInput = document.getElementById('order-product-search');
@@ -2300,8 +2340,22 @@
                 });
                 
                 if (preselectedFinish) {
+                    const hasOpt = Array.from(selectFinish.options).some(o => o.value === preselectedFinish);
+                    if (!hasOpt) {
+                        const customOpt = document.createElement('option');
+                        customOpt.value = preselectedFinish;
+                        customOpt.textContent = preselectedFinish;
+                        selectFinish.appendChild(customOpt);
+                    }
                     selectFinish.value = preselectedFinish;
                 }
+            } else if (preselectedFinish) {
+                groupFinish.style.display = 'block';
+                const customOpt = document.createElement('option');
+                customOpt.value = preselectedFinish;
+                customOpt.textContent = preselectedFinish;
+                selectFinish.appendChild(customOpt);
+                selectFinish.value = preselectedFinish;
             } else {
                 groupFinish.style.display = 'none';
             }
@@ -2376,8 +2430,22 @@
                     });
                     
                     if (preselectedMeasure) {
+                        const hasMeasureOpt = Array.from(selectMeasure.options).some(o => o.value === preselectedMeasure);
+                        if (!hasMeasureOpt) {
+                            const customMeasureOpt = document.createElement('option');
+                            customMeasureOpt.value = preselectedMeasure;
+                            customMeasureOpt.textContent = preselectedMeasure;
+                            selectMeasure.appendChild(customMeasureOpt);
+                        }
                         selectMeasure.value = preselectedMeasure;
                     }
+                } else if (preselectedMeasure) {
+                    groupMeasure.style.display = 'block';
+                    const customMeasureOpt = document.createElement('option');
+                    customMeasureOpt.value = preselectedMeasure;
+                    customMeasureOpt.textContent = preselectedMeasure;
+                    selectMeasure.appendChild(customMeasureOpt);
+                    selectMeasure.value = preselectedMeasure;
                 } else {
                     groupMeasure.style.display = 'none';
                 }
@@ -2718,7 +2786,10 @@
                     
                     // Formatear entrega
                     const deliveryIcon = order.deliveryMethod === 'envio' ? 'local_shipping' : 'storefront';
-                    const deliveryText = order.deliveryMethod === 'envio' ? 'Envío a Domicilio' : 'Retira por Taller';
+                    const isBonificado = order.deliveryMethod === 'envio' && (order.freeShipping === true || /bonificado|gratis/i.test(String(order.shippingLabel || '')));
+                    const deliveryText = order.deliveryMethod === 'envio'
+                        ? (isBonificado ? 'Envío a Domicilio <span style="display:inline-block; margin-left:4px; padding:1px 7px; border-radius:999px; background:#dcfce7; color:#15803d; font-size:0.72rem; font-weight:800; border:1px solid #86efac;">🎁 Bonificado</span>' : 'Envío a Domicilio')
+                        : 'Retira por Taller';
                     
                     // Cálculo inteligente de Código Postal / Zona / Ubicación / Precio
                     let postalBadgeHTML = '';
@@ -2731,9 +2802,6 @@
                                     <div style="font-weight: 800; color: #A0715B; display: flex; align-items: center; gap: 4px;">
                                         <span class="material-symbols-outlined" style="font-size: 14px;">pin_drop</span>
                                         ${pRes.localidad} (${pRes.partido})
-                                    </div>
-                                    <div style="font-weight: 600; font-size: 0.72rem; color: #78716C; margin-top: 2px;">
-                                        📦 <strong>Logística:</strong> ${pRes.logistica.costFormatted} &bull; 🚛 <strong>Flete:</strong> ${pRes.flete.costFormatted}
                                     </div>
                                 </div>
                             `;
@@ -3065,6 +3133,19 @@
                 document.getElementById('order-desc').value = order.description || '';
                 document.getElementById('order-observations').value = order.observations || '';
                 document.getElementById('order-delivery').value = order.deliveryMethod;
+                const freeShipChk = document.getElementById('order-free-shipping');
+                const bonifCostWrap = document.getElementById('group-bonified-shipping-cost');
+                const bonifCostInput = document.getElementById('order-bonified-shipping-cost');
+                const isOrdFree = !!(order.freeShipping === true || /bonificado|gratis/i.test(String(order.shippingLabel || '')));
+                if (freeShipChk) freeShipChk.checked = isOrdFree;
+                if (bonifCostWrap) bonifCostWrap.style.display = isOrdFree ? 'flex' : 'none';
+                if (bonifCostInput) {
+                    const origVal = Number(order.originalShippingCost || (order.priceBreakdown && order.priceBreakdown.originalShippingCost) || 0);
+                    bonifCostInput.value = origVal > 0 ? origVal : '';
+                    if (isOrdFree && !origVal && typeof window._autoFillBonifiedCostFromZip === 'function') {
+                        window._autoFillBonifiedCostFromZip(true);
+                    }
+                }
                 
                 const minDays = order.prepDaysMin || order.prepDays || 10;
                 const maxDays = order.prepDaysMax || order.prepDays || minDays;
@@ -3108,6 +3189,12 @@
                 document.getElementById('order-client-zip').value = '';
                 document.getElementById('order-estimated-weight').value = 1;
                 document.getElementById('order-observations').value = '';
+                const freeShipChkNew = document.getElementById('order-free-shipping');
+                if (freeShipChkNew) freeShipChkNew.checked = false;
+                const bonifCostWrapNew = document.getElementById('group-bonified-shipping-cost');
+                if (bonifCostWrapNew) bonifCostWrapNew.style.display = 'none';
+                const bonifCostInNew = document.getElementById('order-bonified-shipping-cost');
+                if (bonifCostInNew) bonifCostInNew.value = '';
                 document.getElementById('order-product-type').value = 'catalog';
                 document.getElementById('order-product-catalog').value = '';
                 document.getElementById('order-product-search').value = '';
@@ -3288,6 +3375,8 @@
             const selectedFinish = productType === 'catalog' ? document.getElementById('order-product-finish').value : '';
             const selectedMeasure = productType === 'catalog' ? document.getElementById('order-product-measure').value : '';
             const deliveryMethod = document.getElementById('order-delivery').value;
+            const freeShipping = deliveryMethod === 'envio' && !!(document.getElementById('order-free-shipping')?.checked);
+            const originalShippingCost = freeShipping ? Math.max(0, Number(document.getElementById('order-bonified-shipping-cost')?.value || 0)) : 0;
             const dispatchCourier = document.getElementById('order-dispatch-courier').value;
             
             const dispatchInfo = (deliveryMethod === 'envio' && dispatchCourier) ? {
@@ -3342,6 +3431,10 @@
                 description: document.getElementById('order-desc').value.trim(),
                 observations: document.getElementById('order-observations').value.trim(),
                 deliveryMethod,
+                freeShipping,
+                originalShippingCost,
+                shippingCost: freeShipping ? 0 : ((!isNew && allOrders[existingIdx]?.shippingCost) ? allOrders[existingIdx].shippingCost : 0),
+                shippingLabel: freeShipping ? 'Envío Bonificado' : ((!isNew && allOrders[existingIdx]?.shippingLabel && !String(allOrders[existingIdx].shippingLabel).toLowerCase().includes('bonificado')) ? allOrders[existingIdx].shippingLabel : ''),
                 dispatchInfo,
                 prepDaysMin: pMinVal,
                 prepDaysMax: pMaxVal,

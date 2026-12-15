@@ -2200,7 +2200,10 @@
         }
     }
 
-    function triggerCartCheckout() {
+    function triggerCartCheckout(opts = {}) {
+        if (opts && opts.adminOrderMode) {
+            window._checkoutAdminOrderMode = true;
+        }
         loadUserData();
         loadCartItems();
         if (!cartItems || cartItems.length === 0) {

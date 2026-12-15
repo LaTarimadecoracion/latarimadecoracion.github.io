@@ -208,11 +208,24 @@
         const card = document.createElement('div');
         card.style.cssText = 'position: relative; width: 100vw; height: 100vh; height: 100dvh; max-width: 100vw; max-height: 100vh; max-height: 100dvh; border-radius: 0; padding: max(0.85rem, env(safe-area-inset-top, 0.85rem)) 1.15rem max(0.85rem, env(safe-area-inset-bottom, 0.85rem)) 1.15rem; background: #ffffff; box-shadow: none; border: none; font-family: var(--font-main); box-sizing: border-box; display: flex; flex-direction: column; align-items: stretch; justify-content: space-between; transform: scale(0.98); transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); margin: 0; overflow: hidden;';
 
-        const publicUserCheckout = (window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function')
-            ? window.AdminAuth.getClientUser()
-            : null;
+        const isAdminOrderMode = !!(productContext?.adminOrderMode || window._checkoutAdminOrderMode);
+        window._checkoutAdminOrderMode = false;
 
-        const googleAutofillBannerHTML = !publicUserCheckout ? `
+        const publicUserCheckout = isAdminOrderMode
+            ? null
+            : ((window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function')
+                ? window.AdminAuth.getClientUser()
+                : null);
+
+        const googleAutofillBannerHTML = isAdminOrderMode ? `
+            <div id="checkout-admin-order-bar" style="background: linear-gradient(135deg, #0f172a, #1e293b); border: 1.5px solid #334155; border-radius: 12px; padding: 0.7rem 0.95rem; display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; color: #f8fafc;">
+                <span class="material-symbols-outlined" style="font-size: 22px; color: #38bdf8; flex-shrink: 0;">shield_person</span>
+                <div style="font-size: 0.78rem; line-height: 1.38;">
+                    <strong style="color: #ffffff;">Modo Admin · Generar pedido rápido para cliente</strong><br>
+                    <span style="color: #cbd5e1;">Todos los campos son opcionales: podés generar el pedido rápido y completar o editar después en Pedidos en Vivo.</span>
+                </div>
+            </div>
+        ` : (!publicUserCheckout ? `
             <div id="checkout-google-autofill-bar" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 0.65rem 0.9rem; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; width: 100%; box-sizing: border-box;">
                 <div style="font-size: 0.78rem; font-weight: 700; color: #334155; line-height: 1.35; flex: 1; min-width: 180px;">
                     ¿Ya tenés cuenta? Ingresá con Google en 1 clic para autocompletar tus datos
@@ -222,7 +235,7 @@
                     <span>Usar Google</span>
                 </button>
             </div>
-        ` : '';
+        ` : '');
         
         card.innerHTML = `
             <!-- Botón X cerrado bien arriba a la derecha -->
@@ -274,6 +287,14 @@
                                 <input type="tel" id="pay-client-phone" autocomplete="tel" inputmode="tel" placeholder="Ej: 11 1234 5678" style="width: 100%; box-sizing: border-box; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 16px; color: #0f172a; font-family: inherit; outline: none;">
                             </div>
                         </div>
+                        ${isAdminOrderMode ? `
+                            <div style="margin-top: 10px;">
+                                <label style="display: block; font-size: 0.68rem; font-weight: 800; color: #0284c7; margin-bottom: 2px; text-transform: uppercase;">
+                                    Email de Google del Cliente (opcional · habilita opiniones)
+                                </label>
+                                <input type="email" id="pay-admin-client-email" autocomplete="off" placeholder="Ej: cliente@gmail.com" style="width: 100%; box-sizing: border-box; border: 1.5px solid #bae6fd; background: #f0f9ff; border-radius: 8px; padding: 0.5rem 0.75rem; font-size: 15px; color: #0f172a; font-family: inherit; outline: none;">
+                            </div>
+                        ` : ''}
                     </div>
 
                     <!-- 2. Forma de Entrega Preferida -->
@@ -296,6 +317,18 @@
 
                         <!-- Menú Desplegable de Datos de Envío -->
                         <div id="pay-shipping-expand-menu" style="display: none; flex-direction: column; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed #cbd5e1;">
+                            ${isAdminOrderMode ? `
+                                <div style="display: flex; flex-direction: column; gap: 6px; padding: 8px 12px; border-radius: 10px; background: #f0fdf4; border: 1.5px solid #86efac;">
+                                    <label for="pay-admin-free-shipping" style="display: flex; align-items: center; gap: 8px; color: #166534; font-weight: 800; font-size: 0.82rem; cursor: pointer;">
+                                        <input type="checkbox" id="pay-admin-free-shipping" style="width: 17px; height: 17px; accent-color: #16a34a; cursor: pointer;">
+                                        <span>🎁 Envío Bonificado (Sin cargo — $0)</span>
+                                    </label>
+                                    <div id="pay-admin-bonif-cost-wrap" style="display: none; align-items: center; gap: 8px; padding-left: 25px;">
+                                        <label for="pay-admin-bonif-cost" style="font-size: 0.72rem; font-weight: 700; color: #15803d;">Valor real del envío a tachar ($):</label>
+                                        <input type="number" id="pay-admin-bonif-cost" min="0" step="100" placeholder="Ej: 15000" style="width: 115px; padding: 4px 8px; border-radius: 7px; border: 1px solid #86efac; background: #ffffff; font-size: 0.82rem; font-weight: 700; color: #0f172a;">
+                                    </div>
+                                </div>
+                            ` : ''}
                             <!-- Selector Rápido de Direcciones Guardadas -->
                             <div id="pay-saved-addresses-container" style="display: none; background: #f8fafc; border: 1.5px solid #bbf7d0; border-radius: 10px; padding: 0.65rem 0.85rem;">
                                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
@@ -743,6 +776,7 @@
         window.addEventListener('keydown', handleKeyDown);
 
         function saveUserDataToStorage() {
+            if (isAdminOrderMode) return;
             try {
                 const cpVal = document.getElementById('pay-ship-cp')?.value || '';
                 const data = {
@@ -895,6 +929,7 @@
         };
 
         function validateStep1() {
+            if (isAdminOrderMode) return true;
             let isValid = true;
             let firstInvalidInput = null;
 
@@ -941,6 +976,7 @@
         }
 
         function validateStep2() {
+            if (isAdminOrderMode) return true;
             const isFactA = document.getElementById('chk-factura-a')?.checked;
             const isFactC = document.getElementById('chk-factura-c')?.checked;
 
@@ -1714,9 +1750,10 @@
 
         function getCurrentFinalTotalInfo() {
             const isShipping = document.getElementById('pay-mode-shipping')?.checked;
+            const isAdminFreeShip = isAdminOrderMode && isShipping && !!document.getElementById('pay-admin-free-shipping')?.checked;
             const isFacturaA = document.getElementById('chk-factura-a')?.checked;
-            const shipCost = isShipping ? (window._checkoutSelectedShipCost || 0) : 0;
-            const shipLabel = window._checkoutSelectedShipLabel || '';
+            const shipCost = isShipping ? (isAdminFreeShip ? 0 : (window._checkoutSelectedShipCost || 0)) : 0;
+            const shipLabel = isAdminFreeShip ? 'Envío Bonificado' : (window._checkoutSelectedShipLabel || '');
             const activePayVal = window._checkoutSelectedPayMethod || 'transfer';
 
             // Descuento Transferencia Directa (dinámico + descuento exclusivo de producto por transferencia)
@@ -1953,6 +1990,7 @@
         });
 
         function restoreUserDataFromStorage() {
+            if (isAdminOrderMode) return;
             try {
                 const raw = localStorage.getItem('latarima_checkout_user_data');
                 const data = raw ? JSON.parse(raw) : {};
@@ -2117,6 +2155,15 @@
         });
         document.getElementById('pay-mode-pickup')?.addEventListener('change', saveUserDataToStorage);
         document.getElementById('pay-mode-shipping')?.addEventListener('change', saveUserDataToStorage);
+        document.getElementById('pay-admin-free-shipping')?.addEventListener('change', (e) => {
+            const wrap = document.getElementById('pay-admin-bonif-cost-wrap');
+            const costIn = document.getElementById('pay-admin-bonif-cost');
+            if (wrap) wrap.style.display = e.target.checked ? 'flex' : 'none';
+            if (e.target.checked && costIn && !costIn.value && window._checkoutSelectedShipCost > 0) {
+                costIn.value = Math.round(window._checkoutSelectedShipCost);
+            }
+            updateTotalDisplay();
+        });
 
         restoreUserDataFromStorage();
 
@@ -2247,12 +2294,13 @@
 
             const info = getCurrentFinalTotalInfo();
             const finalAmount = info.finalTotal;
-            const clientUser = (window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function') ? window.AdminAuth.getClientUser() : null;
+            const clientUser = isAdminOrderMode ? null : ((window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function') ? window.AdminAuth.getClientUser() : null);
             const isGuest = !clientUser;
             const clientName = document.getElementById('pay-client-name')?.value.trim() || (isGuest ? 'Cliente' : (clientUser?.nombre || 'Cliente La Tarima'));
             const clientPhone = document.getElementById('pay-client-phone')?.value.trim() || '';
             const loggedMpEmail = clientUser?.email || '';
-            const clientEmail = document.getElementById('pay-ship-email')?.value.trim() || document.getElementById('factura-email')?.value.trim() || loggedMpEmail || (isGuest ? '' : 'comprador@latarima.com.ar');
+            const adminEnteredEmail = document.getElementById('pay-admin-client-email')?.value.trim().toLowerCase() || '';
+            const clientEmail = adminEnteredEmail || document.getElementById('pay-ship-email')?.value.trim() || document.getElementById('factura-email')?.value.trim() || loggedMpEmail || (isGuest ? '' : 'comprador@latarima.com.ar');
 
             const originalHtml = btnEl.innerHTML;
             btnEl.disabled = true;
@@ -2376,12 +2424,13 @@
                     ? 'Mercado Pago (Link / Débito / Dinero en cuenta)'
                     : (info.activePayVal === 'credit' ? 'Mercado Pago (Tarjeta de Crédito)' : `Transferencia Bancaria (${bank})`);
 
-                const clientUser = (window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function') ? window.AdminAuth.getClientUser() : null;
+                const clientUser = isAdminOrderMode ? null : ((window.AdminAuth && typeof window.AdminAuth.getClientUser === 'function') ? window.AdminAuth.getClientUser() : null);
                 const isGuest = !clientUser;
-                const clientName = document.getElementById('pay-client-name')?.value.trim() || (isGuest ? 'Cliente' : (clientUser?.nombre || 'Cliente La Tarima'));
+                const clientName = document.getElementById('pay-client-name')?.value.trim() || (isAdminOrderMode ? 'Cliente (a completar)' : (isGuest ? 'Cliente' : (clientUser?.nombre || 'Cliente La Tarima')));
                 const clientPhone = document.getElementById('pay-client-phone')?.value.trim();
                 const loggedWaEmail = clientUser?.email || '';
-                const clientEmail = document.getElementById('pay-ship-email')?.value.trim() || document.getElementById('factura-email')?.value.trim() || loggedWaEmail || '';
+                const adminEnteredEmail = document.getElementById('pay-admin-client-email')?.value.trim().toLowerCase() || '';
+                const clientEmail = adminEnteredEmail || document.getElementById('pay-ship-email')?.value.trim() || document.getElementById('factura-email')?.value.trim() || loggedWaEmail || '';
 
                 const trackingOrderId = 'LT-' + Date.now().toString().slice(-6);
 
@@ -2581,12 +2630,39 @@
                 const waText = msgLines.join('\n');
                 const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(waText)}`;
 
-                // 1. Abrir DIRECTO y sincrónico WhatsApp en el mismo click del usuario (cero bloqueo de popups)
-                try {
-                    window.open(waUrl, '_blank');
-                } catch(e) {
-                    window.location.href = waUrl;
+                // 1. Si es cliente normal, abrir WhatsApp directo hacia La Tarima. En Modo Admin NO abrir WhatsApp hacia nosotros mismos.
+                if (!isAdminOrderMode) {
+                    try {
+                        window.open(waUrl, '_blank');
+                    } catch(e) {
+                        window.location.href = waUrl;
+                    }
                 }
+
+                // Construir detalle automático completo para Cajones a medida / Cortes a medida
+                let autoSpecsDesc = '';
+                try {
+                    const activeCaj = window._activeCajonesList;
+                    const activeCuts = window._activeCustomCutsList;
+                    if ((offer?.isCajonProduct === true || String(offer?.id) === '95') && Array.isArray(activeCaj) && activeCaj.length > 0) {
+                        autoSpecsDesc = activeCaj.map(c => {
+                            const mat = c.placaName || c.materialName || productContext?.grupo?.acabado_name || 'Fenólico';
+                            const regla = c.reglaName || 'Cajón a medida';
+                            return `${c.qty || 1}x ${regla} · ${mat} · ${c.largo}×${c.ancho}×${c.alto} cm`;
+                        }).join('\n');
+                    } else if ((offer?.isCustomCutting === true || String(offer?.id) === '69') && Array.isArray(activeCuts) && activeCuts.length > 0) {
+                        autoSpecsDesc = activeCuts.map(c =>
+                            `${c.qty || 1}x Corte ${c.largo}×${c.ancho} cm · ${c.material || ''} ${c.espesor || ''}`.trim()
+                        ).join('\n');
+                    }
+                } catch (_) {}
+                const combinedDescription = [autoSpecsDesc, userNotes].filter(Boolean).join('\n');
+
+                const isEffectiveFreeShip = isShipping && (
+                    (isAdminOrderMode && !!document.getElementById('pay-admin-free-shipping')?.checked) ||
+                    isFreeShipSelected ||
+                    (window._checkoutSelectedShipLabel || '').toLowerCase().includes('bonificado')
+                );
 
                 // 2. Enviar pedido al Cloudflare KV en paralelo
                 const workerBaseUrl = (mpConf && mpConf.workerUrl) ? mpConf.workerUrl : 'https://super-shadow-4ad9.latarimadecoracion.workers.dev';
@@ -2598,19 +2674,106 @@
                     image: resolvedItemImage || '',
                     selectedFinish: productContext?.grupo?.acabado_name || '',
                     selectedMeasure: productContext?.medida || '',
+                    description: combinedDescription,
                     payerName: clientName || 'Cliente La Tarima',
                     payerPhone: clientPhone || '',
                     payerEmail: clientEmail,
                     shippingAddress: isShipping ? (document.getElementById('pay-ship-dir')?.value.trim() || '') : '',
                     shippingMethod: isShipping ? 'envio' : 'retira',
-                    shippingCost: window._checkoutSelectedShipCost || 0,
-                    shippingLabel: window._checkoutSelectedShipLabel || '',
+                    freeShipping: isEffectiveFreeShip,
+                    shippingCost: isEffectiveFreeShip ? 0 : (window._checkoutSelectedShipCost || 0),
+                    shippingLabel: isEffectiveFreeShip ? 'Envío Bonificado' : (window._checkoutSelectedShipLabel || ''),
                     transferAccount: transferAccountDesc || '',
                     userNotes: userNotes,
+                    cartItems: productContext?.cartShippingContext?.cartItems || [],
+                    priceBreakdown: (() => {
+                        const activeCaj = window._activeCajonesList;
+                        const activeCuts = window._activeCustomCutsList;
+                        let detailedItems = [];
+                        if (Array.isArray(productContext?.cartShippingContext?.cartItems) && productContext.cartShippingContext.cartItems.length > 0) {
+                            detailedItems = productContext.cartShippingContext.cartItems.map(it => ({
+                                title: it.title || 'Producto',
+                                qty: Number(it.qty || 1),
+                                unitPrice: Number(it.price || 0),
+                                lineTotal: Number(it.price || 0) * Number(it.qty || 1),
+                                finish: it.finish || '',
+                                measure: it.measure || ''
+                            }));
+                        } else if ((offer?.isCajonProduct === true || String(offer?.id) === '95') && Array.isArray(activeCaj) && activeCaj.length > 0) {
+                            detailedItems = activeCaj.map(c => {
+                                const q = Number(c.qty || 1);
+                                const sub = Number(c.subtotal || 0);
+                                return {
+                                    title: c.reglaName || 'Cajón a medida',
+                                    qty: q,
+                                    unitPrice: q > 0 ? Math.round(sub / q) : sub,
+                                    lineTotal: sub,
+                                    finish: c.placaName || c.materialName || productContext?.grupo?.acabado_name || 'Fenólico',
+                                    measure: `${c.largo}×${c.ancho}×${c.alto} cm`
+                                };
+                            });
+                        } else if ((offer?.isCustomCutting === true || String(offer?.id) === '69') && Array.isArray(activeCuts) && activeCuts.length > 0) {
+                            detailedItems = activeCuts.map(c => {
+                                const q = Number(c.qty || 1);
+                                const sub = Number(c.subtotal || 0);
+                                return {
+                                    title: `Corte a medida ${c.material || ''}`.trim(),
+                                    qty: q,
+                                    unitPrice: q > 0 ? Math.round(sub / q) : sub,
+                                    lineTotal: sub,
+                                    finish: c.espesor || '',
+                                    measure: `${c.largo}×${c.ancho} cm`
+                                };
+                            });
+                        } else {
+                            detailedItems = [{
+                                title: offer?.title || itemDisplayName,
+                                qty: packQty,
+                                unitPrice: Number(basePrice || 0),
+                                lineTotal: Number(totalOfferVal || 0),
+                                finish: productContext?.grupo?.acabado_name || '',
+                                measure: productContext?.medida || ''
+                            }];
+                        }
+
+                        const baseTransPct = Math.round(Number(baseTransferDiscountPct || 0));
+                        const volPct = Math.round(Number(extraProductTransferPct || 0));
+                        const baseTransVal = (info.activePayVal === 'transfer' && baseTransPct > 0) ? Math.round((totalOfferVal || 0) * (baseTransPct / 100)) : 0;
+                        const volVal = (info.activePayVal === 'transfer' && volPct > 0) ? Math.max(0, (info.transferDiscountVal || 0) - baseTransVal) : 0;
+
+                        const adminBonifCostInput = Number(document.getElementById('pay-admin-bonif-cost')?.value || 0);
+                        const detectedRealShipCost = isEffectiveFreeShip
+                            ? (adminBonifCostInput > 0
+                                ? adminBonifCostInput
+                                : (Number(window._checkoutSelectedShipCost || 0)
+                                    || Number(productContext?.cartShippingContext?.totalFlexCost || 0)
+                                    || Number(productContext?.cartShippingContext?.totalFleteCost || 0)
+                                    || 0))
+                            : 0;
+
+                        return {
+                            subtotalLista: totalOfferVal || 0,
+                            shippingCost: isEffectiveFreeShip ? 0 : (window._checkoutSelectedShipCost || 0),
+                            originalShippingCost: detectedRealShipCost,
+                            shippingLabel: isEffectiveFreeShip ? 'Envío Bonificado' : (isShipping ? (window._checkoutSelectedShipLabel || 'Envío a domicilio') : 'Retiro por taller'),
+                            freeShipping: isEffectiveFreeShip,
+                            baseTransferPct: baseTransPct,
+                            baseTransferVal: baseTransVal,
+                            volumeDiscountPct: volPct,
+                            volumeDiscountVal: volVal,
+                            transferDiscountPct: info.transferDiscountPct || 0,
+                            transferDiscountVal: info.transferDiscountVal || 0,
+                            ivaVal: isFacturaA ? Math.round(info.ivaVal || 0) : 0,
+                            iibbVal: isFacturaA ? Math.round(info.iibbVal || 0) : 0,
+                            paymentMethodLabel: payMethodLabel || '',
+                            finalTotal: finalPriceVal || 0,
+                            items: detailedItems
+                        };
+                    })(),
                     externalReference: trackingOrderId
                 };
 
-                if (typeof window.saveMyLocalOrder === 'function') {
+                if (!isAdminOrderMode && typeof window.saveMyLocalOrder === 'function') {
                     window.saveMyLocalOrder({
                         ...transPayload,
                         id: trackingOrderId,
@@ -2675,10 +2838,30 @@
                                     <span class="material-symbols-outlined" style="font-size: 22px;">visibility</span>
                                     <span>Ver Seguimiento en Vivo</span>
                                 </a>
-                                <a href="${waUrl}" target="_blank" style="background: #f0fdf4; color: #16a34a; border: 1.5px solid #86efac; text-decoration: none; border-radius: 12px; padding: 0.75rem 1.25rem; font-weight: 700; font-size: 0.88rem; display: flex; align-items: center; justify-content: center; gap: 8px;">
-                                    <span class="material-symbols-outlined" style="font-size: 20px;">chat</span>
-                                    <span>WhatsApp ya abierto (Tocar aquí si necesitás reabrir)</span>
-                                </a>
+                                ${(() => {
+                                    if (!isAdminOrderMode) {
+                                        return `
+                                            <a href="${waUrl}" target="_blank" style="background: #f0fdf4; color: #16a34a; border: 1.5px solid #86efac; text-decoration: none; border-radius: 12px; padding: 0.75rem 1.25rem; font-weight: 700; font-size: 0.88rem; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                                                <span class="material-symbols-outlined" style="font-size: 20px;">chat</span>
+                                                <span>WhatsApp ya abierto (Tocar aquí si necesitás reabrir)</span>
+                                            </a>
+                                        `;
+                                    }
+                                    const rawDigits = String(clientPhone || '').replace(/\D/g, '');
+                                    const waClientDigits = rawDigits
+                                        ? (rawDigits.startsWith('54') ? rawDigits : ('549' + rawDigits.replace(/^0+/, '')))
+                                        : '';
+                                    const clientWaText = `¡Hola ${clientName || ''}! 👋 Ya registramos tu pedido *#${trackingOrderId}* en La Tarima:\n\n• ${itemDisplayName}${packQty > 1 ? ` (x${packQty})` : ''}\n• Total: *${formatCurr(finalPriceVal)}*\n\nPodés seguir el estado en vivo acá:\n${trackingPageUrl}`;
+                                    const clientWaHref = waClientDigits
+                                        ? `https://wa.me/${waClientDigits}?text=${encodeURIComponent(clientWaText)}`
+                                        : `https://wa.me/?text=${encodeURIComponent(clientWaText)}`;
+                                    return `
+                                        <a href="${clientWaHref}" target="_blank" style="background: #16a34a; color: #ffffff; border: none; text-decoration: none; border-radius: 12px; padding: 0.85rem 1.25rem; font-weight: 800; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 14px rgba(22, 163, 74, 0.28);">
+                                            <span class="material-symbols-outlined" style="font-size: 20px;">send</span>
+                                            <span>Enviar seguimiento por WhatsApp al cliente</span>
+                                        </a>
+                                    `;
+                                })()}
                                 <button type="button" id="btn-checkout-success-close" style="background: none; border: none; color: #64748b; font-size: 0.88rem; font-weight: 600; cursor: pointer; padding: 0.5rem; margin-top: 4px;">
                                     Cerrar y seguir navegando
                                 </button>

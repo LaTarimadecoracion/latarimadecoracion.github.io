@@ -589,6 +589,10 @@
                         <span class="material-symbols-outlined" style="font-size: 20px;">bolt</span>
                         <span>PAGAR AHORA (Ir al Checkout)</span>
                     </button>
+                    <button type="button" id="btn-cart-drawer-admin-order" style="display: none; align-items: center; justify-content: center; gap: 7px; width: 100%; padding: 0.78rem 1rem; border-radius: 12px; background: linear-gradient(135deg, #0f172a, #1e293b); border: 1.5px solid #334155; color: #f8fafc; font-weight: 800; font-size: 0.88rem; cursor: pointer; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);">
+                        <span class="material-symbols-outlined" style="font-size: 19px; color: #38bdf8;">shield_person</span>
+                        <span>Generar Pedido para Cliente (Admin)</span>
+                    </button>
                     <button type="button" class="btn-cart-drawer-continue" id="btn-cart-drawer-continue">
                         <span class="material-symbols-outlined" style="font-size: 18px;">storefront</span>
                         <span>Seguir explorando el catálogo</span>
@@ -658,6 +662,15 @@
             }
         });
 
+        document.getElementById('btn-cart-drawer-admin-order')?.addEventListener('click', () => {
+            closeDrawer(true);
+            if (typeof window.triggerCartCheckout === 'function') {
+                window.triggerCartCheckout({ adminOrderMode: true });
+            } else if (window.CarritoModule && typeof window.CarritoModule.triggerCheckout === 'function') {
+                window.CarritoModule.triggerCheckout({ adminOrderMode: true });
+            }
+        });
+
         document.getElementById('cart-drawer-detail-link')?.addEventListener('click', (e) => {
             e.preventDefault();
             closeDrawer(true);
@@ -716,6 +729,11 @@
         }
 
         if (footer) footer.style.display = 'flex';
+        const adminOrderBtn = document.getElementById('btn-cart-drawer-admin-order');
+        if (adminOrderBtn) {
+            const isAdm = !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
+            adminOrderBtn.style.display = isAdm ? 'flex' : 'none';
+        }
 
         let subtotal = 0;
         let html = '';

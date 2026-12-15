@@ -756,6 +756,8 @@
     <script src="../js/data/orders-data.js?v=26"></script>
     <script src="../js/data/orders-config.js?v=26"></script>
     <script src="../js/data/site-config.js?v=26"></script>
+    <script src="../js/data/shipping-config.js?v=26"></script>
+    <script src="../js/modules/postal-lookup.js?v=26"></script>
 
     <script>
         // Aplicar detección de iFrame para la App PWA
@@ -962,6 +964,15 @@
                             status: (co.status === 'pago_confirmado' || (!co.status && co.paymentStatus === 'approved')) ? 'pendiente' : (co.status || 'pendiente'),
                             associatedProductId: co.associatedProductId || '',
                             associatedProductTitle: co.associatedProductTitle || '',
+                            freeShipping: !!co.freeShipping,
+                            originalShippingCost: Number(co.originalShippingCost || (co.priceBreakdown && co.priceBreakdown.originalShippingCost) || 0),
+                            shippingCost: Number(co.shippingCost || 0),
+                            shippingLabel: co.shippingLabel || '',
+                            zipCode: co.zipCode || '',
+                            locality: co.locality || '',
+                            estimatedWeight: Number(co.estimatedWeight || 1),
+                            dispatchInfo: co.dispatchInfo || null,
+                            priceBreakdown: (co.priceBreakdown && typeof co.priceBreakdown === 'object') ? co.priceBreakdown : null,
                             image: resolvedImg,
                             selectedFinish: resolvedFinish,
                             selectedMeasure: resolvedMeasure,
@@ -1164,31 +1175,182 @@
                             </div>
                         </div>
 
-                        <div class="payment-banner">
-                            <div class="payment-item">
-                                <span class="payment-label" style="display: inline-flex; align-items: center; gap: 4px;">
-                                    Monto Total
-                                    ${order.taxNotice !== false ? `
-                                        <span class="tax-info-tooltip-wrapper" onclick="event.stopPropagation(); this.classList.toggle('active');" title="Información sobre IVA / Impuestos">
-                                            <span class="material-symbols-outlined tax-info-icon">help_outline</span>
-                                            <span class="tax-info-tooltip-popover">
-                                                📌 <strong>Monto Neto:</strong><br>
-                                                El total indicado corresponde a un valor neto (sin impuestos). En caso de requerir <strong>Factura A</strong> o comprobante fiscal formal, se calcularán e incorporarán los impuestos e IVA correspondientes.
+                        ${(() => {
+                            const pb = order.priceBreakdown || null;
+                            const fmt = (n) => '$' + Math.round(Number(n || 0)).toLocaleString('es-AR');
+                            const isBonif = order.freeShipping === true
+                                || (pb && pb.freeShipping === true)
+                                || /bonificado|gratis/i.test(String(order.shippingLabel || (pb && pb.shippingLabel) || ''));
+                            const isEnvio = order.deliveryMethod === 'envio' || order.shippingMethod === 'envio';
+                            const shipCost = isBonif ? 0 : Number((pb && pb.shippingCost !== undefined ? pb.shippingCost : order.shippingCost) || 0);
+                            const shipLabel = isBonif
+                                ? '🎁 Envío Bonificado (Sin cargo)'
+                                : (isEnvio ? ((pb && pb.shippingLabel) || order.shippingLabel || 'Envío a domicilio') : 'Retiro por taller (Hurlingham)');
+
+                            const itemsList = (pb && Array.isArray(pb.items) && pb.items.length > 0)
+                                ? pb.items
+                                : (Array.isArray(order.cartItems) && order.cartItems.length > 0
+                                    ? order.cartItems.map(it => ({
+                                        title: it.title || 'Producto',
+                                        qty: it.qty || 1,
+                                        unitPrice: Number(it.price) || 0,
+                                        finish: it.finish || '',
+                                        measure: it.measure || ''
+                                    }))
+                                    : [{
+                                        title: order.productName || order.title || 'Producto',
+                                        qty: 1,
+                                        unitPrice: Number((pb && pb.subtotalLista) || order.totalAmount || 0),
+                                        finish: order.selectedFinish || '',
+                                        measure: order.selectedMeasure || ''
+                                    }]);
+
+                            const itemsRowsHtml = itemsList.map(it => {
+                                const qtyNum = Number(it.qty || 1);
+                                const unitNum = Number(it.unitPrice || 0);
+                                const lineTot = Number(it.lineTotal !== undefined ? it.lineTotal : (unitNum * qtyNum));
+                                const subParts = [it.finish, it.measure].filter(Boolean).join(' · ');
+                                return `
+                                    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; padding:8px 0; border-bottom:1px dashed #e2e8f0; font-size:0.85rem;">
+                                        <div style="color:#1e293b; flex:1;">
+                                            <strong>${qtyNum > 1 ? `${qtyNum}x ` : ''}${escapeHtml(it.title)}</strong>
+                                            ${subParts ? `<div style="font-size:0.76rem; color:#64748b; margin-top:2px;">${escapeHtml(subParts)}</div>` : ''}
+                                            ${(qtyNum > 1 && unitNum > 0) ? `<div style="font-size:0.74rem; color:#94a3b8; margin-top:1px;">${fmt(unitNum)} c/u</div>` : ''}
+                                        </div>
+                                        <div style="font-weight:800; color:#0f172a; white-space:nowrap;">${lineTot > 0 ? fmt(lineTot) : ''}</div>
+                                    </div>
+                                `;
+                            }).join('');
+
+                            const payLabelStr = (pb && pb.paymentMethodLabel)
+                                || (order.paymentMethod === 'mercadopago' ? 'Mercado Pago' : (order.paymentMethod === 'transferencia' ? 'Transferencia Bancaria' : ''));
+
+                            let origShipCost = isBonif ? Number(order.originalShippingCost || (pb && pb.originalShippingCost) || 0) : 0;
+                            if (isBonif && origShipCost <= 0 && typeof window.lookupPostalCode === 'function') {
+                                const cpQuery = String(order.zipCode || order.locality || order.address || '').trim();
+                                if (cpQuery) {
+                                    const cpRes = window.lookupPostalCode(cpQuery);
+                                    if (cpRes) {
+                                        const courierVal = (order.dispatchInfo && order.dispatchInfo.courier) || '';
+                                        const preferFlete = (courierVal === 'envio_personal' || Number(order.estimatedWeight || 1) >= 20 || /flete/i.test(String(order.shippingLabel || '')));
+                                        const fCost = Number(cpRes.flete && cpRes.flete.cost) || 0;
+                                        const lCost = Number(cpRes.logistica && cpRes.logistica.cost) || 0;
+                                        origShipCost = preferFlete ? (fCost || lCost) : (lCost || fCost);
+                                    }
+                                }
+                            }
+                            const hasSplitDiscounts = pb && (pb.baseTransferVal > 0 && pb.volumeDiscountVal > 0);
+                            const totalSaved = ((pb && pb.transferDiscountVal > 0) ? pb.transferDiscountVal : 0) + origShipCost;
+
+                            return `
+                                <div class="payment-banner-wrapper" style="border-radius: 16px; border: 1.5px solid #e2e8f0; background: #f8fafc; overflow: hidden; transition: border-color 0.2s;">
+                                    <div class="payment-banner" id="payment-banner-toggle" role="button" tabindex="0" aria-expanded="false" style="margin: 0; border: none; border-radius: 0; cursor: pointer; position: relative;" title="Tocá para ver el detalle completo de tu pago">
+                                        <div class="payment-item">
+                                            <span class="payment-label" style="display: inline-flex; align-items: center; gap: 4px;">
+                                                Monto Total
+                                                ${order.taxNotice !== false ? `
+                                                    <span class="tax-info-tooltip-wrapper" onclick="event.stopPropagation(); this.classList.toggle('active');" title="Información sobre IVA / Impuestos">
+                                                        <span class="material-symbols-outlined tax-info-icon">help_outline</span>
+                                                        <span class="tax-info-tooltip-popover">
+                                                            📌 <strong>Monto Neto:</strong><br>
+                                                            El total indicado corresponde a un valor neto (sin impuestos). En caso de requerir <strong>Factura A</strong> o comprobante fiscal formal, se calcularán e incorporarán los impuestos e IVA correspondientes.
+                                                        </span>
+                                                    </span>
+                                                ` : ''}
                                             </span>
-                                        </span>
-                                    ` : ''}
-                                </span>
-                                <span class="payment-value">$${(order.totalAmount || 0).toLocaleString('es-AR')}</span>
-                            </div>
-                            <div class="payment-item">
-                                <span class="payment-label">Abonado</span>
-                                <span class="payment-value pagado">$${(order.paidAmount || 0).toLocaleString('es-AR')}</span>
-                            </div>
-                            <div class="payment-item">
-                                <span class="payment-label">Saldo Pendiente</span>
-                                <span class="payment-value ${saldo > 0 ? 'saldo' : 'pagado'}">$${saldo.toLocaleString('es-AR')} ${saldo <= 0 ? '✅' : ''}</span>
-                            </div>
-                        </div>
+                                            <span class="payment-value">$${(order.totalAmount || 0).toLocaleString('es-AR')}</span>
+                                        </div>
+                                        <div class="payment-item">
+                                            <span class="payment-label">Abonado</span>
+                                            <span class="payment-value pagado">$${(order.paidAmount || 0).toLocaleString('es-AR')}</span>
+                                        </div>
+                                        <div class="payment-item">
+                                            <span class="payment-label">Saldo Pendiente</span>
+                                            <span class="payment-value ${saldo > 0 ? 'saldo' : 'pagado'}">$${saldo.toLocaleString('es-AR')} ${saldo <= 0 ? '✅' : ''}</span>
+                                        </div>
+                                    </div>
+                                    <div id="payment-banner-hint" style="display:flex; align-items:center; justify-content:center; gap:5px; padding:6px 12px; background:#f1f5f9; border-top:1px solid #e2e8f0; font-size:0.76rem; font-weight:700; color:#475569; cursor:pointer; user-select:none;">
+                                        <span class="material-symbols-outlined" id="payment-banner-chevron" style="font-size:17px; transition:transform 0.2s;">expand_more</span>
+                                        <span id="payment-banner-hint-text">Ver detalle completo del pago y descuentos</span>
+                                    </div>
+                                    <div id="payment-breakdown-drawer" style="display:none; padding:1rem 1.25rem; background:#ffffff; border-top:1px solid #e2e8f0;">
+                                        <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.6px; color:#64748b; margin-bottom:6px;">
+                                            Productos y Detalle de Compra
+                                        </div>
+                                        ${itemsRowsHtml}
+                                        <div style="display:flex; flex-direction:column; gap:6px; margin-top:10px; font-size:0.85rem;">
+                                            ${(pb && pb.subtotalLista > 0) ? `
+                                                <div style="display:flex; justify-content:space-between; color:#475569;">
+                                                    <span>Subtotal de Lista</span>
+                                                    <strong>${fmt(pb.subtotalLista)}</strong>
+                                                </div>
+                                            ` : ''}
+                                            ${hasSplitDiscounts ? `
+                                                <div style="display:flex; justify-content:space-between; color:#15803d; font-weight:700;">
+                                                    <span>🏷️ Descuento por cantidad (-${pb.volumeDiscountPct}% OFF)</span>
+                                                    <span>-${fmt(pb.volumeDiscountVal)}</span>
+                                                </div>
+                                                <div style="display:flex; justify-content:space-between; color:#15803d; font-weight:700;">
+                                                    <span>🏦 Descuento Transferencia (-${pb.baseTransferPct}% OFF)</span>
+                                                    <span>-${fmt(pb.baseTransferVal)}</span>
+                                                </div>
+                                            ` : ((pb && pb.transferDiscountVal > 0) ? `
+                                                <div style="display:flex; justify-content:space-between; color:#15803d; font-weight:700;">
+                                                    <span>🎉 Descuento Transferencia ${pb.transferDiscountPct ? `(-${pb.transferDiscountPct}% OFF)` : ''}</span>
+                                                    <span>-${fmt(pb.transferDiscountVal)}</span>
+                                                </div>
+                                            ` : '')}
+                                            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; color:${isBonif ? '#15803d' : '#475569'}; font-weight:${isBonif ? '700' : '500'};">
+                                                <span>${isBonif ? '🎁 Envío Bonificado (100% OFF)' : `Envío · ${escapeHtml(shipLabel)}`}</span>
+                                                <span style="white-space:nowrap;">
+                                                    ${isBonif
+                                                        ? `${origShipCost > 0 ? `<span style="text-decoration:line-through; color:#94a3b8; font-weight:600; margin-right:6px;">${fmt(origShipCost)}</span>` : ''}<strong>GRATIS ($0)</strong>`
+                                                        : `<strong>${shipCost > 0 ? fmt(shipCost) : '$0'}</strong>`}
+                                                </span>
+                                            </div>
+                                            ${(pb && pb.ivaVal > 0) ? `
+                                                <div style="display:flex; justify-content:space-between; color:#475569;">
+                                                    <span>IVA (21%)</span>
+                                                    <span>+${fmt(pb.ivaVal)}</span>
+                                                </div>
+                                            ` : ''}
+                                            ${(pb && pb.iibbVal > 0) ? `
+                                                <div style="display:flex; justify-content:space-between; color:#475569;">
+                                                    <span>Percepción IIBB (3.5%)</span>
+                                                    <span>+${fmt(pb.iibbVal)}</span>
+                                                </div>
+                                            ` : ''}
+                                            ${payLabelStr ? `
+                                                <div style="display:flex; justify-content:space-between; color:#64748b; font-size:0.8rem;">
+                                                    <span>Medio de pago</span>
+                                                    <span>${escapeHtml(payLabelStr)}</span>
+                                                </div>
+                                            ` : ''}
+                                            ${totalSaved > 0 ? `
+                                                <div style="margin-top:4px; padding:7px 11px; border-radius:10px; background:#f0fdf4; border:1px solid #86efac; color:#166534; font-size:0.82rem; font-weight:800; display:flex; justify-content:space-between; align-items:center;">
+                                                    <span>🎉 Total ahorrado en esta compra</span>
+                                                    <span>-${fmt(totalSaved)}</span>
+                                                </div>
+                                            ` : ''}
+                                            <div style="border-top:1.5px solid #e2e8f0; margin-top:6px; padding-top:8px; display:flex; flex-direction:column; gap:5px;">
+                                                <div style="display:flex; justify-content:space-between; font-size:0.94rem; font-weight:900; color:#0f172a;">
+                                                    <span>Total Final</span>
+                                                    <span>${fmt(order.totalAmount || 0)}</span>
+                                                </div>
+                                                <div style="display:flex; justify-content:space-between; color:#15803d; font-weight:800;">
+                                                    <span>Abonado</span>
+                                                    <span>-${fmt(order.paidAmount || 0)}</span>
+                                                </div>
+                                                <div style="display:flex; justify-content:space-between; font-size:0.94rem; font-weight:900; color:${saldo > 0 ? '#dc2626' : '#15803d'};">
+                                                    <span>Saldo Pendiente</span>
+                                                    <span>${fmt(saldo)} ${saldo <= 0 ? '✅' : ''}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        })()}
                         
                         ${extraDaysNoticeHtml}
 
@@ -1266,6 +1428,21 @@
             `;
 
             renderTimeline(order, milestonesCfg);
+
+            const togglePaymentBreakdown = () => {
+                const drawer = document.getElementById('payment-breakdown-drawer');
+                const chevron = document.getElementById('payment-banner-chevron');
+                const hintTxt = document.getElementById('payment-banner-hint-text');
+                const bannerEl = document.getElementById('payment-banner-toggle');
+                if (!drawer) return;
+                const isOpen = drawer.style.display !== 'none';
+                drawer.style.display = isOpen ? 'none' : 'block';
+                if (chevron) chevron.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+                if (hintTxt) hintTxt.textContent = isOpen ? 'Ver detalle completo del pago y descuentos' : 'Ocultar detalle del pago';
+                if (bannerEl) bannerEl.setAttribute('aria-expanded', String(!isOpen));
+            };
+            document.getElementById('payment-banner-toggle')?.addEventListener('click', togglePaymentBreakdown);
+            document.getElementById('payment-banner-hint')?.addEventListener('click', togglePaymentBreakdown);
 
             const reviewBtn = document.getElementById('btn-tracking-review-product');
             if (reviewBtn) {

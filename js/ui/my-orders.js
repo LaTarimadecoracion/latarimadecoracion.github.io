@@ -831,8 +831,9 @@
                 const imgSrc = (isLegacyCardImg && fallbackCardImg) ? fallbackCardImg : (rawCardImg || fallbackCardImg || 'img/logo_provisional.png');
                 const dateStr = formatDate(o.createdAt);
                 const payLabel = o.paymentMethod === 'mercadopago' ? 'Mercado Pago' : 'Transferencia Bancaria';
+                const isCardFreeShip = o.shippingMethod === 'envio' && (o.freeShipping === true || /bonificado|gratis/i.test(String(o.shippingLabel || '')));
                 const shipText = o.shippingMethod === 'envio'
-                    ? (o.shippingLabel || 'Envío a domicilio')
+                    ? (isCardFreeShip ? '🎁 Envío Bonificado (Sin cargo)' : (o.shippingLabel || 'Envío a domicilio'))
                     : 'Retiro por taller (Hurlingham)';
                 const detailsParts = [o.selectedFinish, o.selectedMeasure].filter(Boolean);
                 const detailsText = detailsParts.length > 0 ? detailsParts.join(' • ') : '';

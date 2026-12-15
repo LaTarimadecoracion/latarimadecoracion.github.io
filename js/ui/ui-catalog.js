@@ -1148,6 +1148,28 @@
         const btnBuyNow = document.getElementById('btn-buy-now-product');
         if (btnBuyNow) btnBuyNow.onclick = executeBuyNow;
 
+        const btnAdminQuickOrder = document.getElementById('btn-admin-quick-order');
+        if (btnAdminQuickOrder) {
+            const syncAdminQuickOrderBtn = () => {
+                const isAdm = !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
+                btnAdminQuickOrder.style.display = isAdm ? 'flex' : 'none';
+            };
+            syncAdminQuickOrderBtn();
+            btnAdminQuickOrder.onclick = (e) => {
+                window._checkoutAdminOrderMode = true;
+                executeBuyNow(e);
+            };
+            if (!window._adminQuickOrderAuthBound) {
+                window._adminQuickOrderAuthBound = true;
+                window.addEventListener('latarima:auth-changed', () => {
+                    const el = document.getElementById('btn-admin-quick-order');
+                    if (!el) return;
+                    const isAdm = !!(window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated());
+                    el.style.display = isAdm ? 'flex' : 'none';
+                });
+            }
+        }
+
         const btnAddCart = document.getElementById('btn-add-cart-product');
         if (btnAddCart) btnAddCart.onclick = executeAddToCart;
 
