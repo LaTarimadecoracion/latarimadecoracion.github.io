@@ -1241,6 +1241,13 @@
                             }
                             const hasSplitDiscounts = pb && (pb.baseTransferVal > 0 && pb.volumeDiscountVal > 0);
                             const totalSaved = ((pb && pb.transferDiscountVal > 0) ? pb.transferDiscountVal : 0) + origShipCost;
+                            const isAdmSession = (() => {
+                                try {
+                                    if (window.AdminAuth && typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated()) return true;
+                                    if (window.parent && window.parent !== window && window.parent.AdminAuth && typeof window.parent.AdminAuth.isAuthenticated === 'function' && window.parent.AdminAuth.isAuthenticated()) return true;
+                                } catch (_) {}
+                                return false;
+                            })();
 
                             return `
                                 <div class="payment-banner-wrapper" style="border-radius: 16px; border: 1.5px solid #e2e8f0; background: #f8fafc; overflow: hidden; transition: border-color 0.2s;">
@@ -1274,9 +1281,19 @@
                                         <span id="payment-banner-hint-text">Ver detalle completo del pago y descuentos</span>
                                     </div>
                                     <div id="payment-breakdown-drawer" style="display:none; padding:1rem 1.25rem; background:#ffffff; border-top:1px solid #e2e8f0;">
-                                        <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.6px; color:#64748b; margin-bottom:6px;">
-                                            Productos y Detalle de Compra
+                                        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+                                            <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.6px; color:#64748b;">
+                                                Productos y Detalle de Compra
+                                            </div>
+                                            ${isAdmSession ? `
+                                                <button type="button" id="btn-tracking-edit-prices" title="Editar títulos de productos, precios y recalcular total (Solo Admin)" style="display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:7px; border:1px solid #cbd5e1; background:#f8fafc; color:#334155; font-size:0.73rem; font-weight:700; cursor:pointer;">
+                                                    <span class="material-symbols-outlined" style="font-size:15px; color:#A0715B;">edit</span>
+                                                    Editar precios
+                                                </button>
+                                            ` : ''}
                                         </div>
+                                        <div id="tracking-admin-price-editor" style="display:none; background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:12px; padding:0.9rem; margin-bottom:0.9rem;"></div>
+                                        <div id="tracking-breakdown-readonly">
                                         ${itemsRowsHtml}
                                         <div style="display:flex; flex-direction:column; gap:6px; margin-top:10px; font-size:0.85rem;">
                                             ${(pb && pb.subtotalLista > 0) ? `
@@ -1346,6 +1363,7 @@
                                                     <span>${fmt(saldo)} ${saldo <= 0 ? '✅' : ''}</span>
                                                 </div>
                                             </div>
+                                        </div>
                                         </div>
                                     </div>
                                 </div>
@@ -1443,6 +1461,292 @@
             };
             document.getElementById('payment-banner-toggle')?.addEventListener('click', togglePaymentBreakdown);
             document.getElementById('payment-banner-hint')?.addEventListener('click', togglePaymentBreakdown);
+
+            // Editor inline de títulos y precios (solo visible para Admin en el link de seguimiento)
+            const btnEditPricesTracking = document.getElementById('btn-tracking-edit-prices');
+            if (btnEditPricesTracking) {
+                btnEditPricesTracking.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const editorBox = document.getElementById('tracking-admin-price-editor');
+                    const readOnlyBox = document.getElementById('tracking-breakdown-readonly');
+                    if (!editorBox) return;
+
+                    const isOpen = editorBox.style.display !== 'none';
+                    if (isOpen) {
+                        editorBox.style.display = 'none';
+                        if (readOnlyBox) readOnlyBox.style.display = 'block';
+                        return;
+                    }
+
+                    const pb = (order.priceBreakdown && typeof order.priceBreakdown === 'object') ? order.priceBreakdown : {};
+                    let editItems = (Array.isArray(pb.items) && pb.items.length > 0)
+                        ? pb.items.map(it => ({
+                            title: it.title || 'Producto',
+                            finish: it.finish || '',
+                            measure: it.measure || '',
+                            qty: Math.max(1, Number(it.qty || 1)),
+                            unitPrice: Math.max(0, Number(it.unitPrice || 0))
+                        }))
+                        : (Array.isArray(order.cartItems) && order.cartItems.length > 0
+                            ? order.cartItems.map(it => ({
+                                title: it.title || 'Producto',
+                                finish: it.finish || '',
+                                measure: it.measure || '',
+                                qty: Math.max(1, Number(it.qty || 1)),
+                                unitPrice: Math.max(0, Number(it.price || 0))
+                            }))
+                            : [{
+                                title: order.productName || order.title || 'Producto',
+                                finish: order.selectedFinish || '',
+                                measure: order.selectedMeasure || '',
+                                qty: 1,
+                                unitPrice: Math.max(0, Number(pb.subtotalLista || order.totalAmount || 0))
+                            }]);
+
+                    let volPctVal = Number(pb.volumeDiscountPct || 0);
+                    let trfPctVal = Number(pb.baseTransferPct !== undefined ? pb.baseTransferPct : ((!pb.volumeDiscountPct && pb.transferDiscountPct) ? pb.transferDiscountPct : 0));
+                    let shipVal = order.freeShipping ? 0 : Number((pb.shippingCost !== undefined ? pb.shippingCost : order.shippingCost) || 0);
+                    let paidVal = Number(order.paidAmount || 0);
+                    const ivaVal = Number(pb.ivaVal || 0);
+                    const iibbVal = Number(pb.iibbVal || 0);
+                    const fmt = (n) => '$' + Math.round(Number(n || 0)).toLocaleString('es-AR');
+
+                    const calcTotals = () => {
+                        const subtotalLista = editItems.reduce((acc, it) => acc + Math.round(Number(it.qty || 1) * Number(it.unitPrice || 0)), 0);
+                        const volumeDiscountVal = Math.round(subtotalLista * (volPctVal / 100));
+                        const baseTransferVal = Math.round(subtotalLista * (trfPctVal / 100));
+                        const transferDiscountVal = volumeDiscountVal + baseTransferVal;
+                        const finalTotal = Math.max(0, subtotalLista - transferDiscountVal + shipVal + ivaVal + iibbVal);
+                        const newSaldo = Math.max(0, finalTotal - paidVal);
+                        return { subtotalLista, volumeDiscountVal, baseTransferVal, transferDiscountVal, finalTotal, newSaldo };
+                    };
+
+                    const updateLiveSummary = () => {
+                        const c = calcTotals();
+                        const sSub = editorBox.querySelector('#tr-ed-sub');
+                        const sDisc = editorBox.querySelector('#tr-ed-disc');
+                        const sTot = editorBox.querySelector('#tr-ed-tot');
+                        const sSal = editorBox.querySelector('#tr-ed-sal');
+                        if (sSub) sSub.textContent = fmt(c.subtotalLista);
+                        if (sDisc) sDisc.textContent = '-' + fmt(c.transferDiscountVal);
+                        if (sTot) sTot.textContent = fmt(c.finalTotal);
+                        if (sSal) {
+                            sSal.textContent = fmt(c.newSaldo) + (c.newSaldo <= 0 ? ' ✅' : '');
+                            sSal.style.color = c.newSaldo > 0 ? '#dc2626' : '#16a34a';
+                        }
+                    };
+
+                    const renderEditor = () => {
+                        const rowsHtml = editItems.map((it, idx) => {
+                            const lt = Math.round(Number(it.qty || 1) * Number(it.unitPrice || 0));
+                            return `
+                                <div style="background:#fff; border:1px solid #cbd5e1; border-radius:9px; padding:8px; display:flex; flex-direction:column; gap:6px;">
+                                    <div style="display:flex; gap:6px; align-items:center;">
+                                        <input type="text" class="tr-ed-title" data-idx="${idx}" value="${escapeHtml(it.title)}" placeholder="Título del producto..." style="flex:1; padding:6px 8px; border:1px solid #cbd5e1; border-radius:6px; font-weight:700; font-size:0.84rem;">
+                                        ${editItems.length > 1 ? `<button type="button" class="tr-ed-del" data-idx="${idx}" style="border:1px solid #fecaca; background:#fef2f2; color:#dc2626; border-radius:6px; width:28px; height:30px; cursor:pointer; font-weight:800;">&times;</button>` : ''}
+                                    </div>
+                                    <div style="display:grid; grid-template-columns: 1fr 64px 108px 88px; gap:6px; align-items:center;">
+                                        <input type="text" class="tr-ed-meta" data-idx="${idx}" value="${escapeHtml([it.finish, it.measure].filter(Boolean).join(' · '))}" placeholder="Detalle / medida" style="padding:5px 7px; border:1px solid #e2e8f0; border-radius:6px; font-size:0.76rem; color:#475569;">
+                                        <input type="number" class="tr-ed-qty" data-idx="${idx}" value="${it.qty}" min="1" step="1" title="Cantidad" style="padding:5px; border:1px solid #cbd5e1; border-radius:6px; font-size:0.82rem; font-weight:700; text-align:center;">
+                                        <input type="number" class="tr-ed-unit" data-idx="${idx}" value="${it.unitPrice}" min="0" step="100" title="Precio c/u ($)" style="padding:5px 7px; border:1px solid #cbd5e1; border-radius:6px; font-size:0.82rem; font-weight:800;">
+                                        <div class="tr-ed-lt" data-idx="${idx}" style="text-align:right; font-weight:900; font-size:0.84rem; color:#0f172a;">${fmt(lt)}</div>
+                                    </div>
+                                </div>
+                            `;
+                        }).join('');
+
+                        editorBox.innerHTML = `
+                            <div style="display:flex; flex-direction:column; gap:8px;">
+                                ${rowsHtml}
+                                <div>
+                                    <button type="button" id="tr-ed-add" style="display:inline-flex; align-items:center; gap:4px; padding:4px 10px; border-radius:7px; border:1px dashed #94a3b8; background:#fff; color:#334155; font-size:0.76rem; font-weight:700; cursor:pointer;">+ Agregar ítem</button>
+                                </div>
+                                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap:8px; padding-top:6px; border-top:1px dashed #cbd5e1;">
+                                    <div>
+                                        <label style="display:block; font-size:0.71rem; font-weight:700; color:#475569; margin-bottom:2px;">Desc. Cant. (%)</label>
+                                        <input type="number" id="tr-ed-vol" value="${volPctVal}" min="0" max="100" step="1" style="width:100%; box-sizing:border-box; padding:5px 7px; border:1px solid #cbd5e1; border-radius:6px; font-weight:700; font-size:0.82rem;">
+                                    </div>
+                                    <div>
+                                        <label style="display:block; font-size:0.71rem; font-weight:700; color:#475569; margin-bottom:2px;">Desc. Transf. (%)</label>
+                                        <input type="number" id="tr-ed-trf" value="${trfPctVal}" min="0" max="100" step="1" style="width:100%; box-sizing:border-box; padding:5px 7px; border:1px solid #cbd5e1; border-radius:6px; font-weight:700; font-size:0.82rem;">
+                                    </div>
+                                    <div>
+                                        <label style="display:block; font-size:0.71rem; font-weight:700; color:#475569; margin-bottom:2px;">Envío ($)</label>
+                                        <input type="number" id="tr-ed-ship" value="${shipVal}" min="0" step="100" style="width:100%; box-sizing:border-box; padding:5px 7px; border:1px solid #cbd5e1; border-radius:6px; font-weight:700; font-size:0.82rem;">
+                                    </div>
+                                    <div>
+                                        <label style="display:flex; justify-content:space-between; font-size:0.71rem; font-weight:700; color:#15803d; margin-bottom:2px;">
+                                            <span>Abonado ($)</span>
+                                            <button type="button" id="tr-ed-match" style="border:none; background:none; color:#16a34a; font-size:0.68rem; font-weight:800; cursor:pointer; text-decoration:underline; padding:0;">Igualar</button>
+                                        </label>
+                                        <input type="number" id="tr-ed-paid" value="${paidVal}" min="0" step="100" style="width:100%; box-sizing:border-box; padding:5px 7px; border:1px solid #86efac; border-radius:6px; font-weight:700; font-size:0.82rem; color:#15803d;">
+                                    </div>
+                                </div>
+                                <div style="background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:8px 10px; font-size:0.82rem; display:flex; flex-direction:column; gap:3px;">
+                                    <div style="display:flex; justify-content:space-between; color:#475569;"><span>Subtotal de Lista</span><strong id="tr-ed-sub">$0</strong></div>
+                                    <div style="display:flex; justify-content:space-between; color:#15803d; font-weight:700;"><span>Descuentos totales</span><span id="tr-ed-disc">-$0</span></div>
+                                    <div style="display:flex; justify-content:space-between; font-size:0.92rem; font-weight:900; color:#0f172a; border-top:1px solid #e2e8f0; padding-top:4px; margin-top:2px;"><span>Total Final</span><span id="tr-ed-tot">$0</span></div>
+                                    <div style="display:flex; justify-content:space-between; font-weight:800;"><span style="color:#64748b;">Saldo Pendiente</span><span id="tr-ed-sal">$0</span></div>
+                                </div>
+                                <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:2px;">
+                                    <button type="button" id="tr-ed-cancel" style="padding:6px 12px; border-radius:8px; border:1px solid #cbd5e1; background:#fff; color:#475569; font-weight:700; font-size:0.8rem; cursor:pointer;">Cancelar</button>
+                                    <button type="button" id="tr-ed-save" style="padding:6px 14px; border-radius:8px; border:none; background:#A0715B; color:#fff; font-weight:800; font-size:0.8rem; cursor:pointer;">💾 Guardar cambios</button>
+                                </div>
+                            </div>
+                        `;
+
+                        editorBox.querySelectorAll('.tr-ed-title').forEach(inp => inp.addEventListener('input', (ev) => {
+                            editItems[Number(ev.target.dataset.idx)].title = ev.target.value;
+                        }));
+                        editorBox.querySelectorAll('.tr-ed-meta').forEach(inp => inp.addEventListener('input', (ev) => {
+                            const parts = ev.target.value.split('·').map(s => s.trim()).filter(Boolean);
+                            editItems[Number(ev.target.dataset.idx)].finish = parts[0] || '';
+                            editItems[Number(ev.target.dataset.idx)].measure = parts.slice(1).join(' · ') || '';
+                        }));
+                        editorBox.querySelectorAll('.tr-ed-qty').forEach(inp => inp.addEventListener('input', (ev) => {
+                            const i = Number(ev.target.dataset.idx);
+                            editItems[i].qty = Math.max(1, parseInt(ev.target.value, 10) || 1);
+                            const ltEl = editorBox.querySelector(`.tr-ed-lt[data-idx="${i}"]`);
+                            if (ltEl) ltEl.textContent = fmt(editItems[i].qty * editItems[i].unitPrice);
+                            updateLiveSummary();
+                        }));
+                        editorBox.querySelectorAll('.tr-ed-unit').forEach(inp => inp.addEventListener('input', (ev) => {
+                            const i = Number(ev.target.dataset.idx);
+                            editItems[i].unitPrice = Math.max(0, Number(ev.target.value || 0));
+                            const ltEl = editorBox.querySelector(`.tr-ed-lt[data-idx="${i}"]`);
+                            if (ltEl) ltEl.textContent = fmt(editItems[i].qty * editItems[i].unitPrice);
+                            updateLiveSummary();
+                        }));
+                        editorBox.querySelectorAll('.tr-ed-del').forEach(btn => btn.addEventListener('click', (ev) => {
+                            editItems.splice(Number(ev.currentTarget.dataset.idx), 1);
+                            renderEditor();
+                        }));
+                        editorBox.querySelector('#tr-ed-add')?.addEventListener('click', () => {
+                            editItems.push({ title: '', finish: '', measure: '', qty: 1, unitPrice: 0 });
+                            renderEditor();
+                        });
+                        editorBox.querySelector('#tr-ed-vol')?.addEventListener('input', (ev) => { volPctVal = Math.max(0, Math.min(100, Number(ev.target.value || 0))); updateLiveSummary(); });
+                        editorBox.querySelector('#tr-ed-trf')?.addEventListener('input', (ev) => { trfPctVal = Math.max(0, Math.min(100, Number(ev.target.value || 0))); updateLiveSummary(); });
+                        editorBox.querySelector('#tr-ed-ship')?.addEventListener('input', (ev) => { shipVal = Math.max(0, Number(ev.target.value || 0)); updateLiveSummary(); });
+                        editorBox.querySelector('#tr-ed-paid')?.addEventListener('input', (ev) => { paidVal = Math.max(0, Number(ev.target.value || 0)); updateLiveSummary(); });
+                        editorBox.querySelector('#tr-ed-match')?.addEventListener('click', () => {
+                            const c = calcTotals();
+                            paidVal = c.finalTotal;
+                            const pIn = editorBox.querySelector('#tr-ed-paid');
+                            if (pIn) pIn.value = paidVal;
+                            updateLiveSummary();
+                        });
+                        editorBox.querySelector('#tr-ed-cancel')?.addEventListener('click', () => {
+                            editorBox.style.display = 'none';
+                            if (readOnlyBox) readOnlyBox.style.display = 'block';
+                        });
+                        editorBox.querySelector('#tr-ed-save')?.addEventListener('click', async () => {
+                            const saveBtn = editorBox.querySelector('#tr-ed-save');
+                            if (saveBtn) { saveBtn.disabled = true; saveBtn.textContent = 'Guardando...'; }
+                            try {
+                                const c = calcTotals();
+                                const cleanedItems = editItems.map(it => {
+                                    const q = Math.max(1, Number(it.qty || 1));
+                                    const u = Math.max(0, Number(it.unitPrice || 0));
+                                    return {
+                                        title: (it.title || 'Producto').trim() || 'Producto',
+                                        qty: q,
+                                        unitPrice: u,
+                                        lineTotal: Math.round(q * u),
+                                        finish: (it.finish || '').trim(),
+                                        measure: (it.measure || '').trim()
+                                    };
+                                });
+                                const newBreakdown = {
+                                    ...pb,
+                                    subtotalLista: c.subtotalLista,
+                                    shippingCost: shipVal,
+                                    freeShipping: shipVal === 0 && !!order.freeShipping,
+                                    baseTransferPct: trfPctVal,
+                                    baseTransferVal: c.baseTransferVal,
+                                    volumeDiscountPct: volPctVal,
+                                    volumeDiscountVal: c.volumeDiscountVal,
+                                    transferDiscountPct: volPctVal + trfPctVal,
+                                    transferDiscountVal: c.transferDiscountVal,
+                                    ivaVal,
+                                    iibbVal,
+                                    finalTotal: c.finalTotal,
+                                    items: cleanedItems
+                                };
+                                let newPaidStatus = 'nada';
+                                if (c.finalTotal > 0 && paidVal >= c.finalTotal) newPaidStatus = 'total';
+                                else if (paidVal > 0) newPaidStatus = 'parcial';
+
+                                const updatedOrder = {
+                                    ...order,
+                                    totalAmount: c.finalTotal,
+                                    paidAmount: paidVal,
+                                    paidStatus: newPaidStatus,
+                                    shippingCost: shipVal,
+                                    priceBreakdown: newBreakdown,
+                                    productName: cleanedItems.length === 1 ? cleanedItems[0].title : order.productName,
+                                    manualPriceEnabled: false,
+                                    manualPriceDelta: 0,
+                                    manualPriceReason: '',
+                                    updatedAt: Date.now()
+                                };
+
+                                try {
+                                    await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/save', {
+                                        method: 'POST',
+                                        headers: { 'Content-Type': 'application/json' },
+                                        body: JSON.stringify({ order: updatedOrder })
+                                    });
+                                } catch (err) {
+                                    console.warn('Error guardando pedido en Cloudflare KV:', err);
+                                }
+
+                                const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+                                if (isLocalHost) {
+                                    try {
+                                        const listRes = await fetch('/api/orders');
+                                        if (listRes.ok) {
+                                            const list = await listRes.json();
+                                            const idx = list.findIndex(o => String(o.id) === String(updatedOrder.id));
+                                            if (idx !== -1) list[idx] = { ...list[idx], ...updatedOrder };
+                                            else list.unshift(updatedOrder);
+                                            await fetch('/api/save-orders', {
+                                                method: 'POST',
+                                                headers: { 'Content-Type': 'application/json' },
+                                                body: JSON.stringify({ orders: list, modifiedOrder: updatedOrder })
+                                            });
+                                        }
+                                    } catch (_) {}
+                                }
+
+                                // Actualizar ordersData en memoria si existe
+                                if (typeof ordersData !== 'undefined' && Array.isArray(ordersData)) {
+                                    const sIdx = ordersData.findIndex(o => String(o.id) === String(updatedOrder.id));
+                                    if (sIdx !== -1) ordersData[sIdx] = { ...ordersData[sIdx], ...updatedOrder };
+                                }
+
+                                await loadAndRenderOrder();
+                                const newDrawer = document.getElementById('payment-breakdown-drawer');
+                                const newChevron = document.getElementById('payment-banner-chevron');
+                                const newHint = document.getElementById('payment-banner-hint-text');
+                                if (newDrawer) newDrawer.style.display = 'block';
+                                if (newChevron) newChevron.style.transform = 'rotate(180deg)';
+                                if (newHint) newHint.textContent = 'Ocultar detalle del pago';
+                            } catch (saveErr) {
+                                console.error('Error guardando cambios del pedido:', saveErr);
+                                if (saveBtn) { saveBtn.disabled = false; saveBtn.textContent = '💾 Guardar cambios'; }
+                                alert('No se pudo actualizar la vista: ' + (saveErr.message || saveErr));
+                            }
+                        });
+
+                        updateLiveSummary();
+                    };
+
+                    if (readOnlyBox) readOnlyBox.style.display = 'none';
+                    editorBox.style.display = 'block';
+                    renderEditor();
+                });
+            }
 
             const reviewBtn = document.getElementById('btn-tracking-review-product');
             if (reviewBtn) {

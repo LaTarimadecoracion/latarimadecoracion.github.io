@@ -32,6 +32,13 @@
         let userPreferredReglaId = 'cajon_simple';
         let isAutoSwitched = false;
 
+        // Detectar sesión de administrador para permitir medidas libres sin bloqueo
+        const isAdminUser = () => !!(
+            window.AdminAuth &&
+            typeof window.AdminAuth.isAuthenticated === 'function' &&
+            window.AdminAuth.isAuthenticated()
+        );
+
         // 1. Badge Verde en el lateral derecho de la ficha
         divMedida.className = 'variant-selector-wrapper mt-1';
         divMedida.style.display = 'block';
@@ -96,12 +103,13 @@
             const maxH_simple = simpleRegla.max_alto !== undefined ? simpleRegla.max_alto : 60;
 
             const exceedsSimple = (inL > maxL_simple || inW > maxW_simple || inH > maxH_simple);
+            const adminMode = isAdminUser();
 
             let wasAutoSwitched = false;
             let autoSwitchReason = null;
 
-            // ── Memoria inteligente bidireccional ──
-            if (userPreferredReglaId === 'cajon_simple') {
+            // ── Memoria inteligente bidireccional (solo para clientes; el Admin elige estructura libremente) ──
+            if (!adminMode && userPreferredReglaId === 'cajon_simple') {
                 if (exceedsSimple) {
                     // Excede las medidas de simple: Pasar a Reforzado automáticamente
                     const reforzadaRegla = currentReglas.find(r => r.id === 'cajon_reforzado');
@@ -174,29 +182,56 @@
                     btnAdd.style.cursor = 'pointer';
                 }
             } else if (currentCalculated.isExceeded) {
-                if (warnBox) {
-                    warnBox.style.display = 'block';
-                    warnBox.style.background = '#FEF2F2';
-                    warnBox.style.border = '1px solid #FCA5A5';
-                    warnBox.style.color = '#991B1B';
-                    const customMsg = currentCalculated.limiteMensaje ? `<div style="margin-top:4px; font-weight:500; color:#7F1D1D;"><em>${currentCalculated.limiteMensaje}</em></div>` : '';
-                    warnBox.innerHTML = `
-                        <div style="display:flex; align-items:flex-start; gap:8px;">
-                            <span class="material-symbols-outlined" style="font-size:20px; color:#DC2626; flex-shrink:0;">warning</span>
-                            <div>
-                                <strong>Medidas fuera de límite para "${currentCalculated.reglaName}":</strong>
-                                <ul style="margin:4px 0 0 1rem; padding:0;">
-                                    ${currentCalculated.exceedReasons.map(r => `<li>${r}</li>`).join('')}
-                                </ul>
-                                ${customMsg}
+                if (adminMode) {
+                    // Modo Admin Libre: mostrar aviso informativo sin bloquear el armado/presupuesto
+                    if (warnBox) {
+                        warnBox.style.display = 'block';
+                        warnBox.style.background = '#FFFBEB';
+                        warnBox.style.border = '1.5px solid #FCD34D';
+                        warnBox.style.color = '#92400E';
+                        warnBox.innerHTML = `
+                            <div style="display:flex; align-items:flex-start; gap:8px;">
+                                <span class="material-symbols-outlined" style="font-size:20px; color:#D97706; flex-shrink:0;">lock_open</span>
+                                <div>
+                                    <strong>Modo Admin Libre — Fuera del límite público para "${currentCalculated.reglaName}":</strong>
+                                    <ul style="margin:4px 0 0 1rem; padding:0;">
+                                        ${currentCalculated.exceedReasons.map(r => `<li>${r}</li>`).join('')}
+                                    </ul>
+                                    <div style="margin-top:4px; font-weight:600; color:#78350F;">Podés agregar este cajón igualmente para armar tu presupuesto.</div>
+                                </div>
                             </div>
-                        </div>
-                    `;
-                }
-                if (btnAdd) {
-                    btnAdd.disabled = true;
-                    btnAdd.style.opacity = '0.5';
-                    btnAdd.style.cursor = 'not-allowed';
+                        `;
+                    }
+                    if (btnAdd) {
+                        btnAdd.disabled = false;
+                        btnAdd.style.opacity = '1';
+                        btnAdd.style.cursor = 'pointer';
+                    }
+                } else {
+                    if (warnBox) {
+                        warnBox.style.display = 'block';
+                        warnBox.style.background = '#FEF2F2';
+                        warnBox.style.border = '1px solid #FCA5A5';
+                        warnBox.style.color = '#991B1B';
+                        const customMsg = currentCalculated.limiteMensaje ? `<div style="margin-top:4px; font-weight:500; color:#7F1D1D;"><em>${currentCalculated.limiteMensaje}</em></div>` : '';
+                        warnBox.innerHTML = `
+                            <div style="display:flex; align-items:flex-start; gap:8px;">
+                                <span class="material-symbols-outlined" style="font-size:20px; color:#DC2626; flex-shrink:0;">warning</span>
+                                <div>
+                                    <strong>Medidas fuera de límite para "${currentCalculated.reglaName}":</strong>
+                                    <ul style="margin:4px 0 0 1rem; padding:0;">
+                                        ${currentCalculated.exceedReasons.map(r => `<li>${r}</li>`).join('')}
+                                    </ul>
+                                    ${customMsg}
+                                </div>
+                            </div>
+                        `;
+                    }
+                    if (btnAdd) {
+                        btnAdd.disabled = true;
+                        btnAdd.style.opacity = '0.5';
+                        btnAdd.style.cursor = 'not-allowed';
+                    }
                 }
             } else {
                 if (warnBox) warnBox.style.display = 'none';
@@ -413,7 +448,7 @@
         // 7. Botón "+ Agregar a lista de cajones" (con agrupación automática de cajones idénticos)
         document.getElementById('btn-add-cajon-to-list')?.addEventListener('click', () => {
             if (!currentCalculated) return;
-            if (currentCalculated.isExceeded) {
+            if (currentCalculated.isExceeded && !isAdminUser()) {
                 alert('No se puede guardar este cajón porque excede las medidas o límites estructurales permitidos para este tipo de armado.');
                 return;
             }
@@ -478,6 +513,17 @@
         document.getElementById('detail-cajon-alto')?.addEventListener('input', calcPreview);
         document.getElementById('detail-cajon-item-qty')?.addEventListener('input', calcPreview);
         document.getElementById('detail-cajon-item-qty')?.addEventListener('change', calcPreview);
+
+        // Re-evaluar si la sesión de administrador se hidrata luego de cargar la vista
+        if (window._cajonesAuthChangedHandler) {
+            window.removeEventListener('latarima:auth-changed', window._cajonesAuthChangedHandler);
+        }
+        window._cajonesAuthChangedHandler = () => {
+            if (document.getElementById('detail-cajon-largo')) {
+                calcPreview();
+            }
+        };
+        window.addEventListener('latarima:auth-changed', window._cajonesAuthChangedHandler);
 
         // Inicializar
         calcPreview();

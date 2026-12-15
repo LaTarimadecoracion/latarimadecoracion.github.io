@@ -1805,6 +1805,14 @@
                                 <span style="font-size: 0.85rem; font-weight: 700; color: #64748b;">Saldo Pendiente por Cobrar:</span>
                                 <strong id="modal-saldo-val" style="font-size: 1.15rem; font-weight: 800; color: #dc2626;">$0</strong>
                             </div>
+
+                            <!-- Acceso rápido al Editor de Productos y Precios -->
+                            <div id="modal-edit-items-wrap" style="margin-top: 0.75rem; display: flex; justify-content: flex-end;">
+                                <button type="button" id="btn-open-items-price-editor" class="btn-outline" style="padding: 0.45rem 0.9rem; font-size: 0.8rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border-color: #cbd5e1; color: #334155;">
+                                    <span class="material-symbols-outlined" style="font-size: 16px; color: var(--primary-color);">edit</span>
+                                    Editar títulos, ítems y precios del desglose
+                                </button>
+                            </div>
                             
                             <div class="form-group" style="margin-top: 0.85rem; margin-bottom: 0.85rem;">
                                 <label style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer; font-size: 0.84rem; color: #334155;">
@@ -2027,6 +2035,96 @@
         </div>
     </div>
 
+    <!-- Modal Editor de Productos y Precios del Pedido -->
+    <div id="quick-price-modal" class="modal-overlay">
+        <div class="modal-card" style="max-width: 680px; width: 96%;">
+            <div class="modal-header">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <span class="material-symbols-outlined" style="color: var(--primary-color, #A0715B); font-size: 24px;">edit</span>
+                    <div>
+                        <h3 id="quick-price-modal-title" style="margin: 0; font-size: 1.1rem; font-weight: 800; color: #0f172a;">Editar Productos y Precios</h3>
+                        <div id="quick-price-modal-subtitle" style="font-size: 0.78rem; color: #64748b; font-weight: 600;"></div>
+                    </div>
+                </div>
+                <button type="button" class="modal-close-btn" id="btn-close-quick-price-modal">&times;</button>
+            </div>
+            <div class="modal-body" style="padding: 1.25rem 1.5rem; max-height: 75vh; overflow-y: auto;">
+                <input type="hidden" id="quick-price-order-id">
+
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem;">
+                    <span style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: #475569;">Productos / Ítems del Pedido</span>
+                    <button type="button" id="btn-quick-add-item" style="display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 7px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; cursor: pointer;">
+                        <span class="material-symbols-outlined" style="font-size: 15px;">add</span> Agregar ítem
+                    </button>
+                </div>
+
+                <div id="quick-price-items-container" style="display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 1rem;">
+                    <!-- Filas editables generadas dinámicamente -->
+                </div>
+
+                <!-- Descuentos y Envío -->
+                <div style="background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 0.85rem 1rem; margin-bottom: 1rem;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem;">
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="quick-price-vol-pct" style="font-size: 0.76rem; font-weight: 700; color: #475569;">Desc. Cantidad (%)</label>
+                            <input type="number" id="quick-price-vol-pct" class="form-control" min="0" max="100" step="1" value="0" style="font-weight: 700;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="quick-price-trf-pct" style="font-size: 0.76rem; font-weight: 700; color: #475569;">Desc. Transf. (%)</label>
+                            <input type="number" id="quick-price-trf-pct" class="form-control" min="0" max="100" step="1" value="0" style="font-weight: 700;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="quick-price-shipping" style="font-size: 0.76rem; font-weight: 700; color: #475569;">Envío ($)</label>
+                            <input type="number" id="quick-price-shipping" class="form-control" min="0" step="100" value="0" style="font-weight: 700;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 0;">
+                            <label for="quick-price-paid-input" style="font-size: 0.76rem; font-weight: 700; color: #15803d; display: flex; justify-content: space-between; align-items: center;">
+                                <span>Abonado ($)</span>
+                                <button type="button" id="btn-quick-match-paid" style="border: none; background: none; color: #16a34a; font-size: 0.7rem; font-weight: 800; cursor: pointer; text-decoration: underline; padding: 0;">Igualar</button>
+                            </label>
+                            <input type="number" id="quick-price-paid-input" class="form-control" min="0" step="100" value="0" style="font-weight: 700; color: #15803d;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumen calculado en vivo -->
+                <div style="background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 0.85rem 1rem; display: flex; flex-direction: column; gap: 5px; font-size: 0.85rem;">
+                    <div style="display: flex; justify-content: space-between; color: #475569;">
+                        <span>Subtotal de Lista</span>
+                        <strong id="quick-price-sum-subtotal">$0</strong>
+                    </div>
+                    <div id="quick-price-row-vol" style="display: none; justify-content: space-between; color: #15803d; font-weight: 700;">
+                        <span id="quick-price-lbl-vol">Descuento por cantidad</span>
+                        <span id="quick-price-sum-vol">-$0</span>
+                    </div>
+                    <div id="quick-price-row-trf" style="display: none; justify-content: space-between; color: #15803d; font-weight: 700;">
+                        <span id="quick-price-lbl-trf">Descuento Transferencia</span>
+                        <span id="quick-price-sum-trf">-$0</span>
+                    </div>
+                    <div id="quick-price-row-ship" style="display: none; justify-content: space-between; color: #475569;">
+                        <span>Envío</span>
+                        <strong id="quick-price-sum-ship">$0</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; border-top: 1.5px solid #e2e8f0; padding-top: 6px; margin-top: 3px; font-size: 1rem; font-weight: 900; color: #0f172a;">
+                        <span>Total Final</span>
+                        <span id="quick-price-sum-total">$0</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 800;">
+                        <span style="color: #64748b;">Saldo Pendiente</span>
+                        <span id="quick-price-sum-saldo" style="color: #dc2626;">$0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-outline" id="btn-cancel-quick-price-modal">Cancelar</button>
+                <button type="button" class="btn-primary" id="btn-save-quick-price">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">save</span>
+                    Guardar Precios y Recalcular
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- Toast de Notificaciones -->
     <div id="toast" class="toast">
         <span class="material-symbols-outlined">check_circle</span>
@@ -2242,6 +2340,49 @@
             
             document.getElementById('order-total-amount').addEventListener('input', updateModalLiveSaldo);
             document.getElementById('order-paid-amount').addEventListener('input', updateModalLiveSaldo);
+
+            // Botón en Modal Principal para abrir Editor de Productos y Precios
+            const btnOpenItemsEditor = document.getElementById('btn-open-items-price-editor');
+            if (btnOpenItemsEditor) {
+                btnOpenItemsEditor.addEventListener('click', () => {
+                    const oid = document.getElementById('order-form-id').value;
+                    if (!oid) {
+                        showToast('Primero guardá el pedido para editar los ítems y precios del desglose.');
+                        return;
+                    }
+                    openQuickPriceModal(oid);
+                });
+            }
+
+            // Modal Editor de Productos y Precios
+            const btnCloseQuickPrice = document.getElementById('btn-close-quick-price-modal');
+            const btnCancelQuickPrice = document.getElementById('btn-cancel-quick-price-modal');
+            const btnSaveQuickPrice = document.getElementById('btn-save-quick-price');
+            const btnQuickAddItem = document.getElementById('btn-quick-add-item');
+            const btnQuickMatchPaid = document.getElementById('btn-quick-match-paid');
+            if (btnCloseQuickPrice) btnCloseQuickPrice.addEventListener('click', closeQuickPriceModal);
+            if (btnCancelQuickPrice) btnCancelQuickPrice.addEventListener('click', closeQuickPriceModal);
+            if (btnSaveQuickPrice) btnSaveQuickPrice.addEventListener('click', saveQuickPrice);
+            if (btnQuickAddItem) {
+                btnQuickAddItem.addEventListener('click', () => {
+                    quickPriceItemsState.push({ title: '', finish: '', measure: '', qty: 1, unitPrice: 0 });
+                    renderQuickPriceItems();
+                    recalcQuickPrice();
+                });
+            }
+            if (btnQuickMatchPaid) {
+                btnQuickMatchPaid.addEventListener('click', () => {
+                    const curCalc = computeQuickPriceTotals();
+                    const paidIn = document.getElementById('quick-price-paid-input');
+                    if (paidIn) paidIn.value = curCalc.finalTotal;
+                    recalcQuickPrice();
+                });
+            }
+            ['quick-price-vol-pct', 'quick-price-trf-pct', 'quick-price-shipping', 'quick-price-paid-input'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.addEventListener('input', recalcQuickPrice);
+            });
+
             const zipInputEl = document.getElementById('order-client-zip');
             if (zipInputEl) zipInputEl.addEventListener('input', updateModalZipLookup);
             
@@ -3052,9 +3193,14 @@
                                 <div style="color: #64748b; margin-top: 2px;">Fecha Límite: <strong style="color: #0f172a;">${limitStr}</strong></div>
                             </div>
 
-                            <div style="text-align: right; flex: 1; min-width: 140px;">
+                            <div style="text-align: right; flex: 1; min-width: 155px;">
                                 <div style="font-size: 0.75rem; color: #64748b; font-weight: 700; text-transform: uppercase; margin-bottom: 2px;">Estado Pago</div>
                                 ${paidHTML}
+                                <div style="margin-top: 6px;">
+                                    <button type="button" onclick="openQuickPriceModal('${order.id}', event)" style="display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; font-size: 0.74rem; font-weight: 700; border-radius: 7px; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; cursor: pointer; transition: all 0.15s;" title="Editar títulos de productos, precios y recalcular total">
+                                        <span class="material-symbols-outlined" style="font-size: 14px; color: var(--primary-color);">edit</span> Editar precios
+                                    </button>
+                                </div>
                             </div>
                         </div>
 
@@ -3136,6 +3282,314 @@
                 saldoValEl.textContent = '$' + saldo.toLocaleString('es-AR');
                 saldoValEl.style.color = saldo > 0 ? '#dc2626' : '#16a34a';
             }
+        }
+
+        let quickPriceItemsState = [];
+        let quickPriceActiveOrder = null;
+
+        function openQuickPriceModal(orderId, event) {
+            if (event) {
+                event.stopPropagation();
+                event.preventDefault();
+            }
+            const order = allOrders.find(o => String(o.id) === String(orderId));
+            if (!order) return;
+
+            quickPriceActiveOrder = order;
+            const pb = (order.priceBreakdown && typeof order.priceBreakdown === 'object') ? order.priceBreakdown : null;
+
+            if (pb && Array.isArray(pb.items) && pb.items.length > 0) {
+                quickPriceItemsState = pb.items.map(it => ({
+                    title: it.title || 'Producto',
+                    finish: it.finish || '',
+                    measure: it.measure || '',
+                    qty: Math.max(1, Number(it.qty || 1)),
+                    unitPrice: Math.max(0, Number(it.unitPrice || 0))
+                }));
+            } else if (Array.isArray(order.cartItems) && order.cartItems.length > 0) {
+                quickPriceItemsState = order.cartItems.map(it => ({
+                    title: it.title || 'Producto',
+                    finish: it.finish || '',
+                    measure: it.measure || '',
+                    qty: Math.max(1, Number(it.qty || 1)),
+                    unitPrice: Math.max(0, Number(it.price || 0))
+                }));
+            } else {
+                quickPriceItemsState = [{
+                    title: order.productName || order.title || 'Producto',
+                    finish: order.selectedFinish || '',
+                    measure: order.selectedMeasure || '',
+                    qty: 1,
+                    unitPrice: Math.max(0, Number((pb && pb.subtotalLista) || order.totalAmount || 0))
+                }];
+            }
+
+            document.getElementById('quick-price-order-id').value = order.id;
+            document.getElementById('quick-price-modal-title').textContent = `Editar Productos y Precios · #${order.id}`;
+            document.getElementById('quick-price-modal-subtitle').textContent = order.clientName || 'Cliente';
+
+            const volPct = Number((pb && pb.volumeDiscountPct) || 0);
+            const trfPct = Number((pb && pb.baseTransferPct !== undefined) ? pb.baseTransferPct : ((pb && !pb.volumeDiscountPct && pb.transferDiscountPct) ? pb.transferDiscountPct : 0));
+            const shipCost = order.freeShipping ? 0 : Number((pb && pb.shippingCost !== undefined ? pb.shippingCost : order.shippingCost) || 0);
+            const paidAmt = Number(order.paidAmount || 0);
+
+            document.getElementById('quick-price-vol-pct').value = volPct;
+            document.getElementById('quick-price-trf-pct').value = trfPct;
+            document.getElementById('quick-price-shipping').value = shipCost;
+            document.getElementById('quick-price-paid-input').value = paidAmt;
+
+            renderQuickPriceItems();
+            recalcQuickPrice();
+            document.getElementById('quick-price-modal').classList.add('show');
+        }
+        window.openQuickPriceModal = openQuickPriceModal;
+
+        function closeQuickPriceModal() {
+            const modal = document.getElementById('quick-price-modal');
+            if (modal) modal.classList.remove('show');
+        }
+
+        function renderQuickPriceItems() {
+            const container = document.getElementById('quick-price-items-container');
+            if (!container) return;
+            container.innerHTML = '';
+
+            quickPriceItemsState.forEach((it, idx) => {
+                const lineTotal = Math.round(Number(it.qty || 1) * Number(it.unitPrice || 0));
+                const row = document.createElement('div');
+                row.style.cssText = 'background:#ffffff; border:1.5px solid #e2e8f0; border-radius:10px; padding:0.7rem 0.85rem; display:flex; flex-direction:column; gap:8px;';
+                row.innerHTML = `
+                    <div style="display:flex; gap:8px; align-items:center;">
+                        <input type="text" class="form-control qp-title" data-idx="${idx}" value="${escapeHtml(it.title || '')}" placeholder="Título del producto..." style="flex:1; font-weight:700; font-size:0.88rem; padding:6px 10px;">
+                        <button type="button" class="qp-remove" data-idx="${idx}" title="Quitar ítem" style="border:1px solid #fecaca; background:#fef2f2; color:#dc2626; border-radius:7px; width:30px; height:32px; cursor:pointer; font-weight:800; flex-shrink:0; display:${quickPriceItemsState.length > 1 ? 'inline-flex' : 'none'}; align-items:center; justify-content:center;">&times;</button>
+                    </div>
+                    <div style="display:grid; grid-template-columns: 1fr 74px 120px 100px; gap:8px; align-items:center;">
+                        <input type="text" class="form-control qp-meta" data-idx="${idx}" value="${escapeHtml([it.finish, it.measure].filter(Boolean).join(' · '))}" placeholder="Detalle / medida (opcional)" style="font-size:0.78rem; padding:5px 9px; color:#475569;">
+                        <input type="number" class="form-control qp-qty" data-idx="${idx}" value="${it.qty || 1}" min="1" step="1" title="Cantidad" style="font-size:0.84rem; font-weight:700; text-align:center; padding:5px 6px;">
+                        <input type="number" class="form-control qp-unit" data-idx="${idx}" value="${it.unitPrice || 0}" min="0" step="100" title="Precio Unitario ($)" placeholder="Precio c/u" style="font-size:0.84rem; font-weight:800; padding:5px 8px;">
+                        <div class="qp-line-total" data-idx="${idx}" style="text-align:right; font-weight:900; font-size:0.88rem; color:#0f172a; white-space:nowrap;">$${lineTotal.toLocaleString('es-AR')}</div>
+                    </div>
+                `;
+                container.appendChild(row);
+            });
+
+            container.querySelectorAll('.qp-title').forEach(inp => {
+                inp.addEventListener('input', (e) => {
+                    const i = Number(e.target.dataset.idx);
+                    if (quickPriceItemsState[i]) quickPriceItemsState[i].title = e.target.value;
+                });
+            });
+            container.querySelectorAll('.qp-meta').forEach(inp => {
+                inp.addEventListener('input', (e) => {
+                    const i = Number(e.target.dataset.idx);
+                    if (!quickPriceItemsState[i]) return;
+                    const parts = e.target.value.split('·').map(s => s.trim()).filter(Boolean);
+                    quickPriceItemsState[i].finish = parts[0] || '';
+                    quickPriceItemsState[i].measure = parts.slice(1).join(' · ') || '';
+                });
+            });
+            container.querySelectorAll('.qp-qty').forEach(inp => {
+                inp.addEventListener('input', (e) => {
+                    const i = Number(e.target.dataset.idx);
+                    if (!quickPriceItemsState[i]) return;
+                    quickPriceItemsState[i].qty = Math.max(1, parseInt(e.target.value, 10) || 1);
+                    const lt = Math.round(quickPriceItemsState[i].qty * quickPriceItemsState[i].unitPrice);
+                    const ltEl = container.querySelector(`.qp-line-total[data-idx="${i}"]`);
+                    if (ltEl) ltEl.textContent = '$' + lt.toLocaleString('es-AR');
+                    recalcQuickPrice();
+                });
+            });
+            container.querySelectorAll('.qp-unit').forEach(inp => {
+                inp.addEventListener('input', (e) => {
+                    const i = Number(e.target.dataset.idx);
+                    if (!quickPriceItemsState[i]) return;
+                    quickPriceItemsState[i].unitPrice = Math.max(0, Number(e.target.value || 0));
+                    const lt = Math.round(quickPriceItemsState[i].qty * quickPriceItemsState[i].unitPrice);
+                    const ltEl = container.querySelector(`.qp-line-total[data-idx="${i}"]`);
+                    if (ltEl) ltEl.textContent = '$' + lt.toLocaleString('es-AR');
+                    recalcQuickPrice();
+                });
+            });
+            container.querySelectorAll('.qp-remove').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const i = Number(e.currentTarget.dataset.idx);
+                    if (quickPriceItemsState.length > 1) {
+                        quickPriceItemsState.splice(i, 1);
+                        renderQuickPriceItems();
+                        recalcQuickPrice();
+                    }
+                });
+            });
+        }
+
+        function computeQuickPriceTotals() {
+            const subtotalLista = quickPriceItemsState.reduce((acc, it) => acc + Math.round(Number(it.qty || 1) * Number(it.unitPrice || 0)), 0);
+            const volPct = Math.max(0, Math.min(100, Number(document.getElementById('quick-price-vol-pct')?.value || 0)));
+            const trfPct = Math.max(0, Math.min(100, Number(document.getElementById('quick-price-trf-pct')?.value || 0)));
+            const shipCost = Math.max(0, Number(document.getElementById('quick-price-shipping')?.value || 0));
+            const paid = Math.max(0, Number(document.getElementById('quick-price-paid-input')?.value || 0));
+
+            const volumeDiscountVal = Math.round(subtotalLista * (volPct / 100));
+            const baseTransferVal = Math.round(subtotalLista * (trfPct / 100));
+            const transferDiscountPct = volPct + trfPct;
+            const transferDiscountVal = volumeDiscountVal + baseTransferVal;
+
+            const pbPrev = (quickPriceActiveOrder && quickPriceActiveOrder.priceBreakdown) || {};
+            const ivaVal = Number(pbPrev.ivaVal || 0);
+            const iibbVal = Number(pbPrev.iibbVal || 0);
+
+            const finalTotal = Math.max(0, subtotalLista - transferDiscountVal + shipCost + ivaVal + iibbVal);
+            const saldo = Math.max(0, finalTotal - paid);
+
+            return { subtotalLista, volPct, volumeDiscountVal, trfPct, baseTransferVal, transferDiscountPct, transferDiscountVal, shipCost, ivaVal, iibbVal, finalTotal, paid, saldo };
+        }
+
+        function recalcQuickPrice() {
+            const c = computeQuickPriceTotals();
+            const fmt = (n) => '$' + Math.round(n).toLocaleString('es-AR');
+
+            document.getElementById('quick-price-sum-subtotal').textContent = fmt(c.subtotalLista);
+
+            const rowVol = document.getElementById('quick-price-row-vol');
+            if (rowVol) {
+                rowVol.style.display = c.volumeDiscountVal > 0 ? 'flex' : 'none';
+                document.getElementById('quick-price-lbl-vol').textContent = `🏷️ Descuento por cantidad (-${c.volPct}% OFF)`;
+                document.getElementById('quick-price-sum-vol').textContent = '-' + fmt(c.volumeDiscountVal);
+            }
+            const rowTrf = document.getElementById('quick-price-row-trf');
+            if (rowTrf) {
+                rowTrf.style.display = c.baseTransferVal > 0 ? 'flex' : 'none';
+                document.getElementById('quick-price-lbl-trf').textContent = `🏦 Descuento Transferencia (-${c.trfPct}% OFF)`;
+                document.getElementById('quick-price-sum-trf').textContent = '-' + fmt(c.baseTransferVal);
+            }
+            const rowShip = document.getElementById('quick-price-row-ship');
+            if (rowShip) {
+                rowShip.style.display = c.shipCost > 0 ? 'flex' : 'none';
+                document.getElementById('quick-price-sum-ship').textContent = fmt(c.shipCost);
+            }
+
+            document.getElementById('quick-price-sum-total').textContent = fmt(c.finalTotal);
+            const saldoEl = document.getElementById('quick-price-sum-saldo');
+            if (saldoEl) {
+                saldoEl.textContent = fmt(c.saldo) + (c.saldo <= 0 ? ' ✅' : '');
+                saldoEl.style.color = c.saldo > 0 ? '#dc2626' : '#16a34a';
+            }
+        }
+
+        async function saveQuickPrice() {
+            const orderId = document.getElementById('quick-price-order-id').value;
+            const existingIdx = allOrders.findIndex(o => String(o.id) === String(orderId));
+            if (existingIdx === -1) return;
+
+            const currentOrder = allOrders[existingIdx];
+            const c = computeQuickPriceTotals();
+
+            const cleanedItems = quickPriceItemsState.map(it => {
+                const qty = Math.max(1, Number(it.qty || 1));
+                const unitPrice = Math.max(0, Number(it.unitPrice || 0));
+                return {
+                    title: (it.title || 'Producto').trim() || 'Producto',
+                    qty,
+                    unitPrice,
+                    lineTotal: Math.round(qty * unitPrice),
+                    finish: (it.finish || '').trim(),
+                    measure: (it.measure || '').trim()
+                };
+            });
+
+            const prevPb = (currentOrder.priceBreakdown && typeof currentOrder.priceBreakdown === 'object') ? currentOrder.priceBreakdown : {};
+            const newBreakdown = {
+                ...prevPb,
+                subtotalLista: c.subtotalLista,
+                shippingCost: c.shipCost,
+                freeShipping: c.shipCost === 0 && !!currentOrder.freeShipping,
+                baseTransferPct: c.trfPct,
+                baseTransferVal: c.baseTransferVal,
+                volumeDiscountPct: c.volPct,
+                volumeDiscountVal: c.volumeDiscountVal,
+                transferDiscountPct: c.transferDiscountPct,
+                transferDiscountVal: c.transferDiscountVal,
+                ivaVal: c.ivaVal,
+                iibbVal: c.iibbVal,
+                finalTotal: c.finalTotal,
+                items: cleanedItems
+            };
+
+            let newPaidStatus = 'nada';
+            if (c.finalTotal > 0 && c.paid >= c.finalTotal) newPaidStatus = 'total';
+            else if (c.paid > 0) newPaidStatus = 'parcial';
+
+            const updatedOrder = {
+                ...currentOrder,
+                totalAmount: c.finalTotal,
+                paidAmount: c.paid,
+                paidStatus: newPaidStatus,
+                shippingCost: c.shipCost,
+                priceBreakdown: newBreakdown,
+                productName: cleanedItems.length === 1 ? cleanedItems[0].title : currentOrder.productName,
+                manualPriceEnabled: false,
+                manualPriceDelta: 0,
+                manualPriceReason: '',
+                updatedAt: Date.now()
+            };
+
+            const updatedOrders = [...allOrders];
+            updatedOrders[existingIdx] = updatedOrder;
+
+            let cloudSaved = false;
+            try {
+                const cloudSaveRes = await fetch(CLOUDFLARE_WORKER_URL + '/admin/pedidos/save', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ order: updatedOrder })
+                });
+                if (cloudSaveRes.ok) {
+                    const cloudSaveData = await cloudSaveRes.json();
+                    if (cloudSaveData && cloudSaveData.success) cloudSaved = true;
+                }
+            } catch (cfErr) {
+                console.warn('Error guardando precios en Cloudflare KV:', cfErr);
+            }
+
+            if (isLocalEnvironment) {
+                try {
+                    const res = await fetch('/api/save-orders', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ orders: updatedOrders, modifiedOrder: updatedOrder })
+                    });
+                    if (res.ok) {
+                        const data = await res.json();
+                        allOrders = data.orders || updatedOrders;
+                    } else {
+                        allOrders = updatedOrders;
+                    }
+                } catch (err) {
+                    allOrders = updatedOrders;
+                }
+            } else {
+                allOrders = updatedOrders;
+            }
+
+            try {
+                localStorage.setItem('la_tarima_orders_v1', JSON.stringify(allOrders));
+                window.allOrders = allOrders;
+            } catch(e) {}
+
+            // Si el modal principal está abierto para el mismo pedido, sincronizar los inputs
+            const openFormId = document.getElementById('order-form-id')?.value;
+            if (openFormId && String(openFormId) === String(orderId)) {
+                document.getElementById('order-total-amount').value = c.finalTotal;
+                document.getElementById('order-paid-amount').value = c.paid;
+                document.getElementById('order-paid-status').value = newPaidStatus;
+                updateModalLiveSaldo();
+            }
+
+            filterAndRenderTable();
+            closeQuickPriceModal();
+            showToast(cloudSaved
+                ? `☁️ Precios e ítems de #${orderId} actualizados ($${c.finalTotal.toLocaleString('es-AR')}).`
+                : `Precios e ítems de #${orderId} actualizados ($${c.finalTotal.toLocaleString('es-AR')}).`);
         }
 
         function updateModalZipLookup() {
