@@ -1,5 +1,22 @@
 [
   {
+    "id": "log_1797299408390_qe67",
+    "timestamp": 1797299408390,
+    "date": "14/12/2026",
+    "time": "22:50:08",
+    "module": "Publicación",
+    "action": "Web compilada y subida a GitHub",
+    "target": "GitHub Pages",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1797262985569_7qte",
     "timestamp": 1797262985569,
     "date": "14/12/2026",
