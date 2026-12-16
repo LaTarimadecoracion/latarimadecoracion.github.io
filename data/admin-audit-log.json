@@ -1,5 +1,43 @@
 [
   {
+    "id": "log_1797436782488_561g",
+    "timestamp": 1797436782488,
+    "date": "16/12/2026",
+    "time": "12:59:42",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Mesa  Plegable Playera Jardín (2 Modelos)",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797436303592_9tjo",
+    "timestamp": 1797436303592,
+    "date": "16/12/2026",
+    "time": "12:51:43",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Escritorio para PC - Soporte Gabinete",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Envío",
+      "Especificaciones técnicas"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1797387712342_mf8u",
     "timestamp": 1797387712342,
     "date": "15/12/2026",

@@ -1425,7 +1425,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
-                "views": 1,
+                "views": 3,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -5168,12 +5168,14 @@ const productsData = [
             },
             {
                 "id": "D6",
+                "shortId": "4X",
                 "title": "Escritorio para PC - Soporte Gabinete",
                 "description": "",
                 "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
@@ -5182,31 +5184,107 @@ const productsData = [
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411190-imagen.webp",
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411310-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "180 x 60 x 90",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 205000,
+                                "cost_price": 0,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Mesas-madera",
-                "views": 5,
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
+                "quantityDiscounts": [],
+                "createdAt": 1786334303185,
+                "last_modified": 1797436303592,
+                "material": "Madera de Pino",
+                "espesor": "1 Pulgadas",
+                "armado": "Madera Maciza",
+                "specs_extra": "Escritorio Gamer / Oficina",
+                "audit": {
+                    "created": {
+                        "timestamp": 1786334303185,
+                        "day": 10,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 58,
+                        "seconds": 23,
+                        "date": "10/08/2026",
+                        "time": "00:58:23",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797436303592,
+                            "day": 16,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 51,
+                            "seconds": 43,
+                            "date": "16/12/2026",
+                            "time": "12:51:43",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Envío",
+                                "Especificaciones técnicas"
+                            ]
+                        }
+                    ]
                 },
+                "lastPublicChangeAt": 1797436303592,
+                "lastPublicChangeType": "envio",
+                "primaryCatId": "Mesas-madera",
                 "categories": [
                     "carpinteria-todos",
-                    "Mesas-madera",
-                    "Hogar"
+                    "Mesas-madera"
                 ],
+                "history": [],
+                "visible": true,
                 "rubro": "carpinteria",
-                "shortId": "4X"
+                "views": 6
             },
             {
                 "id": "48",
@@ -7946,7 +8024,7 @@ const productsData = [
                 "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5,
+                "views": 6,
                 "visible": true,
                 "external_ids": {
                     "ml": [
@@ -8278,7 +8356,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
-                "views": 17,
+                "views": 20,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -9794,7 +9872,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 99,
+                "views": 101,
                 "rubro": "carpinteria"
             },
             {
@@ -10249,11 +10327,15 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 28000,
                                 "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1475679709"
@@ -10290,8 +10372,57 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1792887338342,
+                "last_modified": 1797436782488,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338342,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797436782488,
+                            "day": 16,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 59,
+                            "seconds": 42,
+                            "date": "16/12/2026",
+                            "time": "12:59:42",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797436782488,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "jardin-patio",
+                "categories": [
+                    "carpinteria-todos",
+                    "jardin-patio"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -10299,9 +10430,9 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
                     }
                 ],
-                "views": 6,
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 8
             },
             {
                 "id": "1792887338350",
@@ -12448,7 +12579,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 1
+                "views": 3
             },
             {
                 "id": "EH",
@@ -12601,7 +12732,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 11
             },
             {
                 "id": "53",
@@ -14198,7 +14330,7 @@ const productsData = [
                 },
                 "rubro": "carpinteria",
                 "shortId": "76",
-                "views": 0
+                "views": 1
             },
             {
                 "id": "1796990609673",
@@ -14704,7 +14836,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": false,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 9
             },
             {
                 "id": "1792887338332",
@@ -14813,7 +14946,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 6
             },
             {
                 "id": "1792887338329",
@@ -14922,7 +15056,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 5
             },
             {
                 "id": "3A",
@@ -14950,7 +15085,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -15075,7 +15210,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -16368,7 +16504,7 @@ const productsData = [
                 "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5,
+                "views": 6,
                 "visible": true,
                 "external_ids": {
                     "ml": [
@@ -21123,7 +21259,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 99,
+                "views": 101,
                 "rubro": "carpinteria"
             },
             {
@@ -21985,7 +22121,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 5
             },
             {
                 "id": "1792887338332",
@@ -22094,7 +22231,8 @@ const productsData = [
                     }
                 ],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 6
             },
             {
                 "id": "J8",
@@ -22182,7 +22320,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": false,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 9
             },
             {
                 "id": "3A",
@@ -22210,7 +22349,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -22335,7 +22474,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -24359,7 +24499,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -24484,7 +24624,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -26678,7 +26819,7 @@ const productsData = [
         "image": "img/carpinteria/categorias/cunas/portada-imagen.webp",
         "rubro": "carpinteria",
         "order": 10,
-        "visible": true,
+        "visible": false,
         "products": [
             {
                 "id": "71",
@@ -26968,7 +27109,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
-                "views": 1,
+                "views": 2,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -28519,7 +28660,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -28644,7 +28785,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -29091,7 +29233,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -29216,7 +29358,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -29280,7 +29423,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
-                "views": 17,
+                "views": 20,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -29568,7 +29711,7 @@ const productsData = [
                 "last_modified": 1796697430857,
                 "primaryCatId": "Juguetes",
                 "history": [],
-                "views": 5,
+                "views": 6,
                 "visible": true,
                 "external_ids": {
                     "ml": [
@@ -31045,7 +31188,7 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 1
+                "views": 3
             },
             {
                 "id": "EH",
@@ -31198,7 +31341,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 11
             },
             {
                 "id": "3A",
@@ -31226,7 +31370,7 @@ const productsData = [
                                 "iconType": "local_shipping",
                                 "highlight": false,
                                 "price": 120500,
-                                "cost_price": "",
+                                "cost_price": 0,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
@@ -31351,7 +31495,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 2
             }
         ]
     },
@@ -31415,7 +31560,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "sillas-sillones",
-                "views": 17,
+                "views": 20,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -32113,12 +32258,14 @@ const productsData = [
             },
             {
                 "id": "D6",
+                "shortId": "4X",
                 "title": "Escritorio para PC - Soporte Gabinete",
                 "description": "",
                 "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Natural",
+                        "description": "",
                         "cover_image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
@@ -32127,31 +32274,107 @@ const productsData = [
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411190-imagen.webp",
                             "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411310-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "180 x 60 x 90",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 205000,
+                                "cost_price": 0,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "Mesas-madera",
-                "views": 5,
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
+                "quantityDiscounts": [],
+                "createdAt": 1786334303185,
+                "last_modified": 1797436303592,
+                "material": "Madera de Pino",
+                "espesor": "1 Pulgadas",
+                "armado": "Madera Maciza",
+                "specs_extra": "Escritorio Gamer / Oficina",
+                "audit": {
+                    "created": {
+                        "timestamp": 1786334303185,
+                        "day": 10,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 58,
+                        "seconds": 23,
+                        "date": "10/08/2026",
+                        "time": "00:58:23",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797436303592,
+                            "day": 16,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 51,
+                            "seconds": 43,
+                            "date": "16/12/2026",
+                            "time": "12:51:43",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Envío",
+                                "Especificaciones técnicas"
+                            ]
+                        }
+                    ]
                 },
+                "lastPublicChangeAt": 1797436303592,
+                "lastPublicChangeType": "envio",
+                "primaryCatId": "Mesas-madera",
                 "categories": [
                     "carpinteria-todos",
-                    "Mesas-madera",
-                    "Hogar"
+                    "Mesas-madera"
                 ],
+                "history": [],
+                "visible": true,
                 "rubro": "carpinteria",
-                "shortId": "4X"
+                "views": 6
             },
             {
                 "id": "1792887338348",
@@ -33043,17 +33266,20 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 25000,
+                                "price": 28000,
                                 "cost_price": 32999,
                                 "legend": "",
                                 "showPrice": true,
                                 "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
                                 "external_ids": {
                                     "ml": [
                                         "MLA1475679709"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -33085,8 +33311,57 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "createdAt": 1792887338342,
+                "last_modified": 1797436782488,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338342,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797436782488,
+                            "day": 16,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 12,
+                            "minutes": 59,
+                            "seconds": 42,
+                            "date": "16/12/2026",
+                            "time": "12:59:42",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797436782488,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "jardin-patio",
+                "categories": [
+                    "carpinteria-todos",
+                    "jardin-patio"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -33094,10 +33369,9 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
                     }
                 ],
-                "views": 6,
-                "order": 4,
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 8
             },
             {
                 "id": "D3",
@@ -37089,7 +37363,7 @@ const productsData = [
                 },
                 "rubro": "carpinteria",
                 "shortId": "76",
-                "views": 0
+                "views": 1
             },
             {
                 "id": "1796990609673",
@@ -37992,7 +38266,7 @@ const productsData = [
                     }
                 ],
                 "rubro": "carpinteria",
-                "views": 8,
+                "views": 9,
                 "visible": true
             }
         ]

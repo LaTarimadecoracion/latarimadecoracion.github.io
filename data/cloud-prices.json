@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797387713702,
+  "updatedAt": 1797436783824,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -3410,25 +3410,26 @@
       }
     },
     "1792887338342": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1797436782488,
       "visible": true,
       "hasRootPrice": false,
-      "price": 0,
+      "price": 28000,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
       "variants": {
         "Único::Mesita": {
-          "price": 25000,
+          "price": 28000,
           "cost_price": 32999,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": false
         },
         "Mesita": {
-          "price": 25000,
+          "price": 28000,
           "cost_price": 32999,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": false
         }
       }
     },
@@ -4239,6 +4240,30 @@
         },
         "120 x 80 x 20": {
           "price": 120500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false,
+          "isDefault": false
+        }
+      }
+    },
+    "D6": {
+      "updatedAt": 1797436303592,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 205000,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Natural::180 x 60 x 90": {
+          "price": 205000,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false,
+          "isDefault": false
+        },
+        "180 x 60 x 90": {
+          "price": 205000,
           "cost_price": 0,
           "showPrice": true,
           "hidden": false,

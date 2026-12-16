@@ -171,11 +171,31 @@
         const detailImgContainer = document.querySelector('.detail-img-container');
         const detailDescription = document.getElementById('detail-description');
 
-        // Botón lápiz de edición directa en la publicación (solo visible para Admins)
+        // Botones de administración directa en la publicación: Ojo (ocultar/mostrar) y Lápiz (editar) - solo visibles para Admins
         window._activeDetailProductForEdit = { product, categoryName };
+        const updateDetailVisibilityBtnUI = (isVisible) => {
+            const visBtn = document.getElementById('btn-detail-admin-visibility');
+            if (!visBtn) return;
+            if (isVisible) {
+                visBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 19px;">visibility</span>';
+                visBtn.title = 'Publicación visible — Clic para ocultar (Solo Admins)';
+                visBtn.setAttribute('aria-label', 'Ocultar publicación');
+                visBtn.style.background = '#f8fafc';
+                visBtn.style.color = '#334155';
+                visBtn.style.borderColor = '#cbd5e1';
+            } else {
+                visBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 19px;">visibility_off</span>';
+                visBtn.title = 'Publicación oculta — Clic para volver a mostrar (Solo Admins)';
+                visBtn.setAttribute('aria-label', 'Mostrar publicación');
+                visBtn.style.background = '#fef2f2';
+                visBtn.style.color = '#dc2626';
+                visBtn.style.borderColor = '#fca5a5';
+            }
+        };
         const syncDetailAdminEditBtn = () => {
             const editBtn = document.getElementById('btn-detail-admin-edit');
-            if (!editBtn) return;
+            const visBtn = document.getElementById('btn-detail-admin-visibility');
+            if (!editBtn && !visBtn) return;
             const user = (window.AdminAuth && typeof window.AdminAuth.getCurrentUser === 'function')
                 ? window.AdminAuth.getCurrentUser()
                 : null;
@@ -187,12 +207,93 @@
                     (typeof window.AdminAuth.isAuthenticated === 'function' && window.AdminAuth.isAuthenticated())
                 )
             );
-            editBtn.style.display = isAdminStaff ? 'inline-flex' : 'none';
+            if (editBtn) editBtn.style.display = isAdminStaff ? 'inline-flex' : 'none';
+            if (visBtn) {
+                visBtn.style.display = isAdminStaff ? 'inline-flex' : 'none';
+                const activeProd = window._activeDetailProductForEdit && window._activeDetailProductForEdit.product;
+                updateDetailVisibilityBtnUI(!activeProd || activeProd.visible !== false);
+            }
         };
         syncDetailAdminEditBtn();
         if (!window._detailAdminEditAuthBound) {
             window._detailAdminEditAuthBound = true;
             window.addEventListener('latarima:auth-changed', syncDetailAdminEditBtn);
+        }
+        const detailVisBtn = document.getElementById('btn-detail-admin-visibility');
+        if (detailVisBtn) {
+            detailVisBtn.onclick = async (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const targetInfo = window._activeDetailProductForEdit;
+                if (!targetInfo || !targetInfo.product) return;
+                const pid = String(targetInfo.product.id || '').trim();
+                if (!pid) return;
+                const prevVisible = targetInfo.product.visible !== false;
+                const newVisibleState = !prevVisible;
+                detailVisBtn.disabled = true;
+                detailVisBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 18px; animation: spin 1s linear infinite;">sync</span>';
+                try {
+                    if (typeof window.saveProductsToServer !== 'function' && typeof window.ensureAdminAreaLoaded === 'function') {
+                        await window.ensureAdminAreaLoaded('catalog');
+                    }
+                    if (!Array.isArray(window.sessionProducts) || window.sessionProducts.length === 0) {
+                        if (Array.isArray(window.productsData)) {
+                            window.sessionProducts = JSON.parse(JSON.stringify(window.productsData));
+                        }
+                    }
+                    const now = Date.now();
+                    const applyVisibilityToCatalog = (catalogArr, recordAudit) => {
+                        if (!Array.isArray(catalogArr)) return;
+                        catalogArr.forEach(cat => {
+                            if (cat && Array.isArray(cat.products)) {
+                                cat.products.forEach(p => {
+                                    if (p && String(p.id).trim() === pid) {
+                                        p.visible = newVisibleState;
+                                        p.last_modified = now;
+                                        if (recordAudit && window.ProductAudit && typeof window.ProductAudit.recordModification === 'function') {
+                                            window.ProductAudit.recordModification(p, {
+                                                source: 'Publicación (Visibilidad)',
+                                                summary: [newVisibleState ? 'Publicado / Visible' : 'Ocultado'],
+                                                timestamp: now
+                                            });
+                                        }
+                                    }
+                                });
+                            }
+                        });
+                    };
+
+                    targetInfo.product.visible = newVisibleState;
+                    targetInfo.product.last_modified = now;
+                    applyVisibilityToCatalog(window.sessionProducts, true);
+                    applyVisibilityToCatalog(window.productsData, false);
+
+                    if (window.PriceOverlay && typeof window.PriceOverlay.pushProductToCloud === 'function') {
+                        await window.PriceOverlay.pushProductToCloud(pid);
+                    }
+                    if (typeof window.saveProductsToServer === 'function') {
+                        await window.saveProductsToServer();
+                    }
+                    if (typeof window.renderAdminProducts === 'function') {
+                        window.renderAdminProducts();
+                    }
+
+                    updateDetailVisibilityBtnUI(newVisibleState);
+                    const msg = newVisibleState ? '👁️ Publicación visible (sincronizado)' : '👁️ Publicación oculta (sincronizado)';
+                    if (typeof window.showAdminToast === 'function') {
+                        window.showAdminToast(msg);
+                    } else if (typeof window.showToast === 'function') {
+                        window.showToast(msg);
+                    }
+                } catch (err) {
+                    console.error('[DetailAdminVisibility] Error cambiando visibilidad:', err);
+                    targetInfo.product.visible = prevVisible;
+                    updateDetailVisibilityBtnUI(prevVisible);
+                    alert('No se pudo cambiar la visibilidad de la publicación.');
+                } finally {
+                    detailVisBtn.disabled = false;
+                }
+            };
         }
         const detailEditBtn = document.getElementById('btn-detail-admin-edit');
         if (detailEditBtn) {

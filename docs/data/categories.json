@@ -79,7 +79,7 @@
     "image": "img/carpinteria/categorias/cunas/portada-imagen.webp",
     "rubro": "carpinteria",
     "order": 10,
-    "visible": true
+    "visible": false
   },
   {
     "id": "camas-madera-pino",

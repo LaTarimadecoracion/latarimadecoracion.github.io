@@ -1,11 +1,13 @@
 {
   "id": "D6",
+  "shortId": "4X",
   "title": "Escritorio para PC - Soporte Gabinete",
   "description": "",
   "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
   "acabados_groups": [
     {
       "acabado_name": "Natural",
+      "description": "",
       "cover_image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
       "images_list": [
         "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
@@ -14,28 +16,60 @@
         "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411190-imagen.webp",
         "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334411310-imagen.webp"
       ],
-      "medidas_variants": [],
+      "medidas_variants": [
+        {
+          "medida": "180 x 60 x 90",
+          "link": "",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 205000,
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": ""
+        }
+      ],
       "hidden": false
     }
   ],
   "tags": [],
-  "last_modified": 1795719905445,
-  "primaryCatId": "Mesas-madera",
-  "views": 5,
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
   "paymentConfig": {
     "transferEnabled": true,
     "linkEnabled": true,
     "creditEnabled": true
   },
-  "shippingConfig": {
-    "logisticaEnabled": false,
-    "fleteEnabled": true,
-    "otroEnabled": false
-  },
+  "quantityDiscounts": [],
+  "createdAt": 1786334303185,
+  "last_modified": 1797436303592,
+  "material": "Madera de Pino",
+  "espesor": "1 Pulgadas",
+  "armado": "Madera Maciza",
+  "specs_extra": "Escritorio Gamer / Oficina",
+  "lastPublicChangeAt": 1797436303592,
+  "lastPublicChangeType": "envio",
+  "primaryCatId": "Mesas-madera",
   "categories": [
     "carpinteria-todos",
     "Mesas-madera"
   ],
+  "history": [],
+  "visible": true,
   "rubro": "carpinteria",
-  "shortId": "4X"
+  "views": 6
 }

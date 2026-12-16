@@ -23,10 +23,14 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 25000,
+          "price": 28000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
           "external_ids": {
             "ml": [
               "MLA1475679709"
@@ -63,8 +67,15 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "createdAt": 1792887338342,
+  "last_modified": 1797436782488,
+  "lastPublicChangeAt": 1797436782488,
+  "lastPublicChangeType": "precio",
   "primaryCatId": "jardin-patio",
+  "categories": [
+    "carpinteria-todos",
+    "jardin-patio"
+  ],
   "history": [
     {
       "type": "import_ml",
@@ -72,11 +83,7 @@
       "details": "Importado como borrador desde Mercado Libre (MLA1475679709)"
     }
   ],
-  "views": 6,
   "visible": true,
   "rubro": "carpinteria",
-  "categories": [
-    "carpinteria-todos",
-    "jardin-patio"
-  ]
+  "views": 8
 }

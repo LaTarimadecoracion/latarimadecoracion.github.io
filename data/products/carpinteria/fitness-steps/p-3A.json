@@ -24,7 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 120500,
-          "cost_price": "",
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -149,5 +149,6 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "views": 2
 }

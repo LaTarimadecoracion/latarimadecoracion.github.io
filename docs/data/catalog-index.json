@@ -2013,11 +2013,11 @@
       "Mesas-madera"
     ],
     "subcategoria": "",
-    "price": 0,
+    "price": 205000,
     "image": "img/carpinteria/categorias/mesas-escritorios/escritorio-para-pc-soporte-gabinete/1786334303185-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1795719905445,
+    "last_modified": 1797436303592,
     "file": "data/products/carpinteria/mesas-madera/p-D6.json"
   },
   {
@@ -4062,7 +4062,7 @@
       "jardin-patio"
     ],
     "subcategoria": "",
-    "price": 25000,
+    "price": 28000,
     "image": "img/carpinteria/categorias/jardin-decks/mesa-plegable-playera-jardin-2-modelos/1793480476107-imagenwebp.webp",
     "tags": [
       "borrador",
@@ -4075,7 +4075,7 @@
       "modelos)"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797436782488,
     "file": "data/products/carpinteria/jardin-patio/p-1792887338342.json"
   },
   {
@@ -4767,6 +4767,123 @@
     "file": "data/products/carpinteria/bazar-cocina/p-44.json"
   },
   {
+    "id": "J8",
+    "shortId": "2V",
+    "title": "Cajon GYM",
+    "rubro": "carpinteria",
+    "primaryCatId": "Steps",
+    "categories": [
+      "carpinteria-todos",
+      "Steps"
+    ],
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
+    "tags": [],
+    "visible": false,
+    "last_modified": 1797385472492,
+    "file": "data/products/carpinteria/fitness-steps/p-J8.json"
+  },
+  {
+    "id": "1792887338332",
+    "shortId": "6G",
+    "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
+    "rubro": "carpinteria",
+    "primaryCatId": "Steps",
+    "categories": [
+      "carpinteria-todos",
+      "Steps"
+    ],
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+    "tags": [
+      "borrador",
+      "mercado libre",
+      "mla2180486792",
+      "step",
+      "funcional",
+      "plataforma",
+      "fitness",
+      "cajón",
+      "escalón"
+    ],
+    "visible": true,
+    "last_modified": 1797385502294,
+    "file": "data/products/carpinteria/fitness-steps/p-1792887338332.json"
+  },
+  {
+    "id": "1792887338329",
+    "shortId": "6F",
+    "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
+    "rubro": "carpinteria",
+    "primaryCatId": "Steps",
+    "categories": [
+      "carpinteria-todos",
+      "Steps"
+    ],
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
+    "tags": [
+      "borrador",
+      "mercado libre",
+      "mla1375418215",
+      "step",
+      "madera",
+      "tarima",
+      "50x50",
+      "plataforma",
+      "fitness"
+    ],
+    "visible": true,
+    "last_modified": 1797385657083,
+    "file": "data/products/carpinteria/fitness-steps/p-1792887338329.json"
+  },
+  {
+    "id": "3A",
+    "shortId": "79",
+    "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+    "rubro": "carpinteria",
+    "primaryCatId": "Steps",
+    "categories": [
+      "carpinteria-todos",
+      "Steps",
+      "cortes-madera",
+      "camas-madera-pino",
+      "muebles",
+      "Juguetes"
+    ],
+    "subcategoria": "",
+    "price": 120500,
+    "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+    "tags": [
+      "rampa de madera",
+      "rampa salvadesnivel",
+      "rampa silla de ruedas",
+      "rampa accesibilidad",
+      "rampa para escalon",
+      "rampa reforzada",
+      "rampa de acceso",
+      "rampa portatil",
+      "rampa para local comercial",
+      "rampa para entrada",
+      "rampa para carros",
+      "rampa para zorra",
+      "rampa para moto",
+      "rampa para cochecito",
+      "rampa para andador",
+      "rampa de pino",
+      "rampa a medida",
+      "rampa niveladora",
+      "rampa umbral",
+      "rampa madera maciza"
+    ],
+    "visible": true,
+    "last_modified": 1797387712342,
+    "file": "data/products/carpinteria/fitness-steps/p-3A.json"
+  },
+  {
     "id": "24",
     "shortId": "68",
     "title": "Vinoteca Cava Bodega Madera Mueble 17 Vinos Rustica Campo",
@@ -5124,80 +5241,6 @@
     "visible": true,
     "last_modified": 1796697430857,
     "file": "data/products/carpinteria/fitness-steps/p-A3.json"
-  },
-  {
-    "id": "1792887338329",
-    "shortId": "6F",
-    "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
-    "rubro": "carpinteria",
-    "primaryCatId": "Steps",
-    "categories": [
-      "carpinteria-todos",
-      "Steps"
-    ],
-    "subcategoria": "",
-    "price": 0,
-    "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
-    "tags": [
-      "borrador",
-      "mercado libre",
-      "mla1375418215",
-      "step",
-      "madera",
-      "tarima",
-      "50x50",
-      "plataforma",
-      "fitness"
-    ],
-    "visible": true,
-    "last_modified": 1797385657083,
-    "file": "data/products/carpinteria/fitness-steps/p-1792887338329.json"
-  },
-  {
-    "id": "1792887338332",
-    "shortId": "6G",
-    "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
-    "rubro": "carpinteria",
-    "primaryCatId": "Steps",
-    "categories": [
-      "carpinteria-todos",
-      "Steps"
-    ],
-    "subcategoria": "",
-    "price": 0,
-    "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
-    "tags": [
-      "borrador",
-      "mercado libre",
-      "mla2180486792",
-      "step",
-      "funcional",
-      "plataforma",
-      "fitness",
-      "cajón",
-      "escalón"
-    ],
-    "visible": true,
-    "last_modified": 1797385502294,
-    "file": "data/products/carpinteria/fitness-steps/p-1792887338332.json"
-  },
-  {
-    "id": "J8",
-    "shortId": "2V",
-    "title": "Cajon GYM",
-    "rubro": "carpinteria",
-    "primaryCatId": "Steps",
-    "categories": [
-      "carpinteria-todos",
-      "Steps"
-    ],
-    "subcategoria": "",
-    "price": 0,
-    "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
-    "tags": [],
-    "visible": false,
-    "last_modified": 1797385472492,
-    "file": "data/products/carpinteria/fitness-steps/p-J8.json"
   },
   {
     "id": "45",
@@ -5845,48 +5888,5 @@
     "visible": true,
     "last_modified": 1796697430858,
     "file": "data/products/herrajes/tornillos/p-N1.json"
-  },
-  {
-    "id": "3A",
-    "shortId": "79",
-    "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
-    "rubro": "carpinteria",
-    "primaryCatId": "Steps",
-    "categories": [
-      "carpinteria-todos",
-      "Steps",
-      "cortes-madera",
-      "camas-madera-pino",
-      "muebles",
-      "Juguetes"
-    ],
-    "subcategoria": "",
-    "price": 120500,
-    "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
-    "tags": [
-      "rampa de madera",
-      "rampa salvadesnivel",
-      "rampa silla de ruedas",
-      "rampa accesibilidad",
-      "rampa para escalon",
-      "rampa reforzada",
-      "rampa de acceso",
-      "rampa portatil",
-      "rampa para local comercial",
-      "rampa para entrada",
-      "rampa para carros",
-      "rampa para zorra",
-      "rampa para moto",
-      "rampa para cochecito",
-      "rampa para andador",
-      "rampa de pino",
-      "rampa a medida",
-      "rampa niveladora",
-      "rampa umbral",
-      "rampa madera maciza"
-    ],
-    "visible": true,
-    "last_modified": 1797387712342,
-    "file": "data/products/carpinteria/fitness-steps/p-3A.json"
   }
 ]
