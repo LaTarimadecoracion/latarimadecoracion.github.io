@@ -211,93 +211,24 @@
 
     function getProductPriceDisplay(product, specificAcabadoName = null) {
         if (!product) return '<span class="feed-card-price-custom">Consultar precio</span>';
-        if (window.PriceOverlay && typeof window.PriceOverlay.applyToProduct === 'function') {
-            window.PriceOverlay.applyToProduct(product);
-        }
-        
-        let allPrices = [];
-        let allComparePrices = [];
-        
-        const collectPrices = (m) => {
-            if (m && m.hidden !== true && m.showPrice !== false && m.price !== undefined && m.price !== '' && !isNaN(parseFloat(m.price))) {
-                const p = parseFloat(m.price);
-                if (p > 0) {
-                    allPrices.push(p);
-                    const cp = parseFloat(m.comparePrice || m.originalPrice || m.precioAnterior || 0);
-                    if (!isNaN(cp) && cp > p) allComparePrices.push(cp);
-                }
+
+        if (window.PriceOverlay && typeof window.PriceOverlay.resolveProductPrice === 'function') {
+            const resolved = window.PriceOverlay.resolveProductPrice(product, { specificAcabadoName });
+            if (!resolved || resolved.isConsult) {
+                return '<span class="feed-card-price-custom">Consultar precio</span>';
             }
-        };
-
-        // Si hay un acabado específico seleccionado
-        if (specificAcabadoName && product.acabados_groups && Array.isArray(product.acabados_groups)) {
-            const grp = product.acabados_groups.find(g => (g.acabado_name || '').trim().toLowerCase() === specificAcabadoName.trim().toLowerCase());
-            if (grp && grp.medidas_variants) {
-                grp.medidas_variants.forEach(collectPrices);
-            }
-        }
-        
-        // Si no se encontraron o es general para toda la tarjeta de categoría
-        if (allPrices.length === 0) {
-            if (product.acabados_groups && Array.isArray(product.acabados_groups)) {
-                product.acabados_groups.forEach(g => {
-                    if (g && g.hidden !== true && g.medidas_variants) {
-                        g.medidas_variants.forEach(collectPrices);
-                    }
-                });
-            }
-            if (product.medidas_variants && Array.isArray(product.medidas_variants)) {
-                product.medidas_variants.forEach(collectPrices);
-            }
+            const oldPriceHtml = (resolved.oldPrice && resolved.oldPrice > resolved.finalPrice)
+                ? `<span class="feed-card-price-old">${feedCurrencyFormatter.format(resolved.oldPrice)}</span>`
+                : '';
+            return `${oldPriceHtml}<span class="feed-card-price-current">${feedCurrencyFormatter.format(resolved.finalPrice)}</span>`;
         }
 
-        // Si es un ítem del índice liviano que solo tiene product.price
-        if (allPrices.length === 0 && product.showPrice !== false && product.price !== undefined && product.price !== '' && !isNaN(parseFloat(product.price))) {
-            const pRoot = parseFloat(product.price);
-            if (pRoot > 0) allPrices.push(pRoot);
+        // Respaldo de emergencia si PriceOverlay aún no cargó
+        const rawP = parseFloat(product.price);
+        if (product.showPrice !== false && !isNaN(rawP) && rawP > 0) {
+            return `<span class="feed-card-price-current">${feedCurrencyFormatter.format(rawP)}</span>`;
         }
-
-        if (allPrices.length === 0) {
-            return '<span class="feed-card-price-custom">Consultar precio</span>';
-        }
-
-        const minPrice = Math.min(...allPrices);
-        const maxPrice = Math.max(...allPrices);
-
-        const baseProd = product.product || product;
-        const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
-        const qDisc = product.quantityDiscounts || baseProd.quantityDiscounts;
-        const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
-        const activePct = directPercent > 0 ? directPercent : (tier1 ? Number(tier1.discountPercent) : 0);
-        const transferPct = getFeedTransferDiscountPct(baseProd);
-        const combinedPct = transferPct > 0 ? Math.min(95, Math.round(activePct + transferPct)) : activePct;
-
-        let oldPriceHtml = '';
-        let discountBadgeHtml = '';
-        let displayPrice = minPrice;
-
-        if (allComparePrices.length > 0) {
-            const maxCompare = Math.max(...allComparePrices);
-            if (maxCompare > minPrice) {
-                displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
-                oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(maxCompare)}</span>`;
-            }
-        } else if (product.comparePrice && Number(product.comparePrice) > minPrice) {
-            displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
-            oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(Number(product.comparePrice))}</span>`;
-        } else if (product.originalPrice && Number(product.originalPrice) > minPrice) {
-            displayPrice = transferPct > 0 ? Math.round(minPrice * (1 - transferPct / 100)) : minPrice;
-            oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(Number(product.originalPrice))}</span>`;
-        } else if (combinedPct > 0) {
-            displayPrice = Math.round(minPrice * (1 - combinedPct / 100));
-            oldPriceHtml = `<span class="feed-card-price-old">${feedCurrencyFormatter.format(minPrice)}</span>`;
-        }
-
-        if (minPrice === maxPrice) {
-            return `${oldPriceHtml}<span class="feed-card-price-current">${feedCurrencyFormatter.format(displayPrice)}</span>`;
-        } else {
-            return `${oldPriceHtml}<span class="feed-card-price-prefix">Desde</span><span class="feed-card-price-current">${feedCurrencyFormatter.format(displayPrice)}</span>`;
-        }
+        return '<span class="feed-card-price-custom">Consultar precio</span>';
     }
 
     // Helper: Evaluar información de Envío Gratis del producto
@@ -362,23 +293,8 @@
     }
 
     function getFeedTransferDiscountPct(product) {
-        const base = (product && product.product) ? product.product : product;
-        if (base && base.paymentConfig && base.paymentConfig.transferEnabled === false) return 0;
-        try {
-            const raw = localStorage.getItem('sessionPaymentConfig');
-            if (raw) {
-                const parsed = JSON.parse(raw);
-                if (parsed && parsed.transfer) {
-                    if (parsed.transfer.enabled === false) return 0;
-                    const p = parseFloat(parsed.transfer.discountPercent);
-                    if (!isNaN(p) && p > 0) return p;
-                }
-            }
-        } catch (_) {}
-        if (window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
-            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
-            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
-            if (!isNaN(p) && p > 0) return p;
+        if (window.PriceOverlay && typeof window.PriceOverlay.getTransferDiscountPct === 'function') {
+            return window.PriceOverlay.getTransferDiscountPct(product);
         }
         return 0;
     }

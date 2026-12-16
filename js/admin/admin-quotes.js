@@ -86,251 +86,338 @@
         const savedQuotes = getSavedQuotes();
 
         container.innerHTML = `
-            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
-                
-                <!-- Tarjeta 1: Datos del Cliente -->
-                <div class="admin-card" style="background: #ffffff; border: 1px solid var(--admin-border-color); border-radius: var(--admin-radius-md); padding: 1.25rem;">
-                    <header class="admin-page-header" style="margin-bottom: 0.85rem; padding-bottom: 0.5rem; display: flex; align-items: center; justify-content: space-between;">
-                        <h4 style="margin:0; font-size: 0.95rem; font-weight: 700; color: var(--admin-text-main); display: flex; align-items: center; gap: 6px;">
-                            <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 20px;">person</span>
-                            1. Datos del Cliente
-                        </h4>
-                        <div style="display: flex; align-items: center; gap: 6px;">
-                            <button type="button" id="btn-copy-client-data-request" class="btn-outline" style="padding: 0.35rem 0.5rem; color: var(--admin-accent); border-color: var(--admin-accent); display: inline-flex; align-items: center; justify-content: center; border-radius: 6px;" title="Copiar Datos de Envío / Despacho">
-                                <span class="material-symbols-outlined" style="font-size: 18px;">content_copy</span>
-                            </button>
-                            <button type="button" id="btn-copy-billing-data-request" class="btn-outline" style="padding: 0.35rem 0.5rem; color: #2563eb; border-color: #93c5fd; background: #eff6ff; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px;" title="Copiar Datos de Facturación (CUIT/IVA)">
-                                <span class="material-symbols-outlined" style="font-size: 18px;">receipt</span>
-                            </button>
-                            <button type="button" id="btn-copy-bank-transfer-details" class="btn-outline" style="padding: 0.35rem 0.5rem; color: #16a34a; border-color: #86efac; background: #f0fdf4; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px;" title="Copiar Datos Bancarios (CBU / ALIAS)">
-                                <span class="material-symbols-outlined" style="font-size: 18px;">account_balance</span>
-                            </button>
-                        </div>
-                    </header>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.85rem;">
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-name" style="font-size: 0.78rem;">Nombre del Cliente / Empresa *</label>
-                            <input type="text" id="quote-client-name" class="premium-input" placeholder="ej: Lucía Fernández" value="${currentQuote.clientName}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-phone" style="font-size: 0.78rem;">WhatsApp (Sin 0 ni 15)</label>
-                            <input type="text" id="quote-client-phone" class="premium-input" placeholder="ej: 1167007723" value="${currentQuote.clientPhone}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-cuit" style="font-size: 0.78rem;">DNI o CUIT (Para Factura / Envíos)</label>
-                            <input type="text" id="quote-client-cuit" class="premium-input" placeholder="ej: 20-35281538-2 o 35281538" value="${currentQuote.clientCuit || ''}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-address" style="font-size: 0.78rem;">Dirección de Entrega (Calle y N°)</label>
-                            <input type="text" id="quote-client-address" class="premium-input" placeholder="ej: Av. Rivadavia 12345, 4 B" value="${currentQuote.clientAddress}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-zip" style="font-size: 0.78rem;">Código Postal (Auto-cotiza flete)</label>
-                            <input type="text" id="quote-client-zip" class="premium-input" placeholder="ej: 1706" value="${currentQuote.clientZip}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-client-locality" style="font-size: 0.78rem;">Localidad / Barrio (Auto-completa)</label>
-                            <input type="text" id="quote-client-locality" class="premium-input" placeholder="ej: Haedo" value="${currentQuote.clientLocality}">
-                        </div>
-                    </div>
-                </div>
+            <style id="admin-quotes-compact-css">
+                #admin-quotes-view .aq-grid-main {
+                    display: grid;
+                    grid-template-columns: minmax(0, 1.65fr) minmax(290px, 1fr);
+                    gap: 0.6rem;
+                    align-items: start;
+                }
+                @media (max-width: 980px) {
+                    #admin-quotes-view .aq-grid-main {
+                        grid-template-columns: 1fr;
+                    }
+                }
+                #admin-quotes-view .aq-card {
+                    background: #ffffff;
+                    border: 1px solid var(--admin-border-color);
+                    border-radius: 10px;
+                    padding: 0.6rem 0.75rem;
+                }
+                #admin-quotes-view .aq-head {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 6px;
+                    padding-bottom: 0.35rem;
+                    margin-bottom: 0.5rem;
+                    border-bottom: 1px solid #f1f5f9;
+                }
+                #admin-quotes-view .aq-head h4 {
+                    margin: 0;
+                    font-size: 0.82rem;
+                    font-weight: 800;
+                    color: var(--admin-text-main);
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                }
+                #admin-quotes-view .aq-head .material-symbols-outlined {
+                    font-size: 17px;
+                    color: var(--admin-accent);
+                }
+                #admin-quotes-view .form-group {
+                    margin: 0;
+                }
+                #admin-quotes-view .form-group label {
+                    display: block;
+                    font-size: 0.69rem;
+                    font-weight: 700;
+                    color: #64748b;
+                    margin-bottom: 2px;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                }
+                #admin-quotes-view .premium-input,
+                #admin-quotes-view .premium-select {
+                    padding: 0.28rem 0.45rem !important;
+                    font-size: 0.78rem !important;
+                    height: 30px !important;
+                    min-height: 30px !important;
+                    border-radius: 6px !important;
+                }
+                #admin-quotes-view textarea.premium-input {
+                    height: auto !important;
+                    min-height: 38px !important;
+                    line-height: 1.25;
+                }
+                #admin-quotes-view .admin-table th,
+                #admin-quotes-view .admin-table td {
+                    padding: 0.32rem 0.45rem !important;
+                    font-size: 0.76rem !important;
+                }
+                #admin-quotes-view .search-wrapper {
+                    margin-bottom: 0.45rem !important;
+                }
+                #admin-quotes-view .search-wrapper input {
+                    padding: 0.35rem 0.6rem 0.35rem 2rem !important;
+                    font-size: 0.78rem !important;
+                    height: 32px !important;
+                }
+                #admin-quotes-view .aq-act-btn {
+                    border: none;
+                    padding: 0.42rem 0.55rem;
+                    border-radius: 7px;
+                    font-weight: 700;
+                    font-size: 0.76rem;
+                    cursor: pointer;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 5px;
+                    white-space: nowrap;
+                }
+                #admin-quotes-view .aq-act-btn .material-symbols-outlined {
+                    font-size: 16px;
+                }
+            </style>
 
-                <!-- Tarjeta 2: Agregar Productos e Ítems a medida -->
-                <div class="admin-card" style="background: #ffffff; border: 1px solid var(--admin-border-color); border-radius: var(--admin-radius-md); padding: 1.25rem;">
-                    <header class="admin-page-header" style="margin-bottom: 0.85rem; padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center;">
-                        <h4 style="margin:0; font-size: 0.95rem; font-weight: 700; color: var(--admin-text-main); display: flex; align-items: center; gap: 6px;">
-                            <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 20px;">add_shopping_cart</span>
-                            2. Productos & Trabajos a Medida
-                        </h4>
-                        <button type="button" id="btn-quote-add-custom" class="btn-outline" style="font-size: 0.78rem; padding: 0.3rem 0.6rem;">
-                            ➕ Ítem Personalizado / Trabajo A Medida
-                        </button>
-                    </header>
+            <div style="display: flex; flex-direction: column; gap: 0.6rem;">
+                <div class="aq-grid-main">
+                    <!-- COLUMNA IZQUIERDA: Cliente + Productos -->
+                    <div style="display: flex; flex-direction: column; gap: 0.6rem; min-width: 0;">
+                        <!-- Tarjeta 1: Datos del Cliente -->
+                        <div class="aq-card">
+                            <div class="aq-head">
+                                <h4><span class="material-symbols-outlined">person</span> 1. Cliente</h4>
+                                <div style="display: flex; align-items: center; gap: 4px;">
+                                    <button type="button" id="btn-copy-client-data-request" class="btn-outline" style="padding: 2px 6px; color: var(--admin-accent); border-color: var(--admin-accent); display: inline-flex; align-items: center; gap: 3px; border-radius: 5px; font-size: 0.7rem;" title="Copiar Datos de Envío / Despacho">
+                                        <span class="material-symbols-outlined" style="font-size: 14px;">content_copy</span> Envío
+                                    </button>
+                                    <button type="button" id="btn-copy-billing-data-request" class="btn-outline" style="padding: 2px 6px; color: #2563eb; border-color: #93c5fd; background: #eff6ff; display: inline-flex; align-items: center; gap: 3px; border-radius: 5px; font-size: 0.7rem;" title="Copiar Datos de Facturación (CUIT/IVA)">
+                                        <span class="material-symbols-outlined" style="font-size: 14px;">receipt</span> Factura
+                                    </button>
+                                    <button type="button" id="btn-copy-bank-transfer-details" class="btn-outline" style="padding: 2px 6px; color: #16a34a; border-color: #86efac; background: #f0fdf4; display: inline-flex; align-items: center; gap: 3px; border-radius: 5px; font-size: 0.7rem;" title="Copiar Datos Bancarios (CBU / ALIAS)">
+                                        <span class="material-symbols-outlined" style="font-size: 14px;">account_balance</span> CBU
+                                    </button>
+                                </div>
+                            </div>
+                            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem;">
+                                <div class="form-group">
+                                    <label for="quote-client-name">Cliente / Empresa *</label>
+                                    <input type="text" id="quote-client-name" class="premium-input" placeholder="ej: Lucía Fernández" value="${currentQuote.clientName}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-client-phone">WhatsApp (sin 0/15)</label>
+                                    <input type="text" id="quote-client-phone" class="premium-input" placeholder="ej: 1167007723" value="${currentQuote.clientPhone}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-client-cuit">DNI / CUIT</label>
+                                    <input type="text" id="quote-client-cuit" class="premium-input" placeholder="ej: 20-35281538-2" value="${currentQuote.clientCuit || ''}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-client-address">Dirección (Calle y N°)</label>
+                                    <input type="text" id="quote-client-address" class="premium-input" placeholder="ej: Av. Rivadavia 12345" value="${currentQuote.clientAddress}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-client-zip">CP (auto-flete)</label>
+                                    <input type="text" id="quote-client-zip" class="premium-input" placeholder="ej: 1706" value="${currentQuote.clientZip}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-client-locality">Localidad / Barrio</label>
+                                    <input type="text" id="quote-client-locality" class="premium-input" placeholder="ej: Haedo" value="${currentQuote.clientLocality}">
+                                </div>
+                            </div>
+                        </div>
 
-                    <!-- Buscador de Catálogo -->
-                    <div class="search-wrapper" style="margin-bottom: 1rem;">
-                        <span class="material-symbols-outlined">search</span>
-                        <input type="text" id="quote-product-search" placeholder="Buscá un producto del catálogo para agregar (ej: Organizador, Estantería...)" autocomplete="off">
-                        <div id="quote-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; border: 1px solid #cbd5e1; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); max-height: 250px; overflow-y: auto; z-index: 100;"></div>
-                    </div>
+                        <!-- Tarjeta 2: Agregar Productos e Ítems a medida -->
+                        <div class="aq-card">
+                            <div class="aq-head">
+                                <h4><span class="material-symbols-outlined">add_shopping_cart</span> 2. Productos & A Medida</h4>
+                                <button type="button" id="btn-quote-add-custom" class="btn-outline" style="font-size: 0.72rem; padding: 2px 8px; border-radius: 5px; font-weight: 700;">
+                                    + Ítem A Medida
+                                </button>
+                            </div>
 
-                    <!-- Tabla de Ítems Presupuestados -->
-                    <div class="admin-table-wrapper">
-                        <table class="admin-table">
-                            <thead>
-                                <tr>
-                                    <th>Detalle del Producto / Ítem</th>
-                                    <th style="width: 80px; text-align: center;">Cant.</th>
-                                    <th style="width: 120px; text-align: right;">Precio Unit.</th>
-                                    <th style="width: 120px; text-align: right;">Subtotal</th>
-                                    <th style="width: 50px; text-align: center;"></th>
-                                </tr>
-                            </thead>
-                            <tbody id="quote-items-tbody">
-                                ${currentQuote.items.length === 0 ? `
-                                    <tr>
-                                        <td colspan="5" style="text-align: center; padding: 2rem; color: var(--admin-text-subtle); font-style: italic;">
-                                            No agregaste productos aún. Usá el buscador o creá un ítem a medida.
-                                        </td>
-                                    </tr>
-                                ` : currentQuote.items.map((item, idx) => {
-                                    const sourceData = (window.sessionProducts && window.sessionProducts.length > 0) ? window.sessionProducts : (window.productsData || []);
-                                    let product = null;
-                                    sourceData.forEach(c => (c.products || []).forEach(p => { if (String(p.id) === String(item.productId)) product = p; }));
+                            <!-- Buscador de Catálogo -->
+                            <div class="search-wrapper" style="position: relative;">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">search</span>
+                                <input type="text" id="quote-product-search" placeholder="Buscá un producto del catálogo (ej: Organizador, Estantería...)" autocomplete="off">
+                                <div id="quote-search-results" style="display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; border: 1px solid #cbd5e1; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); max-height: 220px; overflow-y: auto; z-index: 100;"></div>
+                            </div>
 
-                                    let acabadosHTML = '';
-                                    let medidasHTML = '';
+                            <!-- Tabla de Ítems Presupuestados -->
+                            <div class="admin-table-wrapper">
+                                <table class="admin-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Producto / Ítem</th>
+                                            <th style="width: 56px; text-align: center;">Cant.</th>
+                                            <th style="width: 96px; text-align: right;">Unit.</th>
+                                            <th style="width: 90px; text-align: right;">Subtotal</th>
+                                            <th style="width: 30px; text-align: center;"></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="quote-items-tbody">
+                                        ${currentQuote.items.length === 0 ? `
+                                            <tr>
+                                                <td colspan="5" style="text-align: center; padding: 0.85rem !important; color: var(--admin-text-subtle); font-style: italic;">
+                                                    Sin ítems aún. Buscá un producto o tocá "+ Ítem A Medida".
+                                                </td>
+                                            </tr>
+                                        ` : currentQuote.items.map((item, idx) => {
+                                            const sourceData = (window.sessionProducts && window.sessionProducts.length > 0) ? window.sessionProducts : (window.productsData || []);
+                                            let product = null;
+                                            sourceData.forEach(c => (c.products || []).forEach(p => { if (String(p.id) === String(item.productId)) product = p; }));
 
-                                    if (product) {
-                                        if (product.acabados_groups && product.acabados_groups.length > 0) {
-                                            const opts = product.acabados_groups.map(g => {
-                                                const name = g.acabado_name || 'Natural';
-                                                return `<option value="${name}" ${name === item.acabado ? 'selected' : ''}>${name}</option>`;
-                                            }).join('');
-                                            acabadosHTML = `<select class="quote-acabado-select premium-select" data-index="${idx}" style="font-size: 0.75rem; padding: 2px 5px; height: 26px;">${opts}</select>`;
+                                            let acabadosHTML = '';
+                                            let medidasHTML = '';
 
-                                            const curGroup = product.acabados_groups.find(g => (g.acabado_name || '').trim().toLowerCase() === (item.acabado || '').trim().toLowerCase()) || product.acabados_groups[0];
-                                            if (curGroup && curGroup.medidas_variants && curGroup.medidas_variants.length > 0) {
-                                                const mOpts = curGroup.medidas_variants.map(m => {
-                                                    const mName = m.medida || 'Estándar';
-                                                    return `<option value="${mName}" ${mName === item.medida ? 'selected' : ''}>${mName}</option>`;
-                                                }).join('');
-                                                medidasHTML = `<select class="quote-medida-select premium-select" data-index="${idx}" style="font-size: 0.75rem; padding: 2px 5px; height: 26px;">${mOpts}</select>`;
+                                            if (product) {
+                                                if (product.acabados_groups && product.acabados_groups.length > 0) {
+                                                    const opts = product.acabados_groups.map(g => {
+                                                        const name = g.acabado_name || 'Natural';
+                                                        return `<option value="${name}" ${name === item.acabado ? 'selected' : ''}>${name}</option>`;
+                                                    }).join('');
+                                                    acabadosHTML = `<select class="quote-acabado-select premium-select" data-index="${idx}" style="font-size: 0.72rem !important; padding: 1px 4px !important; height: 24px !important; min-height: 24px !important;">${opts}</select>`;
+
+                                                    const curGroup = product.acabados_groups.find(g => (g.acabado_name || '').trim().toLowerCase() === (item.acabado || '').trim().toLowerCase()) || product.acabados_groups[0];
+                                                    if (curGroup && curGroup.medidas_variants && curGroup.medidas_variants.length > 0) {
+                                                        const mOpts = curGroup.medidas_variants.map(m => {
+                                                            const mName = m.medida || 'Estándar';
+                                                            return `<option value="${mName}" ${mName === item.medida ? 'selected' : ''}>${mName}</option>`;
+                                                        }).join('');
+                                                        medidasHTML = `<select class="quote-medida-select premium-select" data-index="${idx}" style="font-size: 0.72rem !important; padding: 1px 4px !important; height: 24px !important; min-height: 24px !important;">${mOpts}</select>`;
+                                                    }
+                                                } else if (product.medidas_variants && product.medidas_variants.length > 0) {
+                                                    const mOpts = product.medidas_variants.map(m => {
+                                                        const mName = m.medida || 'Estándar';
+                                                        return `<option value="${mName}" ${mName === item.medida ? 'selected' : ''}>${mName}</option>`;
+                                                    }).join('');
+                                                    medidasHTML = `<select class="quote-medida-select premium-select" data-index="${idx}" style="font-size: 0.72rem !important; padding: 1px 4px !important; height: 24px !important; min-height: 24px !important;">${mOpts}</select>`;
+                                                }
                                             }
-                                        } else if (product.medidas_variants && product.medidas_variants.length > 0) {
-                                            const mOpts = product.medidas_variants.map(m => {
-                                                const mName = m.medida || 'Estándar';
-                                                return `<option value="${mName}" ${mName === item.medida ? 'selected' : ''}>${mName}</option>`;
-                                            }).join('');
-                                            medidasHTML = `<select class="quote-medida-select premium-select" data-index="${idx}" style="font-size: 0.75rem; padding: 2px 5px; height: 26px;">${mOpts}</select>`;
-                                        }
-                                    }
 
-                                    return `
-                                    <tr>
-                                        <td>
-                                            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
-                                                ${item.image ? `<img src="${item.image}" style="width: 32px; height: 32px; object-fit: cover; border-radius: 4px; border: 1px solid #e2e8f0; flex-shrink: 0;">` : ''}
-                                                <input type="text" class="quote-item-title premium-input" data-index="${idx}" value="${item.title}" style="font-weight: 700; font-size: 0.85rem; padding: 0.35rem 0.5rem;">
-                                            </div>
-                                            <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-                                                ${acabadosHTML ? `<div style="display: flex; align-items: center; gap: 3px;"><span style="font-size: 0.7rem; color: #64748b;">Acabado:</span>${acabadosHTML}</div>` : ''}
-                                                ${medidasHTML ? `<div style="display: flex; align-items: center; gap: 3px;"><span style="font-size: 0.7rem; color: #64748b;">Medida:</span>${medidasHTML}</div>` : ''}
-                                                <input type="text" class="quote-item-desc premium-input" data-index="${idx}" value="${item.details || ''}" placeholder="Detalles extra / aclaración..." style="font-size: 0.75rem; padding: 0.25rem 0.5rem; color: #64748b; flex: 1; min-width: 120px;">
-                                            </div>
-                                        </td>
-                                        <td style="text-align: center;">
-                                            <input type="number" min="1" class="quote-item-qty premium-input" data-index="${idx}" value="${item.qty}" style="text-align: center; font-weight: 800; padding: 0.35rem 0.2rem;">
-                                        </td>
-                                        <td style="text-align: right;">
-                                            <input type="number" min="0" class="quote-item-price premium-input" data-index="${idx}" value="${item.price}" style="text-align: right; font-weight: 700; padding: 0.35rem 0.5rem;">
-                                        </td>
-                                        <td style="text-align: right; font-weight: 800; font-size: 0.9rem; color: var(--admin-text-main);">
-                                            $${(item.qty * item.price).toLocaleString()}
-                                        </td>
-                                        <td style="text-align: center;">
-                                            <button type="button" class="btn-remove-quote-item" data-index="${idx}" style="background: none; border: none; color: #ef4444; cursor: pointer; font-size: 1.2rem;" title="Eliminar ítem">&times;</button>
-                                        </td>
-                                    </tr>
-                                    `;
-                                }).join("")}
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <!-- Tarjeta 3: Envío, Descuentos y Validez -->
-                <div class="admin-card" style="background: #ffffff; border: 1px solid var(--admin-border-color); border-radius: var(--admin-radius-md); padding: 1.25rem;">
-                    <header class="admin-page-header" style="margin-bottom: 0.85rem; padding-bottom: 0.5rem;">
-                        <h4 style="margin:0; font-size: 0.95rem; font-weight: 700; color: var(--admin-text-main); display: flex; align-items: center; gap: 6px;">
-                            <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 20px;">local_shipping</span>
-                            3. Envío, Descuento & Validez
-                        </h4>
-                    </header>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.85rem;">
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-shipping-cost" style="font-size: 0.78rem;">Costo de Envío ($)</label>
-                            <input type="number" min="0" id="quote-shipping-cost" class="premium-input" placeholder="0 = Gratis / A convenir" value="${currentQuote.shippingCost}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-discount-percent" style="font-size: 0.78rem;">Descuento Especial (% OFF)</label>
-                            <input type="number" min="0" max="100" id="quote-discount-percent" class="premium-input" placeholder="ej: 10" value="${currentQuote.discountPercent}">
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-valid-days" style="font-size: 0.78rem;">Validez del Presupuesto</label>
-                            <select id="quote-valid-days" class="premium-select">
-                                <option value="3" ${currentQuote.validDays == 3 ? 'selected' : ''}>3 Días</option>
-                                <option value="7" ${currentQuote.validDays == 7 ? 'selected' : ''}>7 Días (Recomendado)</option>
-                                <option value="15" ${currentQuote.validDays == 15 ? 'selected' : ''}>15 Días</option>
-                                <option value="30" ${currentQuote.validDays == 30 ? 'selected' : ''}>30 Días</option>
-                            </select>
-                        </div>
-                        <div class="form-group" style="margin: 0;">
-                            <label for="quote-lead-days" style="font-size: 0.78rem;">Tiempo de Elaboración</label>
-                            <select id="quote-lead-days" class="premium-select">
-                                <option value="Inmediata / Stock" ${currentQuote.leadDays === 'Inmediata / Stock' ? 'selected' : ''}>Entrega Inmediata (Stock)</option>
-                                <option value="3 a 5" ${currentQuote.leadDays === '3 a 5' ? 'selected' : ''}>3 a 5 días hábiles</option>
-                                <option value="7 a 10" ${currentQuote.leadDays === '7 a 10' ? 'selected' : ''}>7 a 10 días hábiles (Habitual)</option>
-                                <option value="10 a 15" ${currentQuote.leadDays === '10 a 15' ? 'selected' : ''}>10 a 15 días hábiles</option>
-                                <option value="15 a 20" ${currentQuote.leadDays === '15 a 20' ? 'selected' : ''}>15 a 20 días hábiles</option>
-                            </select>
+                                            return `
+                                            <tr>
+                                                <td>
+                                                    <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 3px;">
+                                                        ${item.image ? `<img src="${item.image}" style="width: 26px; height: 26px; object-fit: cover; border-radius: 4px; border: 1px solid #e2e8f0; flex-shrink: 0;">` : ''}
+                                                        <input type="text" class="quote-item-title premium-input" data-index="${idx}" value="${item.title}" style="font-weight: 700; height: 26px !important; min-height: 26px !important;">
+                                                    </div>
+                                                    <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap;">
+                                                        ${acabadosHTML}
+                                                        ${medidasHTML}
+                                                        <input type="text" class="quote-item-desc premium-input" data-index="${idx}" value="${item.details || ''}" placeholder="Detalles extra..." style="font-size: 0.72rem !important; height: 24px !important; min-height: 24px !important; color: #64748b; flex: 1; min-width: 100px;">
+                                                    </div>
+                                                </td>
+                                                <td style="text-align: center;">
+                                                    <input type="number" min="1" class="quote-item-qty premium-input" data-index="${idx}" value="${item.qty}" style="text-align: center; font-weight: 800; padding: 0.2rem !important;">
+                                                </td>
+                                                <td style="text-align: right;">
+                                                    <input type="number" min="0" class="quote-item-price premium-input" data-index="${idx}" value="${item.price}" style="text-align: right; font-weight: 700;">
+                                                </td>
+                                                <td style="text-align: right; font-weight: 800; color: var(--admin-text-main); white-space: nowrap;">
+                                                    $${(item.qty * item.price).toLocaleString()}
+                                                </td>
+                                                <td style="text-align: center;">
+                                                    <button type="button" class="btn-remove-quote-item" data-index="${idx}" style="background: none; border: none; color: #ef4444; cursor: pointer; font-size: 1.05rem; line-height: 1;" title="Eliminar ítem">&times;</button>
+                                                </td>
+                                            </tr>
+                                            `;
+                                        }).join("")}
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
                     </div>
-                    <div class="form-group" style="margin: 0.85rem 0 0 0;">
-                        <label for="quote-notes" style="font-size: 0.78rem;">Aclaraciones o Nota Especial para el Cliente</label>
-                        <textarea id="quote-notes" class="premium-input" placeholder="ej: Incluye colocación bonificada." style="min-height: 50px; font-size: 0.8rem;">${currentQuote.notes}</textarea>
-                    </div>
-                </div>
 
-                <!-- Tarjeta Final ABAJO: Resumen y Botones de Envío -->
-                <div class="admin-card" style="background: #0f172a; color: #ffffff; border-radius: 12px; padding: 1.25rem; box-shadow: 0 10px 25px rgba(0,0,0,0.2); margin-top: 0.5rem;">
-                    <header style="border-bottom: 1px solid #334155; padding-bottom: 0.75rem; margin-bottom: 1rem; display: flex; align-items: center; justify-content: space-between;">
-                        <div>
-                            <span style="font-size: 0.68rem; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #38bdf8;">LA TARIMA · RESUMEN FINAL</span>
-                            <h3 style="margin: 2px 0 0 0; font-size: 1.1rem; font-weight: 800; color: #ffffff;">Resumen del Presupuesto & Envíos</h3>
+                    <!-- COLUMNA DERECHA: Envío/Condiciones + Resumen y Botones -->
+                    <div style="display: flex; flex-direction: column; gap: 0.6rem; min-width: 0;">
+                        <!-- Tarjeta 3: Envío, Descuentos y Validez -->
+                        <div class="aq-card">
+                            <div class="aq-head">
+                                <h4><span class="material-symbols-outlined">local_shipping</span> 3. Envío, Descuento & Validez</h4>
+                            </div>
+                            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem;">
+                                <div class="form-group">
+                                    <label for="quote-shipping-cost">Envío ($)</label>
+                                    <input type="number" min="0" id="quote-shipping-cost" class="premium-input" placeholder="0 = Gratis" value="${currentQuote.shippingCost}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-discount-percent">Descuento (% OFF)</label>
+                                    <input type="number" min="0" max="100" id="quote-discount-percent" class="premium-input" placeholder="ej: 10" value="${currentQuote.discountPercent}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-valid-days">Validez</label>
+                                    <select id="quote-valid-days" class="premium-select">
+                                        <option value="3" ${currentQuote.validDays == 3 ? 'selected' : ''}>3 Días</option>
+                                        <option value="7" ${currentQuote.validDays == 7 ? 'selected' : ''}>7 Días</option>
+                                        <option value="15" ${currentQuote.validDays == 15 ? 'selected' : ''}>15 Días</option>
+                                        <option value="30" ${currentQuote.validDays == 30 ? 'selected' : ''}>30 Días</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="quote-lead-days">Elaboración</label>
+                                    <select id="quote-lead-days" class="premium-select">
+                                        <option value="Inmediata / Stock" ${currentQuote.leadDays === 'Inmediata / Stock' ? 'selected' : ''}>Inmediata (Stock)</option>
+                                        <option value="3 a 5" ${currentQuote.leadDays === '3 a 5' ? 'selected' : ''}>3 a 5 días háb.</option>
+                                        <option value="7 a 10" ${currentQuote.leadDays === '7 a 10' ? 'selected' : ''}>7 a 10 días háb.</option>
+                                        <option value="10 a 15" ${currentQuote.leadDays === '10 a 15' ? 'selected' : ''}>10 a 15 días háb.</option>
+                                        <option value="15 a 20" ${currentQuote.leadDays === '15 a 20' ? 'selected' : ''}>15 a 20 días háb.</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-top: 0.45rem;">
+                                <label for="quote-notes">Nota para el cliente</label>
+                                <textarea id="quote-notes" class="premium-input" rows="1" placeholder="ej: Incluye colocación bonificada.">${currentQuote.notes}</textarea>
+                            </div>
                         </div>
-                        <span class="material-symbols-outlined" style="color: #38bdf8; font-size: 28px;">receipt_long</span>
-                    </header>
 
-                    <!-- Totales Calculados -->
-                    <div id="quote-preview-totals"></div>
+                        <!-- Tarjeta 4: Resumen y Botones de Envío -->
+                        <div style="background: #0f172a; color: #ffffff; border-radius: 10px; padding: 0.7rem 0.85rem; box-shadow: 0 4px 12px rgba(0,0,0,0.16);">
+                            <div style="border-bottom: 1px solid #334155; padding-bottom: 0.4rem; margin-bottom: 0.55rem; display: flex; align-items: center; justify-content: space-between;">
+                                <span style="font-size: 0.72rem; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase; color: #38bdf8;">Resumen & Envío</span>
+                                <span class="material-symbols-outlined" style="color: #38bdf8; font-size: 19px;">receipt_long</span>
+                            </div>
 
-                    <!-- Botones de Acción Directa en Fila Horizontal -->
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-top: 1.25rem;">
-                        <button type="button" id="btn-send-quote-wa" style="background: #25d366; color: white; border: none; padding: 0.75rem 1rem; border-radius: 8px; font-weight: 800; font-size: 0.9rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);">
-                            <span class="material-symbols-outlined">send</span> Enviar por WhatsApp
-                        </button>
-                        <button type="button" id="btn-send-billing-request-wa" style="background: #2563eb; color: white; border: none; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;" title="Copiar o enviar mensaje por WhatsApp solicitando datos de facturación">
-                            <span class="material-symbols-outlined">receipt</span> Pedir Datos Factura
-                        </button>
-                        <button type="button" id="btn-send-cbu-wa" style="background: #16a34a; color: white; border: none; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
-                            <span class="material-symbols-outlined">account_balance</span> Enviar CBU / Cuentas
-                        </button>
-                        <button type="button" id="btn-quote-export-flux" style="background: #eab308; color: #422006; border: none; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 800; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;" title="Generar planilla Excel / Etiqueta FLUX directamente de este presupuesto">
-                            <span class="material-symbols-outlined">local_shipping</span> Descargar Etiqueta FLUX
-                        </button>
-                        <button type="button" id="btn-send-quote-email" style="background: #0284c7; color: white; border: none; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
-                            <span class="material-symbols-outlined">mail</span> Enviar por Email
-                        </button>
+                            <!-- Totales Calculados -->
+                            <div id="quote-preview-totals"></div>
+
+                            <!-- Botones de Acción Directa -->
+                            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 0.65rem;">
+                                <button type="button" id="btn-send-quote-wa" class="aq-act-btn" style="grid-column: 1 / -1; background: #25d366; color: white; padding: 0.5rem; font-size: 0.82rem; font-weight: 800;">
+                                    <span class="material-symbols-outlined">send</span> Enviar por WhatsApp
+                                </button>
+                                <button type="button" id="btn-send-billing-request-wa" class="aq-act-btn" style="background: #2563eb; color: white;" title="Solicitar datos de facturación por WhatsApp">
+                                    <span class="material-symbols-outlined">receipt</span> Pedir Factura
+                                </button>
+                                <button type="button" id="btn-send-cbu-wa" class="aq-act-btn" style="background: #16a34a; color: white;">
+                                    <span class="material-symbols-outlined">account_balance</span> Enviar CBU
+                                </button>
+                                <button type="button" id="btn-quote-export-flux" class="aq-act-btn" style="background: #eab308; color: #422006; font-weight: 800;" title="Generar planilla Excel / Etiqueta FLUX">
+                                    <span class="material-symbols-outlined">local_shipping</span> Etiqueta FLUX
+                                </button>
+                                <button type="button" id="btn-send-quote-email" class="aq-act-btn" style="background: #0284c7; color: white;">
+                                    <span class="material-symbols-outlined">mail</span> Email
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Tarjeta 5: Historial de Presupuestos Guardados (Últimos 60 Días) -->
-                <div class="admin-card" style="background: #ffffff; border: 1px solid var(--admin-border-color); border-radius: var(--admin-radius-md); padding: 1.25rem; margin-top: 0.5rem;">
-                    <header class="admin-page-header" style="margin-bottom: 0.85rem; padding-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-                        <div>
-                            <h4 style="margin:0; font-size: 0.95rem; font-weight: 700; color: var(--admin-text-main); display: flex; align-items: center; gap: 6px;">
-                                <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 20px;">history</span>
-                                Historial de Presupuestos Guardados (Últimos 60 Días)
-                            </h4>
-                            <span style="font-size: 0.75rem; color: var(--admin-text-muted);">
-                                Presupuestos enviados o generados recientemente. Convertilos a Pedido Directo si el cliente confirma.
-                            </span>
-                        </div>
-                        <span class="admin-badge" style="background: #f1f5f9; color: #475569; font-weight: 800; font-size: 0.75rem; padding: 4px 10px; border-radius: 20px;">
+                <div class="aq-card">
+                    <div class="aq-head">
+                        <h4>
+                            <span class="material-symbols-outlined">history</span>
+                            Historial (Últimos 60 Días)
+                        </h4>
+                        <span class="admin-badge" style="background: #f1f5f9; color: #475569; font-weight: 800; font-size: 0.7rem; padding: 2px 8px; border-radius: 20px;">
                             ${savedQuotes.length} Guardados
                         </span>
-                    </header>
+                    </div>
 
                     <div class="admin-table-wrapper">
                         <table class="admin-table">
@@ -346,8 +433,8 @@
                             <tbody>
                                 ${savedQuotes.length === 0 ? `
                                     <tr>
-                                        <td colspan="5" style="text-align: center; padding: 2rem; color: var(--admin-text-subtle); font-style: italic;">
-                                            No hay presupuestos guardados en los últimos 60 días. Se guardarán automáticamente cuando envíes por WhatsApp o Email.
+                                        <td colspan="5" style="text-align: center; padding: 0.85rem !important; color: var(--admin-text-subtle); font-style: italic;">
+                                            No hay presupuestos guardados en los últimos 60 días.
                                         </td>
                                     </tr>
                                 ` : savedQuotes.map(q => {

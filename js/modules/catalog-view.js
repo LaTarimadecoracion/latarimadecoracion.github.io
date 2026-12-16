@@ -44,23 +44,8 @@
     }
 
     function getCatalogTransferDiscountPct(product) {
-        const base = (product && product.product) ? product.product : product;
-        if (base && base.paymentConfig && base.paymentConfig.transferEnabled === false) return 0;
-        try {
-            const raw = localStorage.getItem('sessionPaymentConfig');
-            if (raw) {
-                const parsed = JSON.parse(raw);
-                if (parsed && parsed.transfer) {
-                    if (parsed.transfer.enabled === false) return 0;
-                    const p = parseFloat(parsed.transfer.discountPercent);
-                    if (!isNaN(p) && p > 0) return p;
-                }
-            }
-        } catch (_) {}
-        if (window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
-            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
-            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
-            if (!isNaN(p) && p > 0) return p;
+        if (window.PriceOverlay && typeof window.PriceOverlay.getTransferDiscountPct === 'function') {
+            return window.PriceOverlay.getTransferDiscountPct(product);
         }
         return 0;
     }
@@ -440,15 +425,19 @@
     }
 
     function getProductPriceRange(product) {
+        if (window.PriceOverlay && typeof window.PriceOverlay.resolveProductPrice === 'function') {
+            const resolved = window.PriceOverlay.resolveProductPrice(product);
+            if (resolved && !resolved.isConsult && resolved.rawPrice > 0) {
+                return { min: resolved.rawPrice, max: resolved.rawPrice, sortPrice: resolved.rawPrice };
+            }
+            return { min: null, max: null, sortPrice: null };
+        }
         const vars = getShippingVariants(product);
         const validPrices = vars.filter(v => v.price && Number(v.price) > 0).map(v => Number(v.price));
         if (validPrices.length > 0) {
             const defVar = vars.find(v => v.isDefault && v.price && Number(v.price) > 0);
-            return {
-                min: Math.min(...validPrices),
-                max: Math.max(...validPrices),
-                sortPrice: defVar ? Number(defVar.price) : Math.min(...validPrices)
-            };
+            const p = defVar ? Number(defVar.price) : validPrices[0];
+            return { min: p, max: p, sortPrice: p };
         }
         const basePrice = parseFloat(product.price);
         if (!isNaN(basePrice) && basePrice > 0) {
@@ -937,29 +926,33 @@
         discTag.className = 'catalog-discount-pill';
 
         const computeVariantPriceState = (v) => {
-            const baseProd = product.product || product;
-            const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
-            const qDisc = product.quantityDiscounts || baseProd.quantityDiscounts;
-            const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
-            const volTier = Array.isArray(qDisc) ? qDisc.find(d => Number(d.discountPercent) > 0) : null;
-            const activePct = directPercent > 0 ? directPercent : (tier1 ? Number(tier1.discountPercent) : 0);
-            const transferPct = getCatalogTransferDiscountPct(baseProd);
-            const combinedPct = transferPct > 0 ? Math.min(95, Math.round(activePct + transferPct)) : activePct;
-
-            let rawPrice = (v && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : null;
-            let comparePrice = (v && v.comparePrice) ? parseFloat(v.comparePrice) : (product.comparePrice || product.originalPrice || baseProd.comparePrice || baseProd.originalPrice ? parseFloat(product.comparePrice || product.originalPrice || baseProd.comparePrice || baseProd.originalPrice) : null);
-            let isRange = false;
-
-            if (rawPrice === null || isNaN(rawPrice)) {
-                const validPrices = shippingVariants.filter(sv => sv.price && !isNaN(parseFloat(sv.price))).map(sv => parseFloat(sv.price));
-                if (validPrices.length > 0) {
-                    const minP = Math.min(...validPrices);
-                    const maxP = Math.max(...validPrices);
-                    rawPrice = minP;
-                    isRange = minP !== maxP;
+            if (window.PriceOverlay && typeof window.PriceOverlay.resolveProductPrice === 'function') {
+                const useExplicit = v && v.price !== undefined && v.price !== null && v.price !== '' && !isNaN(parseFloat(v.price));
+                const resolved = window.PriceOverlay.resolveProductPrice(
+                    product,
+                    useExplicit ? { variant: v } : {}
+                );
+                if (!resolved || resolved.isConsult) {
+                    return {
+                        isConsult: true,
+                        oldPriceText: '',
+                        finalPriceText: 'Consultar precio',
+                        discountLabel: '',
+                        hasDiscount: false,
+                        finalPriceNumber: 0
+                    };
                 }
+                return {
+                    isConsult: false,
+                    oldPriceText: resolved.oldPrice ? currencyFormatter.format(resolved.oldPrice) : '',
+                    finalPriceText: currencyFormatter.format(resolved.finalPrice),
+                    discountLabel: resolved.discountLabel || '',
+                    hasDiscount: Boolean(resolved.hasDiscount),
+                    finalPriceNumber: resolved.finalPrice
+                };
             }
 
+            const rawPrice = (v && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : null;
             if (rawPrice === null || isNaN(rawPrice)) {
                 return {
                     isConsult: true,
@@ -970,52 +963,10 @@
                     finalPriceNumber: 0
                 };
             }
-
-            // 1. Compare price mayor al precio base
-            if (comparePrice && !isNaN(comparePrice) && comparePrice > rawPrice) {
-                const finalP = transferPct > 0 ? Math.round(rawPrice * (1 - transferPct / 100)) : rawPrice;
-                const basePct = Math.round(((comparePrice - rawPrice) / comparePrice) * 100);
-                const pct = Math.min(95, Math.round(basePct + transferPct));
-                return {
-                    isConsult: false,
-                    oldPriceText: currencyFormatter.format(comparePrice),
-                    finalPriceText: isRange ? `Desde ${currencyFormatter.format(finalP)}` : currencyFormatter.format(finalP),
-                    discountLabel: `${pct}% OFF`,
-                    hasDiscount: true,
-                    finalPriceNumber: finalP
-                };
-            }
-
-            // 2. Descuento porcentual directo, desde 1 unidad o transferencia
-            if (combinedPct > 0) {
-                const discounted = Math.round(rawPrice * (1 - combinedPct / 100));
-                return {
-                    isConsult: false,
-                    oldPriceText: currencyFormatter.format(rawPrice),
-                    finalPriceText: isRange ? `Desde ${currencyFormatter.format(discounted)}` : currencyFormatter.format(discounted),
-                    discountLabel: `${combinedPct}% OFF`,
-                    hasDiscount: true,
-                    finalPriceNumber: discounted
-                };
-            }
-
-            // 3. Descuento por volumen para más de 1 unidad
-            if (volTier && Number(volTier.minUnits) > 1) {
-                return {
-                    isConsult: false,
-                    oldPriceText: '',
-                    finalPriceText: isRange ? `Desde ${currencyFormatter.format(rawPrice)}` : currencyFormatter.format(rawPrice),
-                    discountLabel: `${volTier.discountPercent}% OFF desde ${volTier.minUnits} u.`,
-                    hasDiscount: false,
-                    finalPriceNumber: rawPrice
-                };
-            }
-
-            // 4. Precio estándar
             return {
                 isConsult: false,
                 oldPriceText: '',
-                finalPriceText: isRange ? `Desde ${currencyFormatter.format(rawPrice)}` : currencyFormatter.format(rawPrice),
+                finalPriceText: currencyFormatter.format(rawPrice),
                 discountLabel: '',
                 hasDiscount: false,
                 finalPriceNumber: rawPrice
@@ -1238,15 +1189,6 @@
 
         const oldIndicator = catalogListContainer.querySelector('.catalog-end-indicator');
         if (oldIndicator) oldIndicator.remove();
-
-        const currentCount = catalogListContainer.querySelectorAll('.catalog-row').length;
-        if (currentCount >= currentFilteredProducts.length && currentFilteredProducts.length > 0) {
-            const endIndicator = document.createElement('div');
-            endIndicator.className = 'catalog-end-indicator';
-            endIndicator.style.cssText = 'text-align:center; padding:1.5rem 0 3rem 0; color:var(--text-muted); font-size:0.85rem; font-weight:600; width:100%; grid-column:1 / -1;';
-            endIndicator.textContent = `✨ Llegaste al final del catálogo (${currentFilteredProducts.length} productos)`;
-            catalogListContainer.appendChild(endIndicator);
-        }
     }
 
     function setViewMode(mode) {

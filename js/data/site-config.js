@@ -174,6 +174,25 @@ window.siteConfig = {
     ],
     "sessionAvisos": [
         {
+            "title": "¡Nuevo Ingreso: Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro!",
+            "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro!",
+            "mediaType": "image",
+            "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+            "videoUrl": "",
+            "mapQuery": "",
+            "links": [
+                {
+                    "text": "Ver Producto",
+                    "url": "?view=view-product-detail&prod=3A",
+                    "newTab": false
+                }
+            ],
+            "linkUrl": "?view=view-product-detail&prod=3A",
+            "linkText": "Ver Producto",
+            "linkNewTab": false,
+            "timestamp": 1797387478000
+        },
+        {
             "title": "¡Nuevo Ingreso: Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Tabla Bandeja Madera Asado Combo + 4 Platos  Picada Marrón!",
             "mediaType": "image",
@@ -196,7 +215,7 @@ window.siteConfig = {
             "title": "¡Nuevo Ingreso: Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
             "description": "Agregamos un nuevo producto a nuestro catálogo. ¡Hacé clic para conocer todos los detalles de Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa!",
             "mediaType": "image",
-            "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+            "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
             "videoUrl": "",
             "mapQuery": "",
             "links": [

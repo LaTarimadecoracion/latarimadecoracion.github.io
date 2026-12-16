@@ -79,7 +79,7 @@
     }
   ],
   "createdAt": 1796990609673,
-  "last_modified": 1797262985569,
+  "last_modified": 1797385400918,
   "lastPublicChangeAt": 1796990609673,
   "lastPublicChangeType": "nuevo",
   "primaryCatId": "bazar-cocina",
@@ -88,6 +88,7 @@
     "bazar-cocina"
   ],
   "history": [],
-  "visible": true,
-  "rubro": "carpinteria"
+  "visible": false,
+  "rubro": "carpinteria",
+  "views": 7
 }

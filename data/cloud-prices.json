@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797262988677,
+  "updatedAt": 1797387713702,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -2118,25 +2118,26 @@
       }
     },
     "EH": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1797386091023,
       "visible": true,
       "hasRootPrice": false,
-      "price": 0,
+      "price": 47000,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
       "variants": {
         "Estándar::Estándar": {
           "price": 47000,
           "cost_price": 23500,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         },
         "Estándar": {
           "price": 47000,
           "cost_price": 23500,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         }
       }
     },
@@ -2443,50 +2444,22 @@
       }
     },
     "1792887338329": {
-      "updatedAt": 1796697430857,
+      "updatedAt": 1797385657083,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
-      "variants": {
-        "Único::var_0": {
-          "price": 55000,
-          "cost_price": 0,
-          "showPrice": true,
-          "hidden": false
-        },
-        "var_0": {
-          "price": 55000,
-          "cost_price": 0,
-          "showPrice": true,
-          "hidden": false
-        }
-      }
+      "variants": {}
     },
     "1792887338332": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1797385502294,
       "visible": true,
       "hasRootPrice": false,
       "price": 0,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
-      "variants": {
-        "Único::var_0": {
-          "price": 30000,
-          "cost_price": 0,
-          "showPrice": true,
-          "hidden": false
-        },
-        "var_0": {
-          "price": 30000,
-          "cost_price": 0,
-          "showPrice": true,
-          "hidden": false
-        }
-      }
+      "variants": {}
     },
     "1794021715927": {
       "updatedAt": 1796788817888,
@@ -4170,10 +4143,10 @@
       }
     },
     "1796990609673": {
-      "updatedAt": 1797262985569,
-      "visible": true,
+      "updatedAt": 1797385400918,
+      "visible": false,
       "hasRootPrice": false,
-      "price": 0,
+      "price": 55000,
       "cost_price": 0,
       "showPrice": true,
       "variants": {
@@ -4181,13 +4154,15 @@
           "price": 55000,
           "cost_price": 22500,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         },
         "Estándar": {
           "price": 55000,
           "cost_price": 22500,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         }
       }
     },
@@ -4215,10 +4190,10 @@
       }
     },
     "1796990330998": {
-      "updatedAt": 1797262908659,
+      "updatedAt": 1797385182828,
       "visible": true,
       "hasRootPrice": false,
-      "price": 0,
+      "price": 55000,
       "cost_price": 0,
       "showPrice": true,
       "variants": {
@@ -4226,13 +4201,48 @@
           "price": 55000,
           "cost_price": 32999,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         },
         "Organizador Verdulero Frutero Canasta Pino 3 Est": {
           "price": 55000,
           "cost_price": 32999,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
+        }
+      }
+    },
+    "J8": {
+      "updatedAt": 1797385472492,
+      "visible": false,
+      "hasRootPrice": false,
+      "price": 0,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {}
+    },
+    "3A": {
+      "updatedAt": 1797387712342,
+      "visible": true,
+      "hasRootPrice": false,
+      "price": 120500,
+      "cost_price": 0,
+      "showPrice": true,
+      "variants": {
+        "Único::120 x 80 x 20": {
+          "price": 120500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false,
+          "isDefault": false
+        },
+        "120 x 80 x 20": {
+          "price": 120500,
+          "cost_price": 0,
+          "showPrice": true,
+          "hidden": false,
+          "isDefault": false
         }
       }
     }

@@ -80,7 +80,7 @@
     }
   ],
   "createdAt": 1796990609673,
-  "last_modified": 1797262985569,
+  "last_modified": 1797385400918,
   "audit": {
     "created": {
       "timestamp": 1796990609673,
@@ -100,6 +100,27 @@
       "source": "Importador ML"
     },
     "modifications": [
+      {
+        "timestamp": 1797385400918,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 43,
+        "seconds": 20,
+        "date": "15/12/2026",
+        "time": "22:43:20",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Publicado / Visible",
+          "Categorías"
+        ]
+      },
       {
         "timestamp": 1797262985569,
         "day": 14,
@@ -133,6 +154,7 @@
     "bazar-cocina"
   ],
   "history": [],
-  "visible": true,
-  "rubro": "carpinteria"
+  "visible": false,
+  "rubro": "carpinteria",
+  "views": 7
 }

@@ -261,11 +261,6 @@ body.theme-navidad .offer-feed-card::after {
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.22));
 }
 
-/* Overlays de Categorías con tono cálido festivo */
-body.theme-navidad .category-overlay {
-    background: linear-gradient(to top, rgba(45, 16, 16, 0.84) 0%, rgba(31, 92, 58, 0.25) 55%, transparent 100%) !important;
-}
-
 /* Etiquetas de % OFF estilo etiqueta de regalo navideño (rojo carmesí + borde dorado) */
 body.theme-navidad .feed-card-floating-badge.badge-discount,
 body.theme-navidad .offer-discount-badge {
@@ -7931,7 +7926,7 @@ body:has(#view-admin.active) #lt-pwa-banner,
 .global-site-footer {
     width: 100%;
     box-sizing: border-box;
-    margin-top: 2.5rem;
+    margin-top: 1rem;
     background: linear-gradient(180deg, var(--ft-bg-start, #241f1a) 0%, var(--ft-bg-end, #171310) 100%);
     color: var(--ft-text, #f3ede4);
     border-top: 3px solid var(--ft-border, var(--primary-color, #c0510a));

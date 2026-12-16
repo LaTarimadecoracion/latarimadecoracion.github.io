@@ -3,16 +3,16 @@
   "shortId": "63",
   "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
   "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
-  "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+  "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
       "description": "",
-      "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+      "cover_image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
       "images_list": [
-        "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
-        "https://http2.mlstatic.com/D_NQ_NP_2X_936400-MLA121314278247_112026-F.webp",
-        "https://http2.mlstatic.com/D_NQ_NP_2X_888803-MLA121313952887_112026-F.webp"
+        "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
+        "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090665-edit_1797386082903webp.webp",
+        "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090840-edit_1797386089311webp.webp"
       ],
       "medidas_variants": [
         {
@@ -76,7 +76,72 @@
     }
   ],
   "createdAt": 1796386281895,
-  "last_modified": 1796697430858,
+  "last_modified": 1797386091023,
+  "audit": {
+    "created": {
+      "timestamp": 1796386281895,
+      "day": 4,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 11,
+      "seconds": 21,
+      "date": "04/12/2026",
+      "time": "09:11:21",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797386091023,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 54,
+        "seconds": 51,
+        "date": "15/12/2026",
+        "time": "22:54:51",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
+      {
+        "timestamp": 1797385831160,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 50,
+        "seconds": 31,
+        "date": "15/12/2026",
+        "time": "22:50:31",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1797386091023,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Juguetes",
   "categories": [
     "carpinteria-todos",
@@ -84,6 +149,5 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria",
-  "views": 2
+  "rubro": "carpinteria"
 }

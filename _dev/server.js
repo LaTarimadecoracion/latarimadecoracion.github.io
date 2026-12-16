@@ -100,7 +100,34 @@ const defaultOrdersConfig = {
         { id: '5', title: 'Cancelaciones y Modificaciones:', text: 'Una vez confirmado el pedido, tenés un plazo de 48 hs (dependiendo del producto) para solicitar la cancelación de la compra o modificarla, sujeto a evaluación del estado en taller.' },
         { id: '6', title: 'Facturación:', text: 'Emitimos factura sobre el valor del producto (no incluye costo de envío). Si requiere Factura A, deberá informarlo previamente para coordinar los datos correspondientes.' },
         { id: '7', title: 'Contacto y Atención:', text: 'Ante cualquier duda o consulta sobre el estado de su pedido, envianos un mensaje por WhatsApp al taller mencionando tu N° de Orden.' }
-    ]
+    ],
+    calendar: {
+        workingDays: [1, 2, 3, 4, 5],
+        openTime: '09:00',
+        closeTime: '18:00',
+        cutoffHour: 14,
+        holidays: [
+            { date: '2026-01-01', name: 'Año Nuevo 🎆', recurring: true },
+            { date: '2026-02-16', name: 'Carnaval (Lunes) 🎭', recurring: false },
+            { date: '2026-02-17', name: 'Carnaval (Martes) 🎭', recurring: false },
+            { date: '2026-03-23', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-03-24', name: 'Día de la Memoria 🇦🇷', recurring: true },
+            { date: '2026-04-02', name: 'Día del Veterano y Caídos en Malvinas 🇦🇷', recurring: true },
+            { date: '2026-04-03', name: 'Viernes Santo ⛪', recurring: false },
+            { date: '2026-05-01', name: 'Día del Trabajador 🛠️', recurring: true },
+            { date: '2026-05-25', name: 'Día de la Revolución de Mayo 🇦🇷', recurring: true },
+            { date: '2026-06-17', name: 'Gral. Martín Miguel de Güemes 🇦🇷', recurring: false },
+            { date: '2026-06-20', name: 'Día de la Bandera 🇦🇷', recurring: true },
+            { date: '2026-07-09', name: 'Día de la Independencia 🇦🇷', recurring: true },
+            { date: '2026-07-10', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-08-17', name: 'Paso a la Inmortalidad del Gral. San Martín 🇦🇷', recurring: false },
+            { date: '2026-10-12', name: 'Día del Respeto a la Diversidad Cultural 🇦🇷', recurring: false },
+            { date: '2026-11-20', name: 'Día de la Soberanía Nacional 🇦🇷', recurring: false },
+            { date: '2026-12-07', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-12-08', name: 'Día de la Inmaculada Concepción 🇦🇷', recurring: true },
+            { date: '2026-12-25', name: 'Navidad 🎅', recurring: true }
+        ]
+    }
 };
 
 function getOrdersConfig() {
@@ -2673,41 +2700,67 @@ app.post('/api/maintenance/clean-and-convert', async (req, res) => {
 
 // ordersDbPath is already declared at the top of the file
 
+function getCalendarConfigServer() {
+    const cfg = getOrdersConfig();
+    const cal = (cfg && cfg.calendar && typeof cfg.calendar === 'object') ? cfg.calendar : defaultOrdersConfig.calendar;
+    const workingDays = Array.isArray(cal.workingDays) && cal.workingDays.length > 0 ? cal.workingDays.map(Number) : [1, 2, 3, 4, 5];
+    const cutoffHour = Number.isFinite(Number(cal.cutoffHour)) ? Number(cal.cutoffHour) : 14;
+    const holidays = Array.isArray(cal.holidays) ? cal.holidays : [];
+    return { workingDays, cutoffHour, holidays };
+}
+
+function isNonWorkingDateServer(d, cal) {
+    const c = cal || getCalendarConfigServer();
+    if (!c.workingDays.includes(d.getDay())) return true;
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    const iso = `${y}-${m}-${day}`;
+    const mmdd = `${m}-${day}`;
+    return c.holidays.some(h => {
+        if (!h || !h.date) return false;
+        const hDate = String(h.date).trim();
+        if (hDate === iso) return true;
+        if (h.recurring && hDate.length >= 10 && hDate.slice(5, 10) === mmdd) return true;
+        return false;
+    });
+}
+
 function calculateEstimatedReadyDate(startDateStr, prepDaysMin, prepDaysMax) {
     if (typeof prepDaysMax === 'undefined') {
         prepDaysMax = prepDaysMin;
     }
+    const cal = getCalendarConfigServer();
     let date = new Date(startDateStr);
-    let day  = date.getDay();
     let hour = date.getHours();
     
-    // Regla de corte: si se carga a partir de las 14hs o es fin de semana,
-    // el pedido empieza a correr el proximo dia habil desde las 00hs.
-    // Si se carga entre 00hs y 13:59hs, ese dia ya cuenta completo.
+    // Regla de corte: si se carga a partir de la hora de corte o es día no laborable / feriado,
+    // el pedido empieza a correr el próximo día hábil desde las 00hs.
     let startOnNextBusinessDay = false;
-    if (day === 0 || day === 6 || hour >= 14) {
+    if (isNonWorkingDateServer(date, cal) || hour >= cal.cutoffHour) {
         startOnNextBusinessDay = true;
     }
     
     if (startOnNextBusinessDay) {
-        // Avanzar al proximo dia habil
+        let safety = 0;
         do {
             date.setDate(date.getDate() + 1);
-            day = date.getDay();
-        } while (day === 0 || day === 6);
+            safety++;
+        } while (isNonWorkingDateServer(date, cal) && safety < 365);
     }
-    // El dia siempre empieza desde las 00hs (dia completo)
+    // El día siempre empieza desde las 00hs (día completo)
     date.setHours(0, 0, 0, 0);
     
     const actualStartDate = new Date(date);
     
-    // Sumar dias de preparacion maximos (solo dias habiles)
+    // Sumar días de preparación máximos (solo días hábiles según calendario configurado)
     let dateMax = new Date(actualStartDate);
     let daysToAdd = prepDaysMax;
-    while (daysToAdd > 0) {
+    let safetyAdd = 0;
+    while (daysToAdd > 0 && safetyAdd < 730) {
+        safetyAdd++;
         dateMax.setDate(dateMax.getDate() + 1);
-        day = dateMax.getDay();
-        if (day !== 0 && day !== 6) {
+        if (!isNonWorkingDateServer(dateMax, cal)) {
             daysToAdd--;
         }
     }
@@ -2725,11 +2778,13 @@ function countBusinessDays(startDate, endDate) {
     let end = new Date(endDate);
     if (start > end) return 0;
     
+    const cal = getCalendarConfigServer();
     let count = 0;
     let temp = new Date(start);
-    while (temp <= end) {
-        let day = temp.getDay();
-        if (day !== 0 && day !== 6) {
+    let safety = 0;
+    while (temp <= end && safety < 1000) {
+        safety++;
+        if (!isNonWorkingDateServer(temp, cal)) {
             count++;
         }
         temp.setDate(temp.getDate() + 1);
@@ -3597,10 +3652,25 @@ function generateClientPage(order) {
             const endZero = new Date(end); endZero.setHours(0,0,0,0);
             const todayZero = new Date(today); todayZero.setHours(0,0,0,0);
             
+            const calCfg = (ordersConfigData && ordersConfigData.calendar) || {};
+            const calWorkingDays = Array.isArray(calCfg.workingDays) && calCfg.workingDays.length > 0 ? calCfg.workingDays.map(Number) : [1, 2, 3, 4, 5];
+            const calHolidays = Array.isArray(calCfg.holidays) ? calCfg.holidays : [];
+            const getNonWorkingInfoLocal = (dt) => {
+                const y = dt.getFullYear();
+                const m = String(dt.getMonth() + 1).padStart(2, '0');
+                const dd = String(dt.getDate()).padStart(2, '0');
+                const iso = \`\${y}-\${m}-\${dd}\`;
+                const mmdd = \`\${m}-\${dd}\`;
+                const hol = calHolidays.find(h => h && h.date && (h.date === iso || (h.recurring && h.date.slice(5, 10) === mmdd)));
+                if (hol) return { isNonWorking: true, isHoliday: true, name: hol.name || 'Feriado', reason: \`Feriado / Taller cerrado (\${hol.name || 'No laborable'})\` };
+                if (!calWorkingDays.includes(dt.getDay())) return { isNonWorking: true, isHoliday: false, name: '', reason: 'Día no laborable — El taller permanece cerrado 🌲' };
+                return { isNonWorking: false, isHoliday: false, name: '', reason: '' };
+            };
+
             let days = [];
             let temp = new Date(startZero);
             let safety = 0;
-            while (temp <= endZero && safety < 100) {
+            while (temp <= endZero && safety < 120) {
                 safety++;
                 days.push(new Date(temp));
                 temp.setDate(temp.getDate() + 1);
@@ -3609,7 +3679,9 @@ function generateClientPage(order) {
             // Dia habil siguiente (retiro/despacho)
             let nextDay = new Date(endZero);
             nextDay.setDate(nextDay.getDate() + 1);
-            while (nextDay.getDay() === 0 || nextDay.getDay() === 6) {
+            let safetyNext = 0;
+            while (getNonWorkingInfoLocal(nextDay).isNonWorking && safetyNext < 60) {
+                safetyNext++;
                 nextDay.setDate(nextDay.getDate() + 1);
             }
             const nextDayZero = new Date(nextDay);
@@ -3620,7 +3692,8 @@ function generateClientPage(order) {
             
             // Construir datos de cada dia
             const builtDays = days.map((d, idx) => {
-                const isWeekend = d.getDay() === 0 || d.getDay() === 6;
+                const nwInfo = getNonWorkingInfoLocal(d);
+                const isWeekend = nwInfo.isNonWorking;
                 const isToday   = d.getTime() === todayZero.getTime();
                 const isLast    = idx === days.length - 1;
                 const isReadyDay = idx === days.length - 2;
@@ -3674,8 +3747,8 @@ function generateClientPage(order) {
                 let desc  = '';
                 
                 if (isWeekend) {
-                    title = \`\${capitalizedWeekday} \&bull; \${dateStr}\`;
-                    desc  = 'Fines de semana el taller permanece cerrado 🌲';
+                    title = nwInfo.isHoliday ? \`\${capitalizedWeekday} \&bull; \${dateStr} — Feriado\` : \`\${capitalizedWeekday} \&bull; \${dateStr}\`;
+                    desc  = nwInfo.reason || 'Fines de semana el taller permanece cerrado 🌲';
                 } else {
                     if (isFirst) {
                         title = \`\${capitalizedWeekday} \&bull; \${dateStr} — Inicio\`;
@@ -3915,6 +3988,34 @@ app.post('/api/save-orders-config', (req, res) => {
     } catch (e) {
         console.error('❌ Error guardando orders-config:', e);
         res.status(500).json({ success: false, message: 'Error al guardar la configuración.' });
+    }
+});
+
+// Proxy local para imágenes externas en el Editor de Fotos (evita bloqueo CORS / Tainted Canvas al exportar WebP)
+app.get('/api/proxy-image', async (req, res) => {
+    try {
+        const rawUrl = String(req.query.url || '').trim();
+        if (!/^https?:\/\//i.test(rawUrl)) {
+            return res.status(400).send('URL inválida');
+        }
+        const response = await fetch(rawUrl, {
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LaTarimaEditor/1.0)' }
+        });
+        if (!response.ok) {
+            return res.status(response.status).send('No se pudo descargar la imagen');
+        }
+        const contentType = response.headers.get('content-type') || 'image/jpeg';
+        if (!contentType.toLowerCase().startsWith('image/')) {
+            return res.status(400).send('El recurso no es una imagen');
+        }
+        const arrayBuf = await response.arrayBuffer();
+        res.setHeader('Content-Type', contentType);
+        res.setHeader('Cache-Control', 'public, max-age=3600');
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        res.send(Buffer.from(arrayBuf));
+    } catch (err) {
+        console.error('❌ Error en /api/proxy-image:', err.message);
+        res.status(502).send('Error al obtener imagen remota');
     }
 });
 

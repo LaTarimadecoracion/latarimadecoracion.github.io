@@ -9794,7 +9794,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 87,
+                "views": 99,
                 "rubro": "carpinteria"
             },
             {
@@ -12455,16 +12455,16 @@ const productsData = [
                 "shortId": "63",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
-                "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+                "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+                        "cover_image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
                         "images_list": [
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_936400-MLA121314278247_112026-F.webp",
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_888803-MLA121313952887_112026-F.webp"
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090665-edit_1797386082903webp.webp",
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090840-edit_1797386089311webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -12528,7 +12528,72 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796697430858,
+                "last_modified": 1797386091023,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796386281895,
+                        "day": 4,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 11,
+                        "seconds": 21,
+                        "date": "04/12/2026",
+                        "time": "09:11:21",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797386091023,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 54,
+                            "seconds": 51,
+                            "date": "15/12/2026",
+                            "time": "22:54:51",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797385831160,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 50,
+                            "seconds": 31,
+                            "date": "15/12/2026",
+                            "time": "22:50:31",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797386091023,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -12536,8 +12601,7 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 2
+                "rubro": "carpinteria"
             },
             {
                 "id": "53",
@@ -13553,17 +13617,15 @@ const productsData = [
                 },
                 "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                         "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182564-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -13612,7 +13674,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1796990330998,
-                "last_modified": 1797262924460,
+                "last_modified": 1797385182828,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -13632,6 +13694,27 @@ const productsData = [
                         "source": "Importador ML"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1797385182828,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 39,
+                            "seconds": 42,
+                            "date": "15/12/2026",
+                            "time": "22:39:42",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
                         {
                             "timestamp": 1797262924460,
                             "day": 14,
@@ -13716,8 +13799,8 @@ const productsData = [
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1797262908659,
-                "lastPublicChangeType": "precio",
+                "lastPublicChangeAt": 1797385182828,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "bazar-cocina",
                 "categories": [
                     "carpinteria-todos",
@@ -13725,7 +13808,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 8
             },
             {
                 "id": "1796990408982",
@@ -14197,7 +14282,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990609673,
-                "last_modified": 1797262985569,
+                "last_modified": 1797385400918,
                 "audit": {
                     "created": {
                         "timestamp": 1796990609673,
@@ -14217,6 +14302,27 @@ const productsData = [
                         "source": "Importador ML"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1797385400918,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 43,
+                            "seconds": 20,
+                            "date": "15/12/2026",
+                            "time": "22:43:20",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Publicado / Visible",
+                                "Categorías"
+                            ]
+                        },
                         {
                             "timestamp": 1797262985569,
                             "day": 14,
@@ -14250,8 +14356,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "visible": true,
-                "rubro": "carpinteria"
+                "visible": false,
+                "rubro": "carpinteria",
+                "views": 7
             },
             {
                 "id": "1797007367935",
@@ -14505,6 +14612,466 @@ const productsData = [
                 "categories": [
                     "carpinteria-todos",
                     "bazar-cocina"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 8
+            },
+            {
+                "id": "J8",
+                "shortId": "2V",
+                "title": "Cajon GYM",
+                "description": "",
+                "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1791374134259,
+                "last_modified": 1797385472492,
+                "audit": {
+                    "created": {
+                        "timestamp": 1791374134259,
+                        "day": 7,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 55,
+                        "seconds": 34,
+                        "date": "07/10/2026",
+                        "time": "08:55:34",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385472492,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 44,
+                            "seconds": 32,
+                            "date": "15/12/2026",
+                            "time": "22:44:32",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Publicado / Visible",
+                                "Categorías"
+                            ]
+                        }
+                    ]
+                },
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
+                "history": [],
+                "visible": false,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1792887338332",
+                "shortId": "6G",
+                "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
+                "description": "Publicación importada desde Mercado Libre (MLA2180486792).",
+                "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "borrador",
+                    "mercado libre",
+                    "mla2180486792",
+                    "step",
+                    "funcional",
+                    "plataforma",
+                    "fitness",
+                    "cajón",
+                    "escalón"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1792887338332,
+                "last_modified": 1797385502294,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338332,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385502294,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 45,
+                            "seconds": 2,
+                            "date": "15/12/2026",
+                            "time": "22:45:02",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797385502294,
+                "lastPublicChangeType": "fotos",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
+                "history": [
+                    {
+                        "type": "import_ml",
+                        "timestamp": 1792887338332,
+                        "details": "Importado como borrador desde Mercado Libre (MLA2180486792)"
+                    }
+                ],
+                "visible": true,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "1792887338329",
+                "shortId": "6F",
+                "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
+                "description": "Publicación importada desde Mercado Libre (MLA1375418215).",
+                "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "borrador",
+                    "mercado libre",
+                    "mla1375418215",
+                    "step",
+                    "madera",
+                    "tarima",
+                    "50x50",
+                    "plataforma",
+                    "fitness"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1792887338329,
+                "last_modified": 1797385657083,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338329,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385657083,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 47,
+                            "seconds": 37,
+                            "date": "15/12/2026",
+                            "time": "22:47:37",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797385657083,
+                "lastPublicChangeType": "fotos",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
+                "history": [
+                    {
+                        "type": "import_ml",
+                        "timestamp": 1792887338329,
+                        "details": "Importado como borrador desde Mercado Libre (MLA1375418215)"
+                    }
+                ],
+                "visible": true,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
                 ],
                 "history": [],
                 "visible": true,
@@ -20556,7 +21123,7 @@ const productsData = [
                 "primaryCatId": "Steps",
                 "history": [],
                 "visible": true,
-                "views": 87,
+                "views": 99,
                 "rubro": "carpinteria"
             },
             {
@@ -21313,33 +21880,20 @@ const productsData = [
             },
             {
                 "id": "1792887338329",
+                "shortId": "6F",
                 "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
                 "description": "Publicación importada desde Mercado Libre (MLA1375418215).",
-                "video": "",
-                "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "name": "Estándar",
-                        "images": [
-                            "img/borrador/portada-imagen.webp"
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp"
                         ],
-                        "medidas_variants": [
-                            {
-                                "name": "Medida Única",
-                                "price": 55000,
-                                "stock": 964,
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1375418215",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1375418215"
-                                    ]
-                                },
-                                "weight": 3,
-                                "showPrice": true,
-                                "cost_price": 0,
-                                "hidden": false
-                            }
-                        ]
+                        "medidas_variants": [],
+                        "hidden": false
                     }
                 ],
                 "tags": [
@@ -21353,9 +21907,76 @@ const productsData = [
                     "plataforma",
                     "fitness"
                 ],
-                "last_modified": 1796697430857,
-                "optional_variant": null,
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1792887338329,
+                "last_modified": 1797385657083,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338329,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385657083,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 47,
+                            "seconds": 37,
+                            "date": "15/12/2026",
+                            "time": "22:47:37",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797385657083,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -21363,56 +21984,25 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA1375418215)"
                     }
                 ],
-                "views": 3,
-                "paymentConfig": {
-                    "mode": "store",
-                    "showBuyButton": true,
-                    "showCartButton": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "mode": "both"
-                },
-                "stock": 964,
-                "categories": [
-                    "carpinteria-todos",
-                    "Steps"
-                ],
-                "rubro": "carpinteria",
-                "subcategoria": "fitness",
                 "visible": true,
-                "shortId": "6F"
+                "rubro": "carpinteria"
             },
             {
                 "id": "1792887338332",
+                "shortId": "6G",
                 "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
                 "description": "Publicación importada desde Mercado Libre (MLA2180486792).",
-                "video": "",
-                "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
+                "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
                 "acabados_groups": [
                     {
-                        "name": "Estándar",
-                        "images": [
-                            "img/borrador/portada-imagen.webp"
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp"
                         ],
-                        "medidas_variants": [
-                            {
-                                "name": "Medida Única",
-                                "price": 30000,
-                                "stock": 987,
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2180486792",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2180486792"
-                                    ]
-                                },
-                                "weight": 3,
-                                "showPrice": true,
-                                "cost_price": 0,
-                                "hidden": false
-                            }
-                        ]
+                        "medidas_variants": [],
+                        "hidden": false
                     }
                 ],
                 "tags": [
@@ -21426,9 +22016,76 @@ const productsData = [
                     "cajón",
                     "escalón"
                 ],
-                "last_modified": 1796697430858,
-                "optional_variant": null,
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1792887338332,
+                "last_modified": 1797385502294,
+                "audit": {
+                    "created": {
+                        "timestamp": 1792887338332,
+                        "day": 24,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 15,
+                        "seconds": 38,
+                        "date": "24/10/2026",
+                        "time": "21:15:38",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385502294,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 45,
+                            "seconds": 2,
+                            "date": "15/12/2026",
+                            "time": "22:45:02",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Medios de pago"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797385502294,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
                 "history": [
                     {
                         "type": "import_ml",
@@ -21436,26 +22093,8 @@ const productsData = [
                         "details": "Importado como borrador desde Mercado Libre (MLA2180486792)"
                     }
                 ],
-                "views": 5,
-                "paymentConfig": {
-                    "mode": "store",
-                    "showBuyButton": true,
-                    "showCartButton": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "mode": "both"
-                },
-                "stock": 987,
-                "categories": [
-                    "carpinteria-todos",
-                    "Steps"
-                ],
-                "rubro": "carpinteria",
-                "subcategoria": "fitness",
                 "visible": true,
-                "shortId": "6G"
+                "rubro": "carpinteria"
             },
             {
                 "id": "J8",
@@ -21492,12 +22131,211 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1795719905445,
+                "createdAt": 1791374134259,
+                "last_modified": 1797385472492,
+                "audit": {
+                    "created": {
+                        "timestamp": 1791374134259,
+                        "day": 7,
+                        "month": 10,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 55,
+                        "seconds": 34,
+                        "date": "07/10/2026",
+                        "time": "08:55:34",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797385472492,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 44,
+                            "seconds": 32,
+                            "date": "15/12/2026",
+                            "time": "22:44:32",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Publicado / Visible",
+                                "Categorías"
+                            ]
+                        }
+                    ]
+                },
                 "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps"
+                ],
+                "history": [],
+                "visible": false,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
+                ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 7
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -22822,17 +23660,15 @@ const productsData = [
                 },
                 "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                         "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182564-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -22881,7 +23717,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1796990330998,
-                "last_modified": 1797262924460,
+                "last_modified": 1797385182828,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -22901,6 +23737,27 @@ const productsData = [
                         "source": "Importador ML"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1797385182828,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 39,
+                            "seconds": 42,
+                            "date": "15/12/2026",
+                            "time": "22:39:42",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
                         {
                             "timestamp": 1797262924460,
                             "day": 14,
@@ -22985,8 +23842,8 @@ const productsData = [
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1797262908659,
-                "lastPublicChangeType": "precio",
+                "lastPublicChangeAt": 1797385182828,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "bazar-cocina",
                 "categories": [
                     "carpinteria-todos",
@@ -22994,7 +23851,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 8
             }
         ]
     },
@@ -23472,6 +24331,159 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "views": 9,
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
+                ],
+                "history": [],
+                "visible": true,
                 "rubro": "carpinteria"
             }
         ]
@@ -27480,6 +28492,159 @@ const productsData = [
                 "rubro": "carpinteria",
                 "shortId": "71",
                 "views": 0
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -27899,6 +29064,159 @@ const productsData = [
                         "MLA4005819732"
                     ]
                 }
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -29734,16 +31052,16 @@ const productsData = [
                 "shortId": "63",
                 "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
                 "description": "SILLA PLAYERA INFANTIL DE MADERA \n\nDisfrutá del verano con esta práctica y cómoda silla playera infantil. Ideal para que los más chicos disfruten del patio, jardín, playa o pileta.\n\nFabricada con estructura de madera y asiento y respaldo de tela resistente. Su diseño plegable permite guardarla y transportarla fácilmente.\n\nMEDIDAS:\n\nAlto total: 70 cm.\n\nAncho del respaldo: 35 cm.\n\nAncho del asiento: 30 cm.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y pueden presentar pequeñas diferencias respecto del producto real.\n\nLos colores pueden variar levemente según la pantalla desde donde se visualicen.\n\n¡Gracias por elegirnos!",
-                "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+                "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+                        "cover_image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
                         "images_list": [
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_936400-MLA121314278247_112026-F.webp",
-                            "https://http2.mlstatic.com/D_NQ_NP_2X_888803-MLA121313952887_112026-F.webp"
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090665-edit_1797386082903webp.webp",
+                            "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797386090840-edit_1797386089311webp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -29774,8 +31092,7 @@ const productsData = [
                                         "discountPercent": 10,
                                         "shippingDiscountPercent": 0
                                     }
-                                ],
-                                "weight": 3
+                                ]
                             }
                         ],
                         "hidden": false
@@ -29808,7 +31125,72 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796386281895,
-                "last_modified": 1796697430858,
+                "last_modified": 1797386091023,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796386281895,
+                        "day": 4,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 9,
+                        "minutes": 11,
+                        "seconds": 21,
+                        "date": "04/12/2026",
+                        "time": "09:11:21",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797386091023,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 54,
+                            "seconds": 51,
+                            "date": "15/12/2026",
+                            "time": "22:54:51",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797385831160,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 50,
+                            "seconds": 31,
+                            "date": "15/12/2026",
+                            "time": "22:50:31",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797386091023,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Juguetes",
                 "categories": [
                     "carpinteria-todos",
@@ -29816,8 +31198,160 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria",
-                "views": 2
+                "rubro": "carpinteria"
+            },
+            {
+                "id": "3A",
+                "shortId": "79",
+                "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+                "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+                "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+                            "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "120 x 80 x 20",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 120500,
+                                "cost_price": "",
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "volumeDiscounts": [
+                                    {
+                                        "minQty": 3,
+                                        "discountPercent": 15,
+                                        "shippingDiscountPercent": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "rampa de madera",
+                    "rampa salvadesnivel",
+                    "rampa silla de ruedas",
+                    "rampa accesibilidad",
+                    "rampa para escalon",
+                    "rampa reforzada",
+                    "rampa de acceso",
+                    "rampa portatil",
+                    "rampa para local comercial",
+                    "rampa para entrada",
+                    "rampa para carros",
+                    "rampa para zorra",
+                    "rampa para moto",
+                    "rampa para cochecito",
+                    "rampa para andador",
+                    "rampa de pino",
+                    "rampa a medida",
+                    "rampa niveladora",
+                    "rampa umbral",
+                    "rampa madera maciza"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 3,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1797387477988,
+                "last_modified": 1797387712342,
+                "audit": {
+                    "created": {
+                        "timestamp": 1797387477988,
+                        "day": 15,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 23,
+                        "minutes": 17,
+                        "seconds": 57,
+                        "date": "15/12/2026",
+                        "time": "23:17:57",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Editor de Producto"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797387712342,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 23,
+                            "minutes": 21,
+                            "seconds": 52,
+                            "date": "15/12/2026",
+                            "time": "23:21:52",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes",
+                                "Envío",
+                                "Descuentos por cantidad",
+                                "Etiquetas"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797387712342,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "Steps",
+                "categories": [
+                    "carpinteria-todos",
+                    "Steps",
+                    "cortes-madera",
+                    "camas-madera-pino",
+                    "muebles",
+                    "Juguetes"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             }
         ]
     },
@@ -33771,7 +35305,8 @@ const productsData = [
                 ],
                 "history": [],
                 "visible": true,
-                "rubro": "carpinteria"
+                "rubro": "carpinteria",
+                "views": 8
             },
             {
                 "id": "4A",
@@ -34973,17 +36508,15 @@ const productsData = [
                 },
                 "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
                 "description": "",
-                "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                 "acabados_groups": [
                     {
                         "acabado_name": "Estándar",
                         "description": "",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
                         "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
+                            "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182564-imagenwebp.webp"
                         ],
                         "medidas_variants": [
                             {
@@ -35032,7 +36565,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1796990330998,
-                "last_modified": 1797262924460,
+                "last_modified": 1797385182828,
                 "audit": {
                     "created": {
                         "timestamp": 1796990330998,
@@ -35052,6 +36585,27 @@ const productsData = [
                         "source": "Importador ML"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1797385182828,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 39,
+                            "seconds": 42,
+                            "date": "15/12/2026",
+                            "time": "22:39:42",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Fotos / Imágenes"
+                            ]
+                        },
                         {
                             "timestamp": 1797262924460,
                             "day": 14,
@@ -35136,8 +36690,8 @@ const productsData = [
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1797262908659,
-                "lastPublicChangeType": "precio",
+                "lastPublicChangeAt": 1797385182828,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "bazar-cocina",
                 "categories": [
                     "carpinteria-todos",
@@ -35145,7 +36699,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "visible": true
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 8
             },
             {
                 "id": "1796990408982",
@@ -35617,7 +37173,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1796990609673,
-                "last_modified": 1797262985569,
+                "last_modified": 1797385400918,
                 "audit": {
                     "created": {
                         "timestamp": 1796990609673,
@@ -35637,6 +37193,27 @@ const productsData = [
                         "source": "Importador ML"
                     },
                     "modifications": [
+                        {
+                            "timestamp": 1797385400918,
+                            "day": 15,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 22,
+                            "minutes": 43,
+                            "seconds": 20,
+                            "date": "15/12/2026",
+                            "time": "22:43:20",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Publicado / Visible",
+                                "Categorías"
+                            ]
+                        },
                         {
                             "timestamp": 1797262985569,
                             "day": 14,
@@ -35670,8 +37247,9 @@ const productsData = [
                     "bazar-cocina"
                 ],
                 "history": [],
-                "visible": true,
-                "rubro": "carpinteria"
+                "visible": false,
+                "rubro": "carpinteria",
+                "views": 7
             }
         ]
     },

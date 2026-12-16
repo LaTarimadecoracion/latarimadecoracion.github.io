@@ -1,5 +1,193 @@
 [
   {
+    "id": "log_1797387712342_mf8u",
+    "timestamp": 1797387712342,
+    "date": "15/12/2026",
+    "time": "23:21:52",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Fotos / Imágenes",
+      "Envío",
+      "Descuentos por cantidad",
+      "Etiquetas"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797387478011_9pkk",
+    "timestamp": 1797387478011,
+    "date": "15/12/2026",
+    "time": "23:17:58",
+    "module": "Diseño & Sitio",
+    "action": "Configuración general / diseño guardada",
+    "target": "Sitio Web",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797387477988_4ht7",
+    "timestamp": 1797387477988,
+    "date": "15/12/2026",
+    "time": "23:17:57",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+    "details": [
+      "Editor de Producto"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797386091023_79ir",
+    "timestamp": 1797386091023,
+    "date": "15/12/2026",
+    "time": "22:54:51",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385831160_bh10",
+    "timestamp": 1797385831160,
+    "date": "15/12/2026",
+    "time": "22:50:31",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385657083_uxuq",
+    "timestamp": 1797385657083,
+    "date": "15/12/2026",
+    "time": "22:47:37",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Fotos / Imágenes",
+      "Envío",
+      "Medios de pago"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385502294_ithr",
+    "timestamp": 1797385502294,
+    "date": "15/12/2026",
+    "time": "22:45:02",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Fotos / Imágenes",
+      "Envío",
+      "Medios de pago"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385472492_u7zj",
+    "timestamp": 1797385472492,
+    "date": "15/12/2026",
+    "time": "22:44:32",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Cajon GYM",
+    "details": [
+      "Publicado / Visible",
+      "Categorías"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385400918_vsn5",
+    "timestamp": 1797385400918,
+    "date": "15/12/2026",
+    "time": "22:43:20",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Publicado / Visible",
+      "Categorías"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797385182828_wuiz",
+    "timestamp": 1797385182828,
+    "date": "15/12/2026",
+    "time": "22:39:42",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
+    "details": [
+      "Categorías",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1797299408390_qe67",
     "timestamp": 1797299408390,
     "date": "14/12/2026",

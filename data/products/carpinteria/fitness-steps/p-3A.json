@@ -1,0 +1,153 @@
+{
+  "id": "3A",
+  "shortId": "79",
+  "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+  "description": "RAMPA DE MADERA REFORZADA SALVADESNIVEL – HOGAR, COMERCIO Y ACCESIBILIDAD\n\nSoluciona de forma práctica, firme y segura cualquier escalón o desnivel en tu casa, local comercial, consorcio o depósito. Ideal para sillas de ruedas, andadores, cochecitos de bebé, changuitos, carros de carga y motos.\n\nCARACTERÍSTICAS PRINCIPALES:\n\nEstructura súper resistente: Fabricada con tapa y costillas en fenólico de pino de alta resistencia y refuerzos internos transversales en madera maciza. Diseñada para soportar peso real sin pandear ni deformarse.\n\nPatas regulables antideslizantes: Cuenta con 4 topes de goma roscados en la base trasera que permiten nivelar la rampa ante pisos desparejos y evitan que se deslice al subir o bajar.\n\nLista para usar: No requiere obras ni albañilería. La apoyás contra el escalón y ya funciona.\n\nPortátil y práctica: Fácil de mover y guardar cuando no está en uso.\n\nMEDIDAS DE ESTE MODELO:\n\nAncho: 120 cm\n\nLargo (profundidad): 80 cm\n\nAltura (desnivel que salva): 20 cm\n\n(¿Necesitas otra altura o ancho para tu escalón? Consúltanos y la fabricamos a medida).\n\nUSOS RECOMENDADOS:\n\nEntradas de comercios y locales a la calle.\n\nAccesos domiciliarios para adultos mayores o personas con movilidad reducida.\n\nDepósitos, talleres y carga/descarga con carros o zorras.\n\nENVÍOS Y RETIROS:\n\nEnvíos a todo el país a través de Mercado Envíos / Correo Argentino.\n\nRetiro en persona por Hurlingham, Zona Oeste (Buenos Aires).",
+  "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+  "acabados_groups": [
+    {
+      "acabado_name": "",
+      "description": "",
+      "cover_image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+      "images_list": [
+        "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+        "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477712-imagenwebp.webp",
+        "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387712042-imagenwebp.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "120 x 80 x 20",
+          "link": "",
+          "default": false,
+          "hidden": false,
+          "linkLabel": "",
+          "iconType": "local_shipping",
+          "highlight": false,
+          "price": 120500,
+          "cost_price": "",
+          "legend": "",
+          "showPrice": true,
+          "logisticaEnabled": true,
+          "material": "",
+          "espesor": "",
+          "armado": "",
+          "extra": "",
+          "volumeDiscounts": [
+            {
+              "minQty": 3,
+              "discountPercent": 15,
+              "shippingDiscountPercent": 0
+            }
+          ]
+        }
+      ],
+      "hidden": false
+    }
+  ],
+  "tags": [
+    "rampa de madera",
+    "rampa salvadesnivel",
+    "rampa silla de ruedas",
+    "rampa accesibilidad",
+    "rampa para escalon",
+    "rampa reforzada",
+    "rampa de acceso",
+    "rampa portatil",
+    "rampa para local comercial",
+    "rampa para entrada",
+    "rampa para carros",
+    "rampa para zorra",
+    "rampa para moto",
+    "rampa para cochecito",
+    "rampa para andador",
+    "rampa de pino",
+    "rampa a medida",
+    "rampa niveladora",
+    "rampa umbral",
+    "rampa madera maciza"
+  ],
+  "shippingConfig": {
+    "logisticaEnabled": false,
+    "logisticaCost": 0,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [
+    {
+      "minUnits": 3,
+      "discountPercent": 15,
+      "shippingDiscountPercent": 0
+    }
+  ],
+  "createdAt": 1797387477988,
+  "last_modified": 1797387712342,
+  "audit": {
+    "created": {
+      "timestamp": 1797387477988,
+      "day": 15,
+      "month": 12,
+      "year": 2026,
+      "hours": 23,
+      "minutes": 17,
+      "seconds": 57,
+      "date": "15/12/2026",
+      "time": "23:17:57",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Editor de Producto"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797387712342,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 23,
+        "minutes": 21,
+        "seconds": 52,
+        "date": "15/12/2026",
+        "time": "23:21:52",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Fotos / Imágenes",
+          "Envío",
+          "Descuentos por cantidad",
+          "Etiquetas"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1797387712342,
+  "lastPublicChangeType": "oferta",
+  "primaryCatId": "Steps",
+  "categories": [
+    "carpinteria-todos",
+    "Steps",
+    "cortes-madera",
+    "camas-madera-pino",
+    "muebles",
+    "Juguetes"
+  ],
+  "history": [],
+  "visible": true,
+  "rubro": "carpinteria"
+}

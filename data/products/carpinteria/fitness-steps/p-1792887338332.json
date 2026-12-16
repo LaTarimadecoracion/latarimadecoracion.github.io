@@ -1,32 +1,19 @@
 {
   "id": "1792887338332",
+  "shortId": "6G",
   "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
   "description": "Publicación importada desde Mercado Libre (MLA2180486792).",
-  "video": "",
-  "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
+  "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
   "acabados_groups": [
     {
-      "name": "Estándar",
-      "images": [
-        "img/borrador/portada-imagen.webp"
+      "acabado_name": "",
+      "description": "",
+      "cover_image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+      "images_list": [
+        "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp"
       ],
-      "medidas_variants": [
-        {
-          "name": "Medida Única",
-          "price": 30000,
-          "stock": 987,
-          "link": "https://articulo.mercadolibre.com.ar/MLA-2180486792",
-          "external_ids": {
-            "ml": [
-              "MLA2180486792"
-            ]
-          },
-          "weight": 3,
-          "showPrice": true,
-          "cost_price": 0,
-          "hidden": false
-        }
-      ]
+      "medidas_variants": [],
+      "hidden": false
     }
   ],
   "tags": [
@@ -40,9 +27,76 @@
     "cajón",
     "escalón"
   ],
-  "last_modified": 1796697430858,
-  "optional_variant": null,
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [],
+  "createdAt": 1792887338332,
+  "last_modified": 1797385502294,
+  "audit": {
+    "created": {
+      "timestamp": 1792887338332,
+      "day": 24,
+      "month": 10,
+      "year": 2026,
+      "hours": 21,
+      "minutes": 15,
+      "seconds": 38,
+      "date": "24/10/2026",
+      "time": "21:15:38",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797385502294,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 45,
+        "seconds": 2,
+        "date": "15/12/2026",
+        "time": "22:45:02",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Fotos / Imágenes",
+          "Envío",
+          "Medios de pago"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1797385502294,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Steps",
+  "categories": [
+    "carpinteria-todos",
+    "Steps"
+  ],
   "history": [
     {
       "type": "import_ml",
@@ -50,23 +104,6 @@
       "details": "Importado como borrador desde Mercado Libre (MLA2180486792)"
     }
   ],
-  "views": 5,
-  "paymentConfig": {
-    "mode": "store",
-    "showBuyButton": true,
-    "showCartButton": true,
-    "linkEnabled": true,
-    "creditEnabled": true
-  },
-  "shippingConfig": {
-    "mode": "both"
-  },
-  "stock": 987,
-  "categories": [
-    "Steps"
-  ],
-  "rubro": "carpinteria",
-  "subcategoria": "fitness",
   "visible": true,
-  "shortId": "6G"
+  "rubro": "carpinteria"
 }

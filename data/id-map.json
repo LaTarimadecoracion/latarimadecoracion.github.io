@@ -7,7 +7,7 @@
     "ml2",
     "other"
   ],
-  "updatedAt": 1797262985786,
+  "updatedAt": 1797387712527,
   "platforms": [
     {
       "key": "ml",
@@ -35,12 +35,12 @@
     }
   ],
   "stats": {
-    "totalProducts": 142,
-    "totalVariants": 313,
-    "variantsWithMl": 205,
+    "totalProducts": 143,
+    "totalVariants": 312,
+    "variantsWithMl": 203,
     "variantsWithTn": 0,
     "variantsWithOther": 0,
-    "uniqueExternalKeys": 272
+    "uniqueExternalKeys": 270
   },
   "byWebId": {
     "21": {
@@ -2987,7 +2987,7 @@
       "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
       "category": "bazar-cocina",
       "rubro": "carpinteria",
-      "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+      "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
       "visible": true,
       "external_ids": {
         "ml": [
@@ -3108,7 +3108,7 @@
       "category": "bazar-cocina",
       "rubro": "carpinteria",
       "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
-      "visible": true,
+      "visible": false,
       "external_ids": {
         "ml": [
           "MLA2107005005"
@@ -4316,50 +4316,40 @@
       "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
       "category": "Steps",
       "rubro": "carpinteria",
-      "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
+      "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
       "visible": true,
       "external_ids": {},
-      "variants": [
-        {
-          "variantKey": "1792887338329::estandar::estandar",
-          "gIdx": 0,
-          "vIdx": 0,
-          "acabado": "Estándar",
-          "medida": "Estándar",
-          "price": 55000,
-          "hidden": false,
-          "link": "https://articulo.mercadolibre.com.ar/MLA-1375418215",
-          "external_ids": {
-            "ml": [
-              "MLA1375418215"
-            ]
-          }
-        }
-      ]
+      "variants": []
     },
     "1792887338332": {
       "webId": "1792887338332",
       "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
       "category": "Steps",
       "rubro": "carpinteria",
-      "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
+      "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
+      "visible": true,
+      "external_ids": {},
+      "variants": []
+    },
+    "3A": {
+      "webId": "3A",
+      "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+      "category": "Steps",
+      "rubro": "carpinteria",
+      "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
       "visible": true,
       "external_ids": {},
       "variants": [
         {
-          "variantKey": "1792887338332::estandar::estandar",
+          "variantKey": "3A::estandar::120-x-80-x-20",
           "gIdx": 0,
           "vIdx": 0,
           "acabado": "Estándar",
-          "medida": "Estándar",
-          "price": 30000,
+          "medida": "120 x 80 x 20",
+          "price": 120500,
           "hidden": false,
-          "link": "https://articulo.mercadolibre.com.ar/MLA-2180486792",
-          "external_ids": {
-            "ml": [
-              "MLA2180486792"
-            ]
-          }
+          "link": "",
+          "external_ids": {}
         }
       ]
     },
@@ -4636,7 +4626,7 @@
       "category": "Steps",
       "rubro": "carpinteria",
       "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
-      "visible": true,
+      "visible": false,
       "external_ids": {},
       "variants": []
     },
@@ -6102,7 +6092,7 @@
       "title": "Silla Reposera Playera De Madera Para Niños Con 3 Posiciones Rosa",
       "category": "Juguetes",
       "rubro": "carpinteria",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+      "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
       "visible": true,
       "external_ids": {},
       "variants": [
@@ -9229,32 +9219,6 @@
         "acabado": "Casita X3",
         "medida": "X 3 Un",
         "variantKey": "7D::casita-x3::x-3-un",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
-    "ml:MLA1375418215": [
-      {
-        "webId": "1792887338329",
-        "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
-        "category": "Steps",
-        "acabado": "Estándar",
-        "medida": "Estándar",
-        "variantKey": "1792887338329::estandar::estandar",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
-    "ml:MLA2180486792": [
-      {
-        "webId": "1792887338332",
-        "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
-        "category": "Steps",
-        "acabado": "Estándar",
-        "medida": "Estándar",
-        "variantKey": "1792887338332::estandar::estandar",
         "gIdx": 0,
         "vIdx": 0,
         "scope": "variant"
@@ -14206,34 +14170,6 @@
         "acabado": "Casita X3",
         "medida": "X 3 Un",
         "variantKey": "7D::casita-x3::x-3-un",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
-    "MLA1375418215": [
-      {
-        "platform": "ml",
-        "webId": "1792887338329",
-        "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
-        "category": "Steps",
-        "acabado": "Estándar",
-        "medida": "Estándar",
-        "variantKey": "1792887338329::estandar::estandar",
-        "gIdx": 0,
-        "vIdx": 0,
-        "scope": "variant"
-      }
-    ],
-    "MLA2180486792": [
-      {
-        "platform": "ml",
-        "webId": "1792887338332",
-        "title": "Step Funcional - Gym Plataforma Fitness Cajón - Escalón",
-        "category": "Steps",
-        "acabado": "Estándar",
-        "medida": "Estándar",
-        "variantKey": "1792887338332::estandar::estandar",
         "gIdx": 0,
         "vIdx": 0,
         "scope": "variant"

@@ -1789,38 +1789,73 @@
                 readyDate = order.completedDate ? new Date(order.completedDate) : new Date();
             }
 
-            // Función de detección de días no hábiles (fines de semana + feriados nacionales de Argentina)
+            // Función de detección de días no hábiles (lee el calendario configurable desde ordersConfig.calendar)
+            const calCfg = (typeof ordersConfig !== 'undefined' && ordersConfig && ordersConfig.calendar) ? ordersConfig.calendar : {};
+            const calWorkingDays = (Array.isArray(calCfg.workingDays) && calCfg.workingDays.length > 0)
+                ? calCfg.workingDays.map(Number)
+                : [1, 2, 3, 4, 5];
+            const calHolidays = Array.isArray(calCfg.holidays) ? calCfg.holidays : null;
+
             function getNonWorkingInfo(d) {
-                if (d.getDay() === 0 || d.getDay() === 6) {
-                    return { isNonWorking: true, isHoliday: false, reason: 'Fines de semana el taller permanece cerrado 🌲' };
-                }
+                const y = d.getFullYear();
                 const m = d.getMonth() + 1;
                 const day = d.getDate();
-                const fixedHolidays = {
-                    '1-1':   'Año Nuevo 🎆',
-                    '2-16':  'Carnaval (Lunes) 🎭',
-                    '2-17':  'Carnaval (Martes) 🎭',
-                    '3-23':  'Feriado Turístico (Puente) 🌴',
-                    '3-24':  'Día de la Memoria 🇦🇷',
-                    '4-2':   'Día del Veterano y Caídos en Malvinas 🇦🇷',
-                    '4-3':   'Viernes Santo ⛪',
-                    '5-1':   'Día del Trabajador 🛠️',
-                    '5-25':  'Día de la Revolución de Mayo 🇦🇷',
-                    '6-17':  'Gral. Martín Miguel de Güemes 🇦🇷',
-                    '6-20':  'Día de la Bandera 🇦🇷',
-                    '7-9':   'Día de la Independencia 🇦🇷',
-                    '7-10':  'Feriado Turístico (Puente) 🌴',
-                    '8-17':  'Paso a la Inmortalidad del Gral. San Martín 🇦🇷',
-                    '10-12': 'Día del Respeto a la Diversidad Cultural 🇦🇷',
-                    '11-20': 'Día de la Soberanía Nacional 🇦🇷',
-                    '12-7':  'Feriado Turístico (Puente) 🌴',
-                    '12-8':  'Día de la Inmaculada Concepción 🇦🇷',
-                    '12-25': 'Navidad 🎅'
-                };
-                const key = `${m}-${day}`;
-                if (fixedHolidays[key]) {
-                    return { isNonWorking: true, isHoliday: true, name: fixedHolidays[key], reason: `Feriado Nacional (${fixedHolidays[key]}) — Taller cerrado 🇦🇷` };
+                const mm = String(m).padStart(2, '0');
+                const dd = String(day).padStart(2, '0');
+                const iso = `${y}-${mm}-${dd}`;
+                const mmdd = `${mm}-${dd}`;
+
+                // 1. Verificar feriados / días cerrados configurados en Admin
+                if (calHolidays) {
+                    const matched = calHolidays.find(h => {
+                        if (!h || !h.date) return false;
+                        const hDate = String(h.date).trim();
+                        if (hDate === iso) return true;
+                        if (h.recurring && hDate.length >= 10 && hDate.slice(5, 10) === mmdd) return true;
+                        return false;
+                    });
+                    if (matched) {
+                        const hName = matched.name || 'Día no laborable';
+                        return { isNonWorking: true, isHoliday: true, name: hName, reason: `${hName} — Taller cerrado 🇦🇷` };
+                    }
+                } else {
+                    const fixedHolidays = {
+                        '1-1':   'Año Nuevo 🎆',
+                        '2-16':  'Carnaval (Lunes) 🎭',
+                        '2-17':  'Carnaval (Martes) 🎭',
+                        '3-23':  'Feriado Turístico (Puente) 🌴',
+                        '3-24':  'Día de la Memoria 🇦🇷',
+                        '4-2':   'Día del Veterano y Caídos en Malvinas 🇦🇷',
+                        '4-3':   'Viernes Santo ⛪',
+                        '5-1':   'Día del Trabajador 🛠️',
+                        '5-25':  'Día de la Revolución de Mayo 🇦🇷',
+                        '6-17':  'Gral. Martín Miguel de Güemes 🇦🇷',
+                        '6-20':  'Día de la Bandera 🇦🇷',
+                        '7-9':   'Día de la Independencia 🇦🇷',
+                        '7-10':  'Feriado Turístico (Puente) 🌴',
+                        '8-17':  'Paso a la Inmortalidad del Gral. San Martín 🇦🇷',
+                        '10-12': 'Día del Respeto a la Diversidad Cultural 🇦🇷',
+                        '11-20': 'Día de la Soberanía Nacional 🇦🇷',
+                        '12-7':  'Feriado Turístico (Puente) 🌴',
+                        '12-8':  'Día de la Inmaculada Concepción 🇦🇷',
+                        '12-25': 'Navidad 🎅'
+                    };
+                    const key = `${m}-${day}`;
+                    if (fixedHolidays[key]) {
+                        return { isNonWorking: true, isHoliday: true, name: fixedHolidays[key], reason: `Feriado Nacional (${fixedHolidays[key]}) — Taller cerrado 🇦🇷` };
+                    }
                 }
+
+                // 2. Verificar días no laborables de la semana según configuración
+                if (!calWorkingDays.includes(d.getDay())) {
+                    const isSatSun = d.getDay() === 0 || d.getDay() === 6;
+                    return {
+                        isNonWorking: true,
+                        isHoliday: false,
+                        reason: isSatSun ? 'Fines de semana el taller permanece cerrado 🌲' : 'Día no laborable — El taller permanece cerrado 🌲'
+                    };
+                }
+
                 return { isNonWorking: false, isHoliday: false, reason: '' };
             }
 

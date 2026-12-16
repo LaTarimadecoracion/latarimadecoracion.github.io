@@ -33,13 +33,14 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1795719905445,
+  "createdAt": 1791374134259,
+  "last_modified": 1797385472492,
   "primaryCatId": "Steps",
-  "history": [],
-  "visible": true,
-  "rubro": "carpinteria",
-  "views": 7,
   "categories": [
+    "carpinteria-todos",
     "Steps"
-  ]
+  ],
+  "history": [],
+  "visible": false,
+  "rubro": "carpinteria"
 }

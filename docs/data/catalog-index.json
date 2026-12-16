@@ -4377,10 +4377,10 @@
     ],
     "subcategoria": "",
     "price": 47000,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_744719-MLA119592128844_112026-F.webp",
+    "image": "img/carpinteria/categorias/lnea-infantil/silla-reposera-playera-de-madera-para-nios-con-3-posiciones-rosa/1797385830887-imagenwebp.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797386091023,
     "file": "data/products/carpinteria/rincon-infantil/p-EH.json"
   },
   {
@@ -4597,10 +4597,10 @@
     ],
     "subcategoria": "",
     "price": 55000,
-    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+    "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1797262924460,
+    "last_modified": 1797385182828,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990330998.json"
   },
   {
@@ -4689,8 +4689,8 @@
     "price": 55000,
     "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante-77/1796990608750-1-imagen.webp",
     "tags": [],
-    "visible": true,
-    "last_modified": 1797262985569,
+    "visible": false,
+    "last_modified": 1797385400918,
     "file": "data/products/carpinteria/bazar-cocina/p-1796990609673.json"
   },
   {
@@ -4710,6 +4710,61 @@
     "visible": true,
     "last_modified": 1797007367935,
     "file": "data/products/carpinteria/barandas/p-1797007367935.json"
+  },
+  {
+    "id": "44",
+    "shortId": "6V",
+    "title": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
+    "rubro": "carpinteria",
+    "primaryCatId": "bazar-cocina",
+    "categories": [
+      "carpinteria-todos",
+      "bazar-cocina"
+    ],
+    "subcategoria": "",
+    "price": 18000,
+    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
+    "tags": [
+      "verdulero",
+      "verduras",
+      "organizar",
+      "mueble de cocina",
+      "cosina",
+      "frutas",
+      "frutero",
+      "candry",
+      "bar",
+      "verduleros",
+      "verdulero mesada",
+      "verdulero mini",
+      "verdulero madera",
+      "verdulero pino",
+      "cocina",
+      "cajones",
+      "organizador cocina",
+      "mueble cocina",
+      "panera",
+      "berdulero",
+      "berdulería",
+      "verdulero de pino",
+      "verdulero de madera",
+      "verdulería de cocina",
+      "cesta de verduras",
+      "cajonera de pino",
+      "carro de cocina",
+      "mueble para verduras",
+      "cajon verdulero",
+      "organizacion de alimentos",
+      "despensa de pino",
+      "verdulero rustico",
+      "verdulero con cajones",
+      "cesta de frutas",
+      "panera de madera",
+      "panera de pino"
+    ],
+    "visible": true,
+    "last_modified": 1797262945501,
+    "file": "data/products/carpinteria/bazar-cocina/p-44.json"
   },
   {
     "id": "24",
@@ -5077,11 +5132,12 @@
     "rubro": "carpinteria",
     "primaryCatId": "Steps",
     "categories": [
+      "carpinteria-todos",
       "Steps"
     ],
-    "subcategoria": "fitness",
-    "price": 55000,
-    "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5094,7 +5150,7 @@
       "fitness"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797385657083,
     "file": "data/products/carpinteria/fitness-steps/p-1792887338329.json"
   },
   {
@@ -5104,11 +5160,12 @@
     "rubro": "carpinteria",
     "primaryCatId": "Steps",
     "categories": [
+      "carpinteria-todos",
       "Steps"
     ],
-    "subcategoria": "fitness",
-    "price": 30000,
-    "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajon-escalon/portada-imagen.webp",
+    "subcategoria": "",
+    "price": 0,
+    "image": "img/carpinteria/categorias/fitness-steps/step-funcional-gym-plataforma-fitness-cajn-escaln/1797385502001-imagenwebp.webp",
     "tags": [
       "borrador",
       "mercado libre",
@@ -5121,7 +5178,7 @@
       "escalón"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797385502294,
     "file": "data/products/carpinteria/fitness-steps/p-1792887338332.json"
   },
   {
@@ -5131,14 +5188,15 @@
     "rubro": "carpinteria",
     "primaryCatId": "Steps",
     "categories": [
+      "carpinteria-todos",
       "Steps"
     ],
     "subcategoria": "",
     "price": 0,
     "image": "img/carpinteria/categorias/fitness-steps/cajon-gym/1791374134259-imagenwebp.webp",
     "tags": [],
-    "visible": true,
-    "last_modified": 1795719905445,
+    "visible": false,
+    "last_modified": 1797385472492,
     "file": "data/products/carpinteria/fitness-steps/p-J8.json"
   },
   {
@@ -5630,61 +5688,6 @@
     "file": "data/products/carpinteria/productos-algarrobo/p-1792887338352.json"
   },
   {
-    "id": "44",
-    "shortId": "6V",
-    "title": "Exhibidor Organizador Verdulero Frutero Pino 2 Estantes",
-    "rubro": "carpinteria",
-    "primaryCatId": "bazar-cocina",
-    "categories": [
-      "carpinteria-todos",
-      "bazar-cocina"
-    ],
-    "subcategoria": "",
-    "price": 18000,
-    "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-pino-2-estantes/1793887981518-edit_1793887970524webp.webp",
-    "tags": [
-      "verdulero",
-      "verduras",
-      "organizar",
-      "mueble de cocina",
-      "cosina",
-      "frutas",
-      "frutero",
-      "candry",
-      "bar",
-      "verduleros",
-      "verdulero mesada",
-      "verdulero mini",
-      "verdulero madera",
-      "verdulero pino",
-      "cocina",
-      "cajones",
-      "organizador cocina",
-      "mueble cocina",
-      "panera",
-      "berdulero",
-      "berdulería",
-      "verdulero de pino",
-      "verdulero de madera",
-      "verdulería de cocina",
-      "cesta de verduras",
-      "cajonera de pino",
-      "carro de cocina",
-      "mueble para verduras",
-      "cajon verdulero",
-      "organizacion de alimentos",
-      "despensa de pino",
-      "verdulero rustico",
-      "verdulero con cajones",
-      "cesta de frutas",
-      "panera de madera",
-      "panera de pino"
-    ],
-    "visible": true,
-    "last_modified": 1797262945501,
-    "file": "data/products/carpinteria/bazar-cocina/p-44.json"
-  },
-  {
     "id": "JC",
     "shortId": "6W",
     "title": "Porta Rollo De Cocina Con Base Madera",
@@ -5842,5 +5845,48 @@
     "visible": true,
     "last_modified": 1796697430858,
     "file": "data/products/herrajes/tornillos/p-N1.json"
+  },
+  {
+    "id": "3A",
+    "shortId": "79",
+    "title": "Rampa De Madera Reforzada Salva desnivel Silla De Ruedas Carro",
+    "rubro": "carpinteria",
+    "primaryCatId": "Steps",
+    "categories": [
+      "carpinteria-todos",
+      "Steps",
+      "cortes-madera",
+      "camas-madera-pino",
+      "muebles",
+      "Juguetes"
+    ],
+    "subcategoria": "",
+    "price": 120500,
+    "image": "img/carpinteria/categorias/fitness-steps/rampa-de-madera-reforzada-salva-desnivel-silla-de-ruedas-carro/1797387477440-imagenwebp.webp",
+    "tags": [
+      "rampa de madera",
+      "rampa salvadesnivel",
+      "rampa silla de ruedas",
+      "rampa accesibilidad",
+      "rampa para escalon",
+      "rampa reforzada",
+      "rampa de acceso",
+      "rampa portatil",
+      "rampa para local comercial",
+      "rampa para entrada",
+      "rampa para carros",
+      "rampa para zorra",
+      "rampa para moto",
+      "rampa para cochecito",
+      "rampa para andador",
+      "rampa de pino",
+      "rampa a medida",
+      "rampa niveladora",
+      "rampa umbral",
+      "rampa madera maciza"
+    ],
+    "visible": true,
+    "last_modified": 1797387712342,
+    "file": "data/products/carpinteria/fitness-steps/p-3A.json"
   }
 ]

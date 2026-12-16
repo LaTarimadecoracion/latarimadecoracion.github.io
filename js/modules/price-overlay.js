@@ -230,6 +230,8 @@
 
         if (hasGroups) {
             const singleGroup = product.acabados_groups.length === 1;
+            let defaultPriceFound = null;
+            let firstValidPrice = null;
             product.acabados_groups.forEach((g, gIdx) => {
                 if (!g) return;
                 const acabName = String(g.acabado_name || 'Único').trim();
@@ -238,12 +240,18 @@
                     const medName = String(v.medida || '').trim() || `var_${vIdx}`;
                     const pNum = (v.price !== undefined && v.price !== null && v.price !== '') ? Number(v.price) : 0;
                     const cNum = (v.cost_price !== undefined && v.cost_price !== null && v.cost_price !== '') ? Number(v.cost_price) : 0;
+                    const isDef = v.default === true;
                     const vEntry = {
                         price: isNaN(pNum) ? 0 : pNum,
                         cost_price: isNaN(cNum) ? 0 : cNum,
                         showPrice: v.showPrice !== false && !isNaN(pNum) && pNum > 0,
-                        hidden: Boolean(v.hidden)
+                        hidden: Boolean(v.hidden),
+                        isDefault: isDef
                     };
+                    if (!g.hidden && !v.hidden && vEntry.showPrice && vEntry.price > 0) {
+                        if (isDef && defaultPriceFound === null) defaultPriceFound = vEntry.price;
+                        if (firstValidPrice === null) firstValidPrice = vEntry.price;
+                    }
                     delta.variants[`${acabName}::${medName}`] = vEntry;
                     // Retrocompatibilidad para productos de un solo acabado
                     if (singleGroup || gIdx === 0) {
@@ -253,6 +261,10 @@
                     }
                 });
             });
+            const canonicalPrice = defaultPriceFound !== null ? defaultPriceFound : firstValidPrice;
+            if (canonicalPrice !== null) {
+                delta.price = canonicalPrice;
+            }
         }
 
         return delta;
@@ -362,11 +374,15 @@
             if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) continue;
             if (live.visible !== undefined) p.visible = Boolean(live.visible);
             if (live.variants && typeof live.variants === 'object' && Object.keys(live.variants).length > 0) {
-                const validPrices = Object.values(live.variants)
-                    .filter(v => v && v.showPrice !== false && !v.hidden && Number(v.price) > 0)
-                    .map(v => Number(v.price));
-                if (validPrices.length > 0) {
-                    p.price = Math.min(...validPrices);
+                const visibleEntries = Object.values(live.variants)
+                    .filter(v => v && v.showPrice !== false && !v.hidden && Number(v.price) > 0);
+                const defEntry = visibleEntries.find(v => v.isDefault === true);
+                if (defEntry) {
+                    p.price = Number(defEntry.price);
+                } else if (live.price !== undefined && Number(live.price) > 0 && live.showPrice !== false) {
+                    p.price = Number(live.price);
+                } else if (visibleEntries.length > 0) {
+                    p.price = Number(visibleEntries[0].price);
                 } else {
                     p.price = 0;
                 }
@@ -730,6 +746,233 @@
         }, false);
     }
 
+    /**
+     * Fuente única de verdad: porcentaje de descuento por transferencia vigente para un producto
+     */
+    function getTransferDiscountPct(product) {
+        const base = (product && product.product) ? product.product : product;
+        if (base && base.paymentConfig && base.paymentConfig.transferEnabled === false) return 0;
+        try {
+            const raw = localStorage.getItem('sessionPaymentConfig');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.transfer) {
+                    if (parsed.transfer.enabled === false) return 0;
+                    const p = parseFloat(parsed.transfer.discountPercent);
+                    if (!isNaN(p) && p > 0) return p;
+                }
+            }
+        } catch (_) {}
+        if (typeof window !== 'undefined' && window.sessionPaymentConfig && window.sessionPaymentConfig.transfer) {
+            if (window.sessionPaymentConfig.transfer.enabled === false) return 0;
+            const p = parseFloat(window.sessionPaymentConfig.transfer.discountPercent);
+            if (!isNaN(p) && p > 0) return p;
+        }
+        return 0;
+    }
+
+    /**
+     * Fuente única de verdad: variante principal (default === true, o primera visible) de un producto
+     */
+    function getProductPrimaryVariant(product, specificAcabadoName = null) {
+        if (!product) return null;
+        const baseProd = product.product || product;
+        applyToProduct(product);
+        if (baseProd !== product) applyToProduct(baseProd);
+
+        const collectVisible = (groups, medidasFallback) => {
+            const list = [];
+            if (Array.isArray(groups) && groups.length > 0) {
+                groups.forEach(g => {
+                    if (!g || g.hidden === true || !Array.isArray(g.medidas_variants)) return;
+                    const acab = g.acabado_name || 'Único';
+                    g.medidas_variants.forEach(v => {
+                        if (!v || v.hidden === true) return;
+                        const numP = (v.showPrice !== false && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : NaN;
+                        const cp = parseFloat(v.comparePrice || v.originalPrice || v.precioAnterior || 0);
+                        list.push({
+                            raw: v,
+                            acabado: acab,
+                            medida: v.medida || '',
+                            isDefault: v.default === true,
+                            price: (!isNaN(numP) && numP > 0) ? numP : null,
+                            comparePrice: (!isNaN(cp) && cp > 0) ? cp : null
+                        });
+                    });
+                });
+            } else if (Array.isArray(medidasFallback) && medidasFallback.length > 0) {
+                medidasFallback.forEach(v => {
+                    if (!v || v.hidden === true) return;
+                    const numP = (v.showPrice !== false && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : NaN;
+                    const cp = parseFloat(v.comparePrice || v.originalPrice || v.precioAnterior || 0);
+                    list.push({
+                        raw: v,
+                        acabado: 'Único',
+                        medida: v.medida || '',
+                        isDefault: v.default === true,
+                        price: (!isNaN(numP) && numP > 0) ? numP : null,
+                        comparePrice: (!isNaN(cp) && cp > 0) ? cp : null
+                    });
+                });
+            }
+            return list;
+        };
+
+        const groups = Array.isArray(product.acabados_groups) && product.acabados_groups.length > 0
+            ? product.acabados_groups
+            : (Array.isArray(baseProd.acabados_groups) ? baseProd.acabados_groups : []);
+        const fallbackMedidas = Array.isArray(product.medidas_variants) ? product.medidas_variants : baseProd.medidas_variants;
+
+        let candidates = [];
+        if (specificAcabadoName && groups.length > 0) {
+            const target = String(specificAcabadoName).trim().toLowerCase();
+            const matchingGroups = groups.filter(g => g && g.hidden !== true && String(g.acabado_name || '').trim().toLowerCase() === target);
+            candidates = collectVisible(matchingGroups, null);
+        }
+        if (candidates.length === 0) {
+            candidates = collectVisible(groups, fallbackMedidas);
+        }
+        if (candidates.length === 0) return null;
+
+        // Misma regla que Catálogo, Ficha de Producto y Ofertas: variante marcada como default, si no la primera visible
+        const defVar = candidates.find(v => v.isDefault);
+        if (defVar && defVar.price !== null) return defVar;
+        if (defVar) {
+            const firstPriced = candidates.find(v => v.price !== null);
+            return firstPriced || defVar;
+        }
+        return candidates.find(v => v.price !== null) || candidates[0];
+    }
+
+    /**
+     * Fuente única de verdad para el cálculo de precio mostrado en TODO el sitio
+     * (Inicio, Catálogo, Carruseles, Búsqueda, Categorías y Ficha).
+     */
+    function resolveProductPrice(product, options = {}) {
+        const consultResult = {
+            isConsult: true,
+            rawPrice: null,
+            finalPrice: 0,
+            oldPrice: null,
+            hasDiscount: false,
+            discountLabel: '',
+            combinedPct: 0,
+            variant: null
+        };
+        if (!product) return consultResult;
+
+        const baseProd = product.product || product;
+        applyToProduct(product);
+        if (baseProd !== product) applyToProduct(baseProd);
+
+        const explicitVariant = options && options.variant ? options.variant : null;
+        const specificAcabadoName = options && options.specificAcabadoName ? options.specificAcabadoName : null;
+
+        let rawPrice = null;
+        let comparePrice = null;
+        let chosenVariant = null;
+
+        if (explicitVariant) {
+            chosenVariant = explicitVariant;
+            const vp = (explicitVariant.showPrice !== false && explicitVariant.price !== undefined && explicitVariant.price !== null && explicitVariant.price !== '')
+                ? parseFloat(explicitVariant.price)
+                : NaN;
+            if (!isNaN(vp) && vp > 0) rawPrice = vp;
+            const vcp = parseFloat(explicitVariant.comparePrice || explicitVariant.originalPrice || explicitVariant.precioAnterior || 0);
+            if (!isNaN(vcp) && vcp > 0) comparePrice = vcp;
+        } else {
+            const primary = getProductPrimaryVariant(product, specificAcabadoName);
+            if (primary) {
+                chosenVariant = primary;
+                rawPrice = primary.price;
+                comparePrice = primary.comparePrice;
+            }
+            // Fallback para ítems livianos o sin variantes que solo tienen precio raíz
+            if (rawPrice === null && product.showPrice !== false && product.price !== undefined && product.price !== null && product.price !== '') {
+                const pRoot = parseFloat(product.price);
+                if (!isNaN(pRoot) && pRoot > 0) rawPrice = pRoot;
+            }
+        }
+
+        if (comparePrice === null) {
+            const rootCp = parseFloat(
+                product.comparePrice || product.originalPrice || product.precioAnterior ||
+                baseProd.comparePrice || baseProd.originalPrice || baseProd.precioAnterior || 0
+            );
+            if (!isNaN(rootCp) && rootCp > 0) comparePrice = rootCp;
+        }
+
+        if (rawPrice === null || isNaN(rawPrice) || rawPrice <= 0) {
+            return consultResult;
+        }
+
+        const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
+        const qDisc = product.quantityDiscounts || baseProd.quantityDiscounts;
+        const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
+        const volTier = Array.isArray(qDisc) ? qDisc.find(d => Number(d.discountPercent) > 0) : null;
+        const activePct = directPercent > 0 ? directPercent : (tier1 ? Number(tier1.discountPercent) : 0);
+        const transferPct = getTransferDiscountPct(baseProd);
+        const combinedPct = transferPct > 0 ? Math.min(95, Math.round(activePct + transferPct)) : activePct;
+
+        // 1. Precio tachado (comparePrice) mayor al precio base
+        if (comparePrice && comparePrice > rawPrice) {
+            const finalP = transferPct > 0 ? Math.round(rawPrice * (1 - transferPct / 100)) : rawPrice;
+            const basePct = Math.round(((comparePrice - rawPrice) / comparePrice) * 100);
+            const pct = Math.min(95, Math.round(basePct + transferPct));
+            return {
+                isConsult: false,
+                rawPrice,
+                finalPrice: finalP,
+                oldPrice: comparePrice,
+                hasDiscount: true,
+                discountLabel: `${pct}% OFF`,
+                combinedPct: pct,
+                variant: chosenVariant
+            };
+        }
+
+        // 2. Descuento porcentual directo, desde 1 unidad o transferencia
+        if (combinedPct > 0) {
+            const discounted = Math.round(rawPrice * (1 - combinedPct / 100));
+            return {
+                isConsult: false,
+                rawPrice,
+                finalPrice: discounted,
+                oldPrice: rawPrice,
+                hasDiscount: true,
+                discountLabel: `${combinedPct}% OFF`,
+                combinedPct,
+                variant: chosenVariant
+            };
+        }
+
+        // 3. Descuento por volumen para más de 1 unidad
+        if (volTier && Number(volTier.minUnits) > 1) {
+            return {
+                isConsult: false,
+                rawPrice,
+                finalPrice: rawPrice,
+                oldPrice: null,
+                hasDiscount: false,
+                discountLabel: `${volTier.discountPercent}% OFF desde ${volTier.minUnits} u.`,
+                combinedPct: 0,
+                variant: chosenVariant
+            };
+        }
+
+        // 4. Precio estándar
+        return {
+            isConsult: false,
+            rawPrice,
+            finalPrice: rawPrice,
+            oldPrice: null,
+            hasDiscount: false,
+            discountLabel: '',
+            combinedPct: 0,
+            variant: chosenVariant
+        };
+    }
+
     function init() {
         loadFromLocalCache();
 
@@ -756,6 +999,9 @@
         applyToProduct,
         applyToCatalogList,
         applyAllToSessionProducts,
+        getTransferDiscountPct,
+        getProductPrimaryVariant,
+        resolveProductPrice,
         syncFromCloud,
         pushPricesToCloud,
         pushProductToCloud,
@@ -763,5 +1009,6 @@
         flushPendingOutbox,
         hasPendingOutbox: () => Boolean(getPendingOutbox())
     };
+    window.resolveProductPrice = resolveProductPrice;
 
 })(typeof window !== 'undefined' ? window : globalThis);

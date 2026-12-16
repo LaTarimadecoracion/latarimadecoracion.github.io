@@ -8,17 +8,15 @@
   },
   "title": "Exhibidor Organizador Verdulero Frutero Canasta Pino 3 Estantes",
   "description": "",
-  "image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+  "image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
   "acabados_groups": [
     {
       "acabado_name": "Estándar",
       "description": "",
-      "cover_image": "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
+      "cover_image": "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
       "images_list": [
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330080-1-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330371-2-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330613-3-imagen.webp",
-        "img/carpinteria/categorias/bazar-cocina/organizador-verdulero-frutero-canasta-pino-3-estante/1796990330832-4-imagen.webp"
+        "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182094-imagenwebp.webp",
+        "img/carpinteria/categorias/bazar-cocina/exhibidor-organizador-verdulero-frutero-canasta-pino-3-estantes/1797385182564-imagenwebp.webp"
       ],
       "medidas_variants": [
         {
@@ -67,7 +65,7 @@
   },
   "quantityDiscounts": [],
   "createdAt": 1796990330998,
-  "last_modified": 1797262924460,
+  "last_modified": 1797385182828,
   "audit": {
     "created": {
       "timestamp": 1796990330998,
@@ -87,6 +85,27 @@
       "source": "Importador ML"
     },
     "modifications": [
+      {
+        "timestamp": 1797385182828,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 39,
+        "seconds": 42,
+        "date": "15/12/2026",
+        "time": "22:39:42",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
       {
         "timestamp": 1797262924460,
         "day": 14,
@@ -171,8 +190,8 @@
       }
     ]
   },
-  "lastPublicChangeAt": 1797262908659,
-  "lastPublicChangeType": "precio",
+  "lastPublicChangeAt": 1797385182828,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "bazar-cocina",
   "categories": [
     "carpinteria-todos",
@@ -181,5 +200,6 @@
   ],
   "history": [],
   "visible": true,
-  "rubro": "carpinteria"
+  "rubro": "carpinteria",
+  "views": 8
 }

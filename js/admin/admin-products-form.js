@@ -1382,12 +1382,160 @@ window.addEventListener('message', (event) => {
         const adminFormTitle = document.getElementById('admin-form-title');
         const productModal = document.getElementById('admin-product-modal');
         if (adminFormTitle) adminFormTitle.textContent = titleText;
+
+        // Sincronizar botones de Ojo (visibilidad) y Tachito (eliminar) en el encabezado
+        const isExistingReal = Boolean(existingProd && !isClon && existingProd.id);
+        const initialVis = (existingProd && existingProd.visible === false) ? false : true;
+        updateTopVisibleButtonUI(initialVis);
+        const btnTopDel = document.getElementById('btn-top-delete-product');
+        if (btnTopDel) {
+            btnTopDel.style.display = isExistingReal ? 'inline-flex' : 'none';
+            btnTopDel.dataset.prodId = isExistingReal ? String(existingProd.id) : '';
+            btnTopDel.dataset.prodTitle = isExistingReal ? String(existingProd.title || '') : '';
+        }
+
         if (productModal) {
             productModal.style.display = 'flex';
             productModal.scrollIntoView({ behavior: 'smooth' });
         }
     }
     window.openProductForm = openProductForm;
+
+    function updateTopVisibleButtonUI(isVisible) {
+        const btnVis = document.getElementById('btn-top-toggle-visible-product');
+        if (!btnVis) return;
+        btnVis.dataset.visible = isVisible ? 'true' : 'false';
+        if (isVisible) {
+            btnVis.style.background = '#f0fdf4';
+            btnVis.style.borderColor = '#86efac';
+            btnVis.style.color = '#16a34a';
+            btnVis.title = 'Publicación visible (clic para ocultar)';
+            btnVis.innerHTML = '<span class="material-symbols-outlined" style="font-size:18px;">visibility</span>';
+        } else {
+            btnVis.style.background = '#fff7ed';
+            btnVis.style.borderColor = '#fdba74';
+            btnVis.style.color = '#c2410c';
+            btnVis.title = 'Publicación oculta (clic para mostrar)';
+            btnVis.innerHTML = '<span class="material-symbols-outlined" style="font-size:18px;">visibility_off</span>';
+        }
+    }
+
+    // ── Botón OJO (Ocultar / Mostrar publicación desde el editor) ──
+    document.addEventListener('click', async (e) => {
+        const btnVis = e.target.closest('#btn-top-toggle-visible-product');
+        if (!btnVis) return;
+
+        const currentlyVisible = btnVis.dataset.visible !== 'false';
+        const nextVisible = !currentlyVisible;
+        updateTopVisibleButtonUI(nextVisible);
+
+        const targetId = (typeof editingProductId !== 'undefined' && editingProductId)
+            ? String(editingProductId).trim()
+            : (document.getElementById('admin-id')?.value?.trim() || '');
+        const btnDel = document.getElementById('btn-top-delete-product');
+        const isExisting = Boolean(targetId && btnDel && btnDel.style.display !== 'none');
+
+        if (isExisting) {
+            let updatedProd = null;
+            if (Array.isArray(window.sessionProducts)) {
+                window.sessionProducts.forEach(cat => {
+                    (cat.products || []).forEach(p => {
+                        if (p && String(p.id).trim() === targetId) {
+                            p.visible = nextVisible;
+                            p.last_modified = Date.now();
+                            updatedProd = p;
+                        }
+                    });
+                });
+            }
+            if (Array.isArray(window.catalogIndex)) {
+                window.catalogIndex.forEach(item => {
+                    if (item && String(item.id).trim() === targetId) item.visible = nextVisible;
+                });
+            }
+            if (updatedProd && window.PriceOverlay && typeof window.PriceOverlay.pushProductToCloud === 'function') {
+                window.PriceOverlay.pushProductToCloud(updatedProd).catch(() => {});
+            }
+            if (typeof window.saveProductsToServer === 'function') {
+                try { await window.saveProductsToServer(); } catch (_) {}
+            }
+            if (typeof window.renderAdminProducts === 'function') {
+                window.renderAdminProducts();
+            }
+            if (typeof window.showAdminToast === 'function') {
+                window.showAdminToast(nextVisible ? '👁️ Publicación visible en la web' : '🙈 Publicación oculta en la web');
+            }
+        } else if (typeof window.showAdminToast === 'function') {
+            window.showAdminToast(nextVisible ? '👁️ Se guardará como visible' : '🙈 Se guardará como oculta');
+        }
+    });
+
+    // ── Botón TACHITO (Eliminar publicación desde el editor) ──
+    document.addEventListener('click', async (e) => {
+        const btnDel = e.target.closest('#btn-top-delete-product');
+        if (!btnDel) return;
+
+        const prodId = (btnDel.dataset.prodId || (typeof editingProductId !== 'undefined' && editingProductId) || document.getElementById('admin-id')?.value || '').trim();
+        const prodTitle = btnDel.dataset.prodTitle || document.getElementById('admin-title')?.value?.trim() || prodId;
+        if (!prodId) return;
+
+        if (!confirm(`¿Seguro que querés eliminar permanentemente la publicación "${prodTitle}"?`)) {
+            return;
+        }
+
+        btnDel.disabled = true;
+        try {
+            let catName = '';
+            let catRubro = 'carpinteria';
+            if (Array.isArray(window.sessionProducts)) {
+                window.sessionProducts.forEach(cat => {
+                    if (!cat || !Array.isArray(cat.products)) return;
+                    const found = cat.products.find(p => p && String(p.id).trim() === prodId);
+                    if (found && !catName) {
+                        catName = cat.name || '';
+                        catRubro = found.rubro || cat.rubro || 'carpinteria';
+                    }
+                    cat.products = cat.products.filter(p => p && String(p.id).trim() !== prodId);
+                });
+            }
+            if (Array.isArray(window.catalogIndex)) {
+                window.catalogIndex = window.catalogIndex.filter(item => item && String(item.id).trim() !== prodId);
+            }
+            if (window.PriceOverlay && typeof window.PriceOverlay.deleteProductInCloud === 'function') {
+                await window.PriceOverlay.deleteProductInCloud(prodId);
+            }
+            if (typeof window.saveProductsToServer === 'function') {
+                await window.saveProductsToServer();
+            }
+            const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname.startsWith('192.168.');
+            if (isLocalHost) {
+                try {
+                    await fetch('/api/products/delete', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ id: prodId, title: prodTitle, category: catName, rubro: catRubro })
+                    });
+                } catch (_) {}
+            }
+
+            const productModal = document.getElementById('admin-product-modal');
+            if (productModal) productModal.style.display = 'none';
+            if (typeof window.closeProductModal === 'function') {
+                try { window.closeProductModal(); } catch (_) {}
+            }
+            if (typeof window.renderAdminProducts === 'function') {
+                window.renderAdminProducts();
+            }
+            if (typeof window.showAdminToast === 'function') {
+                window.showAdminToast('🗑️ Publicación eliminada y sincronizada');
+            }
+        } catch (err) {
+            console.error('Error eliminando producto desde el editor:', err);
+            alert('Hubo un error al eliminar la publicación.');
+        } finally {
+            btnDel.disabled = false;
+        }
+    });
 
     // ── Guardar producto con delegación de eventos global ──
     document.addEventListener('click', async (e) => {
@@ -1771,9 +1919,13 @@ window.addEventListener('message', (event) => {
 
             product.history = existingHistory;
 
+            const btnVisTop = document.getElementById('btn-top-toggle-visible-product');
+            const explicitVisChoice = btnVisTop ? (btnVisTop.dataset.visible !== 'false') : undefined;
             const hasNoRealImages = !product.image || product.image === 'img/logo_provisional.png';
             if (hasNoRealImages) {
                 product.visible = false;
+            } else if (explicitVisChoice !== undefined) {
+                product.visible = explicitVisChoice;
             } else if (existingVisibleState !== undefined) {
                 product.visible = existingVisibleState;
             }

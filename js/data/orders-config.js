@@ -47,5 +47,139 @@ const ordersConfig = {
             "title": "Tiempo de Elaboración ",
             "text": "Los tiempos de entrega se coordinan previamente mediante un rango estimado de fechas (ej. 5 a 10 días). Hacemos todo lo posible por adelantar las entregas, aunque en casos de fuerza mayor o imprevistos el plazo podría extenderse."
         }
-    ]
+    ],
+    "calendar": {
+        "workingDays": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ],
+        "openTime": "08:00",
+        "closeTime": "20:00",
+        "cutoffHour": 12,
+        "holidays": [
+            {
+                "date": "2026-01-01",
+                "name": "Año Nuevo 🎆",
+                "recurring": true
+            },
+            {
+                "date": "2026-02-16",
+                "name": "Carnaval (Lunes) 🎭",
+                "recurring": false
+            },
+            {
+                "date": "2026-02-17",
+                "name": "Carnaval (Martes) 🎭",
+                "recurring": false
+            },
+            {
+                "date": "2026-03-23",
+                "name": "Feriado Turístico (Puente) 🌴",
+                "recurring": false
+            },
+            {
+                "date": "2026-03-24",
+                "name": "Día de la Memoria 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-04-02",
+                "name": "Día del Veterano y Caídos en Malvinas 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-04-03",
+                "name": "Viernes Santo ⛪",
+                "recurring": false
+            },
+            {
+                "date": "2026-05-01",
+                "name": "Día del Trabajador 🛠️",
+                "recurring": true
+            },
+            {
+                "date": "2026-05-25",
+                "name": "Día de la Revolución de Mayo 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-06-17",
+                "name": "Gral. Martín Miguel de Güemes 🇦🇷",
+                "recurring": false
+            },
+            {
+                "date": "2026-06-20",
+                "name": "Día de la Bandera 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-07-09",
+                "name": "Día de la Independencia 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-07-10",
+                "name": "Feriado Turístico (Puente) 🌴",
+                "recurring": false
+            },
+            {
+                "date": "2026-08-17",
+                "name": "Paso a la Inmortalidad del Gral. San Martín 🇦🇷",
+                "recurring": false
+            },
+            {
+                "date": "2026-10-12",
+                "name": "Día del Respeto a la Diversidad Cultural 🇦🇷",
+                "recurring": false
+            },
+            {
+                "date": "2026-11-15",
+                "name": "🎂 Cumpleaños de Yonatan — ¡Hoy festejamos en el taller! 🎉",
+                "recurring": true
+            },
+            {
+                "date": "2026-11-20",
+                "name": "Día de la Soberanía Nacional 🇦🇷",
+                "recurring": false
+            },
+            {
+                "date": "2026-12-07",
+                "name": "Feriado Turístico (Puente) 🌴",
+                "recurring": false
+            },
+            {
+                "date": "2026-12-08",
+                "name": "Día de la Inmaculada Concepción 🇦🇷",
+                "recurring": true
+            },
+            {
+                "date": "2026-12-24",
+                "name": "🎄 Nochebuena — ¡Felices Fiestas! ✨",
+                "recurring": true
+            },
+            {
+                "date": "2026-12-25",
+                "name": "Navidad 🎅",
+                "recurring": true
+            },
+            {
+                "date": "2026-12-31",
+                "name": "🥂 Último día del año — ¡Feliz Año Nuevo! ✨",
+                "recurring": true
+            },
+            {
+                "date": "2027-01-09",
+                "name": "🎂 Cumpleaños de Lucas — ¡Hoy festejamos en el taller! 🎉",
+                "recurring": true
+            },
+            {
+                "date": "2027-04-23",
+                "name": "🎂 Cumpleaños de Cecilia — ¡Hoy festejamos en el taller! 🎉",
+                "recurring": true
+            }
+        ]
+    }
 };

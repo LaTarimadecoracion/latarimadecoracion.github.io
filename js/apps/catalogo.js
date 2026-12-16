@@ -523,18 +523,8 @@ document.addEventListener('DOMContentLoaded', () => {
             catalogListContainer.appendChild(row);
         });
 
-        // Indicador de fin de catálogo cuando se cargan todos los productos
         const oldIndicator = catalogListContainer.querySelector('.catalog-end-indicator');
         if (oldIndicator) oldIndicator.remove();
-
-        const currentCount = catalogListContainer.querySelectorAll('.catalog-row').length;
-        if (currentCount >= currentFilteredProducts.length && currentFilteredProducts.length > 0) {
-            const endIndicator = document.createElement('div');
-            endIndicator.className = 'catalog-end-indicator';
-            endIndicator.style.cssText = 'text-align: center; padding: 1.5rem 0 3rem 0; color: var(--text-muted); font-size: 0.85rem; font-weight: 600; width: 100%; grid-column: 1 / -1;';
-            endIndicator.innerHTML = `✨ Llegaste al final del catálogo (${currentFilteredProducts.length} productos)`;
-            catalogListContainer.appendChild(endIndicator);
-        }
     }
 
     // Función para refrescar el catálogo con la data actualizada

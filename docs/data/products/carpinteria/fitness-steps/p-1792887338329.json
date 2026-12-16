@@ -1,31 +1,19 @@
 {
   "id": "1792887338329",
+  "shortId": "6F",
   "title": "Step Madera La Tarima 50x50 Cm Plataforma Fitness",
   "description": "Publicación importada desde Mercado Libre (MLA1375418215).",
-  "video": "",
-  "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/portada-imagen.webp",
+  "image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
   "acabados_groups": [
     {
-      "name": "Estándar",
-      "images": [
-        "img/borrador/portada-imagen.webp"
+      "acabado_name": "",
+      "description": "",
+      "cover_image": "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp",
+      "images_list": [
+        "img/carpinteria/categorias/fitness-steps/step-madera-la-tarima-50x50-cm-plataforma-fitness/1797385656878-imagenwebp.webp"
       ],
-      "medidas_variants": [
-        {
-          "name": "Medida Única",
-          "price": 55000,
-          "stock": 964,
-          "link": "https://articulo.mercadolibre.com.ar/MLA-1375418215",
-          "external_ids": {
-            "ml": [
-              "MLA1375418215"
-            ]
-          },
-          "weight": 3,
-          "showPrice": true,
-          "hidden": false
-        }
-      ]
+      "medidas_variants": [],
+      "hidden": false
     }
   ],
   "tags": [
@@ -39,9 +27,31 @@
     "plataforma",
     "fitness"
   ],
-  "last_modified": 1796697430857,
-  "optional_variant": null,
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "paymentConfig": {
+    "transferEnabled": true,
+    "linkEnabled": true,
+    "creditEnabled": true
+  },
+  "quantityDiscounts": [],
+  "createdAt": 1792887338329,
+  "last_modified": 1797385657083,
+  "lastPublicChangeAt": 1797385657083,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Steps",
+  "categories": [
+    "carpinteria-todos",
+    "Steps"
+  ],
   "history": [
     {
       "type": "import_ml",
@@ -49,23 +59,6 @@
       "details": "Importado como borrador desde Mercado Libre (MLA1375418215)"
     }
   ],
-  "views": 3,
-  "paymentConfig": {
-    "mode": "store",
-    "showBuyButton": true,
-    "showCartButton": true,
-    "linkEnabled": true,
-    "creditEnabled": true
-  },
-  "shippingConfig": {
-    "mode": "both"
-  },
-  "stock": 964,
-  "categories": [
-    "Steps"
-  ],
-  "rubro": "carpinteria",
-  "subcategoria": "fitness",
   "visible": true,
-  "shortId": "6F"
+  "rubro": "carpinteria"
 }

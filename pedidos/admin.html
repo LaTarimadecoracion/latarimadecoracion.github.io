@@ -1291,40 +1291,58 @@
             font-size: 0.86rem !important;
         }
         .orders-cards-list {
-            padding: 6px !important;
-            gap: 6px !important;
-        }
-        .order-admin-card {
-            border-radius: 10px !important;
-            margin-bottom: 0 !important;
-        }
-        .order-card-header {
-            padding: 0.42rem 0.75rem !important;
-            gap: 8px !important;
-        }
-        .order-card-body {
-            padding: 0.48rem 0.75rem !important;
-            gap: 10px !important;
-            align-items: center !important;
-        }
-        .order-card-body img {
-            width: 40px !important;
-            height: 40px !important;
-            border-radius: 8px !important;
-        }
-        .order-card-footer {
-            padding: 0.35rem 0.75rem !important;
-        }
-        .order-card-footer .actions-cell {
+            padding: 5px !important;
             gap: 5px !important;
         }
+        .order-admin-card {
+            border-radius: 8px !important;
+            margin-bottom: 0 !important;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+        }
+        .order-card-header {
+            padding: 0.28rem 0.6rem !important;
+            gap: 6px !important;
+            min-height: 0 !important;
+        }
+        .order-card-header .order-id-badge {
+            font-size: 0.72rem !important;
+            padding: 2px 6px !important;
+            border-radius: 5px !important;
+        }
+        .order-card-header .action-btn.quick-status {
+            padding: 2px 7px !important;
+            font-size: 0.71rem !important;
+            border-radius: 6px !important;
+            gap: 3px !important;
+        }
+        .order-card-body {
+            padding: 0.3rem 0.6rem !important;
+            gap: 10px !important;
+            align-items: center !important;
+            flex-wrap: wrap !important;
+        }
+        .order-card-body img {
+            width: 34px !important;
+            height: 34px !important;
+            border-radius: 6px !important;
+        }
+        .order-card-footer {
+            padding: 0.24rem 0.6rem !important;
+            background: #f8fafc !important;
+            border-top: 1px solid #f1f5f9 !important;
+        }
+        .order-card-footer .actions-cell {
+            gap: 4px !important;
+            flex-wrap: wrap !important;
+        }
         .order-card-footer .action-btn {
-            padding: 4px 8px !important;
-            font-size: 0.76rem !important;
-            border-radius: 7px !important;
+            padding: 3px 7px !important;
+            font-size: 0.72rem !important;
+            border-radius: 6px !important;
+            gap: 3px !important;
         }
         .order-card-footer .action-btn .material-symbols-outlined {
-            font-size: 15px !important;
+            font-size: 14px !important;
         }
         .orders-section .empty-state {
             padding: 0.9rem 1rem !important;
@@ -1883,16 +1901,99 @@
     </div>
 
     <!-- Modal Configuración de Leyendas del Calendario y Términos -->
-    <div id="terms-config-modal" class="modal-overlay">
-        <div class="modal-card" style="max-width: 760px; width: 95%;">
+    <div id="terms-config-modal" class="modal-overlay" style="padding: 12px;">
+        <div class="modal-card" style="max-width: 100%; width: 100%; margin: 0;">
             <div class="modal-header">
                 <h3 style="display: flex; align-items: center; gap: 8px;">
                     <span class="material-symbols-outlined" style="color: var(--primary-color);">settings</span>
-                    Configurar Leyendas y Términos
+                    Configurar Calendario, Leyendas y Términos
                 </h3>
                 <button type="button" class="modal-close-btn" id="btn-close-terms-modal">&times;</button>
             </div>
-            <div class="modal-body" style="max-height: 75vh; overflow-y: auto; padding: 1.5rem;">
+            <div class="modal-body" style="max-height: 82vh; overflow-y: auto; padding: 1.25rem 1.5rem;">
+
+                <!-- Sección 0: Calendario del Taller (Días Laborables y Feriados) -->
+                <div style="margin-bottom: 2rem;">
+                    <h4 style="margin: 0 0 1rem 0; color: var(--primary-color); font-size: 1rem; border-bottom: 1.5px solid var(--border-color); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 6px;">
+                        <span class="material-symbols-outlined" style="font-size: 20px;">calendar_month</span>
+                        Calendario del Taller (Días Hábiles y Feriados)
+                    </h4>
+
+                    <div style="background: rgba(180, 132, 108, 0.05); padding: 1rem; border-radius: var(--radius-md); border: 1px solid rgba(180, 132, 108, 0.2); margin-bottom: 1rem;">
+                        <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; justify-content: space-between;">
+                            <div style="flex: 1; min-width: 260px;">
+                                <label style="font-weight: 700; font-size: 0.85rem; display: block; margin-bottom: 0.5rem;">Días laborables del taller:</label>
+                                <div id="cfg-working-days-group" style="display: flex; flex-wrap: wrap; gap: 6px;">
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="1"> Lun</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="2"> Mar</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="3"> Mié</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="4"> Jue</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="5"> Vie</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="6"> Sáb</label>
+                                    <label style="display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1px solid var(--border-color); border-radius: 6px; padding: 5px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer;"><input type="checkbox" class="cfg-workday-cb" value="0"> Dom</label>
+                                </div>
+                            </div>
+                            <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;">
+                                <div>
+                                    <label for="cfg-open-time" style="font-weight: 700; font-size: 0.82rem; display: block; margin-bottom: 0.4rem;">Horario Inicio:</label>
+                                    <input type="time" id="cfg-open-time" class="form-control" value="09:00" style="width: 118px; text-align: center; font-weight: 700;">
+                                </div>
+                                <div>
+                                    <label for="cfg-close-time" style="font-weight: 700; font-size: 0.82rem; display: block; margin-bottom: 0.4rem;">Horario Fin:</label>
+                                    <input type="time" id="cfg-close-time" class="form-control" value="18:00" style="width: 118px; text-align: center; font-weight: 700;">
+                                </div>
+                                <div>
+                                    <label for="cfg-cutoff-hour" style="font-weight: 700; font-size: 0.82rem; display: block; margin-bottom: 0.4rem;">Hora de corte (hs):</label>
+                                    <input type="number" id="cfg-cutoff-hour" class="form-control" min="0" max="23" value="14" style="width: 96px; text-align: center; font-weight: 700;">
+                                </div>
+                            </div>
+                        </div>
+                        <div style="font-size: 0.76rem; color: var(--text-muted); margin-top: 0.5rem;">
+                            Los pedidos cargados desde la hora de corte o en días no laborables/feriados comienzan a contar desde el próximo día hábil.
+                        </div>
+                    </div>
+
+                    <div style="background: #fff; padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 0.75rem;">
+                            <div style="font-weight: 700; font-size: 0.9rem; color: var(--text-main); display: flex; align-items: center; gap: 6px;">
+                                <span class="material-symbols-outlined" style="font-size: 18px; color: #dc2626;">event_busy</span>
+                                Feriados y Días Cerrados (<span id="cfg-holidays-count">0</span>)
+                            </div>
+                            <button type="button" id="btn-load-ar-holidays" class="btn-outline" style="padding: 5px 10px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;">
+                                <span>🇦🇷 Cargar Feriados Argentina</span>
+                            </button>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; align-items: end; margin-bottom: 0.75rem;">
+                            <div>
+                                <label for="cfg-holiday-date" style="font-size: 0.76rem; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 3px;">Fecha (o Desde):</label>
+                                <input type="date" id="cfg-holiday-date" class="form-control" style="font-size: 0.84rem;">
+                            </div>
+                            <div>
+                                <label for="cfg-holiday-end-date" style="font-size: 0.76rem; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 3px;">Hasta (opcional):</label>
+                                <input type="date" id="cfg-holiday-end-date" class="form-control" style="font-size: 0.84rem;">
+                            </div>
+                            <div style="grid-column: span 2;">
+                                <label for="cfg-holiday-name" style="font-size: 0.76rem; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 3px;">Motivo / Nombre:</label>
+                                <input type="text" id="cfg-holiday-name" class="form-control" placeholder="ej: Navidad, Feriado Puente, Vacaciones..." style="font-size: 0.84rem;">
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 0.85rem;">
+                            <label style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--text-main); cursor: pointer;">
+                                <input type="checkbox" id="cfg-holiday-recurring">
+                                <span>Repetir todos los años en esta fecha (feriado fijo)</span>
+                            </label>
+                            <button type="button" id="btn-add-holiday" class="btn-primary" style="padding: 6px 14px; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 4px;">
+                                <span class="material-symbols-outlined" style="font-size: 16px;">add</span>
+                                Agregar Día No Laborable
+                            </button>
+                        </div>
+
+                        <div id="holidays-list-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 7px; max-height: 340px; overflow-y: auto; padding-right: 4px;">
+                            <!-- Se llena dinámicamente -->
+                        </div>
+                    </div>
+                </div>
                 
                 <!-- Sección 1: Tarjetas de Hitos Finales -->
                 <div style="margin-bottom: 2rem;">
@@ -2247,6 +2348,8 @@
             document.getElementById('btn-cancel-terms-modal').addEventListener('click', closeTermsConfigModal);
             document.getElementById('btn-save-terms-config').addEventListener('click', saveTermsConfig);
             document.getElementById('btn-add-condition').addEventListener('click', addConditionItem);
+            document.getElementById('btn-add-holiday').addEventListener('click', addHolidayItem);
+            document.getElementById('btn-load-ar-holidays').addEventListener('click', loadDefaultArgentinaHolidays);
 
             const btnNewOrder = document.getElementById('btn-new-order');
             if (btnNewOrder) btnNewOrder.addEventListener('click', () => openModal());
@@ -3020,16 +3123,11 @@
 
                     let paidHTML = '';
                     if (effectivePaidStatus === 'total' || (total > 0 && paid >= total)) {
-                        paidHTML = `<span style="color:#16a34a; font-weight:700;">Total $${total.toLocaleString('es-AR')}</span>`;
+                        paidHTML = `<span style="color:#16a34a; font-weight:800;">$${total.toLocaleString('es-AR')}</span>`;
                     } else if (effectivePaidStatus === 'parcial' || paid > 0) {
-                        paidHTML = `
-                            <div style="font-size:0.82rem;">
-                                <span style="color:#16a34a; font-weight:600;">Abonado: $${paid.toLocaleString('es-AR')}</span><br>
-                                <span style="color:#e11d48; font-weight:600;">Saldo: $${saldo.toLocaleString('es-AR')}</span>
-                            </div>
-                        `;
+                        paidHTML = `<span style="color:#16a34a; font-weight:700;">$${paid.toLocaleString('es-AR')}</span> <span style="color:#cbd5e1;">|</span> <span style="color:#e11d48; font-weight:800;">Saldo $${saldo.toLocaleString('es-AR')}</span>`;
                     } else {
-                        paidHTML = `<span style="color:#94a3b8; font-weight:600;">Sin Abonar ($${total.toLocaleString('es-AR')})</span>`;
+                        paidHTML = `<span style="color:#475569; font-weight:700;">$${total.toLocaleString('es-AR')}</span>`;
                     }
                     
                     // Formatear entrega
@@ -3056,11 +3154,20 @@
                         }
                     }
 
-                    // Fechas
-                    const limitDate = (order.status === 'listo' || order.status === 'entregado') && order.completedDate
-                        ? new Date(order.completedDate)
-                        : new Date(order.estimatedReadyDate);
-                    const limitStr = limitDate.toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit', year: '2-digit' });
+                    // Fechas (si falta estimatedReadyDate, calcular automáticamente con el calendario del taller)
+                    const rawLimitVal = (order.status === 'listo' || order.status === 'entregado') && order.completedDate
+                        ? order.completedDate
+                        : order.estimatedReadyDate;
+                    let limitDate = rawLimitVal ? new Date(rawLimitVal) : null;
+                    if (!limitDate || isNaN(limitDate.getTime()) || limitDate.getFullYear() <= 1990) {
+                        const baseStart = order.startDate || order.creationDate || order.createdAt;
+                        if (baseStart) {
+                            limitDate = computeEstimatedReadyDateAdmin(baseStart, Number(order.prepDaysMax || order.prepDays || 10) + Number(order.extraDays || 0));
+                        }
+                    }
+                    const limitStr = (limitDate && !isNaN(limitDate.getTime()) && limitDate.getFullYear() > 1990)
+                        ? limitDate.toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit', year: '2-digit' })
+                        : 'Sin fecha';
                     
                     // Status badge
                     let statusLabel = 'Pendiente';
@@ -3120,7 +3227,7 @@
                         let bDaysUsed = 0;
                         let curr = new Date(startDt);
                         while (curr <= compDt) {
-                            if (curr.getDay() !== 0 && curr.getDay() !== 6) bDaysUsed++;
+                            if (!isNonWorkingDateAdmin(curr)) bDaysUsed++;
                             curr.setDate(curr.getDate() + 1);
                         }
                         const daysSaved = pMax - bDaysUsed;
@@ -3130,106 +3237,81 @@
                     }
 
                     card.innerHTML = `
-                        <!-- Fila 1: Encabezado con Orden #, Cliente, Estado y Botón Expandir -->
+                        <!-- Fila 1: ID - Cliente - Nº de contacto - Botones de estado -->
                         <div class="order-card-header" onclick="this.parentElement.classList.toggle('order-card-expanded')" style="cursor: pointer; user-select: none;">
-                            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap; min-width: 0;">
                                 <span class="order-id-badge">#${order.id}</span>
-                                <strong style="font-size: 1.05rem; color: #0f172a;">${escapeHtml(order.clientName)}</strong>
-                                ${rawPhone ? `<span style="font-size: 0.75rem; color: #16a34a; font-weight: 700; background: #dcfce7; border: 1px solid #86efac; padding: 2px 8px; border-radius: 50px; display: inline-flex; align-items: center; gap: 3px;" title="Celular encriptado 🔒"><span class="material-symbols-outlined" style="font-size: 13px;">lock</span> ${rawPhone}</span>` : ''}
+                                <strong style="font-size: 0.88rem; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px;" title="${escapeHtml(order.clientName)}">${escapeHtml(order.clientName)}</strong>
+                                ${rawPhone ? `<span style="font-size: 0.7rem; color: #16a34a; font-weight: 700; background: #dcfce7; border: 1px solid #86efac; padding: 1px 6px; border-radius: 50px; display: inline-flex; align-items: center; gap: 3px; white-space: nowrap;" title="Contacto"><span class="material-symbols-outlined" style="font-size: 12px;">call</span> ${rawPhone}</span>` : ''}
                             </div>
-                            <div style="display: flex; align-items: center; gap: 8px;">
-                                <!-- Botones rápidos de estado directo en el encabezado -->
-                                <div style="display: inline-flex; background: #f1f5f9; padding: 2px; border-radius: 8px; gap: 2px;" onclick="event.stopPropagation();">
+                            <div style="display: flex; align-items: center; gap: 6px;">
+                                <div style="display: inline-flex; background: #f1f5f9; padding: 2px; border-radius: 7px; gap: 2px;" onclick="event.stopPropagation();">
                                     <button type="button" 
                                             class="action-btn quick-status btn-status-pendiente ${order.status === 'pendiente' ? 'active-status' : ''}" 
-                                            style="${order.status === 'pendiente' ? 'background: #f59e0b; color: white; border-color: #d97706; box-shadow: 0 1px 3px rgba(245,158,11,0.4);' : 'opacity: 0.65;'}" 
+                                            style="${order.status === 'pendiente' ? 'background: #f59e0b; color: white; border-color: #d97706; box-shadow: 0 1px 2px rgba(245,158,11,0.35);' : 'opacity: 0.65;'}" 
                                             onclick="quickUpdateOrderStatus('${order.id}', 'pendiente', event)" 
                                             title="Marcar como Pendiente">
-                                        <span class="material-symbols-outlined" style="font-size: 14px !important;">hourglass_top</span> Pendiente
+                                        <span class="material-symbols-outlined" style="font-size: 13px !important;">hourglass_top</span> Pendiente
                                     </button>
                                     <button type="button" 
                                             class="action-btn quick-status btn-status-listo ${order.status === 'listo' ? 'active-status' : ''}" 
-                                            style="${order.status === 'listo' ? 'background: #16a34a; color: white; border-color: #15803d; box-shadow: 0 1px 3px rgba(22,163,74,0.4);' : 'opacity: 0.65;'}" 
+                                            style="${order.status === 'listo' ? 'background: #16a34a; color: white; border-color: #15803d; box-shadow: 0 1px 2px rgba(22,163,74,0.35);' : 'opacity: 0.65;'}" 
                                             onclick="quickUpdateOrderStatus('${order.id}', 'listo', event)" 
-                                            title="Marcar como Listo para Retirar / Enviar">
-                                        <span class="material-symbols-outlined" style="font-size: 14px !important;">check_circle</span> Listo
+                                            title="Marcar como Listo">
+                                        <span class="material-symbols-outlined" style="font-size: 13px !important;">check_circle</span> Listo
                                     </button>
                                     <button type="button" 
                                             class="action-btn quick-status btn-status-entregado ${order.status === 'entregado' ? 'active-status' : ''}" 
-                                            style="${order.status === 'entregado' ? 'background: #475569; color: white; border-color: #334155; box-shadow: 0 1px 3px rgba(71,85,105,0.4);' : 'opacity: 0.65;'}" 
+                                            style="${order.status === 'entregado' ? 'background: #475569; color: white; border-color: #334155; box-shadow: 0 1px 2px rgba(71,85,105,0.35);' : 'opacity: 0.65;'}" 
                                             onclick="quickUpdateOrderStatus('${order.id}', 'entregado', event)" 
                                             title="Marcar como Entregado">
-                                        <span class="material-symbols-outlined" style="font-size: 14px !important;">task_alt</span> Entregado
+                                        <span class="material-symbols-outlined" style="font-size: 13px !important;">task_alt</span> Entregado
                                     </button>
                                 </div>
-                                <span class="order-expand-icon material-symbols-outlined" style="color: #64748b; font-size: 22px; transition: transform 0.2s ease;">expand_more</span>
+                                <span class="order-expand-icon material-symbols-outlined" style="color: #64748b; font-size: 18px; transition: transform 0.2s ease;">expand_more</span>
                             </div>
                         </div>
 
                         <div class="order-card-collapsible-wrapper">
+                        <!-- Fila 2: Foto - Título - Fecha de entrega - Precio -->
                         <div class="order-card-body">
-                            <div style="display: flex; align-items: center; gap: 12px; flex: 2; min-width: 250px;">
-                                <img src="${imgSrc}" alt="${escapeHtml(order.productName || 'Producto')}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackThumb}';}else{this.onerror=null;this.src='../img/logo_provisional.png';}" style="width: 52px; height: 52px; border-radius: 10px; object-fit: cover; border: 1px solid #e2e8f0; background: #faf9f6; flex-shrink: 0;">
-                                <div>
-                                    <strong style="font-size: 0.98rem; color: #1e293b; display: block;">${order.productName}</strong>
-                                    ${order.selectedFinish || order.selectedMeasure ? `
-                                        <div style="font-size: 0.8rem; color: #64748b; font-weight: 500; margin-top: 2px;">
-                                            ${order.selectedFinish ? `Acabado: <strong>${order.selectedFinish}</strong>` : ''}
-                                            ${order.selectedFinish && order.selectedMeasure ? ' &bull; ' : ''}
-                                            ${order.selectedMeasure ? `Medida: <strong>${order.selectedMeasure}</strong>` : ''}
-                                        </div>
-                                    ` : ''}
-                                    ${order.description ? `<div style="font-size: 0.78rem; color: #64748b; font-style: italic; margin-top: 2px;">"${escapeHtml(order.description)}"</div>` : ''}
-                                </div>
+                            <div style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 180px;">
+                                <img src="${imgSrc}" alt="${escapeHtml(order.productName || 'Producto')}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackThumb}';}else{this.onerror=null;this.src='../img/logo_provisional.png';}" style="width: 34px; height: 34px; border-radius: 6px; object-fit: cover; border: 1px solid #e2e8f0; background: #faf9f6; flex-shrink: 0;">
+                                <strong style="font-size: 0.84rem; color: #1e293b; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${escapeHtml(order.productName || '')}">${order.productName}</strong>
                             </div>
-                            
-                            <div style="flex: 1; min-width: 170px; font-size: 0.85rem;">
-                                <div style="display: flex; align-items: center; gap: 6px; color: #475569; font-weight: 700; margin-bottom: 4px;">
-                                    <span class="material-symbols-outlined" style="font-size: 18px; color: var(--primary-color);">${deliveryIcon}</span>
-                                    ${deliveryText}
-                                </div>
-                                ${postalBadgeHTML}
-                                <div style="color: #64748b; margin-top: 3px;">Elaboración: <strong>${prepDaysText}</strong> ${extraDaysBadge} ${earlyBadge}</div>
-                                <div style="color: #64748b; margin-top: 2px;">Fecha Límite: <strong style="color: #0f172a;">${limitStr}</strong></div>
-                            </div>
-
-                            <div style="text-align: right; flex: 1; min-width: 155px;">
-                                <div style="font-size: 0.75rem; color: #64748b; font-weight: 700; text-transform: uppercase; margin-bottom: 2px;">Estado Pago</div>
-                                ${paidHTML}
-                                <div style="margin-top: 6px;">
-                                    <button type="button" onclick="openQuickPriceModal('${order.id}', event)" style="display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; font-size: 0.74rem; font-weight: 700; border-radius: 7px; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; cursor: pointer; transition: all 0.15s;" title="Editar títulos de productos, precios y recalcular total">
-                                        <span class="material-symbols-outlined" style="font-size: 14px; color: var(--primary-color);">edit</span> Editar precios
-                                    </button>
-                                </div>
+                            <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; font-size: 0.78rem; flex-wrap: wrap;">
+                                <span style="display: inline-flex; align-items: center; gap: 4px; color: #475569; background: #f1f5f9; padding: 2px 7px; border-radius: 5px; font-weight: 700; white-space: nowrap;" title="Fecha de entrega">
+                                    <span class="material-symbols-outlined" style="font-size: 14px; color: var(--primary-color);">event</span>
+                                    ${limitStr}
+                                </span>
+                                <span style="display: inline-flex; align-items: center; gap: 3px; padding: 2px 7px; border-radius: 5px; font-weight: 700; white-space: nowrap; ${order.deliveryMethod === 'envio' ? 'background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;' : 'background: #fef3c7; color: #b45309; border: 1px solid #fde68a;'}" title="${order.deliveryMethod === 'envio' ? 'Envío a domicilio' : 'Retira por taller'}">
+                                    <span class="material-symbols-outlined" style="font-size: 13px;">${deliveryIcon}</span>
+                                    ${order.deliveryMethod === 'envio' ? (isBonificado ? 'Envío 🎁' : 'Envío') : 'Retira'}
+                                </span>
+                                <span style="font-size: 0.82rem; white-space: nowrap;">${paidHTML}</span>
                             </div>
                         </div>
 
-                        <!-- Fila 3: Botones de Acción Rápida -->
+                        <!-- Fila 3: Editar Precios - WhatsApp - Link - Ver - Editar - Borrar -->
                         <div class="order-card-footer">
                             <div class="actions-cell">
-                                ${order.status === 'listo' ? (() => {
-                                    const cfg = JSON.parse(localStorage.getItem('pedidosAdminConfig') || '{}');
-                                    const readyMsg = cfg.readyDesc || '¡Tu pedido ya está listo! ✅';
-                                    const notifyMsg = `¡Hola ${order.clientName}! 👋\n\n${readyMsg} #${order.id}\n\n${order.productName}\n\nPodés ver el detalle en: ${trackingShortUrl}`;
-                                    const notifyUrl = formatWhatsAppDirectUrl(order.clientPhone, notifyMsg);
-                                    return `<a href="${notifyUrl}" target="_blank" class="action-btn" style="color: #7c3aed; background: rgba(124, 58, 237, 0.1); border: 1px solid rgba(124, 58, 237, 0.2);" title="✅ Notificar al cliente que su pedido está listo">
-                                        <span class="material-symbols-outlined" style="font-size: 18px;">notifications_active</span> Notificar Listo
-                                    </a>`;
-                                })() : ''}
+                                <button type="button" class="action-btn" onclick="openQuickPriceModal('${order.id}', event)" style="color: #334155; background: #ffffff; border: 1px solid #cbd5e1;" title="Editar precios y títulos">
+                                    <span class="material-symbols-outlined" style="color: var(--primary-color);">payments</span> Editar Precios
+                                </button>
                                 <a href="${waUrl}" target="_blank" class="action-btn link" style="color: #16a34a; background: rgba(22, 163, 74, 0.1);" title="Enviar link de seguimiento por WhatsApp">
-                                    <span class="material-symbols-outlined" style="font-size: 18px;">chat</span> WhatsApp
+                                    <span class="material-symbols-outlined">chat</span> WhatsApp
                                 </a>
                                 <button type="button" class="action-btn link" onclick="copyTrackingLink('${order.id}', '${escapeHtml(order.clientName)}')" title="Copiar enlace de seguimiento">
-                                    <span class="material-symbols-outlined" style="font-size: 18px;">content_copy</span> Link
+                                    <span class="material-symbols-outlined">content_copy</span> Link
                                 </button>
                                 <a href="${trackingPath}" target="_blank" class="action-btn link" title="Ver web de seguimiento">
-                                    <span class="material-symbols-outlined" style="font-size: 18px;">visibility</span> Ver
+                                    <span class="material-symbols-outlined">visibility</span> Ver
                                 </a>
                                 <button type="button" class="action-btn edit" onclick="editOrder('${order.id}')" title="Editar Pedido">
-                                    <span class="material-symbols-outlined" style="font-size: 18px;">edit</span> Editar
+                                    <span class="material-symbols-outlined">edit</span> Editar
                                 </button>
                                 <button type="button" class="action-btn delete" onclick="deleteOrder('${order.id}')" title="Eliminar Pedido">
-                                    <span class="material-symbols-outlined" style="font-size: 18px;">delete</span>
+                                    <span class="material-symbols-outlined">delete</span>
                                 </button>
                             </div>
                         </div>
@@ -4255,9 +4337,70 @@
             }
         }
 
-        // ── Lógica del Modal Configurar Leyendas y Términos ──
+        // ── Lógica del Modal Configurar Calendario, Leyendas y Términos ──
         let currentOrdersConfig = null;
         let currentConditionsList = [];
+        let currentHolidaysList = [];
+
+        const DEFAULT_AR_HOLIDAYS = [
+            { date: '2026-01-01', name: 'Año Nuevo 🎆', recurring: true },
+            { date: '2026-02-16', name: 'Carnaval (Lunes) 🎭', recurring: false },
+            { date: '2026-02-17', name: 'Carnaval (Martes) 🎭', recurring: false },
+            { date: '2026-03-23', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-03-24', name: 'Día de la Memoria 🇦🇷', recurring: true },
+            { date: '2026-04-02', name: 'Día del Veterano y Caídos en Malvinas 🇦🇷', recurring: true },
+            { date: '2026-04-03', name: 'Viernes Santo ⛪', recurring: false },
+            { date: '2026-05-01', name: 'Día del Trabajador 🛠️', recurring: true },
+            { date: '2026-05-25', name: 'Día de la Revolución de Mayo 🇦🇷', recurring: true },
+            { date: '2026-06-17', name: 'Gral. Martín Miguel de Güemes 🇦🇷', recurring: false },
+            { date: '2026-06-20', name: 'Día de la Bandera 🇦🇷', recurring: true },
+            { date: '2026-07-09', name: 'Día de la Independencia 🇦🇷', recurring: true },
+            { date: '2026-07-10', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-08-17', name: 'Paso a la Inmortalidad del Gral. San Martín 🇦🇷', recurring: false },
+            { date: '2026-10-12', name: 'Día del Respeto a la Diversidad Cultural 🇦🇷', recurring: false },
+            { date: '2026-11-20', name: 'Día de la Soberanía Nacional 🇦🇷', recurring: false },
+            { date: '2026-12-07', name: 'Feriado Turístico (Puente) 🌴', recurring: false },
+            { date: '2026-12-08', name: 'Día de la Inmaculada Concepción 🇦🇷', recurring: true },
+            { date: '2026-12-25', name: 'Navidad 🎅', recurring: true }
+        ];
+
+        function computeEstimatedReadyDateAdmin(startInput, businessDays) {
+            const d = new Date(startInput);
+            if (isNaN(d.getTime())) return null;
+            const cal = (currentOrdersConfig && currentOrdersConfig.calendar) || {};
+            const cutoffHour = Number.isFinite(Number(cal.cutoffHour)) ? Number(cal.cutoffHour) : 14;
+            let guard = 0;
+            if (isNonWorkingDateAdmin(d) || d.getHours() >= cutoffHour) {
+                do {
+                    d.setDate(d.getDate() + 1);
+                    guard++;
+                } while (isNonWorkingDateAdmin(d) && guard < 365);
+            }
+            d.setHours(0, 0, 0, 0);
+            let remaining = Math.max(1, Number(businessDays || 1));
+            let guardAdd = 0;
+            while (remaining > 0 && guardAdd < 730) {
+                guardAdd++;
+                d.setDate(d.getDate() + 1);
+                if (!isNonWorkingDateAdmin(d)) {
+                    remaining--;
+                }
+            }
+            return d;
+        }
+
+        function isNonWorkingDateAdmin(d) {
+            const cal = (currentOrdersConfig && currentOrdersConfig.calendar) || {};
+            const wDays = Array.isArray(cal.workingDays) && cal.workingDays.length > 0 ? cal.workingDays.map(Number) : [1, 2, 3, 4, 5];
+            if (!wDays.includes(d.getDay())) return true;
+            const hols = Array.isArray(cal.holidays) ? cal.holidays : DEFAULT_AR_HOLIDAYS;
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            const iso = `${y}-${m}-${day}`;
+            const mmdd = `${m}-${day}`;
+            return hols.some(h => h && h.date && (h.date === iso || (h.recurring && h.date.slice(5, 10) === mmdd)));
+        }
 
         async function loadOrdersConfig() {
             if (isLocalEnvironment) {
@@ -4290,6 +4433,8 @@
                 };
             }
             currentConditionsList = JSON.parse(JSON.stringify(currentOrdersConfig.conditions || []));
+            const cal = (currentOrdersConfig && currentOrdersConfig.calendar) || {};
+            currentHolidaysList = JSON.parse(JSON.stringify(Array.isArray(cal.holidays) ? cal.holidays : DEFAULT_AR_HOLIDAYS));
         }
 
         function openTermsConfigModal() {
@@ -4299,10 +4444,166 @@
             document.getElementById('cfg-retira-desc').value = m.retiraDesc || '';
             document.getElementById('cfg-envio-title').value = m.envioTitle || 'Despacho de Pedido';
             document.getElementById('cfg-envio-desc').value = m.envioDesc || '';
+
+            const cal = (currentOrdersConfig && currentOrdersConfig.calendar) || {};
+            const workingDays = Array.isArray(cal.workingDays) && cal.workingDays.length > 0 ? cal.workingDays.map(Number) : [1, 2, 3, 4, 5];
+            document.querySelectorAll('.cfg-workday-cb').forEach(cb => {
+                cb.checked = workingDays.includes(Number(cb.value));
+            });
+            document.getElementById('cfg-open-time').value = cal.openTime || '09:00';
+            document.getElementById('cfg-close-time').value = cal.closeTime || '18:00';
+            document.getElementById('cfg-cutoff-hour').value = Number.isFinite(Number(cal.cutoffHour)) ? Number(cal.cutoffHour) : 14;
+            currentHolidaysList = JSON.parse(JSON.stringify(Array.isArray(cal.holidays) ? cal.holidays : DEFAULT_AR_HOLIDAYS));
+            resetHolidayForm();
+            renderHolidaysList();
             
             currentConditionsList = JSON.parse(JSON.stringify((currentOrdersConfig && currentOrdersConfig.conditions) || []));
             renderConditionsList();
             document.getElementById('terms-config-modal').classList.add('show');
+        }
+
+        let editingHolidayIndex = null;
+
+        function resetHolidayForm() {
+            editingHolidayIndex = null;
+            const dEl = document.getElementById('cfg-holiday-date');
+            const eEl = document.getElementById('cfg-holiday-end-date');
+            const nEl = document.getElementById('cfg-holiday-name');
+            const rEl = document.getElementById('cfg-holiday-recurring');
+            const btn = document.getElementById('btn-add-holiday');
+            if (dEl) dEl.value = '';
+            if (eEl) eEl.value = '';
+            if (nEl) nEl.value = '';
+            if (rEl) rEl.checked = false;
+            if (btn) btn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 16px;">add</span> Agregar Día No Laborable';
+        }
+
+        function editHolidayItem(index) {
+            const h = currentHolidaysList[index];
+            if (!h) return;
+            editingHolidayIndex = index;
+            document.getElementById('cfg-holiday-date').value = h.date || '';
+            document.getElementById('cfg-holiday-end-date').value = '';
+            document.getElementById('cfg-holiday-name').value = h.name || '';
+            document.getElementById('cfg-holiday-recurring').checked = Boolean(h.recurring);
+            const btn = document.getElementById('btn-add-holiday');
+            if (btn) btn.innerHTML = '<span class="material-symbols-outlined" style="font-size: 16px;">check</span> Guardar Fecha';
+            renderHolidaysList();
+            document.getElementById('cfg-holiday-name').focus();
+        }
+
+        function renderHolidaysList() {
+            const container = document.getElementById('holidays-list-container');
+            const countEl = document.getElementById('cfg-holidays-count');
+            if (!container) return;
+
+            const editingObj = editingHolidayIndex !== null ? currentHolidaysList[editingHolidayIndex] : null;
+            currentHolidaysList.sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
+            if (editingObj) {
+                editingHolidayIndex = currentHolidaysList.indexOf(editingObj);
+            }
+            if (countEl) countEl.textContent = String(currentHolidaysList.length);
+            container.innerHTML = '';
+
+            if (currentHolidaysList.length === 0) {
+                container.innerHTML = '<div style="grid-column: 1 / -1; font-size: 0.82rem; color: var(--text-muted); font-style: italic; text-align: center; padding: 0.75rem;">No hay feriados ni días cerrados cargados.</div>';
+                return;
+            }
+
+            currentHolidaysList.forEach((h, idx) => {
+                const parts = String(h.date || '').split('-');
+                const dateLabel = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : h.date;
+                const isEditing = editingHolidayIndex === idx;
+                const row = document.createElement('div');
+                row.style.cssText = `display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; padding: 7px 9px; background: ${isEditing ? '#fff7ed' : '#f8fafc'}; border: 1.5px solid ${isEditing ? 'var(--primary-color)' : 'var(--border-color)'}; border-radius: 7px; font-size: 0.78rem; cursor: pointer; transition: all 0.15s;`;
+                row.title = 'Tocá para editar esta fecha';
+                row.onclick = () => editHolidayItem(idx);
+                row.innerHTML = `
+                    <div style="display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1;">
+                        <div style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap;">
+                            <span style="font-weight: 800; color: #b91c1c; background: #fee2e2; padding: 1px 6px; border-radius: 4px; font-size: 0.73rem; white-space: nowrap;">${dateLabel}</span>
+                            ${h.recurring ? '<span style="font-size: 0.66rem; font-weight: 700; color: #1d4ed8; background: #dbeafe; padding: 1px 5px; border-radius: 99px;">Anual</span>' : ''}
+                            ${isEditing ? '<span style="font-size: 0.66rem; font-weight: 700; color: #c2410c;">Editando…</span>' : ''}
+                        </div>
+                        <span style="font-weight: 600; color: var(--text-main); line-height: 1.25; word-break: break-word;">${escapeHtml(h.name || 'Día no laborable')}</span>
+                    </div>
+                    <button type="button" onclick="event.stopPropagation(); deleteHolidayItem(${idx})" style="width: 24px; height: 24px; min-width: 24px; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.28); color: #ef4444; border-radius: 5px; padding: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;" title="Eliminar fecha">
+                        <span class="material-symbols-outlined" style="font-size: 14px;">delete</span>
+                    </button>
+                `;
+                container.appendChild(row);
+            });
+        }
+
+        function addHolidayItem() {
+            const startStr = (document.getElementById('cfg-holiday-date').value || '').trim();
+            const endStr = (document.getElementById('cfg-holiday-end-date').value || '').trim();
+            const name = (document.getElementById('cfg-holiday-name').value || '').trim() || 'Taller cerrado';
+            const recurring = Boolean(document.getElementById('cfg-holiday-recurring').checked);
+
+            if (!startStr) {
+                alert('Seleccioná al menos una fecha.');
+                return;
+            }
+
+            if (editingHolidayIndex !== null && (!endStr || endStr === startStr)) {
+                currentHolidaysList[editingHolidayIndex] = { date: startStr, name, recurring };
+                resetHolidayForm();
+                renderHolidaysList();
+                return;
+            }
+
+            const datesToAdd = [];
+            if (endStr && endStr >= startStr) {
+                const startD = new Date(startStr + 'T12:00:00');
+                const endD = new Date(endStr + 'T12:00:00');
+                let cur = new Date(startD);
+                let guard = 0;
+                while (cur <= endD && guard < 60) {
+                    guard++;
+                    const y = cur.getFullYear();
+                    const m = String(cur.getMonth() + 1).padStart(2, '0');
+                    const d = String(cur.getDate()).padStart(2, '0');
+                    datesToAdd.push(`${y}-${m}-${d}`);
+                    cur.setDate(cur.getDate() + 1);
+                }
+            } else {
+                datesToAdd.push(startStr);
+            }
+
+            datesToAdd.forEach(dateIso => {
+                const existingIdx = currentHolidaysList.findIndex(h => h.date === dateIso);
+                if (existingIdx >= 0) {
+                    currentHolidaysList[existingIdx] = { date: dateIso, name, recurring };
+                } else {
+                    currentHolidaysList.push({ date: dateIso, name, recurring });
+                }
+            });
+
+            resetHolidayForm();
+            renderHolidaysList();
+        }
+
+        function deleteHolidayItem(index) {
+            if (editingHolidayIndex === index) {
+                resetHolidayForm();
+            } else if (editingHolidayIndex !== null && index < editingHolidayIndex) {
+                editingHolidayIndex--;
+            }
+            currentHolidaysList.splice(index, 1);
+            renderHolidaysList();
+        }
+
+        function loadDefaultArgentinaHolidays() {
+            let added = 0;
+            DEFAULT_AR_HOLIDAYS.forEach(def => {
+                if (!currentHolidaysList.some(h => h.date === def.date)) {
+                    currentHolidaysList.push({ ...def });
+                    added++;
+                }
+            });
+            renderHolidaysList();
+            showToast(added > 0 ? `Se agregaron ${added} feriados nacionales de Argentina.` : 'Todos los feriados nacionales ya estaban cargados.');
         }
 
         function closeTermsConfigModal() {
@@ -4434,6 +4735,18 @@
         }
 
         async function saveTermsConfig() {
+            const workingDays = Array.from(document.querySelectorAll('.cfg-workday-cb'))
+                .filter(cb => cb.checked)
+                .map(cb => Number(cb.value));
+            if (workingDays.length === 0) {
+                alert('Debés dejar al menos un día laborable activo.');
+                return;
+            }
+            const openTime = (document.getElementById('cfg-open-time').value || '09:00').trim();
+            const closeTime = (document.getElementById('cfg-close-time').value || '18:00').trim();
+            const cutoffRaw = parseInt(document.getElementById('cfg-cutoff-hour').value, 10);
+            const cutoffHour = (!isNaN(cutoffRaw) && cutoffRaw >= 0 && cutoffRaw <= 23) ? cutoffRaw : 14;
+
             const newConfig = {
                 milestones: {
                     readyDesc: document.getElementById('cfg-ready-desc').value.trim(),
@@ -4442,10 +4755,17 @@
                     envioTitle: document.getElementById('cfg-envio-title').value.trim(),
                     envioDesc: document.getElementById('cfg-envio-desc').value.trim()
                 },
-                conditions: currentConditionsList.filter(c => c.title || c.text)
+                conditions: currentConditionsList.filter(c => c.title || c.text),
+                calendar: {
+                    workingDays,
+                    openTime,
+                    closeTime,
+                    cutoffHour,
+                    holidays: currentHolidaysList.filter(h => h && h.date)
+                }
             };
             
-            showToast('Guardando leyendas y términos...');
+            showToast('Guardando calendario, leyendas y términos...');
             
             try {
                 const res = await fetch('/api/save-orders-config', {
@@ -4456,7 +4776,7 @@
                 if (res.ok) {
                     currentOrdersConfig = newConfig;
                     closeTermsConfigModal();
-                    showToast('Leyendas y Términos actualizados con éxito.');
+                    showToast('Calendario, Leyendas y Términos actualizados con éxito.');
                 } else {
                     alert('Error guardando la configuración.');
                 }

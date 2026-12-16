@@ -1187,17 +1187,31 @@
                 if (toolSubtitle) toolSubtitle.textContent = 'Ajustá el encuadre 3:2, cambiá el fondo o agregá tu marca de agua. Al terminar presiona "Usar Foto Editada".';
             }
 
+            function resolveExportableImageSrc(rawSrc) {
+                if (!rawSrc || typeof rawSrc !== 'string') return rawSrc;
+                const trimmed = rawSrc.trim();
+                if (trimmed.startsWith('data:') || trimmed.startsWith('blob:')) return trimmed;
+                const isExternal = /^https?:\/\//i.test(trimmed) && !trimmed.startsWith(window.location.origin);
+                const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.hostname.startsWith('192.168.');
+                if (isExternal && isLocalHost) {
+                    return `/api/proxy-image?url=${encodeURIComponent(trimmed)}`;
+                }
+                return trimmed;
+            }
+
             // Detección de parámetro ?img= para carga automática cuando viene desde el editor de productos
             const initialImgUrl = urlParams.get('img');
             if (initialImgUrl) {
                 const loadImageIntoEditor = (src) => {
+                    const resolvedSrc = resolveExportableImageSrc(src);
                     const img = new Image();
+                    if (/^https?:\/\//i.test(resolvedSrc)) img.crossOrigin = 'anonymous';
                     img.onload = () => {
                         images = [{
                             id: Date.now() + '-embed',
                             name: 'foto_producto.webp',
                             file: null,
-                            src: src,
+                            src: resolvedSrc,
                             width: img.width || 800,
                             height: img.height || 600,
                             zoom: 1.0,
@@ -1214,7 +1228,7 @@
                         loadActiveImage();
                     };
                     img.onerror = (err) => {
-                        console.warn('[Editor] Error con crossOrigin anonymous, intentando directo...', err);
+                        console.warn('[Editor] Error cargando imagen con CORS/proxy, intentando directo...', err);
                         const fallbackImg = new Image();
                         fallbackImg.onload = () => {
                             images = [{
@@ -1239,7 +1253,7 @@
                         };
                         fallbackImg.src = src;
                     };
-                    img.src = src;
+                    img.src = resolvedSrc;
                 };
 
                 loadImageIntoEditor(initialImgUrl);
@@ -1959,22 +1973,25 @@
                 try {
                     const blob = await cropImageToBlob(images[activeIndex]);
                     if (isEmbedded && window.parent) {
-                        const reader = new FileReader();
-                        reader.onloadend = () => {
-                            window.parent.postMessage({
-                                type: 'TARIMA_PHOTO_EDITED',
-                                dataUrl: reader.result
-                            }, '*');
-                        };
-                        reader.readAsDataURL(blob);
+                        const dataUrl = await new Promise((resolve, reject) => {
+                            const reader = new FileReader();
+                            reader.onloadend = () => resolve(reader.result);
+                            reader.onerror = () => reject(new Error('Error leyendo imagen generada'));
+                            reader.readAsDataURL(blob);
+                        });
+                        window.parent.postMessage({
+                            type: 'TARIMA_PHOTO_EDITED',
+                            dataUrl
+                        }, '*');
                     } else {
                         downloadBlob(blob, renameFileExtension(images[activeIndex].name, activeIndex));
                     }
                 } catch (e) {
-                    console.error(e);
-                    alert('Hubo un error al recortar la imagen.');
+                    console.error('[Editor] Error al exportar foto:', e);
+                    alert('Hubo un error al procesar la imagen: ' + (e && e.message ? e.message : 'Error desconocido'));
+                } finally {
+                    hideOverlay();
                 }
-                hideOverlay();
             });
 
             btnDownloadAll.addEventListener('click', async () => {
@@ -2007,118 +2024,129 @@
 
             function cropImageToBlob(imgObj) {
                 return new Promise((resolve, reject) => {
+                    const exportSrc = resolveExportableImageSrc(imgObj.src);
                     const img = new Image();
+                    if (/^https?:\/\//i.test(exportSrc)) {
+                        img.crossOrigin = 'anonymous';
+                    }
                     img.onload = () => {
-                        const qualityMode = exportQualitySelect.value;
-                        let exportW = 1200;
-                        let exportH = 800;
+                        try {
+                            const qualityMode = exportQualitySelect.value;
+                            let exportW = 1200;
+                            let exportH = 800;
 
-                        if (qualityMode === 'hd') {
-                            exportW = 1800;
-                            exportH = 1200;
-                        } else if (qualityMode === 'max') {
-                            const isRotated = (imgObj.rotation % 180 !== 0);
-                            const origW = isRotated ? imgObj.height : imgObj.width;
-                            exportW = origW;
-                            exportH = origW / currentRatioValue;
-                        } else {
-                            exportW = 1200;
-                            exportH = 1200 / currentRatioValue;
-                        }
-
-                        const canvas = document.createElement('canvas');
-                        
-                        if (circularEnabled) {
-                            const size = Math.min(exportW, exportH);
-                            canvas.width = size;
-                            canvas.height = size;
-                        } else {
-                            canvas.width = exportW;
-                            canvas.height = exportH;
-                        }
-                        
-                        const ctx = canvas.getContext('2d');
-
-                        ctx.fillStyle = '#ffffff';
-                        ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-                        if (circularEnabled) {
-                            const tempCanvas = document.createElement('canvas');
-                            tempCanvas.width = img.naturalWidth;
-                            tempCanvas.height = img.naturalHeight;
-                            const tempCtx = tempCanvas.getContext('2d');
-                            
-                            tempCtx.filter = `brightness(${globalBrightness}%) contrast(${globalContrast}%) saturate(${globalSaturation}%)`;
-                            
-                            tempCtx.translate(tempCanvas.width / 2, tempCanvas.height / 2);
-                            tempCtx.rotate(imgObj.rotation * Math.PI / 180);
-                            
-                            const isRotated = (imgObj.rotation % 180 !== 0);
-                            const drawW = isRotated ? tempCanvas.height : tempCanvas.width;
-                            const drawH = isRotated ? tempCanvas.width : tempCanvas.height;
-                            tempCtx.drawImage(img, -drawW / 2, -drawH / 2, drawW, drawH);
-                            
-                            applyCircularPanorama(
-                                tempCanvas,
-                                canvas,
-                                circularRotation,
-                                circularZoom,
-                                circularMode
-                            );
-                        } else {
-                            ctx.filter = `brightness(${globalBrightness}%) contrast(${globalContrast}%) saturate(${globalSaturation}%)`;
-
-                            const scaleFactor = exportW / viewportWidth;
-
-                            ctx.translate(canvas.width / 2, canvas.height / 2);
-                            ctx.translate(imgObj.panX * scaleFactor, imgObj.panY * scaleFactor);
-                            ctx.rotate(imgObj.rotation * Math.PI / 180);
-                            ctx.scale(imgObj.zoom, imgObj.zoom);
-
-                            const drawW = imgObj.displayWidth * scaleFactor;
-                            const drawH = imgObj.displayHeight * scaleFactor;
-                            
-                            const isRotated = (imgObj.rotation % 180 !== 0);
-                            const drawOriginalW = isRotated ? drawH : drawW;
-                            const drawOriginalH = isRotated ? drawW : drawH;
-
-                            ctx.drawImage(img, -drawOriginalW / 2, -drawOriginalH / 2, drawOriginalW, drawOriginalH);
-
-                            ctx.filter = 'none';
-                        }
-
-                        if (watermarkEnabled) {
-                            ctx.save();
-                            ctx.globalAlpha = watermarkOpacity / 100;
-
-                            const wmX = (watermarkPercentX / 100) * exportW;
-                            const wmY = (watermarkPercentY / 100) * exportH;
-                            const wmW = (watermarkScale / 100) * exportW;
-
-                            if (watermarkType === 'image') {
-                                const wmH = wmW / watermarkImgAspectRatio;
-                                ctx.drawImage(watermarkImgElement, wmX, wmY, wmW, wmH);
+                            if (qualityMode === 'hd') {
+                                exportW = 1800;
+                                exportH = 1200;
+                            } else if (qualityMode === 'max') {
+                                const isRotated = (imgObj.rotation % 180 !== 0);
+                                const origW = isRotated ? imgObj.height : imgObj.width;
+                                exportW = origW || 1200;
+                                exportH = exportW / (currentRatioValue || 1.5);
                             } else {
-                                const fontSize = Math.round(wmW * 0.25);
-                                ctx.font = `bold ${fontSize}px 'Outfit', sans-serif`;
-                                ctx.fillStyle = watermarkTextColor;
-                                ctx.textBaseline = 'top';
-                                ctx.shadowColor = 'rgba(0,0,0,0.6)';
-                                ctx.shadowBlur = 4;
-                                ctx.shadowOffsetX = 2;
-                                ctx.shadowOffsetY = 2;
-                                ctx.fillText(watermarkTextVal, wmX, wmY);
+                                exportW = 1200;
+                                exportH = 1200 / (currentRatioValue || 1.5);
                             }
-                            ctx.restore();
-                        }
 
-                        canvas.toBlob((blob) => {
-                            if (blob) resolve(blob);
-                            else reject(new Error('Canvas blob is null'));
-                        }, 'image/webp', 0.88);
+                            const canvas = document.createElement('canvas');
+                            
+                            if (circularEnabled) {
+                                const size = Math.min(exportW, exportH);
+                                canvas.width = Math.max(1, Math.round(size));
+                                canvas.height = Math.max(1, Math.round(size));
+                            } else {
+                                canvas.width = Math.max(1, Math.round(exportW));
+                                canvas.height = Math.max(1, Math.round(exportH));
+                            }
+                            
+                            const ctx = canvas.getContext('2d');
+
+                            ctx.fillStyle = '#ffffff';
+                            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                            if (circularEnabled) {
+                                const tempCanvas = document.createElement('canvas');
+                                tempCanvas.width = img.naturalWidth || img.width || 800;
+                                tempCanvas.height = img.naturalHeight || img.height || 600;
+                                const tempCtx = tempCanvas.getContext('2d');
+                                
+                                tempCtx.filter = `brightness(${globalBrightness}%) contrast(${globalContrast}%) saturate(${globalSaturation}%)`;
+                                
+                                tempCtx.translate(tempCanvas.width / 2, tempCanvas.height / 2);
+                                tempCtx.rotate(imgObj.rotation * Math.PI / 180);
+                                
+                                const isRotated = (imgObj.rotation % 180 !== 0);
+                                const drawW = isRotated ? tempCanvas.height : tempCanvas.width;
+                                const drawH = isRotated ? tempCanvas.width : tempCanvas.height;
+                                tempCtx.drawImage(img, -drawW / 2, -drawH / 2, drawW, drawH);
+                                
+                                applyCircularPanorama(
+                                    tempCanvas,
+                                    canvas,
+                                    circularRotation,
+                                    circularZoom,
+                                    circularMode
+                                );
+                            } else {
+                                ctx.filter = `brightness(${globalBrightness}%) contrast(${globalContrast}%) saturate(${globalSaturation}%)`;
+
+                                const safeViewportW = (viewportWidth && viewportWidth > 0) ? viewportWidth : 400;
+                                const scaleFactor = exportW / safeViewportW;
+
+                                ctx.translate(canvas.width / 2, canvas.height / 2);
+                                ctx.translate((imgObj.panX || 0) * scaleFactor, (imgObj.panY || 0) * scaleFactor);
+                                ctx.rotate((imgObj.rotation || 0) * Math.PI / 180);
+                                ctx.scale(imgObj.zoom || 1, imgObj.zoom || 1);
+
+                                const drawW = (imgObj.displayWidth || safeViewportW) * scaleFactor;
+                                const drawH = (imgObj.displayHeight || (safeViewportW / (currentRatioValue || 1.5))) * scaleFactor;
+                                
+                                const isRotated = (imgObj.rotation % 180 !== 0);
+                                const drawOriginalW = isRotated ? drawH : drawW;
+                                const drawOriginalH = isRotated ? drawW : drawH;
+
+                                ctx.drawImage(img, -drawOriginalW / 2, -drawOriginalH / 2, drawOriginalW, drawOriginalH);
+
+                                ctx.filter = 'none';
+                            }
+
+                            if (watermarkEnabled) {
+                                ctx.save();
+                                ctx.globalAlpha = watermarkOpacity / 100;
+
+                                const wmX = (watermarkPercentX / 100) * exportW;
+                                const wmY = (watermarkPercentY / 100) * exportH;
+                                const wmW = (watermarkScale / 100) * exportW;
+
+                                if (watermarkType === 'image') {
+                                    if (watermarkImgElement && watermarkImgElement.complete && watermarkImgElement.naturalWidth > 0) {
+                                        const wmH = wmW / (watermarkImgAspectRatio || 1);
+                                        ctx.drawImage(watermarkImgElement, wmX, wmY, wmW, wmH);
+                                    }
+                                } else {
+                                    const fontSize = Math.round(wmW * 0.25);
+                                    ctx.font = `bold ${fontSize}px 'Outfit', sans-serif`;
+                                    ctx.fillStyle = watermarkTextColor;
+                                    ctx.textBaseline = 'top';
+                                    ctx.shadowColor = 'rgba(0,0,0,0.6)';
+                                    ctx.shadowBlur = 4;
+                                    ctx.shadowOffsetX = 2;
+                                    ctx.shadowOffsetY = 2;
+                                    ctx.fillText(watermarkTextVal, wmX, wmY);
+                                }
+                                ctx.restore();
+                            }
+
+                            canvas.toBlob((blob) => {
+                                if (blob) resolve(blob);
+                                else reject(new Error('No se pudo generar el archivo WebP (canvas vacío).'));
+                            }, 'image/webp', 0.88);
+                        } catch (err) {
+                            reject(err);
+                        }
                     };
                     img.onerror = () => reject(new Error('Error al cargar la imagen original para exportación'));
-                    img.src = imgObj.src;
+                    img.src = exportSrc;
                 });
             }
 
