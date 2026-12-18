@@ -105,6 +105,25 @@ window.ensureVideosModuleLoaded = function() {
     return _videosModulePromise;
 };
 
+let _tallerMusicPromise = null;
+window.ensureTallerMusicLoaded = function() {
+    const viewEl = document.getElementById('view-musica-taller');
+    const hasHtml = Boolean(viewEl && viewEl.children.length > 0);
+    if (hasHtml && window.TallerMusic) return Promise.resolve();
+    if (_tallerMusicPromise) return _tallerMusicPromise;
+    _tallerMusicPromise = (async () => {
+        await Promise.all([
+            loadStyleOnDemand('css/taller-music.css?v=1'),
+            hasHtml ? Promise.resolve() : loadPartial('partials/view-musica-taller.html', '#view-musica-taller', 'innerHTML'),
+            loadScriptOnDemand('js/modules/taller-music.js?v=1')
+        ]);
+        if (typeof window.renderGlobalSocialLinks === 'function') {
+            window.renderGlobalSocialLinks();
+        }
+    })();
+    return _tallerMusicPromise;
+};
+
 let _postalModulePromise = null;
 window.ensurePostalLookupLoaded = function() {
     if (typeof window.lookupPostalCode === 'function') return Promise.resolve();
@@ -336,14 +355,17 @@ window.ensureAdminAreaLoaded = function(masterKey) {
         } else if (masterKey === 'design') {
             await Promise.all([
                 loadPartial('partials/admin/view-pages.html', '#admin-main-container', 'beforeend'),
+                loadPartial('partials/admin/view-routes.html?v=1', '#admin-main-container', 'beforeend'),
                 loadPartial('partials/admin/view-notifications.html', '#admin-main-container', 'beforeend')
             ]);
             await loadScriptsSequential([
                 'js/admin/admin-pages.js?v=5',
+                'js/admin/admin-routes.js?v=2',
                 'js/admin/admin-notifications.js?v=2'
             ]);
             if (typeof window.initPagesGroupingAdmin === 'function') window.initPagesGroupingAdmin();
             if (typeof window.initPagesAdmin === 'function') window.initPagesAdmin();
+            if (typeof window.initRoutesAdmin === 'function') window.initRoutesAdmin();
             if (typeof window.initSocialLinksAdmin === 'function') window.initSocialLinksAdmin();
             if (typeof window.initThemeAdmin === 'function') window.initThemeAdmin();
             if (typeof window.initMayoristaAdmin === 'function') window.initMayoristaAdmin();

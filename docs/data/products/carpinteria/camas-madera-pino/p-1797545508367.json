@@ -1,0 +1,67 @@
+{
+  "id": "1797545508367",
+  "title": "Mesa Mesita De Luz Alta  Economica Grande Pino Con Cajon Natural Madera",
+  "description": "MESA AUXILIAR DE MADERA – IDEAL PARA LIVING O DORMITORIO\n\nPráctica y funcional mesa auxiliar de madera, ideal para colocar junto al sillón o la cama. Su diseño combina un cajon frontal y un espacio de guardado inferior abierto, ofreciendo una solución práctica para organizar tus objetos y aprovechar mejor los espacios.\n\nSu estilo natural permite combinarla con diferentes ambientes y estilos de decoración.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural.\n\nDiseño con un cajon frontal y  2 estantes inferiores abierto.\n\nIdeal para living, dormitorio o espacios reducidos.\n\nTerminación en madera natural.\n\nMEDIDAS\n\nAlto: 75 cm.\n\nAncho: 45 cm.\n\nProfundidad: 30 cm.\n\n\nRealizamos factura A.\n\nIMPORTANTE\n\nLas imágenes son ilustrativas y tienen como finalidad mostrar el producto en un ambiente decorado. Al tratarse de madera natural, las vetas, los nudos y las tonalidades pueden variar de una pieza a otra.\n\nAntes de realizar la compra, verificá las medidas para asegurarte de que el producto se adapte al espacio donde querés colocarlo.",
+  "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+  "order": 0,
+  "visible": true,
+  "primaryCatId": "camas-madera-pino",
+  "categories": [
+    "carpinteria-todos",
+    "camas-madera-pino"
+  ],
+  "external_ids": {
+    "ml": [
+      "MLA2304608583"
+    ]
+  },
+  "shippingConfig": {
+    "logisticaEnabled": true,
+    "logisticaCost": 0,
+    "logisticaMaxUnits": 1,
+    "fleteEnabled": true,
+    "fleteCost": 0,
+    "fleteFreeMinUnits": 4,
+    "otroEnabled": false,
+    "otroLabel": "A convenir",
+    "otroCost": 0,
+    "isFreeShipping": false
+  },
+  "createdAt": 1797545508367,
+  "last_modified": 1797545508367,
+  "lastPublicChangeAt": 1797545508367,
+  "lastPublicChangeType": "nuevo",
+  "acabados_groups": [
+    {
+      "acabado_name": "Estándar",
+      "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+      "images_list": [
+        "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+        "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507836-2-imagen.webp",
+        "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545508090-3-imagen.webp"
+      ],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": 33000,
+          "link": "https://articulo.mercadolibre.com.ar/MLA-2304608583-mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera-_JM",
+          "linkLabel": "Ver en Mercado Libre",
+          "external_ids": {
+            "ml": [
+              "MLA2304608583"
+            ]
+          },
+          "iconType": "local_shipping",
+          "stock": 5,
+          "showPrice": true,
+          "highlight": false,
+          "default": true,
+          "hidden": false
+        }
+      ]
+    }
+  ],
+  "shortId": "7A",
+  "views": 2,
+  "rubro": "carpinteria"
+}

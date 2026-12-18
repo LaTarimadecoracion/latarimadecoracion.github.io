@@ -68,7 +68,11 @@
             const origListPrice = activeVariant?.price !== undefined ? parseFloat(activeVariant.price) : (parseFloat(offer.price) || 0);
             let variantPrice = productContext?.price !== undefined ? productContext.price : origListPrice;
 
-            // Los descuentos de producto/volumen se aplican exclusivamente al elegir Transferencia Bancaria
+            // Los descuentos de producto/acabado/volumen se aplican exclusivamente al elegir Transferencia Bancaria
+            const directOfferPct = Math.max(
+                Number(productContext?.grupo?.discountPercent || productContext?.grupo?.descuento || 0),
+                Number(offer.discountPercent || offer.descuento || 0)
+            );
             if (typeof window.getBestDiscountRule === 'function') {
                 const discRule = window.getBestDiscountRule(offer, packQty, activeVariant);
                 if (discRule) {
@@ -79,11 +83,10 @@
                         const totalDisc = Math.floor(packQty / minU) * discRule.discountValue;
                         extraProductTransferPct = Math.round((totalDisc / (variantPrice * packQty)) * 100);
                     }
-                } else if (offer.discountPercent && Number(offer.discountPercent) > 0) {
-                    extraProductTransferPct = Number(offer.discountPercent);
                 }
-            } else if (offer.discountPercent && Number(offer.discountPercent) > 0) {
-                extraProductTransferPct = Number(offer.discountPercent);
+            }
+            if (directOfferPct > extraProductTransferPct) {
+                extraProductTransferPct = directOfferPct;
             }
 
             basePrice = variantPrice;

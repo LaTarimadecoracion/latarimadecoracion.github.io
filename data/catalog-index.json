@@ -1,5 +1,23 @@
 [
   {
+    "id": "1797545508367",
+    "shortId": "7A",
+    "title": "Mesa Mesita De Luz Alta  Economica Grande Pino Con Cajon Natural Madera",
+    "rubro": "carpinteria",
+    "primaryCatId": "camas-madera-pino",
+    "categories": [
+      "carpinteria-todos",
+      "camas-madera-pino"
+    ],
+    "subcategoria": "",
+    "price": 33000,
+    "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+    "tags": [],
+    "visible": true,
+    "last_modified": 1797545508367,
+    "file": "data/products/carpinteria/camas-madera-pino/p-1797545508367.json"
+  },
+  {
     "id": "1796408622905",
     "shortId": "3W",
     "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
@@ -64,7 +82,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 15000,
+    "price": 20000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
     "tags": [
       "baranda",
@@ -106,7 +124,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797546414035,
     "file": "data/products/carpinteria/barandas/p-57.json"
   },
   {
@@ -120,7 +138,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 15000,
+    "price": 25000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-montessori/1780542646419-imagen.webp",
     "tags": [
       "baranda",
@@ -162,7 +180,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797546406968,
     "file": "data/products/carpinteria/barandas/p-58.json"
   },
   {
@@ -176,7 +194,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 11000,
+    "price": 18000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-simple/1780542765336-imagen.webp",
     "tags": [
       "baranda",
@@ -217,7 +235,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797546400394,
     "file": "data/products/carpinteria/barandas/p-59.json"
   },
   {
@@ -494,8 +512,8 @@
     "price": 0,
     "image": "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161815-imagen.webp",
     "tags": [],
-    "visible": true,
-    "last_modified": 1795719905445,
+    "visible": false,
+    "last_modified": 1797545359376,
     "file": "data/products/carpinteria/camas-madera-pino/p-81.json"
   },
   {
@@ -1559,8 +1577,8 @@
       "muebles de calidad",
       "diseño artesanal"
     ],
-    "visible": true,
-    "last_modified": 1796697430858,
+    "visible": false,
+    "last_modified": 1797545424947,
     "file": "data/products/carpinteria/camas-madera-pino/p-79.json"
   },
   {
@@ -4143,7 +4161,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 60000,
+    "price": 85000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
     "tags": [
       "baranda",
@@ -4191,7 +4209,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797547751990,
     "file": "data/products/carpinteria/barandas/p-55.json"
   },
   {
@@ -4262,7 +4280,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797546515850,
     "file": "data/products/carpinteria/barandas/p-51.json"
   },
   {
@@ -4276,7 +4294,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 60000,
+    "price": 33000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
     "tags": [
       "baranda",
@@ -4325,7 +4343,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1796697430857,
+    "last_modified": 1797546769822,
     "file": "data/products/carpinteria/barandas/p-52.json"
   },
   {
@@ -5504,7 +5522,7 @@
     "image": "img/carpinteria/categorias/camas-dormitorio/mesita-de-luz-angosta/1793479341249-edit_1793479339384webp.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797545346843,
     "file": "data/products/carpinteria/camas-madera-pino/p-F3.json"
   },
   {
@@ -5521,7 +5539,7 @@
     "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-pino-2-cajones/1793239692936-1-imagen.webp",
     "tags": [],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797545346843,
     "file": "data/products/carpinteria/camas-madera-pino/p-1793239693996.json"
   },
   {

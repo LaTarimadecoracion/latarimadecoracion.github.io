@@ -310,12 +310,34 @@ document.addEventListener('DOMContentLoaded', () => {
 
         let viewParam = urlParams.get('view') || urlParams.get('sec');
         if (!viewParam) {
-            const cleanPath = window.location.pathname.toLowerCase().replace(/\/index\.html$/, '').split('/').filter(Boolean).pop();
-            if (cleanPath && ['stock', 'mayorista', 'catalogo', 'musica', 'alquileres', 'admin', 'ofertas', 'oferta'].includes(cleanPath)) {
+            const cleanPath = decodeURIComponent(window.location.pathname || '').toLowerCase().replace(/\/index\.html$/, '').split('/').filter(Boolean).pop();
+            if (cleanPath && Array.isArray(window.routesConfig)) {
+                const matchedRoute = window.routesConfig.find(r => r && Array.isArray(r.aliases) && r.aliases.some(a => String(a || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '') === cleanPath));
+                if (matchedRoute) {
+                    if (matchedRoute.targetType === 'url' && matchedRoute.target) {
+                        window.location.replace(matchedRoute.target);
+                        return;
+                    }
+                    if (matchedRoute.targetType === 'file' && matchedRoute.target) {
+                        window.location.replace('/' + String(matchedRoute.target).replace(/^\/+/, ''));
+                        return;
+                    }
+                    viewParam = matchedRoute.target || cleanPath;
+                }
+            }
+            if (!viewParam && cleanPath && ['stock', 'mayorista', 'catalogo', 'musica', 'musica-taller', 'alquileres', 'admin', 'ofertas', 'oferta'].includes(cleanPath)) {
                 viewParam = cleanPath;
             }
         }
         if (viewParam) {
+            // También permitir resolver cualquier atajo personalizado vía ?view=atajo
+            if (Array.isArray(window.routesConfig)) {
+                const normView = String(viewParam).trim().toLowerCase().replace(/^\/+|\/+$/g, '');
+                const matchedByAlias = window.routesConfig.find(r => r && Array.isArray(r.aliases) && r.aliases.some(a => String(a || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '') === normView));
+                if (matchedByAlias && matchedByAlias.targetType === 'view' && matchedByAlias.target) {
+                    viewParam = matchedByAlias.target;
+                }
+            }
             const viewIdMap = {
                 'nosotros': 'view-about',
                 'buscar': 'view-search',
@@ -334,6 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 'mayorista': 'view-mayorista',
                 'stock': 'view-stock',
                 'musica': 'view-musica',
+                'musica-taller': 'view-musica-taller',
                 'ayudin': 'view-ayudin',
                 'help': 'view-ayudin',
                 'herramientas': 'view-ayudin',
@@ -566,6 +589,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 'cart': 'view-profile',
                 'mayorista': 'view-mayorista',
                 'musica': 'view-musica',
+                'musica-taller': 'view-musica-taller',
                 'ayudin': 'view-ayudin',
                 'help': 'view-ayudin',
                 'herramientas': 'view-ayudin',

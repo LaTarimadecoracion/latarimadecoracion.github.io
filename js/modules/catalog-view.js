@@ -55,7 +55,22 @@
         if (!product) return null;
         const baseProd = product.product || product;
         const transferPct = getCatalogTransferDiscountPct(baseProd);
-        const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
+        let acabadoDiscountPct = 0;
+        const acabadosList = product.acabados_groups || baseProd.acabados_groups;
+        if (Array.isArray(acabadosList) && acabadosList.length > 0) {
+            if (acabadoName) {
+                const targetAcab = String(acabadoName).trim().toLowerCase();
+                const matchedGrp = acabadosList.find(g => g && g.hidden !== true && String(g.acabado_name || '').trim().toLowerCase() === targetAcab);
+                if (matchedGrp) acabadoDiscountPct = Number(matchedGrp.discountPercent || matchedGrp.descuento || 0);
+            } else {
+                const firstVisibleGrp = acabadosList.find(g => g && g.hidden !== true);
+                if (firstVisibleGrp) acabadoDiscountPct = Number(firstVisibleGrp.discountPercent || firstVisibleGrp.descuento || 0);
+            }
+        }
+        const directPercent = Math.max(
+            acabadoDiscountPct,
+            Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0)
+        );
         if (directPercent > 0) {
             const totalPct = Math.min(95, Math.round(directPercent + transferPct));
             return { type: 'percent', percent: totalPct, label: `${totalPct}% OFF`, badgeText: `${totalPct}% OFF` };

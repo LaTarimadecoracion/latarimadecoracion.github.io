@@ -459,19 +459,37 @@ window.addEventListener('message', (event) => {
             const cost = parseFloat(costInp.value);
             const badgeContainer = row.querySelector('.medida-margin-badge-container');
             if (!badgeContainer) return;
+
+            const groupCard = row.closest('.acabado-group-card');
+            const groupDiscEl = groupCard ? groupCard.querySelector('.group-acabado-discount') : null;
+            const extraDiscPct = groupDiscEl ? Math.max(0, Math.min(90, parseFloat(groupDiscEl.value) || 0)) : 0;
+
+            let html = '';
             if (!isNaN(price) && !isNaN(cost) && cost > 0) {
                 const profit = price - cost;
                 const marginPercent = Math.round((profit / price) * 100);
                 const isProfit = profit >= 0;
-                badgeContainer.innerHTML = `
+                html += `
                     <span class="margin-calculator-badge ${isProfit ? 'profit' : 'loss'}" style="display: inline-flex; align-items: center; gap: 4px; padding: 0.25rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 700; margin-top: 4px; ${isProfit ? 'background: rgba(16, 185, 129, 0.1); color: #10b981;' : 'background: rgba(239, 68, 68, 0.1); color: #ef4444;'}">
                         Ganancia: $${profit.toLocaleString()} (${marginPercent}%)
                     </span>
                 `;
-            } else {
-                badgeContainer.innerHTML = '';
             }
+            if (!isNaN(price) && price > 0 && extraDiscPct > 0) {
+                const discPrice = Math.round(price * (1 - extraDiscPct / 100));
+                const discProfitText = (!isNaN(cost) && cost > 0)
+                    ? ` · Gan: $${(discPrice - cost).toLocaleString()}`
+                    : '';
+                const isLossAfterDisc = (!isNaN(cost) && cost > 0 && discPrice < cost);
+                html += `
+                    <span class="margin-discount-preview-badge" style="display: inline-flex; align-items: center; gap: 4px; padding: 0.25rem 0.5rem; border-radius: 6px; font-size: 0.75rem; font-weight: 700; margin-top: 4px; ${isLossAfterDisc ? 'background: rgba(239, 68, 68, 0.14); color: #dc2626;' : 'background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca;'}">
+                        Con ${extraDiscPct}% OFF: $${discPrice.toLocaleString()}${discProfitText}
+                    </span>
+                `;
+            }
+            badgeContainer.innerHTML = html;
         };
+        row._updateMarginBadge = updateMarginBadge;
 
         const calculateFromPrice = () => {
             const price = priceInp.valueAsNumber;
@@ -751,6 +769,7 @@ window.addEventListener('message', (event) => {
 
         const card = document.createElement('div');
         const isHidden = groupData && groupData.hidden;
+        const initDiscountPct = Math.max(0, Math.min(90, parseFloat(groupData?.discountPercent || groupData?.descuento || 0) || 0));
         card.className = `acabado-group-card ${isHidden ? 'is-hidden-acabado' : ''}`; // starts collapsed
         card.id = groupId;
         card.innerHTML = `
@@ -758,6 +777,7 @@ window.addEventListener('message', (event) => {
                 <h4 class="group-header-title">
                     <span class="material-symbols-outlined" style="font-size:18px;">palette</span>
                     <span class="group-header-text" ${isHidden ? 'style="text-decoration: line-through;"' : ''}>${groupData && groupData.acabado_name ? groupData.acabado_name : 'Nuevo Acabado'}</span>
+                    <span class="group-header-discount-badge" style="display:${initDiscountPct > 0 ? 'inline-flex' : 'none'}; align-items:center; background:#FEE2E2; color:#DC2626; border:1px solid #FCA5A5; font-size:0.7rem; font-weight:800; padding:1px 7px; border-radius:999px; margin-left:4px;">${initDiscountPct > 0 ? `${initDiscountPct}% OFF` : ''}</span>
                 </h4>
                 <div class="header-actions" onclick="event.stopPropagation();">
                     <button type="button" class="btn-toggle-visibility" title="Ocultar/Mostrar Acabado" style="background: transparent; border: none; color: var(--text-muted, #718096); cursor: pointer; padding: 6px; border-radius: 6px; display: flex; align-items: center; justify-content: center;">
@@ -777,9 +797,21 @@ window.addEventListener('message', (event) => {
             </div>
             
             <div class="acabado-group-body">
-                <div class="form-group" style="margin-bottom:1rem;">
-                    <label style="font-size:0.85rem;">Nombre del Acabado / Color</label>
-                    <input type="text" class="group-acabado-name" placeholder="ej: Blanco Hidroesmalte" value="${groupData ? (groupData.acabado_name || '') : ''}">
+                <div style="display:flex; gap:10px; align-items:flex-end; margin-bottom:1rem; flex-wrap:wrap;">
+                    <div class="form-group" style="flex:1 1 200px; margin-bottom:0;">
+                        <label style="font-size:0.85rem;">Nombre del Acabado / Color</label>
+                        <input type="text" class="group-acabado-name" placeholder="ej: Blanco Hidroesmalte" value="${groupData ? (groupData.acabado_name || '') : ''}">
+                    </div>
+                    <div class="form-group" style="flex:0 0 155px; margin-bottom:0;">
+                        <label style="font-size:0.82rem; color:#991B1B; font-weight:700; display:flex; align-items:center; gap:3px;" title="Descuento extra directo para este acabado (se suma al descuento por transferencia)">
+                            <span class="material-symbols-outlined" style="font-size:15px; color:#DC2626;">local_offer</span>
+                            Desc. Extra (%)
+                        </label>
+                        <div style="display:flex; align-items:center; gap:5px;">
+                            <input type="number" class="group-acabado-discount" min="0" max="90" step="1" placeholder="0" value="${initDiscountPct > 0 ? initDiscountPct : ''}" style="width:100%; border:1.5px solid #FCA5A5; background:#FEF2F2; color:#DC2626; font-weight:800; text-align:center; border-radius:6px;">
+                            <span style="font-size:0.78rem; font-weight:800; color:#991B1B; white-space:nowrap;">% OFF</span>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="form-group" style="margin-bottom:1rem;">
@@ -817,6 +849,28 @@ window.addEventListener('message', (event) => {
         const body = card.querySelector('.acabado-group-body');
         const titleText = card.querySelector('.group-header-text');
         const nameInput = card.querySelector('.group-acabado-name');
+        const discountInput = card.querySelector('.group-acabado-discount');
+        const headerDiscountBadge = card.querySelector('.group-header-discount-badge');
+
+        if (discountInput) {
+            discountInput.addEventListener('input', () => {
+                const pct = Math.max(0, Math.min(90, parseFloat(discountInput.value) || 0));
+                if (headerDiscountBadge) {
+                    if (pct > 0) {
+                        headerDiscountBadge.textContent = `${pct}% OFF`;
+                        headerDiscountBadge.style.display = 'inline-flex';
+                    } else {
+                        headerDiscountBadge.textContent = '';
+                        headerDiscountBadge.style.display = 'none';
+                    }
+                }
+                card.querySelectorAll('.medida-admin-row').forEach(row => {
+                    if (typeof row._updateMarginBadge === 'function') {
+                        row._updateMarginBadge();
+                    }
+                });
+            });
+        }
 
         header.addEventListener('click', (e) => {
             if (e.target.closest('.btn-remove-group') || e.target.closest('.btn-clone-group')) return;
@@ -901,6 +955,7 @@ window.addEventListener('message', (event) => {
             const cloneData = {
                 acabado_name: nameInput.value.trim() ? `${nameInput.value.trim()} Copia` : 'Copia de Acabado',
                 description: descInput ? descInput.value.trim() : '',
+                discountPercent: discountInput ? Math.max(0, Math.min(90, parseFloat(discountInput.value) || 0)) : 0,
                 images_list: gState.images ? [...gState.images] : [],
                 medidas_variants: clonedMedidas,
                 hidden: card.classList.contains('is-hidden-acabado')
@@ -1700,9 +1755,11 @@ window.addEventListener('message', (event) => {
                 }).filter(r => r.medida !== '') : [];
 
 
+                const groupDiscountPct = Math.max(0, Math.min(90, parseFloat(card.querySelector('.group-acabado-discount')?.value) || 0));
                 finalAcabadosGroups.push({
                     acabado_name: card.querySelector('.group-acabado-name')?.value?.trim() || '',
                     description: card.querySelector('.group-acabado-description')?.value?.trim() || '',
+                    ...(groupDiscountPct > 0 ? { discountPercent: groupDiscountPct } : {}),
                     cover_image: gState.images[0] || 'img/logo_provisional.png',
                     images_list: gState.images.length > 0 ? [...gState.images] : [],
                     medidas_variants: medidasVariants,
@@ -1791,6 +1848,8 @@ window.addEventListener('message', (event) => {
                 existingShortId = candidate;
             }
 
+            const preservedProdDiscountPct = Number(existingProdSnapshot?.discountPercent || existingProdSnapshot?.descuento || 0);
+
             const nowTs = Date.now();
             const product = {
                 id:          idVal,
@@ -1805,6 +1864,7 @@ window.addEventListener('message', (event) => {
                 estimatedWeight: (!isNaN(prodWeightVal) && prodWeightVal > 0) ? prodWeightVal : undefined,
                 shippingConfig: shippingConfig,
                 paymentConfig: paymentConfig,
+                ...(preservedProdDiscountPct > 0 ? { discountPercent: preservedProdDiscountPct } : {}),
                 quantityDiscounts: quantityDiscounts,
                 createdAt:   existingCreatedAt || nowTs,
                 last_modified: nowTs

@@ -37,6 +37,7 @@
             { key: 'categories', target: 'view-categories', id: null, defaultIcon: 'category', label: 'CATEGORÍAS' },
             { key: 'cart', target: 'view-profile', id: null, defaultIcon: 'shopping_cart', label: 'CARRITO' },
             { key: 'videos', target: 'view-videos', id: null, defaultIcon: 'play_circle', label: 'VIDEOS' },
+            { key: 'musica-taller', target: 'view-musica-taller', id: null, defaultIcon: 'music_note', label: 'MÚSICA' },
             { key: 'nosotros', target: 'view-about', id: null, defaultIcon: 'info', label: 'NOSOTROS' }
         ];
 
@@ -246,6 +247,7 @@
             'view-about': 'Sobre Nosotros | LA TARIMA - Decoración',
             'view-search': 'Buscar Productos | LA TARIMA - Decoración',
             'view-videos': 'Videos | LA TARIMA - Decoración',
+            'view-musica-taller': 'Música del taller | LA TARIMA - Decoración',
             'view-notifications': 'Notificaciones | LA TARIMA - Decoración',
             'view-catalogo': 'Catálogo | LA TARIMA - Decoración',
             'view-offers': 'Ofertas & Combos | LA TARIMA - Decoración',
@@ -290,6 +292,9 @@
             }
             
             // Renderizar links de redes sociales y Pie de Página global en la vista activa
+            if (window.TallerMusic && typeof window.TallerMusic.onLeaveView === 'function' && viewId !== 'view-musica-taller') {
+                window.TallerMusic.onLeaveView();
+            }
             if (window.renderGlobalSocialLinks) {
                 window.renderGlobalSocialLinks();
             }
@@ -327,6 +332,16 @@
                     });
                 } else if (window.renderVideosView) {
                     window.renderVideosView();
+                }
+            } else if (viewId === 'view-musica-taller') {
+                if (typeof window.ensureTallerMusicLoaded === 'function') {
+                    window.ensureTallerMusicLoaded().then(() => {
+                        if (window.TallerMusic && typeof window.TallerMusic.onEnterView === 'function') {
+                            window.TallerMusic.onEnterView();
+                        }
+                    });
+                } else if (window.TallerMusic && typeof window.TallerMusic.onEnterView === 'function') {
+                    window.TallerMusic.onEnterView();
                 }
             } else if (viewId === 'view-catalogo') {
                 const targetCat = (context && context.categoryId) ? String(context.categoryId) : 'all';
@@ -524,6 +539,7 @@
                 'view-offers': 'ofertas',
                 'view-categories': 'categorias',
                 'view-videos': 'videos',
+                'view-musica-taller': 'musica-taller',
                 'view-cart': 'carrito',
                 'view-calculator': 'calcular',
                 'view-mayorista': 'mayorista',
@@ -537,7 +553,7 @@
             };
             
             let basePath = window.location.pathname.replace(/\/index\.html$/, '/');
-            basePath = basePath.replace(/\/(stock|mayorista|catalogo|musica|admin|ofertas)\/?$/, '/');
+            basePath = basePath.replace(/\/(stock|mayorista|catalogo|musica|musica-taller|admin|ofertas)\/?$/, '/');
             
             let query = '';
             if (prettyNames[viewId]) {

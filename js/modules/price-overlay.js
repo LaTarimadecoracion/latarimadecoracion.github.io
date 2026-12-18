@@ -220,12 +220,14 @@
         const delta = {
             updatedAt: now,
             visible: product.visible !== false,
+            discountPercent: Math.max(0, Math.min(90, Number(product.discountPercent || product.descuento || 0) || 0)),
             hasRootPrice: !hasGroups,
             price: isNaN(rootPriceNum) ? 0 : rootPriceNum,
             cost_price: isNaN(rootCostNum) ? 0 : rootCostNum,
             showPrice: !hasGroups ? (product.showPrice !== false && rootPriceNum > 0) : true,
             replaceVariants: true,
-            variants: {}
+            variants: {},
+            acabadosDiscounts: {}
         };
 
         if (hasGroups) {
@@ -235,6 +237,7 @@
             product.acabados_groups.forEach((g, gIdx) => {
                 if (!g) return;
                 const acabName = String(g.acabado_name || 'Único').trim();
+                delta.acabadosDiscounts[acabName] = Math.max(0, Math.min(90, Number(g.discountPercent || g.descuento || 0) || 0));
                 (g.medidas_variants || []).forEach((v, vIdx) => {
                     if (!v) return;
                     const medName = String(v.medida || '').trim() || `var_${vIdx}`;
@@ -297,6 +300,11 @@
         if (live.visible !== undefined) {
             product.visible = Boolean(live.visible);
         }
+        if (live.discountPercent !== undefined) {
+            const dPct = Number(live.discountPercent) || 0;
+            if (dPct > 0) product.discountPercent = dPct;
+            else delete product.discountPercent;
+        }
 
         const hasGroups = Array.isArray(product.acabados_groups) && product.acabados_groups.length > 0;
 
@@ -317,6 +325,17 @@
         }
 
         // Actualizar variantes de acabados y medidas
+        if (hasGroups && live.acabadosDiscounts && typeof live.acabadosDiscounts === 'object') {
+            product.acabados_groups.forEach((g) => {
+                if (!g) return;
+                const acabName = String(g.acabado_name || 'Único').trim();
+                if (live.acabadosDiscounts[acabName] !== undefined) {
+                    const gDisc = Number(live.acabadosDiscounts[acabName]) || 0;
+                    if (gDisc > 0) g.discountPercent = gDisc;
+                    else delete g.discountPercent;
+                }
+            });
+        }
         if (live.variants && typeof live.variants === 'object' && hasGroups) {
             product.acabados_groups.forEach((g) => {
                 if (!g || !Array.isArray(g.medidas_variants)) return;
@@ -373,6 +392,11 @@
             const prodTs = Number(p.last_modified || 0);
             if (liveTs > 0 && prodTs > 0 && liveTs < prodTs) continue;
             if (live.visible !== undefined) p.visible = Boolean(live.visible);
+            if (live.discountPercent !== undefined) {
+                const dPct = Number(live.discountPercent) || 0;
+                if (dPct > 0) p.discountPercent = dPct;
+                else delete p.discountPercent;
+            }
             if (live.variants && typeof live.variants === 'object' && Object.keys(live.variants).length > 0) {
                 const visibleEntries = Object.values(live.variants)
                     .filter(v => v && v.showPrice !== false && !v.hidden && Number(v.price) > 0);
@@ -786,6 +810,7 @@
                 groups.forEach(g => {
                     if (!g || g.hidden === true || !Array.isArray(g.medidas_variants)) return;
                     const acab = g.acabado_name || 'Único';
+                    const acabDiscPct = Math.max(0, Math.min(90, Number(g.discountPercent || g.descuento || 0) || 0));
                     g.medidas_variants.forEach(v => {
                         if (!v || v.hidden === true) return;
                         const numP = (v.showPrice !== false && v.price !== undefined && v.price !== '') ? parseFloat(v.price) : NaN;
@@ -793,6 +818,7 @@
                         list.push({
                             raw: v,
                             acabado: acab,
+                            acabadoDiscountPercent: acabDiscPct,
                             medida: v.medida || '',
                             isDefault: v.default === true,
                             price: (!isNaN(numP) && numP > 0) ? numP : null,
@@ -906,7 +932,19 @@
             return consultResult;
         }
 
-        const directPercent = Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0);
+        let acabadoDiscountPct = Number(options?.acabadoGroup?.discountPercent || options?.acabadoGroup?.descuento || chosenVariant?.acabadoDiscountPercent || 0);
+        if (!acabadoDiscountPct && specificAcabadoName) {
+            const groups = Array.isArray(product.acabados_groups) ? product.acabados_groups : (Array.isArray(baseProd.acabados_groups) ? baseProd.acabados_groups : []);
+            const targetAcab = String(specificAcabadoName).trim().toLowerCase();
+            const matchedGrp = groups.find(g => g && g.hidden !== true && String(g.acabado_name || '').trim().toLowerCase() === targetAcab);
+            if (matchedGrp) {
+                acabadoDiscountPct = Number(matchedGrp.discountPercent || matchedGrp.descuento || 0);
+            }
+        }
+        const directPercent = Math.max(
+            acabadoDiscountPct,
+            Number(product.discountPercent || product.descuento || baseProd.discountPercent || baseProd.descuento || 0)
+        );
         const qDisc = product.quantityDiscounts || baseProd.quantityDiscounts;
         const tier1 = Array.isArray(qDisc) ? qDisc.find(d => Number(d.minUnits) <= 1 && Number(d.discountPercent) > 0) : null;
         const volTier = Array.isArray(qDisc) ? qDisc.find(d => Number(d.discountPercent) > 0) : null;

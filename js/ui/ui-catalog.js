@@ -1225,19 +1225,26 @@
                     itemPrice = Math.round(netSubtotal / totalPieces);
                     qtyVal = totalPieces;
                 } else if (itemPrice !== null) {
-                    // Producto estándar: evaluar descuentos por cantidad/volumen o descuento directo
+                    // Producto estándar: evaluar descuentos por cantidad/volumen y descuento directo extra (acabado o producto)
+                    const directPct = Math.max(
+                        Number(grupo?.discountPercent || grupo?.descuento || 0),
+                        Number(product.discountPercent || product.descuento || 0)
+                    );
                     const rule = window.getBestDiscountRule ? window.getBestDiscountRule(product, qtyVal, activeVariant) : null;
+                    let bestPrice = itemPrice;
                     if (rule) {
                         if (rule.discountPercent !== undefined && Number(rule.discountPercent) > 0) {
-                            itemPrice = Math.round(itemPrice * (1 - Number(rule.discountPercent) / 100));
+                            bestPrice = Math.min(bestPrice, Math.round(itemPrice * (1 - Number(rule.discountPercent) / 100)));
                         } else if (rule.discountValue !== undefined && Number(rule.discountValue) > 0) {
                             const minU = rule.minQty !== undefined ? rule.minQty : rule.minUnits;
                             const totalDisc = Math.floor(qtyVal / minU) * rule.discountValue;
-                            itemPrice = Math.max(0, itemPrice - Math.round(totalDisc / qtyVal));
+                            bestPrice = Math.min(bestPrice, Math.max(0, itemPrice - Math.round(totalDisc / qtyVal)));
                         }
-                    } else if (product.discountPercent && Number(product.discountPercent) > 0) {
-                        itemPrice = Math.round(itemPrice * (1 - Number(product.discountPercent) / 100));
                     }
+                    if (directPct > 0) {
+                        bestPrice = Math.min(bestPrice, Math.round(itemPrice * (1 - directPct / 100)));
+                    }
+                    itemPrice = bestPrice;
                 }
 
                 window.CarritoModule.toggle(product, acabadoName, categoryName, medidaText, optText, optLabel, itemPrice, qtyVal);

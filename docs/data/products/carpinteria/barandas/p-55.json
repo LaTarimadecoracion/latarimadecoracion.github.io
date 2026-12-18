@@ -8,6 +8,7 @@
     {
       "acabado_name": "Natural",
       "description": "",
+      "discountPercent": 15,
       "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
       "images_list": [
         "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
@@ -24,7 +25,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 60000,
+          "price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -46,7 +47,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 75000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -68,7 +69,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 35000,
+          "price": 50000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -86,73 +87,9 @@
       "hidden": false
     },
     {
-      "acabado_name": "Barnizado",
-      "description": "",
-      "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-      "images_list": [
-        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
-        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
-        "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
-      ],
-      "medidas_variants": [
-        {
-          "medida": "140 x 60 cm",
-          "link": "",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 70000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": false,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        },
-        {
-          "medida": "110 x 60 cm",
-          "link": "",
-          "default": true,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 55000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        },
-        {
-          "medida": "70 x 60 cm",
-          "link": "",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 45000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        }
-      ],
-      "hidden": false
-    },
-    {
       "acabado_name": "Blanco",
       "description": "",
+      "discountPercent": 15,
       "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
       "images_list": [
         "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
@@ -169,7 +106,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 75000,
+          "price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -191,7 +128,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 75000,
+          "price": 85000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -271,14 +208,16 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430857,
+  "createdAt": 1780589029876,
+  "last_modified": 1797547751990,
+  "lastPublicChangeAt": 1797547751990,
+  "lastPublicChangeType": "fotos",
   "primaryCatId": "Barandas",
   "categories": [
     "carpinteria-todos",
     "Barandas"
   ],
   "history": [],
-  "rubro": "carpinteria",
   "visible": true,
-  "views": 66
+  "rubro": "carpinteria"
 }

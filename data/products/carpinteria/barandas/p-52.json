@@ -1,6 +1,16 @@
 {
   "id": "52",
   "shortId": "61",
+  "external_ids": {
+    "ml": [
+      "MLA1539322017",
+      "MLA1467804894",
+      "MLA2200131528",
+      "MLA1178907107",
+      "MLA2382115140",
+      "MLA1539346903"
+    ]
+  },
   "title": "Baranda: Desmontable - Estilo Montessori",
   "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
   "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
@@ -17,60 +27,6 @@
       ],
       "medidas_variants": [
         {
-          "medida": "200 x 45 cm",
-          "link": "",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 60000,
-          "cost_price": 10000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": false,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        },
-        {
-          "medida": "190 x 45 cm",
-          "link": "",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 60000,
-          "cost_price": 10000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": false,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        },
-        {
-          "medida": "140 x 45 cm",
-          "link": "",
-          "default": false,
-          "hidden": false,
-          "linkLabel": "",
-          "iconType": "local_shipping",
-          "highlight": false,
-          "price": 40000,
-          "cost_price": 10000,
-          "legend": "",
-          "showPrice": true,
-          "logisticaEnabled": true,
-          "material": "",
-          "espesor": "",
-          "armado": "",
-          "extra": ""
-        },
-        {
           "medida": "110 x 45 cm",
           "link": "https://www.mercadolibre.com.ar/baranda-para-cama-montessori-110x45-desmontable/up/MLAU244203090?pdp_filters=item_id:MLA1467804894",
           "default": true,
@@ -78,7 +34,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 30000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -101,7 +57,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 30000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -124,7 +80,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 27000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -147,7 +103,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 27000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -170,7 +126,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 27000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -193,7 +149,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 27000,
+          "price": 33000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -233,7 +189,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -251,7 +207,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -269,7 +225,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -287,7 +243,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -305,7 +261,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -323,7 +279,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 55000,
+          "price": 62000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -355,7 +311,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -373,7 +329,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -391,7 +347,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -409,7 +365,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -427,7 +383,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -445,7 +401,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 45000,
+          "price": 52000,
           "cost_price": 10000,
           "legend": "",
           "showPrice": true,
@@ -522,7 +478,8 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430857,
+  "createdAt": 1780289632908,
+  "last_modified": 1797546769822,
   "optional_variant": {
     "label": "Espesor del tirante (opcional)",
     "options": [
@@ -557,23 +514,56 @@
       "Otras medidas"
     ]
   },
+  "audit": {
+    "created": {
+      "timestamp": 1780289632908,
+      "day": 1,
+      "month": 6,
+      "year": 2026,
+      "hours": 1,
+      "minutes": 53,
+      "seconds": 52,
+      "date": "01/06/2026",
+      "time": "01:53:52",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797546769822,
+        "day": 17,
+        "month": 12,
+        "year": 2026,
+        "hours": 19,
+        "minutes": 32,
+        "seconds": 49,
+        "date": "17/12/2026",
+        "time": "19:32:49",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios"
+        ]
+      }
+    ]
+  },
+  "lastPublicChangeAt": 1797546769822,
+  "lastPublicChangeType": "precio",
   "primaryCatId": "Barandas",
   "categories": [
     "carpinteria-todos",
     "Barandas"
   ],
   "history": [],
-  "rubro": "carpinteria",
   "visible": true,
-  "views": 19,
-  "external_ids": {
-    "ml": [
-      "MLA1539322017",
-      "MLA1467804894",
-      "MLA2200131528",
-      "MLA1178907107",
-      "MLA2382115140",
-      "MLA1539346903"
-    ]
-  }
+  "rubro": "carpinteria"
 }

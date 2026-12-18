@@ -318,6 +318,18 @@
                         }
                     }
 
+                    // Descuento directo extra del acabado o producto (% OFF)
+                    const directProductDiscountPct = Math.max(
+                        Number(grupo?.discountPercent || grupo?.descuento || 0),
+                        Number(product?.discountPercent || product?.descuento || 0)
+                    );
+                    if (directProductDiscountPct > 0 && effectiveSubtotal > 0) {
+                        const directDiscountAmt = effectiveSubtotal * (directProductDiscountPct / 100);
+                        if (directDiscountAmt > totalDiscountAmount) {
+                            totalDiscountAmount = directDiscountAmt;
+                        }
+                    }
+
                     // Cálculo dinámico de descuento unificado (exclusivo para pagos por Transferencia Bancaria)
                     let transferDiscountPct = 0;
                     const transferAllowed = !(product && product.paymentConfig && product.paymentConfig.transferEnabled === false);
@@ -343,7 +355,7 @@
                         : 0;
                     const combinedTransferPct = transferAllowed
                         ? Math.min(95, Math.round(productDiscPct + transferDiscountPct))
-                        : 0;
+                        : Math.min(95, productDiscPct);
 
                     let finalCalculatedStickyPrice = formattedOriginalPrice;
                     let hasUnifiedTransferDiscount = combinedTransferPct > 0 && originalTotalPrice > 0;

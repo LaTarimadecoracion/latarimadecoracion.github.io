@@ -1,0 +1,91 @@
+<div id="admin-routes-view" class="admin-section-view" style="display: none;">
+    <!-- CABECERA -->
+    <div class="admin-page-header" style="margin-bottom: 1.25rem; flex-wrap: wrap; gap: 12px;">
+        <div>
+            <h3 class="admin-header-title" style="display: flex; align-items: center; gap: 8px;">
+                <span class="material-symbols-outlined" style="color: var(--admin-accent); font-size: 26px;">alt_route</span>
+                <span>Glosario de Páginas &amp; Atajos URL</span>
+            </h3>
+            <p class="admin-header-desc" style="margin: 4px 0 0 0; color: var(--admin-text-muted); font-size: 0.85rem;">
+                Todas las páginas de la web organizadas con sus atajos cortos (<code id="routes-base-url-preview" style="background: #f1f5f9; padding: 2px 6px; border-radius: 5px; font-weight: 700; color: #0f172a;">urlweb/atajo</code>). Agregá, editá o eliminá uno o varios atajos por página.
+            </p>
+        </div>
+        <div class="admin-header-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+            <button type="button" id="btn-routes-new" class="btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.86rem; display: inline-flex; align-items: center; gap: 6px;">
+                <span class="material-symbols-outlined" style="font-size: 18px;">add_link</span>
+                <span>Nueva Página / Atajo</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- FORMULARIO INLINE PARA CREAR / EDITAR ENTRADA -->
+    <div id="routes-editor-card" style="display: none; background: #ffffff; border: 1.5px solid var(--admin-border-color, #e2e8f0); border-radius: 14px; padding: 1.15rem 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 8px 22px rgba(15,23,42,0.06);">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.9rem;">
+            <h4 id="routes-editor-title" style="margin: 0; font-size: 1rem; font-weight: 800; color: #0f172a;">Nueva Página / Atajo</h4>
+            <button type="button" id="btn-routes-editor-close" style="background: #f1f5f9; border: none; width: 30px; height: 30px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; color: #475569;">
+                <span class="material-symbols-outlined" style="font-size: 18px;">close</span>
+            </button>
+        </div>
+        <form id="routes-editor-form">
+            <input type="hidden" id="route-edit-id" value="">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 10px;">
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Nombre de la página *</label>
+                    <input type="text" id="route-field-name" placeholder="Ej: Categorías" required style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Grupo *</label>
+                    <select id="route-field-group" style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box; background: #fff;">
+                        <option value="Tienda">Tienda</option>
+                        <option value="Apps & Herramientas">Apps &amp; Herramientas</option>
+                        <option value="Administración">Administración</option>
+                        <option value="Personalizadas">Personalizadas</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Tipo de destino *</label>
+                    <select id="route-field-type" style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box; background: #fff;">
+                        <option value="view">Vista interna de la web (ej: view-categories)</option>
+                        <option value="file">Archivo HTML local (ej: apps/cortes.html)</option>
+                        <option value="url">URL externa (ej: https://...)</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Destino *</label>
+                    <input type="text" id="route-field-target" placeholder="view-categories / apps/cortes.html / https://..." required style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box;">
+                </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px;">
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Atajos cortos (separados por coma) *</label>
+                    <input type="text" id="route-field-aliases" placeholder="Ej: categorias, cat, c" required style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box;">
+                    <small style="font-size: 0.72rem; color: #64748b;">Podés poner varios: <code>cat, c, rubros</code> (sin barras ni espacios)</small>
+                </div>
+                <div>
+                    <label style="display: block; font-size: 0.76rem; font-weight: 700; color: #475569; margin-bottom: 4px;">Descripción breve</label>
+                    <input type="text" id="route-field-desc" placeholder="Para qué sirve esta página..." style="width: 100%; padding: 8px 10px; border: 1.5px solid #cbd5e1; border-radius: 9px; font-size: 0.86rem; box-sizing: border-box;">
+                </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px; justify-content: flex-end;">
+                <button type="button" id="btn-routes-editor-cancel" class="btn-outline" style="padding: 0.5rem 1rem; font-size: 0.84rem;">Cancelar</button>
+                <button type="submit" class="btn-primary" style="padding: 0.55rem 1.25rem; font-size: 0.84rem; display: inline-flex; align-items: center; gap: 6px;">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">save</span>
+                    <span>Guardar</span>
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- BARRA DE BÚSQUEDA Y FILTROS -->
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 1rem;">
+        <div style="position: relative; flex: 1; min-width: 220px; max-width: 380px;">
+            <span class="material-symbols-outlined" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 18px; color: #94a3b8; pointer-events: none;">search</span>
+            <input type="text" id="routes-search-input" placeholder="Buscar página, destino o atajo (ej: /cat)..." style="width: 100%; padding: 8px 12px 8px 34px; border: 1.5px solid var(--admin-border-color, #e2e8f0); border-radius: 10px; font-size: 0.86rem; box-sizing: border-box; background: #fff;">
+        </div>
+        <div id="routes-group-filters" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+        <span id="routes-stats-pill" style="font-size: 0.78rem; font-weight: 800; color: #475569; background: #f1f5f9; padding: 5px 11px; border-radius: 999px;">0 páginas</span>
+    </div>
+
+    <!-- CONTENEDOR DEL GLOSARIO -->
+    <div id="routes-glossary-list" style="display: flex; flex-direction: column; gap: 1.15rem;"></div>
+</div>

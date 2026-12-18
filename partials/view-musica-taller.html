@@ -1,0 +1,174 @@
+<div class="taller-music-page">
+    <!-- Banner / Encabezado -->
+    <div class="tm-hero">
+        <div class="tm-hero-text">
+            <span class="tm-hero-badge">
+                <span class="material-symbols-outlined" style="font-size: 15px;">celebration</span>
+                Edición Fiestas en el Taller
+            </span>
+            <h1 class="tm-hero-title">
+                <span class="material-symbols-outlined" style="font-size: 32px; color: #fbbf24;">music_note</span>
+                Música del taller
+            </h1>
+            <p class="tm-hero-subtitle">La música que suena todos los días en nuestro taller mientras armamos tus muebles. Poné play y recorré la tienda con ritmo.</p>
+        </div>
+        <!-- Botones de gestión (solo visibles para Admins) -->
+        <div id="tm-admin-actions" class="tm-admin-actions">
+            <button type="button" id="tm-btn-open-upload" class="tm-admin-btn tm-admin-btn-primary">
+                <span class="material-symbols-outlined" style="font-size: 18px;">upload_file</span>
+                Subir audios (.mp3)
+            </button>
+            <button type="button" id="tm-btn-open-url" class="tm-admin-btn tm-admin-btn-secondary">
+                <span class="material-symbols-outlined" style="font-size: 18px;">link</span>
+                Agregar por link
+            </button>
+        </div>
+    </div>
+
+    <!-- Panel Admin: Subir archivos de audio locales -->
+    <div id="tm-upload-panel" class="tm-upload-panel">
+        <div class="tm-upload-panel-header">
+            <h3><span class="material-symbols-outlined" style="color: var(--primary-color, #A0715B);">cloud_upload</span> Subir música al taller</h3>
+            <button type="button" id="tm-close-upload" class="tm-close-panel-btn" aria-label="Cerrar">
+                <span class="material-symbols-outlined" style="font-size: 18px;">close</span>
+            </button>
+        </div>
+        <div class="tm-upload-grid">
+            <div class="tm-field">
+                <label for="tm-upload-title">Título (opcional si subís varios)</label>
+                <input type="text" id="tm-upload-title" placeholder="Si lo dejás vacío usa el nombre del archivo">
+            </div>
+            <div class="tm-field">
+                <label for="tm-upload-artist">Artista / Banda (opcional)</label>
+                <input type="text" id="tm-upload-artist" placeholder="Ej: Los Palmeras, Damas Gratis...">
+            </div>
+            <div class="tm-field">
+                <label for="tm-upload-tag">Categoría / Etiqueta</label>
+                <select id="tm-upload-tag">
+                    <option value="Fiestas" selected>Fiestas</option>
+                    <option value="Cumbia">Cumbia</option>
+                    <option value="Cuarteto">Cuarteto</option>
+                    <option value="Rock">Rock</option>
+                    <option value="Clásicos">Clásicos</option>
+                    <option value="Folklore">Folklore</option>
+                    <option value="Taller">Taller</option>
+                </select>
+            </div>
+        </div>
+        <div id="tm-dropzone" class="tm-dropzone">
+            <span class="material-symbols-outlined">audio_file</span>
+            <p>Hacé clic o arrastrá tus archivos MP3 / M4A / WAV acá</p>
+            <small>Podés seleccionar hasta 30 canciones juntas (se guardan en audio/taller/)</small>
+        </div>
+        <input type="file" id="tm-file-input" accept="audio/*,.mp3,.wav,.ogg,.m4a,.aac,.flac" multiple style="display: none;">
+        <div id="tm-upload-status" class="tm-upload-status"></div>
+    </div>
+
+    <!-- Panel Admin: Agregar por link directo -->
+    <div id="tm-url-panel" class="tm-upload-panel">
+        <div class="tm-upload-panel-header">
+            <h3><span class="material-symbols-outlined" style="color: var(--primary-color, #A0715B);">link</span> Agregar tema por enlace directo</h3>
+            <button type="button" id="tm-close-url" class="tm-close-panel-btn" aria-label="Cerrar">
+                <span class="material-symbols-outlined" style="font-size: 18px;">close</span>
+            </button>
+        </div>
+        <form id="tm-url-form">
+            <div class="tm-upload-grid">
+                <div class="tm-field">
+                    <label for="tm-url-title">Título *</label>
+                    <input type="text" id="tm-url-title" placeholder="Nombre de la canción" required>
+                </div>
+                <div class="tm-field">
+                    <label for="tm-url-artist">Artista / Banda</label>
+                    <input type="text" id="tm-url-artist" placeholder="Ej: Taller La Tarima">
+                </div>
+                <div class="tm-field">
+                    <label for="tm-url-tag">Categoría</label>
+                    <select id="tm-url-tag">
+                        <option value="Fiestas" selected>Fiestas</option>
+                        <option value="Cumbia">Cumbia</option>
+                        <option value="Cuarteto">Cuarteto</option>
+                        <option value="Rock">Rock</option>
+                        <option value="Clásicos">Clásicos</option>
+                        <option value="Folklore">Folklore</option>
+                        <option value="Taller">Taller</option>
+                    </select>
+                </div>
+            </div>
+            <div class="tm-field" style="margin-bottom: 12px;">
+                <label for="tm-url-src">URL directa del audio (.mp3 / .ogg / .m4a) *</label>
+                <input type="url" id="tm-url-src" placeholder="https://.../cancion.mp3" required>
+            </div>
+            <button type="submit" class="tm-admin-btn tm-admin-btn-primary">
+                <span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+                Agregar a la lista
+            </button>
+        </form>
+    </div>
+
+    <!-- Grid Principal: Reproductor + Lista -->
+    <div class="tm-main-grid">
+        <!-- Reproductor -->
+        <div class="tm-player-card">
+            <div class="tm-disc-wrapper">
+                <div id="tm-disc" class="tm-disc">
+                    <span class="material-symbols-outlined tm-disc-center-icon">music_note</span>
+                </div>
+            </div>
+            <span id="tm-now-tag" class="tm-now-tag">Playlist del Taller</span>
+            <h2 id="tm-now-title" class="tm-now-title">Elegí una canción</h2>
+            <p id="tm-now-artist" class="tm-now-artist">Sumá tus temas favoritos para las fiestas</p>
+
+            <div class="tm-progress-wrap">
+                <input type="range" id="tm-seek-bar" class="tm-seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Progreso de reproducción">
+                <div class="tm-time-row">
+                    <span id="tm-time-current">0:00</span>
+                    <span id="tm-time-duration">0:00</span>
+                </div>
+            </div>
+
+            <div class="tm-controls">
+                <button type="button" id="tm-btn-shuffle" class="tm-ctrl-btn" title="Aleatorio" aria-label="Aleatorio">
+                    <span class="material-symbols-outlined" style="font-size: 20px;">shuffle</span>
+                </button>
+                <button type="button" id="tm-btn-prev" class="tm-ctrl-btn" title="Anterior" aria-label="Anterior">
+                    <span class="material-symbols-outlined" style="font-size: 24px;">skip_previous</span>
+                </button>
+                <button type="button" id="tm-btn-play" class="tm-play-btn" title="Reproducir / Pausar" aria-label="Reproducir o pausar">
+                    <span id="tm-play-icon" class="material-symbols-outlined">play_arrow</span>
+                </button>
+                <button type="button" id="tm-btn-next" class="tm-ctrl-btn" title="Siguiente" aria-label="Siguiente">
+                    <span class="material-symbols-outlined" style="font-size: 24px;">skip_next</span>
+                </button>
+                <button type="button" id="tm-btn-repeat" class="tm-ctrl-btn" title="Repetir tema" aria-label="Repetir tema">
+                    <span class="material-symbols-outlined" style="font-size: 20px;">repeat_one</span>
+                </button>
+            </div>
+
+            <div class="tm-volume-row">
+                <button type="button" id="tm-volume-btn" class="tm-volume-btn" title="Silenciar" aria-label="Silenciar">
+                    <span id="tm-volume-icon" class="material-symbols-outlined" style="font-size: 20px;">volume_up</span>
+                </button>
+                <input type="range" id="tm-volume-slider" class="tm-volume-slider" min="0" max="1" step="0.02" value="1" aria-label="Volumen">
+            </div>
+        </div>
+
+        <!-- Lista de Canciones -->
+        <div class="tm-playlist-card">
+            <div class="tm-playlist-top">
+                <h2 class="tm-playlist-title">
+                    <span class="material-symbols-outlined" style="color: var(--primary-color, #A0715B);">queue_music</span>
+                    Lista de reproducción
+                    <span id="tm-count-pill" class="tm-count-pill">0 temas</span>
+                </h2>
+                <div class="tm-search-box">
+                    <span class="material-symbols-outlined">search</span>
+                    <input type="text" id="tm-search-input" placeholder="Buscar tema o artista...">
+                </div>
+            </div>
+            <div id="tm-tags-bar" class="tm-tags-bar"></div>
+            <div id="tm-track-list" class="tm-track-list"></div>
+        </div>
+    </div>
+</div>
+<div class="social-links-container" style="padding-bottom: 2rem;"></div>

@@ -87,9 +87,9 @@
     "muebles de calidad",
     "diseño artesanal"
   ],
-  "last_modified": 1796697430858,
+  "last_modified": 1797545424947,
   "primaryCatId": "camas-madera-pino",
-  "visible": true,
+  "visible": false,
   "views": 0,
   "paymentConfig": {
     "transferEnabled": true,

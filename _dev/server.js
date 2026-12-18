@@ -273,7 +273,7 @@ app.use((req, res, next) => {
 });
 
 // Manejo de rutas limpias SPA (/stock, /mayorista, /catalogo, /musica, /alquileres, /admin)
-app.get(['/stock', '/mayorista', '/catalogo', '/musica', '/alquileres', '/admin'], (req, res) => {
+app.get(['/stock', '/mayorista', '/catalogo', '/musica', '/musica-taller', '/alquileres', '/admin'], (req, res) => {
     res.sendFile(path.join(ROOT_DIR, 'index.html'));
 });
 
@@ -914,6 +914,7 @@ app.post('/api/sync-from-cloud', (req, res) => {
 
                 const beforeSnap = JSON.stringify({
                     visible: p.visible,
+                    discountPercent: p.discountPercent || 0,
                     price: p.price,
                     showPrice: p.showPrice,
                     cost_price: p.cost_price,
@@ -921,6 +922,11 @@ app.post('/api/sync-from-cloud', (req, res) => {
                 });
 
                 if (live.visible !== undefined) p.visible = Boolean(live.visible);
+                if (live.discountPercent !== undefined) {
+                    const dPct = Number(live.discountPercent) || 0;
+                    if (dPct > 0) p.discountPercent = dPct;
+                    else delete p.discountPercent;
+                }
                 const hasGroups = Array.isArray(p.acabados_groups) && p.acabados_groups.length > 0;
 
                 if (!hasGroups || live.hasRootPrice === true) {
@@ -936,6 +942,18 @@ app.post('/api/sync-from-cloud', (req, res) => {
                     if (live.cost_price !== undefined) {
                         p.cost_price = Number(live.cost_price);
                     }
+                }
+
+                if (hasGroups && live.acabadosDiscounts && typeof live.acabadosDiscounts === 'object') {
+                    p.acabados_groups.forEach(g => {
+                        if (!g) return;
+                        const acabName = String(g.acabado_name || 'Único').trim();
+                        if (live.acabadosDiscounts[acabName] !== undefined) {
+                            const gDisc = Number(live.acabadosDiscounts[acabName]) || 0;
+                            if (gDisc > 0) g.discountPercent = gDisc;
+                            else delete g.discountPercent;
+                        }
+                    });
                 }
 
                 if (live.variants && typeof live.variants === 'object' && hasGroups) {
@@ -969,6 +987,7 @@ app.post('/api/sync-from-cloud', (req, res) => {
 
                 const afterSnap = JSON.stringify({
                     visible: p.visible,
+                    discountPercent: p.discountPercent || 0,
                     price: p.price,
                     showPrice: p.showPrice,
                     cost_price: p.cost_price,
@@ -4147,7 +4166,7 @@ function regenerateAllClientPages() {
 }
 
 // Manejo de rutas limpias SPA (/stock, /mayorista, /catalogo, /musica, /alquileres, /admin)
-app.get(['/stock', '/mayorista', '/catalogo', '/musica', '/alquileres', '/admin'], (req, res) => {
+app.get(['/stock', '/mayorista', '/catalogo', '/musica', '/musica-taller', '/alquileres', '/admin'], (req, res) => {
     res.sendFile(path.join(ROOT_DIR, 'index.html'));
 });
 
@@ -4398,6 +4417,249 @@ function cleanOrphanImages() {
         console.error('⚠️ Error escaneando imágenes huérfanas:', e.message);
     }
 }
+
+// ============================================================================
+// MÚSICA DEL TALLER — API local de playlist y subida de archivos de audio
+// ============================================================================
+const TALLER_MUSIC_DIR = path.join(ROOT_DIR, 'audio', 'taller');
+const TALLER_PLAYLIST_PATH = path.join(TALLER_MUSIC_DIR, 'playlist.json');
+const DEFAULT_TALLER_PLAYLIST = {
+    title: 'Música del taller',
+    subtitle: 'La playlist que suena en el taller de La Tarima mientras fabricamos tus muebles — edición Fiestas.',
+    tracks: []
+};
+
+function readTallerPlaylist() {
+    fs.ensureDirSync(TALLER_MUSIC_DIR);
+    if (!fs.existsSync(TALLER_PLAYLIST_PATH)) {
+        fs.writeJsonSync(TALLER_PLAYLIST_PATH, DEFAULT_TALLER_PLAYLIST, { spaces: 2 });
+        return JSON.parse(JSON.stringify(DEFAULT_TALLER_PLAYLIST));
+    }
+    try {
+        const parsed = fs.readJsonSync(TALLER_PLAYLIST_PATH);
+        if (!parsed || typeof parsed !== 'object') return JSON.parse(JSON.stringify(DEFAULT_TALLER_PLAYLIST));
+        if (!Array.isArray(parsed.tracks)) parsed.tracks = [];
+        return parsed;
+    } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_TALLER_PLAYLIST));
+    }
+}
+
+function writeTallerPlaylist(data) {
+    fs.ensureDirSync(TALLER_MUSIC_DIR);
+    fs.writeJsonSync(TALLER_PLAYLIST_PATH, data, { spaces: 2 });
+}
+
+const tallerAudioStorage = multer.diskStorage({
+    destination: function (req, file, cb) {
+        fs.ensureDirSync(TALLER_MUSIC_DIR);
+        cb(null, TALLER_MUSIC_DIR);
+    },
+    filename: function (req, file, cb) {
+        const ext = (path.extname(file.originalname) || '.mp3').toLowerCase();
+        const rawBase = path.basename(file.originalname, path.extname(file.originalname));
+        const cleanBase = rawBase
+            .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+            .replace(/[^a-zA-Z0-9_-]+/g, '-')
+            .replace(/^-+|-+$/g, '')
+            .slice(0, 60) || 'tema';
+        cb(null, `${Date.now()}-${cleanBase}${ext}`);
+    }
+});
+
+const ALLOWED_AUDIO_EXTS = new Set(['.mp3', '.wav', '.ogg', '.m4a', '.aac', '.flac', '.webm']);
+const tallerMusicUpload = multer({
+    storage: tallerAudioStorage,
+    limits: { fileSize: 40 * 1024 * 1024, files: 30 },
+    fileFilter: (req, file, cb) => {
+        const ext = (path.extname(file.originalname) || '').toLowerCase();
+        if (ALLOWED_AUDIO_EXTS.has(ext) || (file.mimetype && file.mimetype.startsWith('audio/'))) {
+            cb(null, true);
+        } else {
+            cb(new Error('Formato de audio no soportado. Usá MP3, WAV, OGG, M4A o AAC.'));
+        }
+    }
+});
+
+app.get('/api/taller-music', (req, res) => {
+    try {
+        const data = readTallerPlaylist();
+        res.json({ ok: true, data });
+    } catch (err) {
+        res.status(500).json({ ok: false, error: err.message });
+    }
+});
+
+app.post('/api/taller-music/upload', (req, res) => {
+    tallerMusicUpload.array('files', 30)(req, res, (err) => {
+        if (err) {
+            return res.status(400).json({ ok: false, error: err.message });
+        }
+        try {
+            const uploadedFiles = req.files || [];
+            if (uploadedFiles.length === 0) {
+                return res.status(400).json({ ok: false, error: 'No se recibieron archivos de audio.' });
+            }
+            const data = readTallerPlaylist();
+            const customTitle = (req.body.title || '').trim();
+            const customArtist = (req.body.artist || '').trim();
+            const customTag = (req.body.tag || 'Fiestas').trim() || 'Fiestas';
+            const added = [];
+
+            uploadedFiles.forEach((file, idx) => {
+                // Decodificar nombre original UTF-8 si vino como latin1 desde multer
+                let origName = file.originalname || file.filename;
+                try {
+                    const decoded = Buffer.from(origName, 'latin1').toString('utf8');
+                    if (decoded && !decoded.includes('\uFFFD')) origName = decoded;
+                } catch (_) {}
+
+                const baseName = path.basename(origName, path.extname(origName))
+                    .replace(/[_]+/g, ' ')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+
+                let parsedArtist = customArtist;
+                let parsedTitle = (uploadedFiles.length === 1 && customTitle) ? customTitle : baseName;
+                if (!parsedArtist && baseName.includes(' - ')) {
+                    const parts = baseName.split(' - ');
+                    parsedArtist = parts[0].trim();
+                    if (!(uploadedFiles.length === 1 && customTitle)) {
+                        parsedTitle = parts.slice(1).join(' - ').trim() || baseName;
+                    }
+                }
+
+                const track = {
+                    id: `tm_${Date.now()}_${idx}_${Math.random().toString(36).slice(2, 6)}`,
+                    title: parsedTitle || 'Tema del taller',
+                    artist: parsedArtist || 'Taller La Tarima',
+                    tag: customTag,
+                    src: `audio/taller/${file.filename}`,
+                    sizeBytes: file.size || 0,
+                    addedAt: new Date().toISOString()
+                };
+                data.tracks.push(track);
+                added.push(track);
+            });
+
+            writeTallerPlaylist(data);
+            res.json({ ok: true, added, data });
+        } catch (saveErr) {
+            res.status(500).json({ ok: false, error: saveErr.message });
+        }
+    });
+});
+
+app.post('/api/taller-music/save', (req, res) => {
+    try {
+        const body = req.body || {};
+        const current = readTallerPlaylist();
+        const updated = {
+            title: typeof body.title === 'string' && body.title.trim() ? body.title.trim() : (current.title || DEFAULT_TALLER_PLAYLIST.title),
+            subtitle: typeof body.subtitle === 'string' ? body.subtitle.trim() : (current.subtitle || DEFAULT_TALLER_PLAYLIST.subtitle),
+            tracks: Array.isArray(body.tracks) ? body.tracks : current.tracks
+        };
+        writeTallerPlaylist(updated);
+
+        // Si se indicó borrar archivos locales huérfanos dentro de audio/taller/
+        if (Array.isArray(body.deleteFiles)) {
+            body.deleteFiles.forEach((relSrc) => {
+                if (typeof relSrc !== 'string' || !relSrc.startsWith('audio/taller/')) return;
+                const fileName = path.basename(relSrc);
+                const fullPath = path.join(TALLER_MUSIC_DIR, fileName);
+                if (fullPath.startsWith(TALLER_MUSIC_DIR) && fileName !== 'playlist.json' && fs.existsSync(fullPath)) {
+                    try { fs.unlinkSync(fullPath); } catch (_) {}
+                }
+            });
+        }
+
+        res.json({ ok: true, data: updated });
+    } catch (err) {
+        res.status(500).json({ ok: false, error: err.message });
+    }
+});
+
+// ============================================================================
+// GLOSARIO DE PÁGINAS & ATAJOS URL (routes-config.js)
+// ============================================================================
+const ROUTES_CONFIG_PATH = path.join(ROOT_DIR, 'js', 'data', 'routes-config.js');
+
+function readRoutesConfig() {
+    try {
+        if (!fs.existsSync(ROUTES_CONFIG_PATH)) return [];
+        const raw = fs.readFileSync(ROUTES_CONFIG_PATH, 'utf8');
+        const match = raw.match(/window\.routesConfig\s*=\s*(\[[\s\S]*\]);?\s*$/);
+        if (!match) return [];
+        return JSON.parse(match[1]);
+    } catch (e) {
+        try {
+            // Fallback para formato JS con comillas simples
+            const vm = require('vm');
+            const sandbox = { window: {} };
+            vm.runInNewContext(fs.readFileSync(ROUTES_CONFIG_PATH, 'utf8'), sandbox);
+            return Array.isArray(sandbox.window.routesConfig) ? sandbox.window.routesConfig : [];
+        } catch (err2) {
+            console.warn('⚠️ Error leyendo routes-config.js:', err2.message);
+            return [];
+        }
+    }
+}
+
+function writeRoutesConfig(routesArr) {
+    const cleanArr = Array.isArray(routesArr) ? routesArr : [];
+    const content = `// js/data/routes-config.js\n// Glosario maestro de páginas y atajos cortos (Short URLs) de La Tarima.\n// Editado automáticamente desde Panel Admin → Diseño → Glosario & Atajos URL.\nwindow.routesConfig = ${JSON.stringify(cleanArr, null, 4)};\n`;
+    fs.ensureDirSync(path.dirname(ROUTES_CONFIG_PATH));
+    fs.writeFileSync(ROUTES_CONFIG_PATH, content, 'utf8');
+}
+
+app.get('/api/routes-config', (req, res) => {
+    try {
+        res.json({ ok: true, routes: readRoutesConfig() });
+    } catch (err) {
+        res.status(500).json({ ok: false, error: err.message });
+    }
+});
+
+app.post('/api/save-routes-config', (req, res) => {
+    try {
+        const routes = req.body && Array.isArray(req.body.routes) ? req.body.routes : null;
+        if (!routes) {
+            return res.status(400).json({ ok: false, error: 'Se esperaba un array "routes".' });
+        }
+        writeRoutesConfig(routes);
+        res.json({ ok: true, count: routes.length });
+    } catch (err) {
+        res.status(500).json({ ok: false, error: err.message });
+    }
+});
+
+// Resolver dinámicamente cualquier atajo corto configurado en routes-config.js (ej: /cat, /c, /promos)
+app.get(/^\/(?!api\/|js\/|css\/|img\/|audio\/|partials\/|apps\/|p\/|FLUX\/).+/, (req, res, next) => {
+    try {
+        const cleanSlug = decodeURIComponent(req.path || '')
+            .toLowerCase()
+            .replace(/\.html$/i, '')
+            .replace(/^\/+|\/+$/g, '')
+            .replace(/^web\//, '');
+        if (!cleanSlug || cleanSlug.includes('/')) return next();
+
+        const routes = readRoutesConfig();
+        const found = routes.find(r => r && Array.isArray(r.aliases) && r.aliases.some(a => String(a || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '') === cleanSlug));
+        if (!found) return next();
+
+        if (found.targetType === 'url' && found.target) {
+            return res.redirect(302, found.target);
+        }
+        if (found.targetType === 'file' && found.target) {
+            const rel = '/' + String(found.target).replace(/^\/+/, '');
+            return res.redirect(302, rel);
+        }
+        // Vista interna SPA
+        return res.sendFile(path.join(ROOT_DIR, 'index.html'));
+    } catch (_) {
+        return next();
+    }
+});
 
 app.listen(PORT, '0.0.0.0', () => {
     bumpServiceWorkerVersion();

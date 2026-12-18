@@ -10,7 +10,7 @@ window.sessionPaymentConfig = {
         "bank": "Banco Santander",
         "titular": "Yonatan Lucas Orellana",
         "cuit": "20-35281538-2",
-        "discountPercent": 5
+        "discountPercent": 15
     },
     "transferCecilia": {
         "active": true,
@@ -19,7 +19,7 @@ window.sessionPaymentConfig = {
         "bank": "Mercado Pago",
         "titular": "Cecilia Beatriz Cerón",
         "cuit": "27-28767339-1",
-        "discountPercent": 5
+        "discountPercent": 15
     },
     "mercadopago": {
         "active": true,

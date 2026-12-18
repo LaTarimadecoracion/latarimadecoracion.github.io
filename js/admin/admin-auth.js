@@ -42,6 +42,7 @@
         cortes: 'workshop',
         cajones: 'workshop',
         pages: 'design',
+        routes: 'design',
         notifications: 'design',
         payments: 'payments',
         shipping: 'shipping',

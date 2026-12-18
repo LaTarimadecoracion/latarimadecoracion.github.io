@@ -8,6 +8,93 @@ const productsData = [
         "order": 0,
         "products": [
             {
+                "id": "1797545508367",
+                "title": "Mesa Mesita De Luz Alta  Economica Grande Pino Con Cajon Natural Madera",
+                "description": "MESA AUXILIAR DE MADERA – IDEAL PARA LIVING O DORMITORIO\n\nPráctica y funcional mesa auxiliar de madera, ideal para colocar junto al sillón o la cama. Su diseño combina un cajon frontal y un espacio de guardado inferior abierto, ofreciendo una solución práctica para organizar tus objetos y aprovechar mejor los espacios.\n\nSu estilo natural permite combinarla con diferentes ambientes y estilos de decoración.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural.\n\nDiseño con un cajon frontal y  2 estantes inferiores abierto.\n\nIdeal para living, dormitorio o espacios reducidos.\n\nTerminación en madera natural.\n\nMEDIDAS\n\nAlto: 75 cm.\n\nAncho: 45 cm.\n\nProfundidad: 30 cm.\n\n\nRealizamos factura A.\n\nIMPORTANTE\n\nLas imágenes son ilustrativas y tienen como finalidad mostrar el producto en un ambiente decorado. Al tratarse de madera natural, las vetas, los nudos y las tonalidades pueden variar de una pieza a otra.\n\nAntes de realizar la compra, verificá las medidas para asegurarte de que el producto se adapte al espacio donde querés colocarlo.",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2304608583"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "fleteFreeMinUnits": 4,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1797545508367,
+                "last_modified": 1797545508367,
+                "lastPublicChangeAt": 1797545508367,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507836-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545508090-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2304608583-mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2304608583"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "shortId": "7A",
+                "audit": {
+                    "created": {
+                        "timestamp": 1797545508367,
+                        "day": 17,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 19,
+                        "minutes": 11,
+                        "seconds": 48,
+                        "date": "17/12/2026",
+                        "time": "19:11:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "views": 2
+            },
+            {
                 "id": "1796408622905",
                 "title": "Pizarra Pizarron Cartel Doble Hoja Grande 120x54",
                 "description": "PIZARRA CABALLETE DE MADERA – 120 x 54 CM\n\nIdeal para comercios, negocios, restaurantes, bares, cafeterías, verdulerías, carnicerías, ferias y eventos.\n\nEsta pizarra tipo caballete es una excelente opción para comunicar promociones, precios, ofertas, menús, productos destacados o mensajes para tus clientes.\nCARACTERÍSTICAS:\n\nFabricada en madera natural.\nSuperficie tipo pizarra color negro.\nDiseño tipo caballete, práctico y fácil de colocar.\nIdeal para uso comercial y decorativo.\nSe puede escribir y renovar el mensaje según la necesidad.\nIdeal para colocar en la vereda, entrada del local o interior del comercio.\nLa madera aporta un estilo cálido y artesanal.\n\nMEDIDAS:\n\nAlto total: 120 cm\nAncho: 54 cm\n\nIDEAL PARA:\n- Verdulerías\n- Carnicerías\n- Panaderías\n- Restaurantes\n- Cafeterías\n- Bares\n- Ferias\n- Locales de ropa\n- Tiendas de decoración\n- Eventos y fiestas\n- Promociones y ofertas\n\nUna forma práctica y llamativa de captar la atención de quienes pasan frente a tu negocio.\n\nPRODUCTO ARTESANAL DE FABRICACIÓN PROPIA\n\nHACEMOS FACTURA A\n\nSin garantía",
@@ -1111,12 +1198,21 @@ const productsData = [
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": "",
+                                "showPrice": false,
+                                "default": true,
+                                "hidden": false,
+                                "cost_price": 0
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1797545359376,
                 "primaryCatId": "camas-madera-pino",
                 "views": 0,
                 "paymentConfig": {
@@ -1135,7 +1231,131 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "shortId": "46"
+                "shortId": "46",
+                "audit": {
+                    "created": {
+                        "timestamp": 1786305161815,
+                        "day": 9,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 16,
+                        "minutes": 52,
+                        "seconds": 41,
+                        "date": "09/08/2026",
+                        "time": "16:52:41",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797545359376,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 19,
+                            "date": "17/12/2026",
+                            "time": "19:09:19",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Visibilidad)",
+                            "changes": [
+                                "Ocultado"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797545358614,
+                "lastPublicChangeType": "precio",
+                "visible": false
             },
             {
                 "id": "71",
@@ -3592,9 +3812,9 @@ const productsData = [
                     "muebles de calidad",
                     "diseño artesanal"
                 ],
-                "last_modified": 1796697430858,
+                "last_modified": 1797545424947,
                 "primaryCatId": "camas-madera-pino",
-                "visible": true,
+                "visible": false,
                 "views": 0,
                 "paymentConfig": {
                     "transferEnabled": true,
@@ -3617,6 +3837,47 @@ const productsData = [
                 "external_ids": {
                     "ml": [
                         "MLA3799590602"
+                    ]
+                },
+                "audit": {
+                    "created": {
+                        "timestamp": 1786839481815,
+                        "day": 15,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 18,
+                        "seconds": 1,
+                        "date": "15/08/2026",
+                        "time": "21:18:01",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797545424947,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 10,
+                            "seconds": 24,
+                            "date": "17/12/2026",
+                            "time": "19:10:24",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Visibilidad)",
+                            "changes": [
+                                "Ocultado"
+                            ]
+                        }
                     ]
                 }
             },
@@ -5791,7 +6052,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
-                "views": 0,
+                "views": 1,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -10824,6 +11085,7 @@ const productsData = [
                     {
                         "acabado_name": "Natural",
                         "description": "",
+                        "discountPercent": 15,
                         "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
@@ -10840,7 +11102,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 60000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -10863,7 +11125,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 75000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -10886,7 +11148,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
+                                "price": 50000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -10905,76 +11167,9 @@ const productsData = [
                         "hidden": false
                     },
                     {
-                        "acabado_name": "Barnizado",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "140 x 60 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 70000,
-                                "cost_price": 70000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            },
-                            {
-                                "medida": "110 x 60 cm",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 55000,
-                                "cost_price": 55000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            },
-                            {
-                                "medida": "70 x 60 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 45000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            }
-                        ],
-                        "hidden": false
-                    },
-                    {
                         "acabado_name": "Blanco",
                         "description": "",
+                        "discountPercent": 15,
                         "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
@@ -10991,7 +11186,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11014,7 +11209,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11095,20 +11290,184 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1780589029876,
+                "last_modified": 1797547751990,
+                "audit": {
+                    "created": {
+                        "timestamp": 1780589029876,
+                        "day": 4,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 13,
+                        "minutes": 3,
+                        "seconds": 49,
+                        "date": "04/06/2026",
+                        "time": "13:03:49",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797547751990,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 49,
+                            "seconds": 11,
+                            "date": "17/12/2026",
+                            "time": "19:49:11",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797547700176,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 48,
+                            "seconds": 20,
+                            "date": "17/12/2026",
+                            "time": "19:48:20",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797547055597,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 37,
+                            "seconds": 35,
+                            "date": "17/12/2026",
+                            "time": "19:37:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797547751990,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
                     "Barandas"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 66
+                "rubro": "carpinteria"
             },
             {
                 "id": "51",
                 "shortId": "60",
+                "external_ids": {
+                    "ml": [
+                        "MLA2102398740",
+                        "MLA932165982",
+                        "MLA1370369419",
+                        "MLA1140300239",
+                        "MLA1166496084",
+                        "MLA1511557955",
+                        "MLA1372978437",
+                        "MLA2013955994",
+                        "MLA2371339468",
+                        "MLA2371261458",
+                        "MLA2371326668",
+                        "MLA2371404684",
+                        "MLA2371249088",
+                        "MLA1389743400",
+                        "MLA2192912120",
+                        "MLA1410733170",
+                        "MLA3061034236",
+                        "MLA1145502854",
+                        "MLA3305880432",
+                        "MLA2228633190",
+                        "MLA2397613594",
+                        "MLA1835285435",
+                        "MLA2200208226",
+                        "MLA3305880228",
+                        "MLA3306236906",
+                        "MLA3305879938",
+                        "MLA1835272555",
+                        "MLA1835042817",
+                        "MLA3305854502",
+                        "MLA3305981250",
+                        "MLA3306237220",
+                        "MLA1835030023",
+                        "MLA3305880430",
+                        "MLA1420462902",
+                        "MLA1407396288",
+                        "MLA1378663411",
+                        "MLA1137924749",
+                        "MLA2200182514",
+                        "MLA1533251263",
+                        "MLA1533263937",
+                        "MLA3305980340",
+                        "MLA1835042815",
+                        "MLA3306236696",
+                        "MLA1835042813",
+                        "MLA3306237222",
+                        "MLA1835259765",
+                        "MLA3306236904",
+                        "MLA1835068555",
+                        "MLA1835068557",
+                        "MLA1835272557",
+                        "MLA3305855058",
+                        "MLA3305880776",
+                        "MLA3305880778",
+                        "MLA1835068553",
+                        "MLA1835285425",
+                        "MLA1835285433",
+                        "MLA1508659715",
+                        "MLA1835272559",
+                        "MLA1835285429",
+                        "MLA1835311115",
+                        "MLA1835068559",
+                        "MLA1835259759",
+                        "MLA1835259761",
+                        "MLA1835259763",
+                        "MLA1835272561",
+                        "MLA1835272563",
+                        "MLA1835285427",
+                        "MLA1835285431",
+                        "MLA1835285437",
+                        "MLA1835311113",
+                        "MLA1835311117",
+                        "MLA1835311119",
+                        "MLA1341356822"
+                    ]
+                },
                 "title": "Baranda: Desmontable Clásica",
                 "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
                 "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
@@ -11195,7 +11554,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": true,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11218,7 +11577,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11241,7 +11600,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11264,7 +11623,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11287,7 +11646,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 28000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11310,7 +11669,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 28000,
+                                "price": 33000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11710,7 +12069,8 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1780289706066,
+                "last_modified": 1797546515850,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -11735,96 +12095,72 @@ const productsData = [
                         "Otras medidas"
                     ]
                 },
+                "audit": {
+                    "created": {
+                        "timestamp": 1780289706066,
+                        "day": 1,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 1,
+                        "minutes": 55,
+                        "seconds": 6,
+                        "date": "01/06/2026",
+                        "time": "01:55:06",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797546515850,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 28,
+                            "seconds": 35,
+                            "date": "17/12/2026",
+                            "time": "19:28:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797546515850,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
                     "Barandas"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 108,
-                "external_ids": {
-                    "ml": [
-                        "MLA2102398740",
-                        "MLA932165982",
-                        "MLA1370369419",
-                        "MLA1140300239",
-                        "MLA1166496084",
-                        "MLA1511557955",
-                        "MLA1372978437",
-                        "MLA2013955994",
-                        "MLA2371339468",
-                        "MLA2371261458",
-                        "MLA2371326668",
-                        "MLA2371404684",
-                        "MLA2371249088",
-                        "MLA1389743400",
-                        "MLA2192912120",
-                        "MLA1410733170",
-                        "MLA3061034236",
-                        "MLA1145502854",
-                        "MLA3305880432",
-                        "MLA2228633190",
-                        "MLA2397613594",
-                        "MLA1835285435",
-                        "MLA2200208226",
-                        "MLA3305880228",
-                        "MLA3306236906",
-                        "MLA3305879938",
-                        "MLA1835272555",
-                        "MLA1835042817",
-                        "MLA3305854502",
-                        "MLA3305981250",
-                        "MLA3306237220",
-                        "MLA1835030023",
-                        "MLA3305880430",
-                        "MLA1420462902",
-                        "MLA1407396288",
-                        "MLA1378663411",
-                        "MLA1137924749",
-                        "MLA2200182514",
-                        "MLA1533251263",
-                        "MLA1533263937",
-                        "MLA3305980340",
-                        "MLA1835042815",
-                        "MLA3306236696",
-                        "MLA1835042813",
-                        "MLA3306237222",
-                        "MLA1835259765",
-                        "MLA3306236904",
-                        "MLA1835068555",
-                        "MLA1835068557",
-                        "MLA1835272557",
-                        "MLA3305855058",
-                        "MLA3305880776",
-                        "MLA3305880778",
-                        "MLA1835068553",
-                        "MLA1835285425",
-                        "MLA1835285433",
-                        "MLA1508659715",
-                        "MLA1835272559",
-                        "MLA1835285429",
-                        "MLA1835311115",
-                        "MLA1835068559",
-                        "MLA1835259759",
-                        "MLA1835259761",
-                        "MLA1835259763",
-                        "MLA1835272561",
-                        "MLA1835272563",
-                        "MLA1835285427",
-                        "MLA1835285431",
-                        "MLA1835285437",
-                        "MLA1835311113",
-                        "MLA1835311117",
-                        "MLA1835311119",
-                        "MLA1341356822"
-                    ]
-                }
+                "rubro": "carpinteria"
             },
             {
                 "id": "52",
                 "shortId": "61",
+                "external_ids": {
+                    "ml": [
+                        "MLA1539322017",
+                        "MLA1467804894",
+                        "MLA2200131528",
+                        "MLA1178907107",
+                        "MLA2382115140",
+                        "MLA1539346903"
+                    ]
+                },
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
                 "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
@@ -11841,60 +12177,6 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "200 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            },
-                            {
-                                "medida": "190 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            },
-                            {
-                                "medida": "140 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 40000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": ""
-                            },
-                            {
                                 "medida": "110 x 45 cm",
                                 "link": "https://www.mercadolibre.com.ar/baranda-para-cama-montessori-110x45-desmontable/up/MLAU244203090?pdp_filters=item_id:MLA1467804894",
                                 "default": true,
@@ -11902,7 +12184,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11925,7 +12207,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11948,7 +12230,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11971,7 +12253,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11994,7 +12276,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12017,7 +12299,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12057,7 +12339,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12075,7 +12357,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12093,7 +12375,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12111,7 +12393,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12129,7 +12411,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12147,7 +12429,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12179,7 +12461,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12197,7 +12479,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12215,7 +12497,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12233,7 +12515,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12251,7 +12533,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12269,7 +12551,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12346,7 +12628,8 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1780289632908,
+                "last_modified": 1797546769822,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -12381,25 +12664,58 @@ const productsData = [
                         "Otras medidas"
                     ]
                 },
+                "audit": {
+                    "created": {
+                        "timestamp": 1780289632908,
+                        "day": 1,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 1,
+                        "minutes": 53,
+                        "seconds": 52,
+                        "date": "01/06/2026",
+                        "time": "01:53:52",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797546769822,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 32,
+                            "seconds": 49,
+                            "date": "17/12/2026",
+                            "time": "19:32:49",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797546769822,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
                     "Barandas"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 19,
-                "external_ids": {
-                    "ml": [
-                        "MLA1539322017",
-                        "MLA1467804894",
-                        "MLA2200131528",
-                        "MLA1178907107",
-                        "MLA2382115140",
-                        "MLA1539346903"
-                    ]
-                }
+                "rubro": "carpinteria"
             },
             {
                 "id": "28",
@@ -17702,662 +18018,6 @@ const productsData = [
             {
                 "id": "51",
                 "shortId": "60",
-                "title": "Baranda: Desmontable Clásica",
-                "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
-                "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
-                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "200 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 60000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "190 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 60000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "140 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2102398740-baranda-de-seguridad-para-cama-infantil-adultos-140x45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 40000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2102398740"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "110 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-932165982-baranda-de-seguridad-para-cama-infantil-adultos-reforzada-_JM",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": true,
-                                "price": 30000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA932165982"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "100 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1370369419-baranda-de-seguridad-para-cama-infantil-adultos-100x45cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 30000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1370369419"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "90 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1140300239-baranda-de-seguridad-para-cama-infantil-adultos-90x45-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 30000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1140300239"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "80 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1166496084-baranda-de-seguridad-para-cama-infantil-adultos-80x45cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 30000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1166496084"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "70 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511557955-baranda-para-cama-desmontable-70-x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 28000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1511557955"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "60 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-1372978437-baranda-de-seguridad-para-cama-infantil-adultos-60x45cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 28000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA1372978437"
-                                    ]
-                                },
-                                "weight": 3
-                            }
-                        ],
-                        "hidden": false
-                    },
-                    {
-                        "acabado_name": "Blanca",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "110 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "100 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "90 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "80 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "70 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "60 x 45 cm",
-                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLAU3348310629"
-                                    ]
-                                },
-                                "weight": 3
-                            }
-                        ],
-                        "hidden": false
-                    },
-                    {
-                        "acabado_name": "Barnizado",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "110 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2013955994-baranda-para-cama-barnizada-110-x-45-cm-_JM",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2013955994"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "100 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371339468-baranda-para-cama-barnizada-100-x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2371339468"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "90 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371261458-baranda-para-cama-barnizada-90x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2371261458"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "80 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371326668-baranda-para-cama-barnizada-80x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2371326668"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "70 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371404684-baranda-para-cama-barnizada-70x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2371404684"
-                                    ]
-                                },
-                                "weight": 3
-                            },
-                            {
-                                "medida": "60 x 45 cm",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371249088-baranda-para-cama-barnizada-60x-45-cm-_JM",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 40000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2371249088"
-                                    ]
-                                },
-                                "weight": 3
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [
-                    "baranda",
-                    "seguridad",
-                    "cama",
-                    "baranda para cama",
-                    "baranda de seguridad",
-                    "baranda para geriatrico",
-                    "resistentes",
-                    "duras",
-                    "madera",
-                    "medidas",
-                    "amplias",
-                    "grandes",
-                    "barandas",
-                    "baranda desmontable",
-                    "baranda clasica",
-                    "baranda cama",
-                    "baranda madera",
-                    "baranda pino",
-                    "niños",
-                    "bebes",
-                    "proteccion",
-                    "anticaida",
-                    "infantil",
-                    "sommier",
-                    "cuna",
-                    "barrera",
-                    "barandilla",
-                    "barrera cama",
-                    "proteccion cama",
-                    "baranda anticaida",
-                    "seguridad infantil",
-                    "colecho",
-                    "anticaidas",
-                    "varanda",
-                    "varandas",
-                    "barada",
-                    "baradas",
-                    "proteccion cuna",
-                    "seguridad cuna",
-                    "defensa cuna",
-                    "barrera cuna",
-                    "baranda colecho",
-                    "reja de cama",
-                    "barandilla cuna",
-                    "barandilla cama",
-                    "barrera anticaida",
-                    "protector de cama",
-                    "baranda de pino",
-                    "baranda de madera",
-                    "anticaidas cuna",
-                    "protector cuna",
-                    "barandas de pino"
-                ],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [],
-                "last_modified": 1796697430857,
-                "optional_variant": {
-                    "label": "Espesor del tirante (opcional)",
-                    "options": [
-                        "1.8 cm",
-                        "1.9 cm",
-                        "2 cm",
-                        "2.1 cm",
-                        "2.2 cm",
-                        "2.3 cm",
-                        "2.4 cm",
-                        "2.5 cm",
-                        "2.6 cm",
-                        "2.7 cm",
-                        "2.8 cm",
-                        "2.9 cm",
-                        "3 cm",
-                        "3.1 cm",
-                        "3.2 cm",
-                        "3.3 cm",
-                        "3.4 cm",
-                        "3.5 cm",
-                        "Otras medidas"
-                    ]
-                },
-                "primaryCatId": "Barandas",
-                "categories": [
-                    "carpinteria-todos",
-                    "Barandas"
-                ],
-                "history": [],
-                "rubro": "carpinteria",
-                "visible": true,
-                "views": 108,
                 "external_ids": {
                     "ml": [
                         "MLA2102398740",
@@ -18434,11 +18094,700 @@ const productsData = [
                         "MLA1835311119",
                         "MLA1341356822"
                     ]
-                }
+                },
+                "title": "Baranda: Desmontable Clásica",
+                "description": "Seguridad y comodidad superior para la cama de los más chicos.\nNo dudes en hacer todas tus consultas",
+                "video": "https://www.youtube.com/shorts/yJaUouU4ZQw",
+                "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453517-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453680-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453830-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437453980-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454194-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454360-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454504-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "200 x 45 cm",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            },
+                            {
+                                "medida": "190 x 45 cm",
+                                "link": "",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": ""
+                            },
+                            {
+                                "medida": "140 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2102398740-baranda-de-seguridad-para-cama-infantil-adultos-140x45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 40000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": false,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2102398740"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "110 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-932165982-baranda-de-seguridad-para-cama-infantil-adultos-reforzada-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": true,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA932165982"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "100 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1370369419-baranda-de-seguridad-para-cama-infantil-adultos-100x45cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1370369419"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "90 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1140300239-baranda-de-seguridad-para-cama-infantil-adultos-90x45-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1140300239"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "80 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1166496084-baranda-de-seguridad-para-cama-infantil-adultos-80x45cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1166496084"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "70 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1511557955-baranda-para-cama-desmontable-70-x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1511557955"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "60 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-1372978437-baranda-de-seguridad-para-cama-infantil-adultos-60x45cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 33000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA1372978437"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    },
+                    {
+                        "acabado_name": "Blanca",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706066-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706218-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706376-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706528-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706661-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1780289706798-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455785-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "110 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "100 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "90 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "80 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "70 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "60 x 45 cm",
+                                "link": "https://www.mercadolibre.com.ar/baranda-para-cama-color-blanca-110-x-45-cm/up/MLAU3348310629",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLAU3348310629"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    },
+                    {
+                        "acabado_name": "Barnizado",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454681-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437454856-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455011-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455164-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455315-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455464-imagen.webp",
+                            "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-clasica/1782437455607-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "110 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2013955994-baranda-para-cama-barnizada-110-x-45-cm-_JM",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2013955994"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "100 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371339468-baranda-para-cama-barnizada-100-x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2371339468"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "90 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371261458-baranda-para-cama-barnizada-90x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2371261458"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "80 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371326668-baranda-para-cama-barnizada-80x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2371326668"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "70 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371404684-baranda-para-cama-barnizada-70x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2371404684"
+                                    ]
+                                }
+                            },
+                            {
+                                "medida": "60 x 45 cm",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2371249088-baranda-para-cama-barnizada-60x-45-cm-_JM",
+                                "default": false,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 45000,
+                                "cost_price": 40000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "material": "",
+                                "espesor": "",
+                                "armado": "",
+                                "extra": "",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2371249088"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [
+                    "baranda",
+                    "seguridad",
+                    "cama",
+                    "baranda para cama",
+                    "baranda de seguridad",
+                    "baranda para geriatrico",
+                    "resistentes",
+                    "duras",
+                    "madera",
+                    "medidas",
+                    "amplias",
+                    "grandes",
+                    "barandas",
+                    "baranda desmontable",
+                    "baranda clasica",
+                    "baranda cama",
+                    "baranda madera",
+                    "baranda pino",
+                    "niños",
+                    "bebes",
+                    "proteccion",
+                    "anticaida",
+                    "infantil",
+                    "sommier",
+                    "cuna",
+                    "barrera",
+                    "barandilla",
+                    "barrera cama",
+                    "proteccion cama",
+                    "baranda anticaida",
+                    "seguridad infantil",
+                    "colecho",
+                    "anticaidas",
+                    "varanda",
+                    "varandas",
+                    "barada",
+                    "baradas",
+                    "proteccion cuna",
+                    "seguridad cuna",
+                    "defensa cuna",
+                    "barrera cuna",
+                    "baranda colecho",
+                    "reja de cama",
+                    "barandilla cuna",
+                    "barandilla cama",
+                    "barrera anticaida",
+                    "protector de cama",
+                    "baranda de pino",
+                    "baranda de madera",
+                    "anticaidas cuna",
+                    "protector cuna",
+                    "barandas de pino"
+                ],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [],
+                "createdAt": 1780289706066,
+                "last_modified": 1797546515850,
+                "optional_variant": {
+                    "label": "Espesor del tirante (opcional)",
+                    "options": [
+                        "1.8 cm",
+                        "1.9 cm",
+                        "2 cm",
+                        "2.1 cm",
+                        "2.2 cm",
+                        "2.3 cm",
+                        "2.4 cm",
+                        "2.5 cm",
+                        "2.6 cm",
+                        "2.7 cm",
+                        "2.8 cm",
+                        "2.9 cm",
+                        "3 cm",
+                        "3.1 cm",
+                        "3.2 cm",
+                        "3.3 cm",
+                        "3.4 cm",
+                        "3.5 cm",
+                        "Otras medidas"
+                    ]
+                },
+                "audit": {
+                    "created": {
+                        "timestamp": 1780289706066,
+                        "day": 1,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 1,
+                        "minutes": 55,
+                        "seconds": 6,
+                        "date": "01/06/2026",
+                        "time": "01:55:06",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797546515850,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 28,
+                            "seconds": 35,
+                            "date": "17/12/2026",
+                            "time": "19:28:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797546515850,
+                "lastPublicChangeType": "precio",
+                "primaryCatId": "Barandas",
+                "categories": [
+                    "carpinteria-todos",
+                    "Barandas"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria"
             },
             {
                 "id": "52",
                 "shortId": "61",
+                "external_ids": {
+                    "ml": [
+                        "MLA1539322017",
+                        "MLA1467804894",
+                        "MLA2200131528",
+                        "MLA1178907107",
+                        "MLA2382115140",
+                        "MLA1539346903"
+                    ]
+                },
                 "title": "Baranda: Desmontable - Estilo Montessori",
                 "description": "La Tarima - Carpintería\n\"Baranda de seguridad para cama Infantil o Adultos\" (Desmontable)\n\nMedidas: Alto x Largo: 45 x 110 cm:\n\nSi su medida no esta, puede enviarla por mensaje privado a la brevedad después de la compra.\n\n• La Publicaciones corresponde a 1 baranda al natural/rustica: Esto significa que no ira enmasillada, tampoco pintada o barnizada.\n• Súper Resistente, con un fuerte empalme a la cama.\n• La madera ya esta cepillada, lijada y con los bordes todos contorneados o redondeados, todo para que sea suave al tacto.\n\nUtilizó madera de pino de 1x3 pulgadas, muy resistente y duradera. No usó clavos ni remaches, hago las uniones con tornillos y cola vinílica para que aguanten de verdad.\n\nLEER ANTES DE COMPRAR\n\n• Agarre: Cuenta con una altura de 8cm (Ideal para un buen agarre y estabilidad), y el espesor debe elegir el que coincida con su cama, para esto recomendamos medir muy bien y luego hacer la compra.\n\n• Si necesita otro largo o alto, haga su consulta antes de comprar, ya que una vez realizada la compra estas medidas no serán modificadas.\n\nGarantía del vendedor: 30 días",
                 "image": "img/carpinteria/categorias/barandas-para-cama/baranda-desmontable-estilo-montessori/1782438687066-imagen.webp",
@@ -18455,63 +18804,6 @@ const productsData = [
                         ],
                         "medidas_variants": [
                             {
-                                "medida": "200 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "190 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "140 x 45 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 40000,
-                                "cost_price": 10000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
                                 "medida": "110 x 45 cm",
                                 "link": "https://www.mercadolibre.com.ar/baranda-para-cama-montessori-110x45-desmontable/up/MLAU244203090?pdp_filters=item_id:MLA1467804894",
                                 "default": true,
@@ -18519,7 +18811,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18532,8 +18824,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU244203090"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -18543,7 +18834,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 30000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18556,8 +18847,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438278874"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -18567,7 +18857,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18580,8 +18870,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438278874"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -18591,7 +18880,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18604,8 +18893,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU233718554"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -18615,7 +18903,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18628,8 +18916,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1539322017"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -18639,7 +18926,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 27000,
+                                "price": 33000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18652,8 +18939,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU3438284744"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -18680,7 +18966,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18688,8 +18974,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -18699,7 +18984,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18707,8 +18992,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -18718,7 +19002,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18726,8 +19010,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -18737,7 +19020,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18745,8 +19028,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -18756,7 +19038,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18764,8 +19046,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -18775,7 +19056,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 55000,
+                                "price": 62000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18783,8 +19064,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -18808,7 +19088,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18816,8 +19096,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "100 x 45 cm",
@@ -18827,7 +19106,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18835,8 +19114,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "90 x 45 cm",
@@ -18846,7 +19124,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18854,8 +19132,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "80 x 45 cm",
@@ -18865,7 +19142,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18873,8 +19150,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "70 x 45 cm",
@@ -18884,7 +19160,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18892,8 +19168,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             },
                             {
                                 "medida": "60 x 45 cm",
@@ -18903,7 +19178,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18911,8 +19186,7 @@ const productsData = [
                                 "material": "",
                                 "espesor": "",
                                 "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                "extra": ""
                             }
                         ],
                         "hidden": false
@@ -18981,7 +19255,8 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1780289632908,
+                "last_modified": 1797546769822,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -19016,25 +19291,58 @@ const productsData = [
                         "Otras medidas"
                     ]
                 },
+                "audit": {
+                    "created": {
+                        "timestamp": 1780289632908,
+                        "day": 1,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 1,
+                        "minutes": 53,
+                        "seconds": 52,
+                        "date": "01/06/2026",
+                        "time": "01:53:52",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797546769822,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 32,
+                            "seconds": 49,
+                            "date": "17/12/2026",
+                            "time": "19:32:49",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797546769822,
+                "lastPublicChangeType": "precio",
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
                     "Barandas"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 19,
-                "external_ids": {
-                    "ml": [
-                        "MLA1539322017",
-                        "MLA1467804894",
-                        "MLA2200131528",
-                        "MLA1178907107",
-                        "MLA2382115140",
-                        "MLA1539346903"
-                    ]
-                }
+                "rubro": "carpinteria"
             },
             {
                 "id": "53",
@@ -19858,6 +20166,7 @@ const productsData = [
                     {
                         "acabado_name": "Natural",
                         "description": "",
+                        "discountPercent": 15,
                         "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739223-imagen.webp",
@@ -19874,7 +20183,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 60000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -19887,8 +20196,7 @@ const productsData = [
                                     "ml": [
                                         "MLAU3734270229"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "110 x 60 cm",
@@ -19898,7 +20206,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 75000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -19911,8 +20219,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1439861656"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -19922,7 +20229,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 35000,
+                                "price": 50000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -19935,79 +20242,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1393562489"
                                     ]
-                                },
-                                "weight": 3
-                            }
-                        ],
-                        "hidden": false
-                    },
-                    {
-                        "acabado_name": "Barnizado",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739280-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739296-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780602364557-imagen.webp",
-                            "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1788928739321-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "140 x 60 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 70000,
-                                "cost_price": 70000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": false,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "110 x 60 cm",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 55000,
-                                "cost_price": 55000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
-                            },
-                            {
-                                "medida": "70 x 60 cm",
-                                "link": "",
-                                "default": false,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 45000,
-                                "cost_price": 45000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "material": "",
-                                "espesor": "",
-                                "armado": "",
-                                "extra": "",
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -20015,6 +20250,7 @@ const productsData = [
                     {
                         "acabado_name": "Blanco",
                         "description": "",
+                        "discountPercent": 15,
                         "cover_image": "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
                         "images_list": [
                             "img/carpinteria/categorias/barandas-para-cama/baranda-para-camas-sommier-triple/1780589029876-imagen.webp",
@@ -20031,7 +20267,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -20044,8 +20280,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1348081575"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             },
                             {
                                 "medida": "70 x 60 cm",
@@ -20055,7 +20290,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 75000,
+                                "price": 85000,
                                 "cost_price": 10000,
                                 "legend": "",
                                 "showPrice": true,
@@ -20068,8 +20303,7 @@ const productsData = [
                                     "ml": [
                                         "MLA1348081575"
                                     ]
-                                },
-                                "weight": 3
+                                }
                             }
                         ],
                         "hidden": false
@@ -20137,16 +20371,103 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "createdAt": 1780589029876,
+                "last_modified": 1797547751990,
+                "audit": {
+                    "created": {
+                        "timestamp": 1780589029876,
+                        "day": 4,
+                        "month": 6,
+                        "year": 2026,
+                        "hours": 13,
+                        "minutes": 3,
+                        "seconds": 49,
+                        "date": "04/06/2026",
+                        "time": "13:03:49",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797547751990,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 49,
+                            "seconds": 11,
+                            "date": "17/12/2026",
+                            "time": "19:49:11",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios",
+                                "Fotos / Imágenes"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797547700176,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 48,
+                            "seconds": 20,
+                            "date": "17/12/2026",
+                            "time": "19:48:20",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797547055597,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 37,
+                            "seconds": 35,
+                            "date": "17/12/2026",
+                            "time": "19:37:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Variantes / Precios"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797547751990,
+                "lastPublicChangeType": "fotos",
                 "primaryCatId": "Barandas",
                 "categories": [
                     "carpinteria-todos",
                     "Barandas"
                 ],
                 "history": [],
-                "rubro": "carpinteria",
                 "visible": true,
-                "views": 66
+                "rubro": "carpinteria"
             },
             {
                 "id": "56",
@@ -26789,7 +27110,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "Estantes",
-                "views": 0,
+                "views": 1,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -27109,7 +27430,7 @@ const productsData = [
                 ],
                 "last_modified": 1796697430858,
                 "primaryCatId": "cunas-madera-pino",
-                "views": 2,
+                "views": 3,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
@@ -27622,11 +27943,98 @@ const productsData = [
     },
     {
         "id": "camas-madera-pino",
-        "name": "Camas & Dormitorio",
-        "image": "img/carpinteria/categorias/camas-dormitorio/portada-imagen.webp",
+        "name": "Dormitorio",
+        "image": "img/dormitorio/portada-1797545697623-imagen.webp",
         "rubro": "carpinteria",
         "order": 11,
         "products": [
+            {
+                "id": "1797545508367",
+                "title": "Mesa Mesita De Luz Alta  Economica Grande Pino Con Cajon Natural Madera",
+                "description": "MESA AUXILIAR DE MADERA – IDEAL PARA LIVING O DORMITORIO\n\nPráctica y funcional mesa auxiliar de madera, ideal para colocar junto al sillón o la cama. Su diseño combina un cajon frontal y un espacio de guardado inferior abierto, ofreciendo una solución práctica para organizar tus objetos y aprovechar mejor los espacios.\n\nSu estilo natural permite combinarla con diferentes ambientes y estilos de decoración.\n\nCARACTERÍSTICAS\n\nMaterial: madera de pino natural.\n\nDiseño con un cajon frontal y  2 estantes inferiores abierto.\n\nIdeal para living, dormitorio o espacios reducidos.\n\nTerminación en madera natural.\n\nMEDIDAS\n\nAlto: 75 cm.\n\nAncho: 45 cm.\n\nProfundidad: 30 cm.\n\n\nRealizamos factura A.\n\nIMPORTANTE\n\nLas imágenes son ilustrativas y tienen como finalidad mostrar el producto en un ambiente decorado. Al tratarse de madera natural, las vetas, los nudos y las tonalidades pueden variar de una pieza a otra.\n\nAntes de realizar la compra, verificá las medidas para asegurarte de que el producto se adapte al espacio donde querés colocarlo.",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                "order": 0,
+                "visible": true,
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2304608583"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 1,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "fleteFreeMinUnits": 4,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "createdAt": 1797545508367,
+                "last_modified": 1797545508367,
+                "lastPublicChangeAt": 1797545508367,
+                "lastPublicChangeType": "nuevo",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507436-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545507836-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera/1797545508090-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": 33000,
+                                "cost_price": 16500,
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2304608583-mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera-_JM",
+                                "linkLabel": "Ver en Mercado Libre",
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2304608583"
+                                    ]
+                                },
+                                "iconType": "local_shipping",
+                                "stock": 5,
+                                "showPrice": true,
+                                "highlight": false,
+                                "default": true,
+                                "hidden": false
+                            }
+                        ]
+                    }
+                ],
+                "shortId": "7A",
+                "audit": {
+                    "created": {
+                        "timestamp": 1797545508367,
+                        "day": 17,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 19,
+                        "minutes": 11,
+                        "seconds": 48,
+                        "date": "17/12/2026",
+                        "time": "19:11:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "views": 0
+            },
             {
                 "id": "F3",
                 "shortId": "3D",
@@ -27685,7 +28093,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "last_modified": 1797545346843,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
                 "rubro": "carpinteria",
@@ -27696,7 +28104,339 @@ const productsData = [
                     "ml": [
                         "MLA2126240401"
                     ]
+                },
+                "order": 0
+            },
+            {
+                "id": "79",
+                "title": "Pie de cama romano",
+                "description": "",
+                "image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Banco Romano - Pie De Cama - 80 Cm De Ancho",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799590602",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA3799590602"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false,
+                        "stock": 0,
+                        "description": ""
+                    }
+                ],
+                "tags": [
+                    "pie",
+                    "cama",
+                    "romano",
+                    "borrador",
+                    "madera",
+                    "pino",
+                    "carpinteria",
+                    "rustico",
+                    "natural",
+                    "mueble",
+                    "hogar",
+                    "casa",
+                    "decoracion",
+                    "calidad",
+                    "diseño",
+                    "artesanal",
+                    "comprar",
+                    "tienda",
+                    "envio",
+                    "seguro",
+                    "fuerte",
+                    "resistente",
+                    "lindo",
+                    "util",
+                    "practico",
+                    "pie de madera",
+                    "pie de pino",
+                    "mueble pie",
+                    "borrador pie",
+                    "cama de madera",
+                    "cama de pino",
+                    "mueble cama",
+                    "borrador cama",
+                    "romano de madera",
+                    "romano de pino",
+                    "mueble romano",
+                    "borrador romano",
+                    "borrador de madera",
+                    "borrador de pino",
+                    "mueble borrador",
+                    "borrador borrador",
+                    "mueble de madera",
+                    "mueble de pino",
+                    "carpinteria artesanal",
+                    "decoracion del hogar",
+                    "mueble rustico",
+                    "mueble natural",
+                    "hecho a mano",
+                    "muebles de calidad",
+                    "diseño artesanal"
+                ],
+                "last_modified": 1797545424947,
+                "primaryCatId": "camas-madera-pino",
+                "visible": false,
+                "views": 0,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "fleteEnabled": true,
+                    "otroEnabled": false
+                },
+                "stock": 0,
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino"
+                ],
+                "rubro": "carpinteria",
+                "category": "camas-madera-pino",
+                "order": 1,
+                "shortId": "4N",
+                "external_ids": {
+                    "ml": [
+                        "MLA3799590602"
+                    ]
+                },
+                "audit": {
+                    "created": {
+                        "timestamp": 1786839481815,
+                        "day": 15,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 21,
+                        "minutes": 18,
+                        "seconds": 1,
+                        "date": "15/08/2026",
+                        "time": "21:18:01",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797545424947,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 10,
+                            "seconds": 24,
+                            "date": "17/12/2026",
+                            "time": "19:10:24",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Visibilidad)",
+                            "changes": [
+                                "Ocultado"
+                            ]
+                        }
+                    ]
                 }
+            },
+            {
+                "id": "1796788368243",
+                "shortId": "67",
+                "external_ids": {
+                    "ml": [
+                        "MLA4219494356",
+                        "MLAU5925618433"
+                    ]
+                },
+                "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
+                "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Estándar",
+                        "description": "",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367832-2-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788368070-3-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 32999,
+                                "cost_price": 32999,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA4219494356"
+                                    ]
+                                }
+                            }
+                        ],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 15,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796788368243,
+                "last_modified": 1797545346843,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796788368243,
+                        "day": 9,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 0,
+                        "minutes": 52,
+                        "seconds": 48,
+                        "date": "09/12/2026",
+                        "time": "00:52:48",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1796790155087,
+                            "day": 9,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 1,
+                            "minutes": 22,
+                            "seconds": 35,
+                            "date": "09/12/2026",
+                            "time": "01:22:35",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Editor de Producto",
+                            "changes": [
+                                "Categorías",
+                                "Acabados",
+                                "Envío",
+                                "Medios de pago",
+                                "Descuentos por cantidad"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1796790155087,
+                "lastPublicChangeType": "oferta",
+                "primaryCatId": "camas-madera-pino",
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino",
+                    "Mesas-madera"
+                ],
+                "history": [],
+                "visible": true,
+                "rubro": "carpinteria",
+                "views": 1,
+                "order": 2
+            },
+            {
+                "id": "F2",
+                "title": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
+                "description": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
+                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774793-imagen.webp",
+                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774926-imagen.webp"
+                        ],
+                        "medidas_variants": [],
+                        "hidden": false
+                    }
+                ],
+                "tags": [],
+                "last_modified": 1797545346843,
+                "primaryCatId": "camas-madera-pino",
+                "views": 1,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "fleteEnabled": true,
+                    "otroEnabled": false
+                },
+                "categories": [
+                    "carpinteria-todos",
+                    "camas-madera-pino",
+                    "Hogar"
+                ],
+                "rubro": "carpinteria",
+                "order": 3,
+                "shortId": "4O"
             },
             {
                 "id": "1793239693996",
@@ -27756,7 +28496,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430858,
+                "last_modified": 1797545346843,
                 "primaryCatId": "camas-madera-pino",
                 "history": [],
                 "visible": true,
@@ -27766,48 +28506,405 @@ const productsData = [
                     "ml": [
                         "MLA4132591668"
                     ]
-                }
+                },
+                "order": 4
             },
             {
-                "id": "F2",
-                "title": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
-                "description": "Mesa De Luz De Pino Con Cajón Y Puerta Nórdica",
-                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                "id": "1796989923006",
+                "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
+                "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                "order": 5,
+                "visible": true,
+                "primaryCatId": "bazar-cocina",
+                "categories": [
+                    "bazar-cocina",
+                    "camas-madera-pino",
+                    "carpinteria-todos"
+                ],
+                "external_ids": {
+                    "ml": [
+                        "MLA2201713179",
+                        "MLAU5570386362"
+                    ]
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": true,
+                    "logisticaCost": 0,
+                    "logisticaMaxUnits": 2,
+                    "fleteEnabled": true,
+                    "fleteCost": 0,
+                    "otroEnabled": false,
+                    "otroLabel": "A convenir",
+                    "otroCost": 0,
+                    "isFreeShipping": false
+                },
+                "discountPercent": 10,
+                "quantityDiscounts": [
+                    {
+                        "minUnits": 1,
+                        "discountPercent": 10,
+                        "shippingDiscountPercent": 0
+                    }
+                ],
+                "createdAt": 1796989923006,
+                "last_modified": 1797545346843,
+                "lastPublicChangeAt": 1796989923006,
+                "lastPublicChangeType": "nuevo",
                 "acabados_groups": [
                     {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
+                        "acabado_name": "Estándar",
+                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
                         "images_list": [
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774605-imagen.webp",
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774793-imagen.webp",
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-de-luz-de-pino-con-cajon-y-puerta-nordica/1786334774926-imagen.webp"
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
+                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
+                                "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 60000,
+                                "cost_price": 60000,
+                                "legend": "",
+                                "showPrice": true,
+                                "logisticaEnabled": true,
+                                "external_ids": {
+                                    "ml": [
+                                        "MLA2201713179"
+                                    ]
+                                }
+                            }
+                        ],
+                        "description": "",
                         "hidden": false
                     }
                 ],
-                "tags": [],
-                "last_modified": 1795719905445,
-                "primaryCatId": "camas-madera-pino",
-                "views": 1,
+                "audit": {
+                    "created": {
+                        "timestamp": 1796989923006,
+                        "day": 11,
+                        "month": 12,
+                        "year": 2026,
+                        "hours": 8,
+                        "minutes": 52,
+                        "seconds": 3,
+                        "date": "11/12/2026",
+                        "time": "08:52:03",
+                        "user": {
+                            "nombre": "Yonatan Orellana",
+                            "email": "yonatanorellana1990@gmail.com",
+                            "role": "superadmin"
+                        },
+                        "source": "Importador ML"
+                    },
+                    "modifications": []
+                },
+                "rubro": "carpinteria",
+                "shortId": "71",
+                "views": 0
+            },
+            {
+                "id": "41",
+                "title": "Baúl de madera de pino - Mediano (80 cm)",
+                "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "80 x 40 x 40 cm",
+                                "link": "",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 68000,
+                                "cost_price": 34000,
+                                "legend": "",
+                                "showPrice": true,
+                                "stock": 1
+                            }
+                        ],
+                        "hidden": false,
+                        "stock": 1
+                    }
+                ],
+                "tags": [
+                    "baul",
+                    "cofre",
+                    "organizar",
+                    "juguetes",
+                    "ropa",
+                    "baules",
+                    "baul madera",
+                    "baul pino",
+                    "baul mediano",
+                    "baul juguetes",
+                    "guardado",
+                    "juguetero",
+                    "almacenamiento",
+                    "organizacion",
+                    "caja madera",
+                    "cajon madera",
+                    "banco baul",
+                    "mueble guardado",
+                    "bahul",
+                    "bahules",
+                    "baul de madera",
+                    "baul de pino",
+                    "organizador de juguetes",
+                    "caja de madera",
+                    "cofre de madera",
+                    "baul infantil",
+                    "mueble de guardado",
+                    "baul rustico",
+                    "juguetero de pino",
+                    "guardajuguetes",
+                    "banco de madera",
+                    "banco baul madera",
+                    "caja de pino",
+                    "guardado de juguetes",
+                    "cajon de juguetes",
+                    "baulera de madera",
+                    "baulera pino"
+                ],
+                "last_modified": 1797545346843,
+                "primaryCatId": "cajones-madera",
+                "views": 12,
                 "paymentConfig": {
                     "transferEnabled": true,
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
                 "shippingConfig": {
-                    "logisticaEnabled": true,
+                    "logisticaEnabled": false,
                     "fleteEnabled": true,
                     "otroEnabled": false
                 },
+                "stock": 1,
                 "categories": [
                     "carpinteria-todos",
+                    "Organizadores",
                     "camas-madera-pino",
-                    "Hogar"
+                    "cajones-madera"
                 ],
                 "rubro": "carpinteria",
-                "order": 2,
-                "shortId": "4O"
+                "order": 6,
+                "visible": true,
+                "shortId": "43"
+            },
+            {
+                "id": "J1",
+                "title": "Baúl de madera de pino - Chico (60 cm)",
+                "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "60 x 40 x 40 cm",
+                                "link": "",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 64000,
+                                "cost_price": 32000,
+                                "legend": "",
+                                "showPrice": true,
+                                "stock": 1
+                            }
+                        ],
+                        "hidden": false,
+                        "stock": 1
+                    }
+                ],
+                "tags": [
+                    "baul",
+                    "cofre",
+                    "organizar",
+                    "juguetes",
+                    "ropa",
+                    "baules",
+                    "baul madera",
+                    "baul pino",
+                    "baul mediano",
+                    "baul juguetes",
+                    "guardado",
+                    "juguetero",
+                    "almacenamiento",
+                    "organizacion",
+                    "caja madera",
+                    "cajon madera",
+                    "banco baul",
+                    "mueble guardado",
+                    "bahul",
+                    "bahules",
+                    "baul de madera",
+                    "baul de pino",
+                    "organizador de juguetes",
+                    "caja de madera",
+                    "cofre de madera",
+                    "baul infantil",
+                    "mueble de guardado",
+                    "baul rustico",
+                    "juguetero de pino",
+                    "guardajuguetes",
+                    "banco de madera",
+                    "banco baul madera",
+                    "caja de pino",
+                    "guardado de juguetes",
+                    "cajon de juguetes",
+                    "baulera de madera",
+                    "baulera pino"
+                ],
+                "last_modified": 1797545346843,
+                "primaryCatId": "cajones-madera",
+                "views": 2,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "fleteEnabled": true,
+                    "otroEnabled": false
+                },
+                "stock": 1,
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores",
+                    "camas-madera-pino",
+                    "cajones-madera"
+                ],
+                "rubro": "carpinteria",
+                "order": 7,
+                "visible": true,
+                "shortId": "44"
+            },
+            {
+                "id": "J2",
+                "title": "Baúl de madera de pino - Grande (100 cm)",
+                "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
+                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                "acabados_groups": [
+                    {
+                        "acabado_name": "Natural",
+                        "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
+                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                        "images_list": [
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
+                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
+                        ],
+                        "medidas_variants": [
+                            {
+                                "medida": "100 x 40 x 40 cm",
+                                "link": "",
+                                "default": true,
+                                "hidden": false,
+                                "linkLabel": "",
+                                "iconType": "local_shipping",
+                                "highlight": false,
+                                "price": 72000,
+                                "cost_price": 36000,
+                                "legend": "",
+                                "showPrice": true,
+                                "stock": 1
+                            }
+                        ],
+                        "hidden": false,
+                        "stock": 1
+                    }
+                ],
+                "tags": [
+                    "baul",
+                    "cofre",
+                    "organizar",
+                    "juguetes",
+                    "ropa",
+                    "baules",
+                    "baul madera",
+                    "baul pino",
+                    "baul mediano",
+                    "baul juguetes",
+                    "guardado",
+                    "juguetero",
+                    "almacenamiento",
+                    "organizacion",
+                    "caja madera",
+                    "cajon madera",
+                    "banco baul",
+                    "mueble guardado",
+                    "bahul",
+                    "bahules",
+                    "baul de madera",
+                    "baul de pino",
+                    "organizador de juguetes",
+                    "caja de madera",
+                    "cofre de madera",
+                    "baul infantil",
+                    "mueble de guardado",
+                    "baul rustico",
+                    "juguetero de pino",
+                    "guardajuguetes",
+                    "banco de madera",
+                    "banco baul madera",
+                    "caja de pino",
+                    "guardado de juguetes",
+                    "cajon de juguetes",
+                    "baulera de madera",
+                    "baulera pino"
+                ],
+                "last_modified": 1797545346843,
+                "primaryCatId": "cajones-madera",
+                "views": 3,
+                "paymentConfig": {
+                    "transferEnabled": true,
+                    "linkEnabled": true,
+                    "creditEnabled": true
+                },
+                "shippingConfig": {
+                    "logisticaEnabled": false,
+                    "fleteEnabled": true,
+                    "otroEnabled": false
+                },
+                "stock": 1,
+                "categories": [
+                    "carpinteria-todos",
+                    "Organizadores",
+                    "camas-madera-pino",
+                    "cajones-madera"
+                ],
+                "rubro": "carpinteria",
+                "order": 8,
+                "visible": true,
+                "shortId": "45"
             },
             {
                 "id": "91",
@@ -27934,7 +29031,7 @@ const productsData = [
                     "linkEnabled": true,
                     "creditEnabled": true
                 },
-                "last_modified": 1796697430858,
+                "last_modified": 1797545346843,
                 "primaryCatId": "muebles",
                 "history": [],
                 "views": 12,
@@ -27944,305 +29041,9 @@ const productsData = [
                     "muebles"
                 ],
                 "rubro": "carpinteria",
-                "order": 3,
+                "order": 9,
                 "visible": true,
                 "shortId": "4G"
-            },
-            {
-                "id": "41",
-                "title": "Baúl de madera de pino - Mediano (80 cm)",
-                "description": "Baúl organizador y banco juguetero de madera de pino macizo. Medidas: 80 cm de largo x 40 cm de profundidad x 40 cm de alto. Gran capacidad de almacenamiento para dormitorios, pie de cama y salas de juegos.",
-                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "description": "Madera de pino cepillada y lista para encerar, barnizar o pintar.",
-                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702562-imagen.webp",
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702751-imagen.webp",
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-mediano-80-cm/1782607702897-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "80 x 40 x 40 cm",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 68000,
-                                "cost_price": 34000,
-                                "legend": "",
-                                "showPrice": true,
-                                "stock": 1
-                            }
-                        ],
-                        "hidden": false,
-                        "stock": 1
-                    }
-                ],
-                "tags": [
-                    "baul",
-                    "cofre",
-                    "organizar",
-                    "juguetes",
-                    "ropa",
-                    "baules",
-                    "baul madera",
-                    "baul pino",
-                    "baul mediano",
-                    "baul juguetes",
-                    "guardado",
-                    "juguetero",
-                    "almacenamiento",
-                    "organizacion",
-                    "caja madera",
-                    "cajon madera",
-                    "banco baul",
-                    "mueble guardado",
-                    "bahul",
-                    "bahules",
-                    "baul de madera",
-                    "baul de pino",
-                    "organizador de juguetes",
-                    "caja de madera",
-                    "cofre de madera",
-                    "baul infantil",
-                    "mueble de guardado",
-                    "baul rustico",
-                    "juguetero de pino",
-                    "guardajuguetes",
-                    "banco de madera",
-                    "banco baul madera",
-                    "caja de pino",
-                    "guardado de juguetes",
-                    "cajon de juguetes",
-                    "baulera de madera",
-                    "baulera pino"
-                ],
-                "last_modified": 1796697430858,
-                "primaryCatId": "cajones-madera",
-                "views": 12,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
-                },
-                "stock": 1,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "camas-madera-pino",
-                    "cajones-madera"
-                ],
-                "rubro": "carpinteria",
-                "order": 4,
-                "visible": true,
-                "shortId": "43"
-            },
-            {
-                "id": "J1",
-                "title": "Baúl de madera de pino - Chico (60 cm)",
-                "description": "Baúl juguetero y organizador fabricado en madera de pino macizo de primera calidad. Medidas: 60 cm de largo x 40 cm de profundidad x 40 cm de alto. Ideal para guardar juguetes, ropa de cama, calzado o almohadones.",
-                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "description": "Madera de pino cepillada y lijada lista para usar, pintar o barnizar.",
-                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038221-imagen.webp",
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038614-imagen.webp",
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-chico-60-cm/1783801038778-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "60 x 40 x 40 cm",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 64000,
-                                "cost_price": 32000,
-                                "legend": "",
-                                "showPrice": true,
-                                "stock": 1
-                            }
-                        ],
-                        "hidden": false,
-                        "stock": 1
-                    }
-                ],
-                "tags": [
-                    "baul",
-                    "cofre",
-                    "organizar",
-                    "juguetes",
-                    "ropa",
-                    "baules",
-                    "baul madera",
-                    "baul pino",
-                    "baul mediano",
-                    "baul juguetes",
-                    "guardado",
-                    "juguetero",
-                    "almacenamiento",
-                    "organizacion",
-                    "caja madera",
-                    "cajon madera",
-                    "banco baul",
-                    "mueble guardado",
-                    "bahul",
-                    "bahules",
-                    "baul de madera",
-                    "baul de pino",
-                    "organizador de juguetes",
-                    "caja de madera",
-                    "cofre de madera",
-                    "baul infantil",
-                    "mueble de guardado",
-                    "baul rustico",
-                    "juguetero de pino",
-                    "guardajuguetes",
-                    "banco de madera",
-                    "banco baul madera",
-                    "caja de pino",
-                    "guardado de juguetes",
-                    "cajon de juguetes",
-                    "baulera de madera",
-                    "baulera pino"
-                ],
-                "last_modified": 1796697430858,
-                "primaryCatId": "cajones-madera",
-                "views": 2,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
-                },
-                "stock": 1,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "camas-madera-pino",
-                    "cajones-madera"
-                ],
-                "rubro": "carpinteria",
-                "order": 5,
-                "visible": true,
-                "shortId": "44"
-            },
-            {
-                "id": "J2",
-                "title": "Baúl de madera de pino - Grande (100 cm)",
-                "description": "Baúl extra grande de madera de pino macizo. Medidas: 100 cm de largo (1 metro) x 40 cm de profundidad x 40 cm de alto. Excelente capacidad de guardado, ideal para pie de cama sommier de dos plazas o baulera de herramientas/juguetes.",
-                "image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "description": "Pino seleccionado cepillado y pulido de 1 pulgada, gran resistencia.",
-                        "cover_image": "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801105880-imagen.webp",
-                            "img/carpinteria/categorias/baules-de-madera/baul-de-madera-de-pino-grande-100-cm/1783801106027-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "100 x 40 x 40 cm",
-                                "link": "",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 72000,
-                                "cost_price": 36000,
-                                "legend": "",
-                                "showPrice": true,
-                                "stock": 1
-                            }
-                        ],
-                        "hidden": false,
-                        "stock": 1
-                    }
-                ],
-                "tags": [
-                    "baul",
-                    "cofre",
-                    "organizar",
-                    "juguetes",
-                    "ropa",
-                    "baules",
-                    "baul madera",
-                    "baul pino",
-                    "baul mediano",
-                    "baul juguetes",
-                    "guardado",
-                    "juguetero",
-                    "almacenamiento",
-                    "organizacion",
-                    "caja madera",
-                    "cajon madera",
-                    "banco baul",
-                    "mueble guardado",
-                    "bahul",
-                    "bahules",
-                    "baul de madera",
-                    "baul de pino",
-                    "organizador de juguetes",
-                    "caja de madera",
-                    "cofre de madera",
-                    "baul infantil",
-                    "mueble de guardado",
-                    "baul rustico",
-                    "juguetero de pino",
-                    "guardajuguetes",
-                    "banco de madera",
-                    "banco baul madera",
-                    "caja de pino",
-                    "guardado de juguetes",
-                    "cajon de juguetes",
-                    "baulera de madera",
-                    "baulera pino"
-                ],
-                "last_modified": 1796697430858,
-                "primaryCatId": "cajones-madera",
-                "views": 3,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
-                },
-                "stock": 1,
-                "categories": [
-                    "carpinteria-todos",
-                    "Organizadores",
-                    "camas-madera-pino",
-                    "cajones-madera"
-                ],
-                "rubro": "carpinteria",
-                "order": 6,
-                "visible": true,
-                "shortId": "45"
             },
             {
                 "id": "81",
@@ -28258,12 +29059,21 @@ const productsData = [
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": "",
+                                "showPrice": false,
+                                "default": true,
+                                "hidden": false,
+                                "cost_price": 0
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1797545359376,
                 "primaryCatId": "camas-madera-pino",
                 "views": 0,
                 "paymentConfig": {
@@ -28282,357 +29092,132 @@ const productsData = [
                     "Juguetes"
                 ],
                 "rubro": "carpinteria",
-                "order": 7,
-                "shortId": "46"
-            },
-            {
-                "id": "79",
-                "title": "Pie de cama romano",
-                "description": "",
-                "image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Natural",
-                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/camas-dormitorio/pie-de-cama-romano/1786839481815-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Banco Romano - Pie De Cama - 80 Cm De Ancho",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-3799590602",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 60000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA3799590602"
-                                    ]
-                                }
-                            }
-                        ],
-                        "hidden": false,
-                        "stock": 0,
-                        "description": ""
-                    }
-                ],
-                "tags": [
-                    "pie",
-                    "cama",
-                    "romano",
-                    "borrador",
-                    "madera",
-                    "pino",
-                    "carpinteria",
-                    "rustico",
-                    "natural",
-                    "mueble",
-                    "hogar",
-                    "casa",
-                    "decoracion",
-                    "calidad",
-                    "diseño",
-                    "artesanal",
-                    "comprar",
-                    "tienda",
-                    "envio",
-                    "seguro",
-                    "fuerte",
-                    "resistente",
-                    "lindo",
-                    "util",
-                    "practico",
-                    "pie de madera",
-                    "pie de pino",
-                    "mueble pie",
-                    "borrador pie",
-                    "cama de madera",
-                    "cama de pino",
-                    "mueble cama",
-                    "borrador cama",
-                    "romano de madera",
-                    "romano de pino",
-                    "mueble romano",
-                    "borrador romano",
-                    "borrador de madera",
-                    "borrador de pino",
-                    "mueble borrador",
-                    "borrador borrador",
-                    "mueble de madera",
-                    "mueble de pino",
-                    "carpinteria artesanal",
-                    "decoracion del hogar",
-                    "mueble rustico",
-                    "mueble natural",
-                    "hecho a mano",
-                    "muebles de calidad",
-                    "diseño artesanal"
-                ],
-                "last_modified": 1796697430858,
-                "primaryCatId": "camas-madera-pino",
-                "visible": true,
-                "views": 0,
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": false,
-                    "fleteEnabled": true,
-                    "otroEnabled": false
-                },
-                "stock": 0,
-                "categories": [
-                    "carpinteria-todos",
-                    "camas-madera-pino"
-                ],
-                "rubro": "carpinteria",
-                "category": "camas-madera-pino",
-                "order": 8,
-                "shortId": "4N",
-                "external_ids": {
-                    "ml": [
-                        "MLA3799590602"
-                    ]
-                }
-            },
-            {
-                "id": "1796788368243",
-                "shortId": "67",
-                "external_ids": {
-                    "ml": [
-                        "MLA4219494356",
-                        "MLAU5925618433"
-                    ]
-                },
-                "title": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De Pino",
-                "description": "Mesita de Luz Flotante de Madera de Pino con Cajón y Estante\n\nRenová tu dormitorio con esta hermosa mesita de luz flotante de diseño práctico y funcional. Fabricada en madera de pino natural, combina un estilo cálido y moderno que se adapta a distintos ambientes.\n\nSu diseño cuenta con un cajón para guardar objetos personales y un estante inferior abierto que permite aprovechar mejor el espacio.\n\nCaracterísticas:\n\nFabricada en madera de pino natural.\n\nDiseño flotante para colocar en la pared.\n\n1 cajón de guardado.\n\n1 estante inferior abierto.\n\nIdeal para dormitorios y habitaciones.\n\nDiseño compacto y funcional.\n\nMedidas:\n\nAlto: 30 cm.\n\nAncho: 40 cm.\n\nProfundidad: 30 cm.\n\nAlto del cajón: 13 cm.\n\nInformación importante:\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas.\n\nAl ser un producto de madera natural, puede presentar variaciones en tonalidades, vetas y detalles propios del pino, por lo que cada pieza es única.\n\nSin garantía",
-                "image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "description": "",
-                        "cover_image": "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367453-1-imagen.webp",
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788367832-2-imagen.webp",
-                            "img/carpinteria/categorias/camas-dormitorio/mesa-mesita-de-luz-flotante-1-cajon-1-estante-de-pin/1796788368070-3-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Mesa Mesita De Luz Flotante 1 Cajon 1 Estante De",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-4219494356",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 32999,
-                                "cost_price": 32999,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA4219494356"
-                                    ]
-                                }
-                            }
-                        ],
-                        "hidden": false
-                    }
-                ],
-                "tags": [],
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "paymentConfig": {
-                    "transferEnabled": true,
-                    "linkEnabled": true,
-                    "creditEnabled": true
-                },
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 1,
-                        "discountPercent": 15,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "createdAt": 1796788368243,
-                "last_modified": 1796790155087,
+                "order": 10,
+                "shortId": "46",
                 "audit": {
                     "created": {
-                        "timestamp": 1796788368243,
+                        "timestamp": 1786305161815,
                         "day": 9,
-                        "month": 12,
+                        "month": 8,
                         "year": 2026,
-                        "hours": 0,
+                        "hours": 16,
                         "minutes": 52,
-                        "seconds": 48,
-                        "date": "09/12/2026",
-                        "time": "00:52:48",
+                        "seconds": 41,
+                        "date": "09/08/2026",
+                        "time": "16:52:41",
                         "user": {
-                            "nombre": "Yonatan Orellana",
-                            "email": "yonatanorellana1990@gmail.com",
-                            "role": "superadmin"
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
                         },
-                        "source": "Importador ML"
+                        "source": "Histórico"
                     },
                     "modifications": [
                         {
-                            "timestamp": 1796790155087,
-                            "day": 9,
+                            "timestamp": 1797545359376,
+                            "day": 17,
                             "month": 12,
                             "year": 2026,
-                            "hours": 1,
-                            "minutes": 22,
-                            "seconds": 35,
-                            "date": "09/12/2026",
-                            "time": "01:22:35",
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 19,
+                            "date": "17/12/2026",
+                            "time": "19:09:19",
                             "user": {
                                 "nombre": "Yonatan Orellana",
                                 "email": "yonatanorellana1990@gmail.com",
                                 "role": "superadmin"
                             },
-                            "source": "Editor de Producto",
+                            "source": "Catálogo (Visibilidad)",
                             "changes": [
-                                "Categorías",
-                                "Acabados",
-                                "Envío",
-                                "Medios de pago",
-                                "Descuentos por cantidad"
+                                "Ocultado"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
                             ]
                         }
                     ]
                 },
-                "lastPublicChangeAt": 1796790155087,
-                "lastPublicChangeType": "oferta",
-                "primaryCatId": "camas-madera-pino",
-                "categories": [
-                    "carpinteria-todos",
-                    "camas-madera-pino",
-                    "Mesas-madera"
-                ],
-                "history": [],
-                "visible": true,
-                "rubro": "carpinteria",
-                "views": 1
-            },
-            {
-                "id": "1796989923006",
-                "title": "Canasta Cesta Organizador De Mimbre Con Tapa",
-                "description": "Canasto de mimbre tejido con tapa – Organizador multiuso\n\nDale un toque cálido y natural a tu hogar con este hermoso canasto tejido con tapa, ideal para organizar tus espacios y mantener todo en orden.\n\nSu diseño artesanal y su color natural combinan perfectamente con estilos rústicos, modernos, boho y nórdicos. Es una opción práctica y decorativa para distintos ambientes de tu casa.\n\nMÚLTIPLES USOS\n\nBaño: ideal para guardar toallas de mano, esponjas, peines y accesorios de cuidado personal.\n\nDormitorio infantil: perfecto para organizar juguetes, peluches y pequeños objetos.\n\nOficina: podés utilizarlo como papelero o para guardar accesorios.\n\nLiving: ideal para organizar objetos pequeños y complementar la decoración.\n\nDormitorio: práctico para guardar accesorios y mantener el ambiente ordenado.\n\nMEDIDAS DEL PRODUCTO\n\nDiámetro: 26 cm.\n\nAlto: 24 cm.\n\nCARACTERÍSTICAS\n\nCanasto tejido de fibras naturales.\n\nDiseño cilíndrico con tapa incorporada.\n\nColor natural, fácil de combinar con diferentes ambientes.\n\nIdeal para organizar y decorar.\n\nDiseño artesanal con detalles propios del tejido.\n\n\nRealizamos factura A.\n\nLas imágenes son ilustrativas y muestran ejemplos de posibles usos y ambientaciones del producto. Los accesorios, toallas, esponjas, peines, juguetes y demás elementos utilizados en las fotografías no están incluidos.\n\nAl tratarse de un producto tejido artesanalmente, puede presentar pequeñas variaciones de tonalidad, textura y terminación.\n\n¡Organizá tus espacios con estilo y sumá un detalle natural a tu hogar!\n\nSin garantía",
-                "image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                "order": 0,
-                "visible": true,
-                "primaryCatId": "bazar-cocina",
-                "categories": [
-                    "bazar-cocina",
-                    "camas-madera-pino",
-                    "carpinteria-todos"
-                ],
-                "external_ids": {
-                    "ml": [
-                        "MLA2201713179",
-                        "MLAU5570386362"
-                    ]
-                },
-                "shippingConfig": {
-                    "logisticaEnabled": true,
-                    "logisticaCost": 0,
-                    "logisticaMaxUnits": 2,
-                    "fleteEnabled": true,
-                    "fleteCost": 0,
-                    "otroEnabled": false,
-                    "otroLabel": "A convenir",
-                    "otroCost": 0,
-                    "isFreeShipping": false
-                },
-                "discountPercent": 10,
-                "quantityDiscounts": [
-                    {
-                        "minUnits": 1,
-                        "discountPercent": 10,
-                        "shippingDiscountPercent": 0
-                    }
-                ],
-                "createdAt": 1796989923006,
-                "last_modified": 1796989923006,
-                "lastPublicChangeAt": 1796989923006,
-                "lastPublicChangeType": "nuevo",
-                "acabados_groups": [
-                    {
-                        "acabado_name": "Estándar",
-                        "cover_image": "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                        "images_list": [
-                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989921694-1-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922037-2-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922360-3-imagen.webp",
-                            "img/carpinteria/categorias/bazar-cocina/canasta-cesta-organizador-de-mimbre-con-tapa/1796989922689-4-imagen.webp"
-                        ],
-                        "medidas_variants": [
-                            {
-                                "medida": "Canasta Cesta Organizador De Mimbre Con Tapa",
-                                "link": "https://articulo.mercadolibre.com.ar/MLA-2201713179",
-                                "default": true,
-                                "hidden": false,
-                                "linkLabel": "",
-                                "iconType": "local_shipping",
-                                "highlight": false,
-                                "price": 60000,
-                                "cost_price": 60000,
-                                "legend": "",
-                                "showPrice": true,
-                                "logisticaEnabled": true,
-                                "external_ids": {
-                                    "ml": [
-                                        "MLA2201713179"
-                                    ]
-                                }
-                            }
-                        ],
-                        "description": "",
-                        "hidden": false
-                    }
-                ],
-                "audit": {
-                    "created": {
-                        "timestamp": 1796989923006,
-                        "day": 11,
-                        "month": 12,
-                        "year": 2026,
-                        "hours": 8,
-                        "minutes": 52,
-                        "seconds": 3,
-                        "date": "11/12/2026",
-                        "time": "08:52:03",
-                        "user": {
-                            "nombre": "Yonatan Orellana",
-                            "email": "yonatanorellana1990@gmail.com",
-                            "role": "superadmin"
-                        },
-                        "source": "Importador ML"
-                    },
-                    "modifications": []
-                },
-                "rubro": "carpinteria",
-                "shortId": "71",
-                "views": 0
+                "lastPublicChangeAt": 1797545358614,
+                "lastPublicChangeType": "precio",
+                "visible": false
             },
             {
                 "id": "3A",
@@ -28725,7 +29310,7 @@ const productsData = [
                     }
                 ],
                 "createdAt": 1797387477988,
-                "last_modified": 1797387712342,
+                "last_modified": 1797545346843,
                 "audit": {
                     "created": {
                         "timestamp": 1797387477988,
@@ -28786,7 +29371,8 @@ const productsData = [
                 "history": [],
                 "visible": true,
                 "rubro": "carpinteria",
-                "views": 2
+                "views": 2,
+                "order": 11
             }
         ]
     },
@@ -30535,12 +31121,21 @@ const productsData = [
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
                             "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
                         ],
-                        "medidas_variants": [],
+                        "medidas_variants": [
+                            {
+                                "medida": "Estándar",
+                                "price": "",
+                                "showPrice": false,
+                                "default": true,
+                                "hidden": false,
+                                "cost_price": 0
+                            }
+                        ],
                         "hidden": false
                     }
                 ],
                 "tags": [],
-                "last_modified": 1795719905445,
+                "last_modified": 1797545359376,
                 "primaryCatId": "camas-madera-pino",
                 "views": 0,
                 "paymentConfig": {
@@ -30560,7 +31155,131 @@ const productsData = [
                 ],
                 "rubro": "carpinteria",
                 "order": 10,
-                "shortId": "46"
+                "shortId": "46",
+                "audit": {
+                    "created": {
+                        "timestamp": 1786305161815,
+                        "day": 9,
+                        "month": 8,
+                        "year": 2026,
+                        "hours": 16,
+                        "minutes": 52,
+                        "seconds": 41,
+                        "date": "09/08/2026",
+                        "time": "16:52:41",
+                        "user": {
+                            "nombre": "Registro previo",
+                            "email": "",
+                            "role": ""
+                        },
+                        "source": "Histórico"
+                    },
+                    "modifications": [
+                        {
+                            "timestamp": 1797545359376,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 19,
+                            "date": "17/12/2026",
+                            "time": "19:09:19",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Visibilidad)",
+                            "changes": [
+                                "Ocultado"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545358614,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 18,
+                            "date": "17/12/2026",
+                            "time": "19:09:18",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        },
+                        {
+                            "timestamp": 1797545356676,
+                            "day": 17,
+                            "month": 12,
+                            "year": 2026,
+                            "hours": 19,
+                            "minutes": 9,
+                            "seconds": 16,
+                            "date": "17/12/2026",
+                            "time": "19:09:16",
+                            "user": {
+                                "nombre": "Yonatan Orellana",
+                                "email": "yonatanorellana1990@gmail.com",
+                                "role": "superadmin"
+                            },
+                            "source": "Catálogo (Edición rápida)",
+                            "changes": [
+                                "Visibilidad de precio"
+                            ]
+                        }
+                    ]
+                },
+                "lastPublicChangeAt": 1797545358614,
+                "lastPublicChangeType": "precio",
+                "visible": false
             },
             {
                 "id": "D4",

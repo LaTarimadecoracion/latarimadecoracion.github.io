@@ -14,58 +14,99 @@
                 cleanPath = cleanPath.slice(0, -5);
             }
 
-            var isMayorista = cleanPath.endsWith('/web/mayorista') || cleanPath.endsWith('/mayorista') || cleanPath.endsWith('/mayoristas');
-            var isCalcular = cleanPath.endsWith('/web/calcular') || cleanPath.endsWith('/calcular') || cleanPath.endsWith('/calculador');
-            var isMusica = cleanPath.endsWith('/musica') || cleanPath.endsWith('/music') || cleanPath.endsWith('/enganchados') || cleanPath.endsWith('/musicas');
-            var isAyudin = cleanPath.endsWith('/web/ayudin') || cleanPath.endsWith('/ayudin') || cleanPath.endsWith('/help') || cleanPath.endsWith('/herramientas');
-            var isEdit = cleanPath.endsWith('/web/edit') || cleanPath.endsWith('/edit') || cleanPath.endsWith('/editor') || cleanPath.endsWith('/web/editor');
-            var isStock = cleanPath.endsWith('/web/stock') || cleanPath.endsWith('/stock') || cleanPath.endsWith('/inventario');
-            var isPedidosAdmin = cleanPath.endsWith('/web/pedidos-admin') || cleanPath.endsWith('/pedidos-admin') || cleanPath.endsWith('/admin-pedidos');
-            var isPedidos = cleanPath.endsWith('/web/pedidos') || cleanPath.endsWith('/pedidos');
-
             var basePath = '/';
             var segments = window.location.pathname.split('/').filter(Boolean);
-            if (segments.length > 0) {
-                if (segments[0].toLowerCase() === 'latarimadecoracion.github.io') {
-                    basePath = '/latarimadecoracion.github.io/';
+            if (segments.length > 0 && segments[0].toLowerCase() === 'latarimadecoracion.github.io') {
+                basePath = '/latarimadecoracion.github.io/';
+                segments = segments.slice(1);
+            }
+
+            var lastSegment = segments.length > 0 ? decodeURIComponent(segments[segments.length - 1]).replace(/\.html$/i, '').trim() : '';
+            var normalizedSlug = lastSegment.toLowerCase();
+
+            function fallbackRedirect() {
+                var isMayorista = cleanPath.endsWith('/web/mayorista') || cleanPath.endsWith('/mayorista') || cleanPath.endsWith('/mayoristas');
+                var isCalcular = cleanPath.endsWith('/web/calcular') || cleanPath.endsWith('/calcular') || cleanPath.endsWith('/calculador');
+                var isMusica = cleanPath.endsWith('/musica') || cleanPath.endsWith('/music') || cleanPath.endsWith('/enganchados') || cleanPath.endsWith('/musicas');
+                var isAyudin = cleanPath.endsWith('/web/ayudin') || cleanPath.endsWith('/ayudin') || cleanPath.endsWith('/help') || cleanPath.endsWith('/herramientas');
+                var isEdit = cleanPath.endsWith('/web/edit') || cleanPath.endsWith('/edit') || cleanPath.endsWith('/editor') || cleanPath.endsWith('/web/editor');
+                var isStock = cleanPath.endsWith('/web/stock') || cleanPath.endsWith('/stock') || cleanPath.endsWith('/inventario');
+                var isPedidosAdmin = cleanPath.endsWith('/web/pedidos-admin') || cleanPath.endsWith('/pedidos-admin') || cleanPath.endsWith('/admin-pedidos');
+                var isPedidos = cleanPath.endsWith('/web/pedidos') || cleanPath.endsWith('/pedidos');
+
+                // Detectar si el último segmento de la URL es un número de orden (ej: /500102800 o /pedidos/500102800)
+                var cleanDigits = lastSegment.replace(/[^0-9]/g, '');
+                if (cleanDigits.length >= 6 && /^\d+$/.test(cleanDigits)) {
+                    window.location.replace(window.location.origin + basePath + '?view=pedidos&id=' + cleanDigits);
+                    return;
+                }
+
+                // Detectar si la URL es de la carpeta /p/ o código corto Base36 (ej: /p/12I11.html, /1.A.2)
+                var isPFolder = segments.length >= 2 && (segments[segments.length - 2].toLowerCase() === 'p');
+                var shortCodeRegex = /^([0-9a-z]{1,4}(\.[0-9a-z]{1,4})+|[0-9a-z]{2,12})$/i;
+                if (isPFolder || shortCodeRegex.test(lastSegment)) {
+                    window.location.replace(window.location.origin + basePath + '?s=' + encodeURIComponent(lastSegment));
+                    return;
+                }
+
+                if (isMayorista) {
+                    window.location.replace(window.location.origin + basePath + 'mayorista.html');
+                } else if (isCalcular) {
+                    window.location.replace(window.location.origin + basePath + '?view=calcular');
+                } else if (isEdit) {
+                    window.location.replace(window.location.origin + basePath + 'apps/editor-fotos.html');
+                } else if (isStock) {
+                    window.location.replace(window.location.origin + basePath + '?view=stock');
+                } else if (isAyudin) {
+                    window.location.replace(window.location.origin + basePath + '?view=ayudin');
+                } else if (isMusica) {
+                    window.location.replace(window.location.origin + basePath + '?view=musica');
+                } else if (isPedidosAdmin) {
+                    window.location.replace(window.location.origin + basePath + '?view=pedidos-admin');
+                } else if (isPedidos) {
+                    window.location.replace(window.location.origin + basePath + '?view=pedidos');
+                } else {
+                    window.location.replace(window.location.origin + basePath);
                 }
             }
 
-            // 🔍 Detectar si el último segmento de la URL es un número de orden (ej: /500102800 o /pedidos/500102800)
-            var lastSegment = segments.length > 0 ? segments[segments.length - 1].replace('.html', '').trim() : '';
-            var cleanDigits = lastSegment.replace(/[^0-9]/g, '');
-            if (cleanDigits.length >= 6 && /^\d+$/.test(cleanDigits)) {
-                window.location.replace(window.location.origin + basePath + '?view=pedidos&id=' + cleanDigits);
-                return;
+            function resolveWithRoutesConfig() {
+                var routes = Array.isArray(window.routesConfig) ? window.routesConfig : [];
+                var isPFolder = segments.length >= 2 && (segments[segments.length - 2].toLowerCase() === 'p');
+                if (!isPFolder && normalizedSlug && routes.length > 0) {
+                    for (var i = 0; i < routes.length; i++) {
+                        var r = routes[i];
+                        if (!r || !Array.isArray(r.aliases)) continue;
+                        var matched = r.aliases.some(function(a) {
+                            return String(a || '').trim().toLowerCase().replace(/^\/+|\/+$/g, '') === normalizedSlug;
+                        });
+                        if (matched) {
+                            if (r.targetType === 'url' && r.target) {
+                                window.location.replace(r.target);
+                                return;
+                            }
+                            if (r.targetType === 'file' && r.target) {
+                                window.location.replace(window.location.origin + basePath + String(r.target).replace(/^\/+/, ''));
+                                return;
+                            }
+                            if (r.target === 'view-home') {
+                                window.location.replace(window.location.origin + basePath);
+                                return;
+                            }
+                            window.location.replace(window.location.origin + basePath + '?view=' + encodeURIComponent(r.target || normalizedSlug));
+                            return;
+                        }
+                    }
+                }
+                fallbackRedirect();
             }
 
-            // 🔗 Detectar si la URL es de la carpeta /p/ o si el último segmento es un código corto Base36 (ej: /p/12I11.html, /1.A.2)
-            var isPFolder = segments.length >= 2 && (segments[segments.length - 2].toLowerCase() === 'p');
-            var shortCodeRegex = /^([0-9a-z]{1,4}(\.[0-9a-z]{1,4})+|[0-9a-z]{2,12})$/i;
-            if (isPFolder || shortCodeRegex.test(lastSegment)) {
-                window.location.replace(window.location.origin + basePath + '?s=' + lastSegment);
-                return;
-            }
-
-            if (isMayorista) {
-                window.location.replace(window.location.origin + basePath + 'mayorista.html');
-            } else if (isCalcular) {
-                window.location.replace(window.location.origin + basePath + '?view=calcular');
-            } else if (isEdit) {
-                window.location.replace(window.location.origin + basePath + 'apps/editor-fotos.html');
-            } else if (isStock) {
-                window.location.replace(window.location.origin + basePath + '?view=stock');
-            } else if (isAyudin) {
-                window.location.replace(window.location.origin + basePath + '?view=ayudin');
-            } else if (isMusica) {
-                window.location.replace(window.location.origin + basePath + '?view=musica');
-            } else if (isPedidosAdmin) {
-                window.location.replace(window.location.origin + basePath + '?view=pedidos-admin');
-            } else if (isPedidos) {
-                window.location.replace(window.location.origin + basePath + '?view=pedidos');
-            } else {
-                window.location.replace(window.location.origin + basePath);
-            }
+            // Cargar glosario maestro de atajos URL dinámicamente
+            var s = document.createElement('script');
+            s.src = basePath + 'js/data/routes-config.js?t=' + Date.now();
+            s.onload = resolveWithRoutesConfig;
+            s.onerror = fallbackRedirect;
+            document.head.appendChild(s);
         })();
     </script>
 </head>

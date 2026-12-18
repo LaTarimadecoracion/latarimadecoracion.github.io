@@ -56,7 +56,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430858,
+  "last_modified": 1797545346843,
   "primaryCatId": "camas-madera-pino",
   "history": [],
   "visible": true,
@@ -67,6 +67,7 @@
       "MLA4132591668"
     ]
   },
+  "order": 4,
   "categories": [
     "camas-madera-pino"
   ]

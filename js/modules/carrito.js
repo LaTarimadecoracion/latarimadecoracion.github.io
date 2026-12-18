@@ -1085,10 +1085,18 @@
                         if (checkProd) {
                             if (checkProd.subtotalPrice && checkProd.offerPrice && checkProd.subtotalPrice > checkProd.offerPrice) {
                                 cartTotalSavings += (checkProd.subtotalPrice - checkProd.offerPrice) * qty;
-                            } else if (typeof window.getBestDiscountRule === 'function') {
-                                const discRule = window.getBestDiscountRule(checkProd, qty);
-                                if (discRule && discRule.discountPercent > 0 && item.price) {
-                                    const baseVal = (item.price / (1 - (discRule.discountPercent / 100)));
+                            } else {
+                                const discRule = (typeof window.getBestDiscountRule === 'function') ? window.getBestDiscountRule(checkProd, qty) : null;
+                                const matchedAcabGrp = (Array.isArray(checkProd.acabados_groups) && item.acabado)
+                                    ? checkProd.acabados_groups.find(g => g && String(g.acabado_name || '').trim().toLowerCase() === String(item.acabado || '').trim().toLowerCase())
+                                    : null;
+                                const appliedPct = Math.max(
+                                    Number(discRule?.discountPercent || 0),
+                                    Number(matchedAcabGrp?.discountPercent || matchedAcabGrp?.descuento || 0),
+                                    Number(checkProd.discountPercent || checkProd.descuento || 0)
+                                );
+                                if (appliedPct > 0 && appliedPct < 100 && item.price) {
+                                    const baseVal = (item.price / (1 - (appliedPct / 100)));
                                     cartTotalSavings += (baseVal - item.price) * qty;
                                 }
                             }

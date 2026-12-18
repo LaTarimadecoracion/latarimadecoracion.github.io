@@ -12,12 +12,20 @@
         "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305161963-imagen.webp",
         "img/carpinteria/categorias/camas-dormitorio/cama-superpuesta-de-pino-macizo-con-2-barandas-y-caj/1786305162112-imagen.webp"
       ],
-      "medidas_variants": [],
+      "medidas_variants": [
+        {
+          "medida": "Estándar",
+          "price": "",
+          "showPrice": false,
+          "default": true,
+          "hidden": false
+        }
+      ],
       "hidden": false
     }
   ],
   "tags": [],
-  "last_modified": 1795719905445,
+  "last_modified": 1797545359376,
   "primaryCatId": "camas-madera-pino",
   "views": 0,
   "paymentConfig": {
@@ -36,5 +44,8 @@
     "Juguetes"
   ],
   "rubro": "carpinteria",
-  "shortId": "46"
+  "shortId": "46",
+  "lastPublicChangeAt": 1797545358614,
+  "lastPublicChangeType": "precio",
+  "visible": false
 }

@@ -1264,6 +1264,14 @@
             const fltGrp = document.getElementById('product-ship-flete-group');
             if (fltGrp) fltGrp.style.display = sc.fleteEnabled ? 'grid' : 'none';
 
+            if (pubOpts.directOfferPct > 0) {
+                const firstGroupDisc = document.querySelector('#admin-acabados-groups .group-acabado-discount');
+                if (firstGroupDisc) {
+                    firstGroupDisc.value = pubOpts.directOfferPct;
+                    firstGroupDisc.dispatchEvent(new Event('input', { bubbles: true }));
+                }
+            }
+
             const discCont = document.getElementById('product-discounts-container');
             if (discCont && typeof window.createDiscountTierRow === 'function' && pubOpts.quantityDiscounts.length > 0) {
                 discCont.innerHTML = '';

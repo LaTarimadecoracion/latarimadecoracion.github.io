@@ -96,6 +96,7 @@ const ADMIN_MASTER_AREAS = {
         defaultTab: 'pages',
         tabs: [
             { key: 'pages', label: 'Páginas & Banners', icon: 'view_quilt' },
+            { key: 'routes', label: 'Glosario & Atajos URL', icon: 'alt_route' },
             { key: 'notifications', label: 'Notificaciones', icon: 'notifications_active' }
         ]
     },
@@ -129,6 +130,7 @@ const ADMIN_TAB_TO_MASTER = {
     cortes: 'workshop',
     cajones: 'workshop',
     pages: 'design',
+    routes: 'design',
     notifications: 'design',
     settings: 'settings',
     payments: 'settings',
@@ -703,6 +705,7 @@ function renderAdminUX() {
         cajones: { title: 'Cajones CrossFit & Pliométricos', icon: 'sports_gymnastics' },
         payments: { title: 'Métodos & Pasarelas de Pago', icon: 'payments' },
         pages: { title: 'Diseño de Páginas', icon: 'view_quilt' },
+        routes: { title: 'Glosario de Páginas & Atajos URL', icon: 'alt_route' },
         notifications: { title: 'Centro de Notificaciones', icon: 'notifications_active' },
         settings: { title: 'Configuración General', icon: 'tune' },
         shipping: { title: 'Envíos & Zonas Tarifarias', icon: 'local_shipping' },
@@ -732,6 +735,7 @@ function renderAdminUX() {
             cajones: 'admin-cajones-view',
             payments: 'admin-payments-view',
             pages: 'admin-pages-view',
+            routes: 'admin-routes-view',
             notifications: 'admin-notifications-view',
             orders: 'admin-orders-view',
             quotes: 'admin-quotes-view',
@@ -821,6 +825,10 @@ function renderAdminUX() {
         } else if (currentAdminTab === 'notifications') {
             if (typeof window.renderNotificationsAdminTab === 'function') {
                 window.renderNotificationsAdminTab();
+            }
+        } else if (currentAdminTab === 'routes') {
+            if (typeof window.renderRoutesAdminTab === 'function') {
+                window.renderRoutesAdminTab();
             }
         }
 

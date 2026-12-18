@@ -1,5 +1,334 @@
 [
   {
+    "id": "log_1797547751990_yp1b",
+    "timestamp": 1797547751990,
+    "date": "17/12/2026",
+    "time": "19:49:11",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Para camas Sommier - Triple",
+    "details": [
+      "Categorías",
+      "Variantes / Precios",
+      "Fotos / Imágenes"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797547700176_8s50",
+    "timestamp": 1797547700176,
+    "date": "17/12/2026",
+    "time": "19:48:20",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Para camas Sommier - Triple",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797547055597_lbit",
+    "timestamp": 1797547055597,
+    "date": "17/12/2026",
+    "time": "19:37:35",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Para camas Sommier - Triple",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546769822_t29r",
+    "timestamp": 1797546769822,
+    "date": "17/12/2026",
+    "time": "19:32:49",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Desmontable - Estilo Montessori",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546515850_ny2n",
+    "timestamp": 1797546515850,
+    "date": "17/12/2026",
+    "time": "19:28:35",
+    "module": "Productos",
+    "action": "Editor de Producto",
+    "target": "Baranda: Desmontable Clásica",
+    "details": [
+      "Categorías",
+      "Variantes / Precios"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546438045_sqm5",
+    "timestamp": 1797546438045,
+    "date": "17/12/2026",
+    "time": "19:27:18",
+    "module": "Ofertas",
+    "action": "Ofertas y combos actualizados",
+    "target": "Ofertas & Combos",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546434731_fkxa",
+    "timestamp": 1797546434731,
+    "date": "17/12/2026",
+    "time": "19:27:14",
+    "module": "Pagos",
+    "action": "Configuración de pagos guardada",
+    "target": "Métodos de Pago",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546420874_u52v",
+    "timestamp": 1797546420874,
+    "date": "17/12/2026",
+    "time": "19:27:00",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Clásica",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546414035_9pz9",
+    "timestamp": 1797546414035,
+    "date": "17/12/2026",
+    "time": "19:26:54",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Clásica",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546406968_ky7n",
+    "timestamp": 1797546406968,
+    "date": "17/12/2026",
+    "time": "19:26:46",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Montessori",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546404409_3jox",
+    "timestamp": 1797546404409,
+    "date": "17/12/2026",
+    "time": "19:26:44",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Clásica",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546397594_72tt",
+    "timestamp": 1797546397594,
+    "date": "17/12/2026",
+    "time": "19:26:37",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Montessori",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797546395593_qpbg",
+    "timestamp": 1797546395593,
+    "date": "17/12/2026",
+    "time": "19:26:35",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Baranda Fija: Clásica",
+    "details": [
+      "Precio rápido"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797545508367_t7jt",
+    "timestamp": 1797545508367,
+    "date": "17/12/2026",
+    "time": "19:11:48",
+    "module": "Productos",
+    "action": "Creación",
+    "target": "Mesa Mesita De Luz Alta  Economica Grande Pino Con Cajon Natural Madera",
+    "details": [
+      "Importador ML"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797545424947_vpq9",
+    "timestamp": 1797545424947,
+    "date": "17/12/2026",
+    "time": "19:10:24",
+    "module": "Productos",
+    "action": "Catálogo (Visibilidad)",
+    "target": "Pie de cama romano",
+    "details": [
+      "Ocultado"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797545359376_sbxj",
+    "timestamp": 1797545359376,
+    "date": "17/12/2026",
+    "time": "19:09:19",
+    "module": "Productos",
+    "action": "Catálogo (Visibilidad)",
+    "target": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
+    "details": [
+      "Ocultado"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797545358614_40w8",
+    "timestamp": 1797545358614,
+    "date": "17/12/2026",
+    "time": "19:09:18",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
+    "details": [
+      "Visibilidad de precio"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797545356676_hkw2",
+    "timestamp": 1797545356676,
+    "date": "17/12/2026",
+    "time": "19:09:16",
+    "module": "Productos",
+    "action": "Catálogo (Edición rápida)",
+    "target": "Cama Superpuesta De Pino Macizo Con 2 Barandas y Cajones",
+    "details": [
+      "Visibilidad de precio"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
+    "id": "log_1797441738692_xnqu",
+    "timestamp": 1797441738692,
+    "date": "16/12/2026",
+    "time": "14:22:18",
+    "module": "Publicación",
+    "action": "Web compilada y subida a GitHub",
+    "target": "GitHub Pages",
+    "details": [
+      "Guardado en servidor"
+    ],
+    "user": {
+      "nombre": "Yonatan Orellana",
+      "email": "yonatanorellana1990@gmail.com",
+      "role": "superadmin"
+    }
+  },
+  {
     "id": "log_1797436782488_561g",
     "timestamp": 1797436782488,
     "date": "16/12/2026",
