@@ -44,6 +44,7 @@
         {
           "medida": "Estándar",
           "price": 33000,
+          "cost_price": 16500,
           "link": "https://articulo.mercadolibre.com.ar/MLA-2304608583-mesa-mesita-de-luz-alta-economica-grande-pino-con-cajon-natural-madera-_JM",
           "linkLabel": "Ver en Mercado Libre",
           "external_ids": {
@@ -62,6 +63,26 @@
     }
   ],
   "shortId": "7A",
+  "audit": {
+    "created": {
+      "timestamp": 1797545508367,
+      "day": 17,
+      "month": 12,
+      "year": 2026,
+      "hours": 19,
+      "minutes": 11,
+      "seconds": 48,
+      "date": "17/12/2026",
+      "time": "19:11:48",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": []
+  },
   "views": 2,
   "rubro": "carpinteria"
 }

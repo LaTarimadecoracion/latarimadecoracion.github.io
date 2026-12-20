@@ -30,6 +30,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 55000,
+          "cost_price": 22500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -80,6 +81,71 @@
   ],
   "createdAt": 1796990609673,
   "last_modified": 1797385400918,
+  "audit": {
+    "created": {
+      "timestamp": 1796990609673,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 3,
+      "seconds": 29,
+      "date": "11/12/2026",
+      "time": "09:03:29",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797385400918,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 43,
+        "seconds": 20,
+        "date": "15/12/2026",
+        "time": "22:43:20",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Publicado / Visible",
+          "Categorías"
+        ]
+      },
+      {
+        "timestamp": 1797262985569,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 43,
+        "seconds": 5,
+        "date": "14/12/2026",
+        "time": "12:43:05",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Título",
+          "Categorías",
+          "Acabados",
+          "Medios de pago"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1796990609673,
   "lastPublicChangeType": "nuevo",
   "primaryCatId": "bazar-cocina",

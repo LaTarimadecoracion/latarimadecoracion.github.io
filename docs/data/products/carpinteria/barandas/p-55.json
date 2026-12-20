@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": false,
@@ -48,6 +49,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 75000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -70,6 +72,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 50000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -107,6 +110,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -129,6 +133,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 85000,
+          "cost_price": 10000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -210,6 +215,91 @@
   "quantityDiscounts": [],
   "createdAt": 1780589029876,
   "last_modified": 1797547751990,
+  "audit": {
+    "created": {
+      "timestamp": 1780589029876,
+      "day": 4,
+      "month": 6,
+      "year": 2026,
+      "hours": 13,
+      "minutes": 3,
+      "seconds": 49,
+      "date": "04/06/2026",
+      "time": "13:03:49",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797547751990,
+        "day": 17,
+        "month": 12,
+        "year": 2026,
+        "hours": 19,
+        "minutes": 49,
+        "seconds": 11,
+        "date": "17/12/2026",
+        "time": "19:49:11",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Fotos / Imágenes"
+        ]
+      },
+      {
+        "timestamp": 1797547700176,
+        "day": 17,
+        "month": 12,
+        "year": 2026,
+        "hours": 19,
+        "minutes": 48,
+        "seconds": 20,
+        "date": "17/12/2026",
+        "time": "19:48:20",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios"
+        ]
+      },
+      {
+        "timestamp": 1797547055597,
+        "day": 17,
+        "month": 12,
+        "year": 2026,
+        "hours": 19,
+        "minutes": 37,
+        "seconds": 35,
+        "date": "17/12/2026",
+        "time": "19:37:35",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1797547751990,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Barandas",

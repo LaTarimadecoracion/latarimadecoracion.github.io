@@ -28,6 +28,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 55000,
+          "cost_price": 32999,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -65,6 +66,130 @@
   "quantityDiscounts": [],
   "createdAt": 1796990330998,
   "last_modified": 1797385182828,
+  "audit": {
+    "created": {
+      "timestamp": 1796990330998,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 8,
+      "minutes": 58,
+      "seconds": 50,
+      "date": "11/12/2026",
+      "time": "08:58:50",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Importador ML"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797385182828,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 22,
+        "minutes": 39,
+        "seconds": 42,
+        "date": "15/12/2026",
+        "time": "22:39:42",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Fotos / Imágenes"
+        ]
+      },
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262924460,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 42,
+        "seconds": 4,
+        "date": "14/12/2026",
+        "time": "12:42:04",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Modo Dios",
+        "changes": [
+          "Título"
+        ]
+      },
+      {
+        "timestamp": 1797262908659,
+        "day": 14,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 41,
+        "seconds": 48,
+        "date": "14/12/2026",
+        "time": "12:41:48",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Medios de pago"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1797385182828,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "bazar-cocina",

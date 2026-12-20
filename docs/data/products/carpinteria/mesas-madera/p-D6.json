@@ -26,6 +26,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 205000,
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -61,6 +62,50 @@
   "espesor": "1 Pulgadas",
   "armado": "Madera Maciza",
   "specs_extra": "Escritorio Gamer / Oficina",
+  "audit": {
+    "created": {
+      "timestamp": 1786334303185,
+      "day": 10,
+      "month": 8,
+      "year": 2026,
+      "hours": 0,
+      "minutes": 58,
+      "seconds": 23,
+      "date": "10/08/2026",
+      "time": "00:58:23",
+      "user": {
+        "nombre": "Registro previo",
+        "email": "",
+        "role": ""
+      },
+      "source": "Histórico"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797436303592,
+        "day": 16,
+        "month": 12,
+        "year": 2026,
+        "hours": 12,
+        "minutes": 51,
+        "seconds": 43,
+        "date": "16/12/2026",
+        "time": "12:51:43",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Envío",
+          "Especificaciones técnicas"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1797436303592,
   "lastPublicChangeType": "envio",
   "primaryCatId": "Mesas-madera",

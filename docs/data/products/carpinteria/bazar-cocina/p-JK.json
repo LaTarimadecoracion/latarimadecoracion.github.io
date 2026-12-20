@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 25000,
+          "cost_price": 12500,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -76,6 +77,26 @@
   "last_modified": 1797207781606,
   "lastPublicChangeAt": 1796990502940,
   "lastPublicChangeType": "nuevo",
+  "audit": {
+    "created": {
+      "timestamp": 1796990502940,
+      "day": 11,
+      "month": 12,
+      "year": 2026,
+      "hours": 9,
+      "minutes": 1,
+      "seconds": 42,
+      "date": "11/12/2026",
+      "time": "09:01:42",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Editor de Producto"
+    },
+    "modifications": []
+  },
   "primaryCatId": "bazar-cocina",
   "categories": [
     "carpinteria-todos",

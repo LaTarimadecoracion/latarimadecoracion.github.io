@@ -24,6 +24,7 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 120500,
+          "cost_price": 0,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -89,6 +90,52 @@
   ],
   "createdAt": 1797387477988,
   "last_modified": 1797387712342,
+  "audit": {
+    "created": {
+      "timestamp": 1797387477988,
+      "day": 15,
+      "month": 12,
+      "year": 2026,
+      "hours": 23,
+      "minutes": 17,
+      "seconds": 57,
+      "date": "15/12/2026",
+      "time": "23:17:57",
+      "user": {
+        "nombre": "Yonatan Orellana",
+        "email": "yonatanorellana1990@gmail.com",
+        "role": "superadmin"
+      },
+      "source": "Editor de Producto"
+    },
+    "modifications": [
+      {
+        "timestamp": 1797387712342,
+        "day": 15,
+        "month": 12,
+        "year": 2026,
+        "hours": 23,
+        "minutes": 21,
+        "seconds": 52,
+        "date": "15/12/2026",
+        "time": "23:21:52",
+        "user": {
+          "nombre": "Yonatan Orellana",
+          "email": "yonatanorellana1990@gmail.com",
+          "role": "superadmin"
+        },
+        "source": "Editor de Producto",
+        "changes": [
+          "Categorías",
+          "Variantes / Precios",
+          "Fotos / Imágenes",
+          "Envío",
+          "Descuentos por cantidad",
+          "Etiquetas"
+        ]
+      }
+    ]
+  },
   "lastPublicChangeAt": 1797387712342,
   "lastPublicChangeType": "oferta",
   "primaryCatId": "Steps",
