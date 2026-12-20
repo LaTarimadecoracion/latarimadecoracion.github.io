@@ -22,13 +22,12 @@
           "highlight": false,
           "legend": "",
           "showPrice": true,
-          "price": 15000,
+          "price": 25000,
           "external_ids": {
             "ml": [
               "MLA1241768126"
             ]
-          },
-          "cost_price": 0
+          }
         }
       ],
       "hidden": false
@@ -73,7 +72,7 @@
     "protector cuna",
     "barandas de pino"
   ],
-  "last_modified": 1796697430857,
+  "last_modified": 1797546420874,
   "primaryCatId": "Barandas",
   "views": 10,
   "paymentConfig": {

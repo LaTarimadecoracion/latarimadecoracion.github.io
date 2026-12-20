@@ -22,8 +22,7 @@
           "linkLabel": "",
           "iconType": "local_shipping",
           "highlight": false,
-          "price": 15000,
-          "cost_price": 15000,
+          "price": 25000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -93,7 +92,7 @@
     "creditEnabled": true
   },
   "quantityDiscounts": [],
-  "last_modified": 1796697430857,
+  "last_modified": 1797546406968,
   "primaryCatId": "Barandas",
   "history": [],
   "views": 3,

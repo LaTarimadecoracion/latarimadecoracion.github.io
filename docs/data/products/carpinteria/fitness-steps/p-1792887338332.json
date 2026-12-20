@@ -45,51 +45,6 @@
   "quantityDiscounts": [],
   "createdAt": 1792887338332,
   "last_modified": 1797385502294,
-  "audit": {
-    "created": {
-      "timestamp": 1792887338332,
-      "day": 24,
-      "month": 10,
-      "year": 2026,
-      "hours": 21,
-      "minutes": 15,
-      "seconds": 38,
-      "date": "24/10/2026",
-      "time": "21:15:38",
-      "user": {
-        "nombre": "Registro previo",
-        "email": "",
-        "role": ""
-      },
-      "source": "Histórico"
-    },
-    "modifications": [
-      {
-        "timestamp": 1797385502294,
-        "day": 15,
-        "month": 12,
-        "year": 2026,
-        "hours": 22,
-        "minutes": 45,
-        "seconds": 2,
-        "date": "15/12/2026",
-        "time": "22:45:02",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Editor de Producto",
-        "changes": [
-          "Categorías",
-          "Variantes / Precios",
-          "Fotos / Imágenes",
-          "Envío",
-          "Medios de pago"
-        ]
-      }
-    ]
-  },
   "lastPublicChangeAt": 1797385502294,
   "lastPublicChangeType": "fotos",
   "primaryCatId": "Steps",

@@ -1785,9 +1785,19 @@
                                     </label>
                                     <div style="display: flex; align-items: center; gap: 8px;">
                                         <span style="font-weight: 800; color: #d97706; font-size: 1.1rem;">+</span>
-                                        <input type="number" id="order-extra-days" class="form-control" value="0" min="0" placeholder="0" style="text-align: center; font-weight: 800; color: #b45309; background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.3); max-width: 100px;">
+                                        <input type="number" id="order-extra-days" class="form-control" value="0" min="0" placeholder="0" oninput="toggleExtraDaysReasonBox()" onchange="toggleExtraDaysReasonBox()" style="text-align: center; font-weight: 800; color: #b45309; background: rgba(245, 158, 11, 0.08); border-color: rgba(245, 158, 11, 0.3); max-width: 100px;">
                                         <span style="font-size: 0.82rem; font-weight: 700; color: #b45309;">días hábiles de prórroga</span>
                                     </div>
+                                </div>
+                            </div>
+                            <div id="order-extra-days-reason-box" style="display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px; background: rgba(245, 158, 11, 0.08); border: 1.5px solid rgba(245, 158, 11, 0.35);">
+                                <label for="order-extra-days-reason" style="color: #b45309; font-weight: 800; font-size: 0.84rem; display: flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+                                    <span class="material-symbols-outlined" style="font-size: 17px; color: #d97706;">edit_note</span>
+                                    Motivo de la demora (visible para el cliente en su seguimiento)
+                                </label>
+                                <textarea id="order-extra-days-reason" class="form-control" rows="2" maxlength="400" placeholder="Ej: Demora por secado de pintura / alta demanda en taller / reposición de madera..." style="background: #ffffff; border-color: rgba(245, 158, 11, 0.45); color: #78350f; resize: vertical;"></textarea>
+                                <div style="font-size: 0.75rem; color: #92400e; margin-top: 5px;">
+                                    Si lo dejás vacío, al cliente se le mostrará el aviso estándar de ajuste en cronograma.
                                 </div>
                             </div>
                         </div>
@@ -2906,6 +2916,7 @@
                 prepDaysMax: Number(co.prepDaysMax || 15),
                 prepDays: Number(co.prepDays || co.prepDaysMax || 15),
                 extraDays: Number(co.extraDays || 0),
+                extraDaysReason: co.extraDaysReason || '',
                 updatedAt: Number(co.updatedAt || co.createdAt || 0),
                 isCloudOrder: true,
                 paymentMethod: co.paymentMethod || 'mercadopago',
@@ -3337,6 +3348,14 @@
             icon.textContent = isOpen ? 'expand_more' : 'expand_less';
         }
         
+        function toggleExtraDaysReasonBox() {
+            const input = document.getElementById('order-extra-days');
+            const box = document.getElementById('order-extra-days-reason-box');
+            if (!input || !box) return;
+            const days = Math.max(0, Number(input.value || 0));
+            box.style.display = days > 0 ? 'block' : 'none';
+        }
+
         function toggleDeliveryFields() {
             const delivery = document.getElementById('order-delivery').value;
             const groupDispatch = document.getElementById('group-dispatch-info');
@@ -3795,6 +3814,9 @@
                 document.getElementById('order-prep-days-min').value = minDays;
                 document.getElementById('order-prep-days-max').value = maxDays;
                 document.getElementById('order-extra-days').value = order.extraDays || 0;
+                const extraReasonEl = document.getElementById('order-extra-days-reason');
+                if (extraReasonEl) extraReasonEl.value = order.extraDaysReason || '';
+                toggleExtraDaysReasonBox();
                 
                 const d = order.dispatchInfo || {};
                 document.getElementById('order-dispatch-courier').value = d.courier || '';
@@ -3852,6 +3874,9 @@
                 document.getElementById('order-prep-days-min').value = 10;
                 document.getElementById('order-prep-days-max').value = 15;
                 document.getElementById('order-extra-days').value = 0;
+                const extraReasonNewEl = document.getElementById('order-extra-days-reason');
+                if (extraReasonNewEl) extraReasonNewEl.value = '';
+                toggleExtraDaysReasonBox();
                 document.getElementById('order-paid-amount').value = 0;
                 document.getElementById('order-total-amount').value = 0;
                 document.getElementById('order-tax-notice').checked = true;
@@ -4032,6 +4057,7 @@
             const pMinVal = Math.max(1, Number(document.getElementById('order-prep-days-min').value || 10));
             const pMaxVal = Math.max(pMinVal, Number(document.getElementById('order-prep-days-max').value || pMinVal));
             const extraDaysVal = Math.max(0, Number(document.getElementById('order-extra-days').value || 0));
+            const extraDaysReasonVal = extraDaysVal > 0 ? (document.getElementById('order-extra-days-reason')?.value || '').trim() : '';
             
             const rawPhoneInput = document.getElementById('order-client-phone').value.trim();
             const encodedPhone = encodeClientPhone(rawPhoneInput);
@@ -4083,6 +4109,7 @@
                 prepDaysMax: pMaxVal,
                 prepDays: pMaxVal,
                 extraDays: extraDaysVal,
+                extraDaysReason: extraDaysReasonVal,
                 paidStatus: document.getElementById('order-paid-status').value,
                 paidAmount: Number(document.getElementById('order-paid-amount').value || 0),
                 totalAmount: Number(document.getElementById('order-total-amount').value || 0),

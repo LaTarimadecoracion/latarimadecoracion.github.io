@@ -22,13 +22,13 @@
           "legend": "",
           "showPrice": true,
           "stock": 2,
-          "price": 18000,
+          "price": 35000,
           "external_ids": {
             "ml": [
               "MLA1514956491"
             ]
           },
-          "cost_price": 0
+          "cost_price": 18000
         }
       ],
       "hidden": false,
@@ -68,7 +68,7 @@
     "juguete de madera",
     "jenga madera"
   ],
-  "last_modified": 1796697430858,
+  "last_modified": 1797785424499,
   "primaryCatId": "Juguetes",
   "views": 1,
   "paymentConfig": {

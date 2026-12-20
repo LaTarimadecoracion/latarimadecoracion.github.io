@@ -305,7 +305,7 @@ const productsData = [
                                 "highlight": false,
                                 "legend": "",
                                 "showPrice": true,
-                                "price": 15000,
+                                "price": 25000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1241768126"
@@ -356,7 +356,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546420874,
                 "primaryCatId": "Barandas",
                 "views": 10,
                 "paymentConfig": {
@@ -407,7 +407,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 15000,
+                                "price": 25000,
                                 "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
@@ -478,7 +478,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546406968,
                 "primaryCatId": "Barandas",
                 "history": [],
                 "views": 3,
@@ -509,7 +509,7 @@ const productsData = [
                                 "highlight": false,
                                 "legend": "",
                                 "showPrice": true,
-                                "price": 11000,
+                                "price": 18000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1380333706"
@@ -559,7 +559,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546400394,
                 "primaryCatId": "Barandas",
                 "views": 5,
                 "paymentConfig": {
@@ -8318,13 +8318,13 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "stock": 2,
-                                "price": 18000,
+                                "price": 35000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1514956491"
                                     ]
                                 },
-                                "cost_price": 0
+                                "cost_price": 18000
                             }
                         ],
                         "hidden": false,
@@ -8364,7 +8364,7 @@ const productsData = [
                     "juguete de madera",
                     "jenga madera"
                 ],
-                "last_modified": 1796697430858,
+                "last_modified": 1797785424499,
                 "primaryCatId": "Juguetes",
                 "views": 1,
                 "paymentConfig": {
@@ -11709,7 +11709,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11732,7 +11732,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11755,7 +11755,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11778,7 +11778,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11801,7 +11801,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11824,7 +11824,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11864,7 +11864,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11887,7 +11887,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11910,7 +11910,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11933,7 +11933,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11956,7 +11956,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -11979,7 +11979,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -12070,7 +12070,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1780289706066,
-                "last_modified": 1797546515850,
+                "last_modified": 1797546583381,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -18336,7 +18336,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18359,7 +18359,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18382,7 +18382,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18405,7 +18405,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18428,7 +18428,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18451,7 +18451,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 62000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18491,7 +18491,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18514,7 +18514,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18537,7 +18537,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18560,7 +18560,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18583,7 +18583,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18606,7 +18606,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 45000,
+                                "price": 52000,
                                 "cost_price": 40000,
                                 "legend": "",
                                 "showPrice": true,
@@ -18697,7 +18697,7 @@ const productsData = [
                 },
                 "quantityDiscounts": [],
                 "createdAt": 1780289706066,
-                "last_modified": 1797546515850,
+                "last_modified": 1797546583381,
                 "optional_variant": {
                     "label": "Espesor del tirante (opcional)",
                     "options": [
@@ -20636,7 +20636,7 @@ const productsData = [
                                 "highlight": false,
                                 "legend": "",
                                 "showPrice": true,
-                                "price": 15000,
+                                "price": 25000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1241768126"
@@ -20688,7 +20688,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546420874,
                 "primaryCatId": "Barandas",
                 "views": 10,
                 "paymentConfig": {
@@ -20739,7 +20739,7 @@ const productsData = [
                                 "linkLabel": "",
                                 "iconType": "local_shipping",
                                 "highlight": false,
-                                "price": 15000,
+                                "price": 25000,
                                 "cost_price": 15000,
                                 "legend": "",
                                 "showPrice": true,
@@ -20811,7 +20811,7 @@ const productsData = [
                     "creditEnabled": true
                 },
                 "quantityDiscounts": [],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546406968,
                 "primaryCatId": "Barandas",
                 "history": [],
                 "views": 3,
@@ -20842,7 +20842,7 @@ const productsData = [
                                 "highlight": false,
                                 "legend": "",
                                 "showPrice": true,
-                                "price": 11000,
+                                "price": 18000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1380333706"
@@ -20893,7 +20893,7 @@ const productsData = [
                     "protector cuna",
                     "barandas de pino"
                 ],
-                "last_modified": 1796697430857,
+                "last_modified": 1797546400394,
                 "primaryCatId": "Barandas",
                 "views": 5,
                 "paymentConfig": {
@@ -31035,14 +31035,14 @@ const productsData = [
                                 "legend": "",
                                 "showPrice": true,
                                 "stock": 2,
-                                "price": 18000,
+                                "price": 35000,
                                 "external_ids": {
                                     "ml": [
                                         "MLA1514956491"
                                     ]
                                 },
                                 "weight": 3,
-                                "cost_price": 0
+                                "cost_price": 18000
                             }
                         ],
                         "hidden": false,
@@ -31082,7 +31082,7 @@ const productsData = [
                     "juguete de madera",
                     "jenga madera"
                 ],
-                "last_modified": 1796697430858,
+                "last_modified": 1797785424499,
                 "primaryCatId": "Juguetes",
                 "views": 1,
                 "paymentConfig": {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797547754595,
+  "updatedAt": 1797785424909,
   "updatedBy": "yonatanorellana1990@gmail.com",
   "products": {
     "21": {
@@ -1428,25 +1428,26 @@
       }
     },
     "59": {
-      "updatedAt": 1796697430857,
+      "updatedAt": 1797546400394,
       "visible": true,
       "hasRootPrice": false,
-      "price": 0,
+      "price": 18000,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
       "variants": {
         "Natural::35 x 60 cm": {
-          "price": 11000,
+          "price": 18000,
           "cost_price": 0,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         },
         "35 x 60 cm": {
-          "price": 11000,
+          "price": 18000,
           "cost_price": 0,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         }
       }
     },
@@ -3162,26 +3163,31 @@
       }
     },
     "B1": {
-      "updatedAt": 1796697430858,
+      "updatedAt": 1797785424499,
       "visible": true,
       "hasRootPrice": false,
-      "price": 18000,
+      "price": 35000,
       "cost_price": 0,
       "showPrice": true,
-      "replaceVariants": true,
       "variants": {
         "Natural::63 Piezas": {
-          "price": 18000,
-          "cost_price": 0,
+          "price": 35000,
+          "cost_price": 18000,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         },
         "63 Piezas": {
-          "price": 18000,
-          "cost_price": 0,
+          "price": 35000,
+          "cost_price": 18000,
           "showPrice": true,
-          "hidden": false
+          "hidden": false,
+          "isDefault": true
         }
+      },
+      "discountPercent": 0,
+      "acabadosDiscounts": {
+        "Natural": 0
       }
     },
     "D4": {

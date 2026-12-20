@@ -662,6 +662,31 @@
 
                     <div style="padding: 1.5rem; display: grid; gap: 1.35rem;">
                         ${progressHtml}
+                        ${(() => {
+                            const extraDays = Number(order.extraDays || 0);
+                            const extraDaysReason = (order.extraDaysReason || '').trim();
+                            if (extraDays <= 0 || order.status !== 'pendiente') return '';
+                            return `
+                                <div style="background: rgba(245, 158, 11, 0.08); border: 1.5px solid rgba(245, 158, 11, 0.35); border-radius: 14px; padding: 1rem 1.15rem;">
+                                    <div style="display: flex; align-items: center; gap: 8px; font-weight: 800; color: #b45309; font-size: 0.94rem; margin-bottom: 4px;">
+                                        <span class="material-symbols-outlined" style="font-size: 21px; color: #f59e0b;">update</span>
+                                        Aviso de Ajuste en Cronograma (+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'})
+                                    </div>
+                                    <div style="font-size: 0.86rem; color: #92400e; line-height: 1.45;">
+                                        ${extraDaysReason
+                                            ? `Extendimos el plazo estimado de elaboración en <strong>+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}</strong>. ¡Muchas gracias por tu paciencia!`
+                                            : `Extendimos el plazo estimado de elaboración en <strong>+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}</strong> para cuidar al máximo el secado, los detalles y la calidad de terminación de tu pedido. ¡Muchas gracias por tu paciencia!`
+                                        }
+                                    </div>
+                                    ${extraDaysReason ? `
+                                        <div style="margin-top: 0.55rem; padding: 0.6rem 0.8rem; background: rgba(255, 255, 255, 0.8); border-left: 3px solid #f59e0b; border-radius: 8px; font-size: 0.85rem; color: #78350f; line-height: 1.45;">
+                                            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; color: #b45309; margin-bottom: 2px;">Motivo informado por el taller:</div>
+                                            <div>${escapeHtml(extraDaysReason).replace(/\n/g, '<br>')}</div>
+                                        </div>
+                                    ` : ''}
+                                </div>
+                            `;
+                        })()}
 
                         <div style="display: flex; align-items: flex-start; gap: 1.15rem; flex-wrap: wrap; padding: 1.15rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px;">
                             <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(productTitle)}" onerror="this.src='img/logo_provisional.png'" style="width: 96px; height: 96px; border-radius: 14px; object-fit: cover; border: 1px solid #e2e8f0; background: #faf9f6; flex-shrink: 0;">

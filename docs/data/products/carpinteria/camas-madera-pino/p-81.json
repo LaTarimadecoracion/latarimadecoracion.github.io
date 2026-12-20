@@ -18,8 +18,7 @@
           "price": "",
           "showPrice": false,
           "default": true,
-          "hidden": false,
-          "cost_price": 0
+          "hidden": false
         }
       ],
       "hidden": false
@@ -46,127 +45,6 @@
   ],
   "rubro": "carpinteria",
   "shortId": "46",
-  "audit": {
-    "created": {
-      "timestamp": 1786305161815,
-      "day": 9,
-      "month": 8,
-      "year": 2026,
-      "hours": 16,
-      "minutes": 52,
-      "seconds": 41,
-      "date": "09/08/2026",
-      "time": "16:52:41",
-      "user": {
-        "nombre": "Registro previo",
-        "email": "",
-        "role": ""
-      },
-      "source": "Histórico"
-    },
-    "modifications": [
-      {
-        "timestamp": 1797545359376,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 9,
-        "seconds": 19,
-        "date": "17/12/2026",
-        "time": "19:09:19",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Visibilidad)",
-        "changes": [
-          "Ocultado"
-        ]
-      },
-      {
-        "timestamp": 1797545358614,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 9,
-        "seconds": 18,
-        "date": "17/12/2026",
-        "time": "19:09:18",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Edición rápida)",
-        "changes": [
-          "Visibilidad de precio"
-        ]
-      },
-      {
-        "timestamp": 1797545358614,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 9,
-        "seconds": 18,
-        "date": "17/12/2026",
-        "time": "19:09:18",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Edición rápida)",
-        "changes": [
-          "Visibilidad de precio"
-        ]
-      },
-      {
-        "timestamp": 1797545356676,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 9,
-        "seconds": 16,
-        "date": "17/12/2026",
-        "time": "19:09:16",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Edición rápida)",
-        "changes": [
-          "Visibilidad de precio"
-        ]
-      },
-      {
-        "timestamp": 1797545356676,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 9,
-        "seconds": 16,
-        "date": "17/12/2026",
-        "time": "19:09:16",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Edición rápida)",
-        "changes": [
-          "Visibilidad de precio"
-        ]
-      }
-    ]
-  },
   "lastPublicChangeAt": 1797545358614,
   "lastPublicChangeType": "precio",
   "visible": false

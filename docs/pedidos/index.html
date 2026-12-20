@@ -981,6 +981,7 @@
                             prepDaysMin: Number(co.prepDaysMin || 10),
                             prepDaysMax: Number(co.prepDaysMax || 15),
                             extraDays: Number(co.extraDays || 0),
+                            extraDaysReason: co.extraDaysReason || '',
                             deliveryMethod: co.deliveryMethod || co.shippingMethod || 'envio',
                             isCloudOrder: true,
                             paymentMethod: co.paymentMethod || 'mercadopago',
@@ -1114,8 +1115,17 @@
             }
 
             const extraDays = Number(order.extraDays || 0);
+            const extraDaysReason = (order.extraDaysReason || '').trim();
             let extraDaysNoticeHtml = '';
             if (extraDays > 0 && order.status === 'pendiente') {
+                const reasonBlockHtml = extraDaysReason
+                    ? `
+                        <div style="margin-top: 0.65rem; padding: 0.7rem 0.9rem; background: rgba(255, 255, 255, 0.75); border-left: 3px solid #f59e0b; border-radius: 8px; font-size: 0.88rem; color: #78350f; line-height: 1.5;">
+                            <div style="font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; color: #b45309; margin-bottom: 3px;">Motivo informado por el taller:</div>
+                            <div>${escapeHtml(extraDaysReason).replace(/\n/g, '<br>')}</div>
+                        </div>
+                    `
+                    : '';
                 extraDaysNoticeHtml = `
                     <div style="background: rgba(245, 158, 11, 0.08); border: 1.5px solid rgba(245, 158, 11, 0.3); border-radius: var(--radius-md); padding: 1.25rem; margin-top: 1.25rem; margin-bottom: 0.5rem;">
                         <div style="display: flex; align-items: center; gap: 8px; font-weight: 800; color: #b45309; font-size: 1rem; margin-bottom: 0.35rem;">
@@ -1123,8 +1133,12 @@
                             Aviso de Ajuste en Cronograma (+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}) 🛠️
                         </div>
                         <div style="font-size: 0.88rem; color: #92400e; line-height: 1.5;">
-                            Extendimos el plazo estimado de elaboración en <strong>+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}</strong> para cuidar al máximo el secado, los detalles y la calidad de terminación de tu pedido. ¡Muchas gracias por tu paciencia!
+                            ${extraDaysReason
+                                ? `Extendimos el plazo estimado de elaboración en <strong>+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}</strong>. ¡Muchas gracias por tu paciencia!`
+                                : `Extendimos el plazo estimado de elaboración en <strong>+${extraDays} ${extraDays === 1 ? 'día hábil' : 'días hábiles'}</strong> para cuidar al máximo el secado, los detalles y la calidad de terminación de tu pedido. ¡Muchas gracias por tu paciencia!`
+                            }
                         </div>
+                        ${reasonBlockHtml}
                     </div>
                 `;
             }

@@ -20,7 +20,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 60000,
-          "cost_price": 60000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
@@ -113,47 +112,6 @@
   "external_ids": {
     "ml": [
       "MLA3799590602"
-    ]
-  },
-  "audit": {
-    "created": {
-      "timestamp": 1786839481815,
-      "day": 15,
-      "month": 8,
-      "year": 2026,
-      "hours": 21,
-      "minutes": 18,
-      "seconds": 1,
-      "date": "15/08/2026",
-      "time": "21:18:01",
-      "user": {
-        "nombre": "Registro previo",
-        "email": "",
-        "role": ""
-      },
-      "source": "Histórico"
-    },
-    "modifications": [
-      {
-        "timestamp": 1797545424947,
-        "day": 17,
-        "month": 12,
-        "year": 2026,
-        "hours": 19,
-        "minutes": 10,
-        "seconds": 24,
-        "date": "17/12/2026",
-        "time": "19:10:24",
-        "user": {
-          "nombre": "Yonatan Orellana",
-          "email": "yonatanorellana1990@gmail.com",
-          "role": "superadmin"
-        },
-        "source": "Catálogo (Visibilidad)",
-        "changes": [
-          "Ocultado"
-        ]
-      }
     ]
   }
 }

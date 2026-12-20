@@ -82,7 +82,7 @@
       "Barandas"
     ],
     "subcategoria": "",
-    "price": 20000,
+    "price": 25000,
     "image": "img/carpinteria/categorias/barandas-para-cama/baranda-fija-clasica/1780542411484-imagen.webp",
     "tags": [
       "baranda",
@@ -124,7 +124,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1797546414035,
+    "last_modified": 1797546420874,
     "file": "data/products/carpinteria/barandas/p-57.json"
   },
   {
@@ -3242,7 +3242,7 @@
       "Juguetes"
     ],
     "subcategoria": "",
-    "price": 18000,
+    "price": 35000,
     "image": "img/carpinteria/categorias/linea-infantil/jenga/jenga.webp",
     "tags": [
       "jenga",
@@ -3278,7 +3278,7 @@
       "jenga madera"
     ],
     "visible": true,
-    "last_modified": 1796697430858,
+    "last_modified": 1797785424499,
     "file": "data/products/carpinteria/rincon-infantil/p-B1.json"
   },
   {
@@ -4280,7 +4280,7 @@
       "barandas de pino"
     ],
     "visible": true,
-    "last_modified": 1797546515850,
+    "last_modified": 1797546583381,
     "file": "data/products/carpinteria/barandas/p-51.json"
   },
   {
