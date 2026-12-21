@@ -452,11 +452,15 @@
         // Vacaciones
         const vacation = window.vacationConfig || {};
         const vacActive = document.getElementById('admin-settings-vacation-active');
+        const vacShowModal = document.getElementById('admin-settings-vacation-show-modal');
+        const vacModalImage = document.getElementById('admin-settings-vacation-modal-image');
         const vacStartEnd = document.getElementById('admin-settings-vacation-start-end');
         const vacDeliveries = document.getElementById('admin-settings-vacation-deliveries');
         const vacMessage = document.getElementById('admin-settings-vacation-message');
 
         if (vacActive) vacActive.checked = !!vacation.active;
+        if (vacShowModal) vacShowModal.checked = vacation.showModal !== false;
+        if (vacModalImage) vacModalImage.value = vacation.modalImage || '';
         if (vacStartEnd) vacStartEnd.value = vacation.startDate || '';
         if (vacDeliveries) vacDeliveries.value = vacation.deliveriesDate || '';
         if (vacMessage) vacMessage.value = vacation.message || '';
@@ -496,6 +500,10 @@
             // Vacaciones
             if (!window.vacationConfig) window.vacationConfig = {};
             window.vacationConfig.active = document.getElementById('admin-settings-vacation-active').checked;
+            const vacShowModalEl = document.getElementById('admin-settings-vacation-show-modal');
+            const vacModalImageEl = document.getElementById('admin-settings-vacation-modal-image');
+            window.vacationConfig.showModal = vacShowModalEl ? vacShowModalEl.checked : true;
+            window.vacationConfig.modalImage = vacModalImageEl ? vacModalImageEl.value.trim() : (window.vacationConfig.modalImage || '');
             window.vacationConfig.startDate = document.getElementById('admin-settings-vacation-start-end').value.trim();
             window.vacationConfig.deliveriesDate = document.getElementById('admin-settings-vacation-deliveries').value.trim();
             window.vacationConfig.message = document.getElementById('admin-settings-vacation-message').value.trim();
@@ -522,6 +530,7 @@
 
             // Actualizar vista del cliente, redes y pie de página en tiempo real
             applyThemeInRealTime();
+            if (typeof window.initClientVacationMode === 'function') window.initClientVacationMode();
             if (typeof window.renderGlobalSocialLinks === 'function') window.renderGlobalSocialLinks();
             if (typeof window.renderGlobalFooter === 'function') window.renderGlobalFooter();
             updateFooterLivePreview();

@@ -127,11 +127,29 @@
                 </h4>
             </header>
 
-            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1.25rem; background: rgba(217,119,6,0.06); padding: 0.85rem 1rem; border-radius: 10px; border: 1px solid rgba(217,119,6,0.2);">
-                <input type="checkbox" id="admin-settings-vacation-active" style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--admin-accent);">
-                <label for="admin-settings-vacation-active" style="font-weight: 800; color: var(--admin-warning); font-size: 0.88rem; cursor: pointer; user-select: none;">
-                    Activar Cartel de Modo Vacaciones en la web
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 1rem; background: rgba(217,119,6,0.06); padding: 0.85rem 1rem; border-radius: 10px; border: 1px solid rgba(217,119,6,0.2);">
+                <div style="display: flex; align-items: center; gap: 10px;">
+                    <input type="checkbox" id="admin-settings-vacation-active" style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--admin-accent);">
+                    <label for="admin-settings-vacation-active" style="font-weight: 800; color: var(--admin-warning); font-size: 0.88rem; cursor: pointer; user-select: none;">
+                        Activar Cartel de Modo Vacaciones en la web
+                    </label>
+                </div>
+                <button type="button" id="admin-settings-vacation-preview-btn" onclick="if(window.openVacationModal){window.openVacationModal(true);}" style="background: #ffffff; border: 1.5px solid rgba(217,119,6,0.4); color: #b45309; padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.8rem; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+                    <span class="material-symbols-outlined" style="font-size: 16px;">visibility</span>
+                    <span>Vista previa del cartel</span>
+                </button>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1.25rem; padding: 0.65rem 1rem; border-radius: 10px; background: var(--admin-bg-subtle, #f8fafc); border: 1px solid var(--admin-border-color);">
+                <input type="checkbox" id="admin-settings-vacation-show-modal" style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--admin-accent);">
+                <label for="admin-settings-vacation-show-modal" style="font-weight: 700; color: var(--admin-text-main); font-size: 0.85rem; cursor: pointer; user-select: none;">
+                    Mostrar cartel emergente (popup) al entrar a la web (se puede cerrar y recuerda la visita)
                 </label>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label for="admin-settings-vacation-modal-image" style="font-size: 0.78rem; font-weight: 800;">Imagen / Flyer del cartel emergente (opcional):</label>
+                <input type="text" id="admin-settings-vacation-modal-image" class="premium-input" placeholder="ej: img/vacaciones-aviso.jpg (si lo dejás vacío se muestra una tarjeta con el texto)" style="padding: 0.55rem 0.8rem; font-size: 0.85rem;">
             </div>
 
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 1.25rem;">

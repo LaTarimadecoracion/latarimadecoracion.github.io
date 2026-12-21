@@ -837,11 +837,13 @@ window.siteConfig = {
         "discounts": ""
     },
     "vacationConfig": {
-        "active": false,
-        "startDate": "15 de hoy",
-        "endDate": "",
-        "deliveriesDate": "25 asdas",
-        "message": "Estamos de vacaciones, pero seguimos tomando pedidos."
+        "active": true,
+        "showModal": true,
+        "modalImage": "",
+        "startDate": "21/12/2026 hasta el 03/01/2027",
+        "endDate": "03/01/2027",
+        "deliveriesDate": "04/01/2027",
+        "message": "Pausamos la toma de pedidos personalizados desde el 21/12/2026 hasta el 03/01/2027\n\n• Mercado Libre: Pausado\n• Catálogo Online: Pueden seguir comprando, pero las entregas serán a partir del 04/01/2027\n\nTodos los pedidos pendientes serán entregados como fue pactado.\n\nRecuerden revisar el seguimiento que les dejamos.\n\n¡Muchas Gracias!"
     },
     "rubros": [
         {

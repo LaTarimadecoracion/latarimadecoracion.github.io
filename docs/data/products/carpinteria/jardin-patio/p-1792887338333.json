@@ -23,6 +23,7 @@
           },
           "weight": 3,
           "showPrice": true,
+          "cost_price": 0,
           "hidden": false
         }
       ]

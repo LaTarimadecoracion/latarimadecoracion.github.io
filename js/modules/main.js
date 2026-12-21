@@ -717,7 +717,391 @@ document.addEventListener('pointerdown', (e) => {
         }
     }, { passive: true });
 
-    // --- Lógica del Modo Vacaciones en el Cliente ---
+    // --- Lógica del Modo Vacaciones en el Cliente (Banner Superior + Cartel Emergente) ---
+    function getVacationModalKey(config) {
+        return [
+            config.modalImage || '',
+            config.startDate || '',
+            config.deliveriesDate || '',
+            config.message || ''
+        ].join('|');
+    }
+
+    function getVacationWhatsappUrl() {
+        const raw = (window.socialLinks && window.socialLinks.whatsapp) ? String(window.socialLinks.whatsapp) : '';
+        const digits = raw.replace(/[^0-9]/g, '');
+        const phone = digits.length >= 10 ? digits : '5491167007723';
+        const txt = encodeURIComponent('¡Hola La Tarima! Te escribo con una consulta por el aviso de vacaciones.');
+        return `https://wa.me/${phone}?text=${txt}`;
+    }
+
+    function isCurrentlyInAdminView() {
+        try {
+            const params = new URLSearchParams(window.location.search);
+            if ((params.get('view') || '').toLowerCase() === 'admin') return true;
+        } catch (_) {}
+        const adminView = document.getElementById('view-admin');
+        return !!(adminView && adminView.classList.contains('active'));
+    }
+
+    function ensureVacationModalStyles() {
+        if (document.getElementById('lt-vacation-modal-styles')) return;
+        const style = document.createElement('style');
+        style.id = 'lt-vacation-modal-styles';
+        style.textContent = `
+            #vacation-welcome-modal {
+                position: fixed;
+                inset: 0;
+                z-index: 120000;
+                display: none;
+                align-items: center;
+                justify-content: center;
+                padding: 16px;
+                background: rgba(15, 23, 42, 0.72);
+                backdrop-filter: blur(5px);
+                -webkit-backdrop-filter: blur(5px);
+                animation: ltVacFadeIn 0.22s ease-out;
+            }
+            #vacation-welcome-modal.open {
+                display: flex;
+            }
+            @keyframes ltVacFadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+            @keyframes ltVacPopIn {
+                from { opacity: 0; transform: translateY(10px) scale(0.96); }
+                to { opacity: 1; transform: translateY(0) scale(1); }
+            }
+            .lt-vac-dialog {
+                position: relative;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                max-width: min(440px, 94vw);
+                max-height: 94vh;
+                animation: ltVacPopIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+            .lt-vac-close-btn {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                z-index: 3;
+                width: 38px;
+                height: 38px;
+                border-radius: 999px;
+                border: 2px solid rgba(255, 255, 255, 0.9);
+                background: rgba(24, 24, 27, 0.82);
+                color: #ffffff;
+                font-size: 20px;
+                font-weight: 800;
+                line-height: 1;
+                cursor: pointer;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+                transition: transform 0.15s ease, background 0.15s ease;
+            }
+            .lt-vac-close-btn:hover {
+                background: #0f172a;
+                transform: scale(1.07);
+            }
+            .lt-vac-flyer-wrap {
+                position: relative;
+                border-radius: 18px;
+                overflow: hidden;
+                box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+                background: #f5efe6;
+                line-height: 0;
+            }
+            .lt-vac-flyer-img {
+                display: block;
+                max-width: min(420px, 92vw);
+                max-height: 78vh;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+            }
+            .lt-vac-wa-hotspot {
+                position: absolute;
+                left: 8%;
+                right: 8%;
+                bottom: 3%;
+                height: 8.5%;
+                border-radius: 10px;
+                cursor: pointer;
+                z-index: 2;
+            }
+            .lt-vac-text-card {
+                position: relative;
+                background: #fdfaf5;
+                border: 1.5px solid #e6d8c3;
+                border-radius: 22px;
+                padding: 30px 26px 24px;
+                width: min(460px, 92vw);
+                max-height: 90vh;
+                overflow-y: auto;
+                color: #2c241e;
+                text-align: left;
+                box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+                font-family: var(--font-main, inherit);
+            }
+            .lt-vac-text-card .lt-vac-close-btn {
+                top: 12px;
+                right: 12px;
+                width: 34px !important;
+                height: 34px !important;
+                min-width: 34px !important;
+                max-width: 34px !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                border-radius: 50% !important;
+                font-size: 18px;
+                background: #f1e7d8;
+                color: #4a3728;
+                border: 1px solid #dfd0ba;
+                box-shadow: none;
+            }
+            .lt-vac-text-card .lt-vac-close-btn:hover {
+                background: #e6d6bf;
+            }
+            .lt-vac-btn-stack {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+            .lt-vac-wa-btn,
+            .lt-vac-text-card .lt-vac-enter-btn {
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                gap: 8px;
+                width: 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                margin: 0 !important;
+                padding: 12px 18px !important;
+                border-radius: 12px !important;
+                box-sizing: border-box !important;
+                font-size: 0.9rem !important;
+                font-weight: 800 !important;
+                line-height: 1.2 !important;
+                text-align: center !important;
+                text-decoration: none !important;
+                box-shadow: none !important;
+            }
+            .lt-vac-wa-btn {
+                background: #1f4d36;
+                color: #ffffff !important;
+                border: none;
+            }
+            .lt-vac-wa-btn:hover {
+                background: #183d2b;
+            }
+            .lt-vac-text-card .lt-vac-enter-btn {
+                background: #2c241e !important;
+                color: #ffffff !important;
+                border: none !important;
+            }
+            .lt-vac-text-card .lt-vac-enter-btn:hover {
+                background: #1e1814 !important;
+            }
+            .lt-vac-body-p {
+                margin: 0 0 11px;
+                font-size: 0.94rem;
+                line-height: 1.5;
+                color: #2c241e;
+                font-weight: 600;
+            }
+            .lt-vac-body-list {
+                margin: 0 0 14px;
+                padding: 12px 14px 12px 26px;
+                background: #f6efe4;
+                border: 1px solid #e7dac6;
+                border-radius: 12px;
+                color: #2c241e;
+                font-size: 0.92rem;
+                line-height: 1.5;
+            }
+            .lt-vac-body-list li {
+                margin-bottom: 6px;
+            }
+            .lt-vac-body-list li:last-child {
+                margin-bottom: 0;
+            }
+            .lt-vac-actions {
+                margin-top: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                width: 100%;
+                flex-wrap: wrap;
+            }
+            .lt-vac-enter-btn {
+                border: none;
+                border-radius: 999px;
+                padding: 11px 24px;
+                background: #ffffff;
+                color: #1e293b;
+                font-size: 0.92rem;
+                font-weight: 800;
+                cursor: pointer;
+                box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+                transition: transform 0.15s ease, background 0.15s ease;
+                font-family: var(--font-main, inherit);
+            }
+            .lt-vac-enter-btn:hover {
+                background: #f8fafc;
+                transform: translateY(-1px);
+            }
+            .vacation-top-banner.clickable {
+                cursor: pointer;
+            }
+            .vacation-top-banner .vacation-open-pill {
+                margin-left: 8px;
+                padding: 2px 9px;
+                border-radius: 999px;
+                background: rgba(255, 255, 255, 0.24);
+                border: 1px solid rgba(255, 255, 255, 0.4);
+                font-size: 0.74rem;
+                font-weight: 800;
+                white-space: nowrap;
+            }
+        `;
+        document.head.appendChild(style);
+    }
+
+    function escapeVacHtml(str) {
+        return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    window.closeVacationModal = function(remember = true) {
+        const modal = document.getElementById('vacation-welcome-modal');
+        if (modal) {
+            modal.classList.remove('open');
+        }
+        if (remember) {
+            try {
+                const config = window.vacationConfig || {};
+                sessionStorage.setItem('lt_vacation_modal_closed', getVacationModalKey(config));
+            } catch (_) {}
+        }
+    };
+
+    window.openVacationModal = function(force = false) {
+        const config = window.vacationConfig || {};
+        if (!force && (!config.active || config.showModal === false)) return;
+        ensureVacationModalStyles();
+
+        let modal = document.getElementById('vacation-welcome-modal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'vacation-welcome-modal';
+            modal.setAttribute('role', 'dialog');
+            modal.setAttribute('aria-modal', 'true');
+            modal.setAttribute('aria-label', 'Aviso de Modo Vacaciones');
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) window.closeVacationModal(true);
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modal.classList.contains('open')) {
+                    window.closeVacationModal(true);
+                }
+            });
+            document.body.appendChild(modal);
+        }
+
+        const waUrl = getVacationWhatsappUrl();
+        const modalImage = (config.modalImage || '').trim();
+
+        if (modalImage) {
+            modal.innerHTML = `
+                <div class="lt-vac-dialog">
+                    <div class="lt-vac-flyer-wrap">
+                        <button type="button" class="lt-vac-close-btn" aria-label="Cerrar aviso" onclick="window.closeVacationModal(true)">&times;</button>
+                        <img src="${escapeVacHtml(modalImage)}" alt="Aviso de Modo Vacaciones - La Tarima Decoración" class="lt-vac-flyer-img">
+                        <a href="${escapeVacHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="lt-vac-wa-hotspot" aria-label="Consultas por WhatsApp" title="Consultas por WhatsApp"></a>
+                    </div>
+                    <div class="lt-vac-actions">
+                        <button type="button" class="lt-vac-enter-btn" onclick="window.closeVacationModal(true)">
+                            Entendido, entrar a la tienda
+                        </button>
+                    </div>
+                </div>
+            `;
+        } else {
+            const rawLines = String(config.message || 'Estamos de vacaciones, pero seguimos tomando pedidos.').split(/\r?\n/);
+            let bodyHtml = '';
+            let inList = false;
+            const flushList = () => {
+                if (inList) {
+                    bodyHtml += '</ul>';
+                    inList = false;
+                }
+            };
+            for (const rawLine of rawLines) {
+                const line = rawLine.trim();
+                if (!line) {
+                    flushList();
+                    continue;
+                }
+                if (/^[•\-*]\s+/.test(line)) {
+                    if (!inList) {
+                        bodyHtml += '<ul class="lt-vac-body-list">';
+                        inList = true;
+                    }
+                    const itemText = line.replace(/^[•\-*]\s+/, '');
+                    const colonIdx = itemText.indexOf(':');
+                    if (colonIdx > 0 && colonIdx < 32) {
+                        const label = escapeVacHtml(itemText.slice(0, colonIdx + 1));
+                        const rest = escapeVacHtml(itemText.slice(colonIdx + 1));
+                        bodyHtml += `<li><strong>${label}</strong>${rest}</li>`;
+                    } else {
+                        bodyHtml += `<li>${escapeVacHtml(itemText)}</li>`;
+                    }
+                } else {
+                    flushList();
+                    const isThanks = /muchas gracias/i.test(line);
+                    bodyHtml += `<p class="lt-vac-body-p" style="${isThanks ? 'text-align:center; font-weight:800; font-size:1.05rem; margin-top:14px; margin-bottom:0;' : ''}">${escapeVacHtml(line)}</p>`;
+                }
+            }
+            flushList();
+
+            modal.innerHTML = `
+                <div class="lt-vac-dialog">
+                    <div class="lt-vac-text-card">
+                        <button type="button" class="lt-vac-close-btn" aria-label="Cerrar aviso" onclick="window.closeVacationModal(true)">&times;</button>
+                        <div style="text-align: center; margin-bottom: 16px;">
+                            <div style="font-size: 0.8rem; font-weight: 900; letter-spacing: 1.2px; text-transform: uppercase; color: #3d2c1e;">LA TARIMA</div>
+                            <div style="font-size: 0.72rem; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #8c6a4a; margin-bottom: 10px;">DECORACIÓN</div>
+                            <h2 style="margin: 0; font-size: 1.45rem; font-weight: 900; line-height: 1.18; color: #241b14;">ENTRAMOS EN MODO<br>“VACACIONES”</h2>
+                        </div>
+                        <div style="margin-bottom: 18px;">${bodyHtml}</div>
+                        <div class="lt-vac-btn-stack">
+                            <a href="${escapeVacHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="lt-vac-wa-btn">
+                                <span class="material-symbols-outlined" style="font-size: 19px;">chat</span>
+                                <span>CONSULTAS POR WHATSAPP</span>
+                            </a>
+                            <button type="button" class="lt-vac-enter-btn" onclick="window.closeVacationModal(true)">
+                                Entendido, entrar a la tienda
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        modal.classList.add('open');
+    };
+
     window.initClientVacationMode = function() {
         const config = window.vacationConfig || {};
         const banner = document.getElementById('vacation-top-banner');
@@ -725,19 +1109,40 @@ document.addEventListener('pointerdown', (e) => {
 
         if (banner) {
             if (config.active) {
-                let msg = config.message || 'Estamos de vacaciones, pero seguimos tomando pedidos con precios congelados.';
-                
+                let bannerMsg = '';
                 if (config.startDate || config.deliveriesDate) {
                     const startText = config.startDate ? ` del ${config.startDate}` : '';
-                    const deliveryText = config.deliveriesDate ? ` a partir del ${config.deliveriesDate}` : ' al regreso';
-                    msg = `🌴 Estamos de vacaciones${startText}. Seguimos tomando pedidos con entregas${deliveryText}. ¡Precios congelados! 📌`;
+                    const deliveryText = config.deliveriesDate ? ` · Entregas a partir del ${config.deliveriesDate}` : '';
+                    bannerMsg = `Modo Vacaciones${startText}${deliveryText}`;
+                } else {
+                    const firstLine = String(config.message || '').split(/\r?\n/).map(s => s.trim()).find(Boolean);
+                    bannerMsg = firstLine || 'Estamos de vacaciones, pero seguimos tomando pedidos.';
                 }
-                
-                if (textSpan) textSpan.textContent = msg;
+                if (textSpan) {
+                    textSpan.innerHTML = `${escapeVacHtml(bannerMsg)} <span class="vacation-open-pill">Ver aviso</span>`;
+                }
+                banner.classList.add('clickable');
+                banner.title = 'Tocá para ver el aviso completo';
+                banner.onclick = () => window.openVacationModal(true);
                 banner.style.display = 'flex';
             } else {
+                banner.classList.remove('clickable');
+                banner.onclick = null;
                 banner.style.display = 'none';
             }
+        }
+
+        // Mostrar modal emergente al entrar (una vez por sesión, nunca sobre el Panel Admin)
+        if (config.active && config.showModal !== false && !isCurrentlyInAdminView()) {
+            let alreadyClosed = false;
+            try {
+                alreadyClosed = sessionStorage.getItem('lt_vacation_modal_closed') === getVacationModalKey(config);
+            } catch (_) {}
+            if (!alreadyClosed) {
+                window.openVacationModal(false);
+            }
+        } else {
+            window.closeVacationModal(false);
         }
     };
 
