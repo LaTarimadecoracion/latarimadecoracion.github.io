@@ -301,17 +301,38 @@
         z-index: 1020 !important;
     }
 
-    /* Botón Seguimiento de Pedidos: apilado ordenadamente arriba del asistente (respetando drag) */
-    .tracking-fab {
-        position: fixed !important;
-        width: 48px !important;
-        height: 48px !important;
-        z-index: 1015 !important;
-    }
-
     /* Banner PWA arriba de la barra inferior móvil */
     #lt-pwa-banner {
         bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    /* Widget flotante de cuenta regresiva navideña en móvil */
+    .lt-navidad-widget {
+        left: 12px;
+        bottom: calc(70px + env(safe-area-inset-bottom, 0px));
+        min-width: 204px;
+        padding: 11px 32px 11px 12px;
+        gap: 11px;
+        border-radius: 16px;
+        z-index: 1015 !important;
+    }
+
+    .lt-navidad-ring-wrap,
+    .lt-navidad-ring-svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .lt-navidad-icon {
+        font-size: 22px;
+    }
+
+    .lt-navidad-title {
+        font-size: 1.25rem;
+    }
+
+    .lt-navidad-sub {
+        font-size: 0.84rem;
     }
 
     /* Reset seguro para chips, iconos y botones inline que no deben estirarse a 100%/300px */
@@ -387,10 +408,9 @@
     }
 
     /* Ocultar botones flotantes (FABs) en la vista de detalle para no interferir ni tapar la botonera */
-    body:has(#view-product-detail.active) .tracking-fab,
-    body:has(#view-product-detail.active) #btn-tracking-fab,
     body:has(#view-product-detail.active) .assistant-fab,
-    body:has(#view-product-detail.active) #lt-speaker-btn {
+    body:has(#view-product-detail.active) #lt-speaker-btn,
+    body:has(#view-product-detail.active) #lt-navidad-countdown {
         display: none !important;
     }
 

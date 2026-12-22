@@ -1582,17 +1582,15 @@ body:has(#view-admin.active) #lt-pwa-banner,
 body:has(#view-admin.active) .shipping-calculator-toggle,
 body:has(#view-admin.active) #btn-shipping-float,
 body:has(#view-admin.active) #btn-floating-tracking,
-body:has(#view-admin.active) #btn-tracking-fab,
-body:has(#view-admin.active) .tracking-fab,
 body:has(#view-admin.active) .cart-fab-container,
 body:has(#view-admin.active) .assistant-fab,
+body:has(#view-admin.active) #lt-navidad-countdown,
 #view-admin.active ~ #global-site-footer,
 #view-admin.active ~ #lt-pwa-banner,
 #view-admin.active ~ .shipping-calculator-toggle,
 #view-admin.active ~ #btn-shipping-float,
 #view-admin.active ~ #btn-floating-tracking,
-#view-admin.active ~ #btn-tracking-fab,
-#view-admin.active ~ .tracking-fab {
+#view-admin.active ~ #lt-navidad-countdown {
     display: none !important;
     pointer-events: none !important;
     visibility: hidden !important;

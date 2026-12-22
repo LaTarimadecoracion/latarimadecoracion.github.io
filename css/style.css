@@ -339,12 +339,6 @@ body.theme-navidad .bottom-nav .nav-item.active::after {
     pointer-events: none;
 }
 
-body.theme-navidad #btn-tracking-fab.tracking-fab {
-    background: linear-gradient(135deg, #1F5C3A, #14532D) !important;
-    border: 2px solid #D4AF37 !important;
-    box-shadow: 0 6px 18px rgba(127, 29, 29, 0.28) !important;
-}
-
 /* 6. Ajustes específicos para Modo Móvil */
 @media (max-width: 899.98px) {
     body.theme-navidad::before {
@@ -6333,51 +6327,142 @@ body.theme-final-mundial .block-image-wrapper::after {
     }
 }
 
-/* ── Floating Tracking FAB & Bottom Sheet ── */
-.tracking-fab {
+/* ── Widget Flotante Cuenta Regresiva Navidad ── */
+.lt-navidad-widget {
     position: fixed;
-    bottom: 96px;
-    right: 20px;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background-color: var(--primary-color, #A0715B);
-    color: white;
-    border: none;
+    left: 20px;
+    bottom: 24px;
+    z-index: 9998;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 228px;
+    padding: 14px 36px 14px 16px;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.05);
     cursor: grab;
-    box-shadow: 0 6px 20px rgba(160, 113, 91, 0.3);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    box-sizing: border-box;
+    transition: box-shadow 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+    font-family: var(--font-main, 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif);
+}
+
+.lt-navidad-widget:hover {
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16), 0 3px 8px rgba(15, 23, 42, 0.06);
+}
+
+.lt-navidad-widget.is-dragging {
+    cursor: grabbing;
+    transform: scale(1.02);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.22);
+    transition: box-shadow 0.15s ease, transform 0.12s ease;
+}
+
+.lt-navidad-widget.is-closing {
+    opacity: 0;
+    transform: scale(0.92);
+    pointer-events: none;
+}
+
+.lt-navidad-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 26px !important;
+    height: 26px !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: #475569;
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 9999;
-    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-color 0.2s, box-shadow 0.2s;
-    padding: 0;
-    touch-action: none;
-    user-select: none;
-    -webkit-user-select: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.tracking-fab:hover {
-    transform: scale(1.1) rotate(-5deg);
-    background-color: var(--primary-hover, #8C5E49);
-    box-shadow: 0 8px 24px rgba(160, 113, 91, 0.4);
+.lt-navidad-close:hover {
+    background: rgba(15, 23, 42, 0.07);
+    color: #0f172a;
 }
 
-.tracking-fab.dragging {
-    cursor: grabbing;
-    transform: scale(1.08);
-    box-shadow: 0 12px 32px rgba(160, 113, 91, 0.5);
-    transition: box-shadow 0.2s, transform 0.1s;
+.lt-navidad-ring-wrap {
+    position: relative;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.tracking-fab:active:not(.dragging) {
-    transform: scale(0.95);
+.lt-navidad-ring-svg {
+    width: 56px;
+    height: 56px;
+    transform: rotate(-90deg);
+    display: block;
 }
 
-.tracking-fab span {
+.lt-navidad-ring-track {
+    fill: none;
+    stroke: #e5e7eb;
+    stroke-width: 4.2;
+}
+
+.lt-navidad-ring-progress {
+    fill: none;
+    stroke: #2563eb;
+    stroke-width: 4.2;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.5s ease;
+}
+
+.lt-navidad-icon {
+    position: absolute;
+    inset: 7px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-size: 26px;
+    line-height: 1;
 }
 
+.lt-navidad-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.lt-navidad-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+
+.lt-navidad-sub {
+    font-size: 0.92rem;
+    font-weight: 400;
+    color: #475569;
+    line-height: 1.25;
+    margin-top: 2px;
+    white-space: nowrap;
+}
+
+/* ── Tracking Bottom Sheet ── */
 .tracking-modal-overlay {
     position: fixed;
     inset: 0;
@@ -6512,19 +6597,6 @@ body.theme-final-mundial .block-image-wrapper::after {
 
     .sheet-handle {
         display: none;
-    }
-}
-
-/* Responsividad Móvil */
-@media (max-width: 899.98px) {
-    .tracking-fab {
-        bottom: 96px;
-        right: 20px;
-        width: 56px;
-        height: 56px;
-    }
-    .tracking-fab span {
-        font-size: 24px;
     }
 }
 
@@ -7911,13 +7983,11 @@ body:has(#view-admin.active) #vacation-top-banner,
 body:has(#view-admin.active) .vacation-top-banner,
 body:has(#view-admin.active) #global-site-footer,
 #view-admin.active ~ #global-site-footer,
-body:has(#view-admin.active) #btn-tracking-fab,
-body:has(#view-admin.active) .tracking-fab,
 body:has(#view-admin.active) .assistant-fab,
 body:has(#view-admin.active) #lt-speaker-btn,
 body:has(#view-admin.active) #lt-pwa-banner,
-#view-admin.active ~ #btn-tracking-fab,
-#view-admin.active ~ .tracking-fab {
+body:has(#view-admin.active) #lt-navidad-countdown,
+#view-admin.active ~ #lt-navidad-countdown {
     display: none !important;
     visibility: hidden !important;
     pointer-events: none !important;
