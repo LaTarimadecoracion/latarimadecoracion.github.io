@@ -1,437 +1,941 @@
-<div class="view-content nosotros-redesign-wrapper" style="padding: 1rem; max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem;">
-                <style>
-                    .nosotros-hero-banner {
-                        background: linear-gradient(135deg, #2a241e 0%, #3d332a 55%, #1e1915 100%);
-                        border-radius: 22px;
-                        padding: 1.75rem 1.4rem;
-                        color: #fdfbf7;
-                        position: relative;
-                        overflow: hidden;
-                        box-shadow: 0 12px 30px rgba(42, 36, 30, 0.22);
-                        border: 1px solid rgba(234, 179, 8, 0.25);
-                        display: flex;
-                        flex-direction: column;
-                        align-items: center;
-                        text-align: center;
-                        gap: 0.85rem;
-                    }
-                    .nosotros-hero-badge {
-                        display: inline-flex;
-                        align-items: center;
-                        gap: 6px;
-                        background: rgba(234, 179, 8, 0.16);
-                        border: 1px solid rgba(234, 179, 8, 0.4);
-                        color: #fde047;
-                        font-size: 0.72rem;
-                        font-weight: 800;
-                        padding: 4px 12px;
-                        border-radius: 50px;
-                        letter-spacing: 0.6px;
-                        text-transform: uppercase;
-                    }
-                    .nosotros-hero-title {
-                        font-size: 1.5rem;
-                        font-weight: 900;
-                        margin: 0;
-                        line-height: 1.2;
-                        color: #ffffff;
-                    }
-                    .nosotros-hero-desc {
-                        font-size: 0.92rem;
-                        line-height: 1.55;
-                        color: #e2e8f0;
-                        max-width: 600px;
-                        margin: 0;
-                    }
-                    .nosotros-pillars-row {
-                        display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-                        gap: 10px;
-                        width: 100%;
-                        margin-top: 0.35rem;
-                    }
-                    .nosotros-pillar-chip {
-                        background: rgba(255, 255, 255, 0.07);
-                        border: 1px solid rgba(255, 255, 255, 0.12);
-                        border-radius: 14px;
-                        padding: 0.75rem 0.8rem;
-                        display: flex;
-                        align-items: center;
-                        gap: 9px;
-                        text-align: left;
-                    }
-                    .nosotros-section-card {
-                        background: var(--surface-color, #ffffff);
-                        border: 1px solid rgba(0, 0, 0, 0.07);
-                        border-radius: 20px;
-                        padding: 1.5rem 1.25rem;
-                        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.04);
-                    }
-                    .nosotros-section-header {
-                        display: flex;
-                        align-items: center;
-                        gap: 10px;
-                        margin-bottom: 1rem;
-                    }
-                    .nosotros-section-icon {
-                        width: 40px;
-                        height: 40px;
-                        border-radius: 12px;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        flex-shrink: 0;
-                    }
-                    .nosotros-guide-grid {
-                        display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-                        gap: 12px;
-                    }
-                    .nosotros-step-card {
-                        background: #f8fafc;
-                        border: 1.5px solid #e2e8f0;
-                        border-radius: 16px;
-                        padding: 1rem;
-                        display: flex;
-                        flex-direction: column;
-                        gap: 6px;
-                        position: relative;
-                        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-                    }
-                    .nosotros-step-card:hover {
-                        transform: translateY(-2px);
-                        border-color: #cbd5e1;
-                        box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
-                    }
-                    .nosotros-step-num {
-                        display: inline-flex;
-                        align-items: center;
-                        justify-content: center;
-                        width: 24px;
-                        height: 24px;
-                        border-radius: 50%;
-                        background: var(--primary-color, #c0510a);
-                        color: #ffffff;
-                        font-size: 0.75rem;
-                        font-weight: 800;
-                    }
-                    .nosotros-shortcuts-grid {
-                        display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-                        gap: 10px;
-                    }
-                    .nosotros-shortcut-btn {
-                        background: #ffffff;
-                        border: 1.5px solid #e2e8f0;
-                        border-radius: 14px;
-                        padding: 0.85rem 0.75rem;
-                        display: flex;
-                        flex-direction: column;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 6px;
-                        text-align: center;
-                        cursor: pointer;
-                        text-decoration: none;
-                        color: #1e293b;
-                        font-family: inherit;
-                        transition: all 0.2s ease;
-                        box-shadow: 0 2px 6px rgba(0,0,0,0.03);
-                    }
-                    .nosotros-shortcut-btn:hover {
-                        border-color: var(--primary-color, #c0510a);
-                        background: #fffaf5;
-                        transform: translateY(-2px);
-                        box-shadow: 0 6px 14px rgba(192, 81, 10, 0.1);
-                    }
-                    .nosotros-faq-list {
-                        display: flex;
-                        flex-direction: column;
-                        gap: 8px;
-                    }
-                    .nosotros-faq-item {
-                        border: 1px solid #e2e8f0;
-                        border-radius: 12px;
-                        background: #f8fafc;
-                        overflow: hidden;
-                    }
-                    .nosotros-faq-item summary {
-                        padding: 0.85rem 1rem;
-                        font-weight: 700;
-                        font-size: 0.88rem;
-                        color: #0f172a;
-                        cursor: pointer;
-                        list-style: none;
-                        display: flex;
-                        align-items: center;
-                        justify-content: space-between;
-                        gap: 8px;
-                    }
-                    .nosotros-faq-item summary::-webkit-details-marker {
-                        display: none;
-                    }
-                    .nosotros-faq-item p {
-                        padding: 0 1rem 0.9rem 1rem;
-                        margin: 0;
-                        font-size: 0.84rem;
-                        line-height: 1.55;
-                        color: #475569;
-                    }
-                </style>
+<div class="view-content nosotros-page">
+    <style>
+        .nosotros-page {
+            padding: 1rem 1rem 2rem 1rem;
+            max-width: 920px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            box-sizing: border-box;
+        }
 
-                <!-- 1. Hero de Bienvenida al Taller -->
-                <div class="nosotros-hero-banner">
-                    <span class="nosotros-hero-badge">
-                        <span class="material-symbols-outlined" style="font-size: 15px;">carpenter</span>
-                        <span>Fábrica Directa en Hurlingham, Buenos Aires</span>
-                    </span>
-                    <h2 class="nosotros-hero-title">¡Bienvenidos a La Tarima! 🪵</h2>
-                    <p class="nosotros-hero-desc">
-                        Somos fabricantes apasionados por la madera. Creamos muebles y accesorios con diseño, seguros, resistentes y pensados para acompañar cada rincón de tu hogar, ¡a precio directo de taller!
-                    </p>
-                    <div class="nosotros-pillars-row">
-                        <div class="nosotros-pillar-chip">
-                            <span class="material-symbols-outlined" style="color: #facc15; font-size: 22px;">handyman</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.8rem; color: #fff;">Somos Fabricantes</strong>
-                                <span style="font-size: 0.72rem; color: #cbd5e1;">Sin intermediarios</span>
-                            </div>
-                        </div>
-                        <div class="nosotros-pillar-chip">
-                            <span class="material-symbols-outlined" style="color: #38bdf8; font-size: 22px;">local_shipping</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.8rem; color: #fff;">Envíos a todo el país</strong>
-                                <span style="font-size: 0.72rem; color: #cbd5e1;">Logística, flete o retiro</span>
-                            </div>
-                        </div>
-                        <div class="nosotros-pillar-chip">
-                            <span class="material-symbols-outlined" style="color: #4ade80; font-size: 22px;">savings</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.8rem; color: #fff;">Precios de Taller</strong>
-                                <span style="font-size: 0.72rem; color: #cbd5e1;">Ahorrá en compra directa</span>
-                            </div>
-                        </div>
-                    </div>
+        /* Índice rápido superior */
+        .nos-jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+        }
+        .nos-jump-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            color: #334155;
+            font-size: 0.8rem;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+        .nos-jump-chip .material-symbols-outlined {
+            font-size: 16px;
+            color: var(--primary-color, #a0715b);
+        }
+        .nos-jump-chip:hover {
+            border-color: var(--primary-color, #a0715b);
+            background: #fffaf5;
+            color: #0f172a;
+            transform: translateY(-1px);
+        }
+
+        /* 1. Hero principal limpio */
+        .nos-hero {
+            background: linear-gradient(135deg, #26201b 0%, #3a3027 60%, #1d1814 100%);
+            border-radius: 22px;
+            padding: 1.85rem 1.5rem;
+            color: #f8fafc;
+            border: 1px solid rgba(234, 179, 8, 0.22);
+            box-shadow: 0 12px 30px rgba(38, 32, 27, 0.18);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.9rem;
+        }
+        .nos-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(250, 204, 21, 0.14);
+            border: 1px solid rgba(250, 204, 21, 0.35);
+            color: #fde047;
+            font-size: 0.72rem;
+            font-weight: 800;
+            padding: 5px 13px;
+            border-radius: 999px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .nos-hero-title {
+            margin: 0;
+            font-size: 1.65rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #ffffff;
+            letter-spacing: -0.02em;
+            max-width: 620px;
+        }
+        .nos-hero-desc {
+            margin: 0;
+            font-size: 0.94rem;
+            line-height: 1.55;
+            color: #cbd5e1;
+            max-width: 580px;
+        }
+        .nos-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 0.25rem;
+        }
+        .nos-btn-primary,
+        .nos-btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 0.72rem 1.35rem;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            font-family: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+        }
+        .nos-btn-primary {
+            background: var(--primary-color, #a0715b);
+            color: #ffffff;
+            box-shadow: 0 6px 16px rgba(160, 113, 91, 0.35);
+        }
+        .nos-btn-whatsapp {
+            background: #16a34a;
+            color: #ffffff;
+            box-shadow: 0 6px 16px rgba(22, 163, 74, 0.3);
+        }
+        .nos-btn-primary:hover,
+        .nos-btn-whatsapp:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.06);
+        }
+        .nos-trust-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            width: 100%;
+            margin-top: 0.5rem;
+        }
+        .nos-trust-item {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.11);
+            border-radius: 14px;
+            padding: 0.75rem 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-align: left;
+        }
+        .nos-trust-item strong {
+            display: block;
+            font-size: 0.82rem;
+            color: #ffffff;
+            line-height: 1.25;
+        }
+        .nos-trust-item span {
+            display: block;
+            font-size: 0.73rem;
+            color: #cbd5e1;
+            line-height: 1.3;
+        }
+
+        /* Tarjeta de sección reutilizable */
+        .nos-card {
+            background: var(--surface-color, #ffffff);
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 1.45rem 1.35rem;
+            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+            box-sizing: border-box;
+        }
+        .nos-card-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.1rem;
+        }
+        .nos-card-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .nos-card-title {
+            margin: 0;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.2;
+        }
+        .nos-card-sub {
+            margin: 2px 0 0 0;
+            font-size: 0.82rem;
+            color: #64748b;
+        }
+
+        /* 2. Guía en 3 pasos */
+        .nos-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .nos-step {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .nos-step-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 2px;
+        }
+        .nos-step-num {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: var(--primary-color, #a0715b);
+            color: #ffffff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .nos-step strong {
+            font-size: 0.94rem;
+            color: #0f172a;
+        }
+        .nos-step p {
+            margin: 0;
+            font-size: 0.82rem;
+            line-height: 1.5;
+            color: #475569;
+        }
+
+        /* Accesos rápidos */
+        .nos-shortcuts {
+            margin-top: 1.1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed #e2e8f0;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .nos-shortcut-btn {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 0.8rem 0.65rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            text-align: center;
+            cursor: pointer;
+            color: #0f172a;
+            font-family: inherit;
+            transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .nos-shortcut-btn:hover {
+            border-color: var(--primary-color, #a0715b);
+            background: #fffaf5;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(15, 23, 42, 0.07);
+        }
+        .nos-shortcut-btn strong {
+            font-size: 0.82rem;
+            line-height: 1.2;
+        }
+        .nos-shortcut-btn span.nos-sc-sub {
+            font-size: 0.7rem;
+            color: #64748b;
+        }
+
+        /* 3. Precios y MercadoLíder Platinum (2 columnas limpias dentro de la tarjeta) */
+        .nos-precios-layout {
+            display: grid;
+            grid-template-columns: 1.15fr 0.95fr;
+            gap: 1.1rem;
+            align-items: stretch;
+        }
+        .nos-price-points {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            justify-content: center;
+        }
+        .nos-price-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 0.85rem 0.95rem;
+        }
+        .nos-price-row strong {
+            display: block;
+            font-size: 0.86rem;
+            color: #0f172a;
+            margin-bottom: 2px;
+        }
+        .nos-price-row p {
+            margin: 0;
+            font-size: 0.8rem;
+            line-height: 1.45;
+            color: #475569;
+        }
+
+        /* Bloque compacto MercadoLíder Platinum */
+        .nos-ml-box {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #0c4a6e 100%);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 16px;
+            padding: 1.05rem 1.1rem;
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.9rem;
+        }
+        .nos-ml-top {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nos-ml-medal {
+            width: 62px;
+            height: 62px;
+            object-fit: contain;
+            flex-shrink: 0;
+            filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.4));
+        }
+        .nos-ml-badge {
+            display: inline-block;
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: #7dd3fc;
+            margin-bottom: 2px;
+        }
+        .nos-ml-top h4 {
+            margin: 0;
+            font-size: 1rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        .nos-ml-top p {
+            margin: 3px 0 0 0;
+            font-size: 0.78rem;
+            color: #cbd5e1;
+            line-height: 1.4;
+        }
+        .nos-ml-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            width: 100%;
+            box-sizing: border-box;
+            background: linear-gradient(135deg, #ffe600 0%, #facc15 100%);
+            color: #0f172a;
+            font-weight: 800;
+            font-size: 0.84rem;
+            padding: 0.68rem 1rem;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .nos-ml-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(250, 204, 21, 0.35);
+        }
+
+        /* 4. Sucursales y Talleres (tarjetas escalables) */
+        .nos-locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+            gap: 14px;
+            align-items: stretch;
+        }
+        .nos-loc-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            box-sizing: border-box;
+            transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+        }
+        .nos-loc-card.is-open:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+            transform: translateY(-2px);
+        }
+        .nos-loc-card.is-soon {
+            background: #fafaf9;
+            border: 1.5px dashed #cbd5e1;
+        }
+        .nos-loc-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .nos-loc-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            border: 1px solid transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .nos-loc-head-text {
+            min-width: 0;
+        }
+        .nos-loc-head-text h4 {
+            margin: 2px 0 0 0;
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.2;
+        }
+        .nos-loc-badge {
+            display: inline-block;
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+        .nos-loc-badge.badge-open {
+            background: #dcfce7;
+            color: #166534;
+        }
+        .nos-loc-badge.badge-soon {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .nos-loc-map {
+            width: 100%;
+            height: 165px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background: #f1f5f9;
+        }
+        .nos-loc-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+        .nos-loc-soon-box {
+            height: 165px;
+            border-radius: 12px;
+            border: 1px dashed #cbd5e1;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1rem;
+            gap: 4px;
+            box-sizing: border-box;
+        }
+        .nos-loc-soon-box strong {
+            font-size: 0.86rem;
+            color: #334155;
+        }
+        .nos-loc-soon-box span {
+            font-size: 0.75rem;
+            color: #64748b;
+            line-height: 1.35;
+        }
+        .nos-loc-body {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+        .nos-loc-desc {
+            margin: 0;
+            font-size: 0.8rem;
+            line-height: 1.45;
+            color: #475569;
+        }
+        .nos-location-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 0.79rem;
+            color: #475569;
+        }
+        .nos-location-meta div {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            line-height: 1.35;
+        }
+        .nos-loc-actions {
+            display: flex;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 4px;
+        }
+        .nos-map-btn,
+        .nos-loc-wa-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            box-sizing: border-box;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.58rem 0.75rem;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+        }
+        .nos-map-btn {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            color: #0f172a;
+        }
+        .nos-map-btn:hover {
+            border-color: var(--primary-color, #a0715b);
+            background: #fffaf5;
+        }
+        .nos-loc-wa-btn {
+            background: #16a34a;
+            border: 1.5px solid #16a34a;
+            color: #ffffff;
+        }
+        .nos-loc-wa-btn:hover {
+            filter: brightness(1.06);
+            transform: translateY(-1px);
+        }
+        .nos-loc-soon-pill {
+            width: 100%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 0.56rem 0.8rem;
+            border-radius: 999px;
+            background: #f1f5f9;
+            color: #64748b;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+
+        /* 4. Preguntas Frecuentes */
+        .nos-faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .nos-faq-item {
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            background: #f8fafc;
+            overflow: hidden;
+            transition: border-color 0.18s ease;
+        }
+        .nos-faq-item[open] {
+            border-color: #cbd5e1;
+            background: #ffffff;
+        }
+        .nos-faq-item summary {
+            padding: 0.9rem 1rem;
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: #0f172a;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .nos-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .nos-faq-chevron {
+            font-size: 20px;
+            color: #64748b;
+            transition: transform 0.2s ease;
+            flex-shrink: 0;
+        }
+        .nos-faq-item[open] .nos-faq-chevron {
+            transform: rotate(180deg);
+        }
+        .nos-faq-item p {
+            padding: 0 1rem 0.95rem 1rem;
+            margin: 0;
+            font-size: 0.84rem;
+            line-height: 1.55;
+            color: #475569;
+        }
+        .nos-inline-link {
+            background: none;
+            border: none;
+            padding: 0;
+            color: var(--primary-color, #a0715b);
+            font-weight: 700;
+            font-family: inherit;
+            font-size: inherit;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        /* 5. CTA final de contacto */
+        .nos-contact-cta {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            border: 1.5px solid #86efac;
+            border-radius: 18px;
+            padding: 1.2rem 1.3rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+        .nos-contact-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .nos-contact-left strong {
+            display: block;
+            font-size: 0.96rem;
+            color: #14532d;
+        }
+        .nos-contact-left span {
+            font-size: 0.82rem;
+            color: #166534;
+        }
+
+        /* Responsivo móvil */
+        @media (max-width: 760px) {
+            .nosotros-page {
+                padding: 0.75rem 0.75rem 1.5rem 0.75rem;
+                gap: 1rem;
+            }
+            .nos-hero {
+                padding: 1.4rem 1.1rem;
+            }
+            .nos-hero-title {
+                font-size: 1.35rem;
+            }
+            .nos-trust-row,
+            .nos-steps-grid,
+            .nos-precios-layout {
+                grid-template-columns: 1fr;
+            }
+            .nos-shortcuts {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .nos-card {
+                padding: 1.15rem 1rem;
+            }
+            .nos-contact-cta .nos-btn-whatsapp {
+                width: 100%;
+            }
+        }
+    </style>
+
+    <!-- Índice rápido para ir directo a lo que busca el visitante -->
+    <nav class="nos-jump-bar" aria-label="Accesos de Nosotros">
+        <button type="button" class="nos-jump-chip" onclick="document.getElementById('nos-sec-como-comprar')?.scrollIntoView({behavior:'smooth', block:'start'});">
+            <span class="material-symbols-outlined">shopping_bag</span> Cómo comprar
+        </button>
+        <button type="button" class="nos-jump-chip" onclick="document.getElementById('nos-sec-precios')?.scrollIntoView({behavior:'smooth', block:'start'});">
+            <span class="material-symbols-outlined">payments</span> Precios y ML
+        </button>
+        <button type="button" class="nos-jump-chip" onclick="document.getElementById('nos-sec-ubicacion')?.scrollIntoView({behavior:'smooth', block:'start'});">
+            <span class="material-symbols-outlined">location_on</span> Sucursales
+        </button>
+        <button type="button" class="nos-jump-chip" onclick="document.getElementById('nos-sec-faq')?.scrollIntoView({behavior:'smooth', block:'start'});">
+            <span class="material-symbols-outlined">help</span> Preguntas
+        </button>
+        <button type="button" class="nos-jump-chip" onclick="document.getElementById('nos-sec-contacto')?.scrollIntoView({behavior:'smooth', block:'start'});">
+            <span class="material-symbols-outlined">chat</span> Contacto
+        </button>
+    </nav>
+
+    <!-- 1. Presentación clara -->
+    <section class="nos-hero">
+        <span class="nos-hero-badge">
+            <span class="material-symbols-outlined" style="font-size: 15px;">carpenter</span>
+            Fábrica directa · Hurlingham, Buenos Aires
+        </span>
+        <h2 class="nos-hero-title">Muebles en madera hechos en nuestro taller, directo a tu casa</h2>
+        <p class="nos-hero-desc">
+            En <strong>La Tarima</strong> diseñamos y fabricamos muebles y accesorios resistentes, prolijos y a precio directo de carpintería, sin intermediarios.
+        </p>
+        <div class="nos-hero-actions">
+            <button type="button" class="nos-btn-primary" onclick="if(window.navigateToView) window.navigateToView('view-categories');">
+                <span class="material-symbols-outlined" style="font-size: 19px;">grid_view</span>
+                Explorar Catálogo
+            </button>
+            <a href="https://wa.me/5491167007723?text=%C2%A1Hola%20La%20Tarima!%20Tengo%20una%20consulta%20desde%20la%20web" target="_blank" rel="noopener noreferrer" class="nos-btn-whatsapp">
+                <span class="material-symbols-outlined" style="font-size: 19px;">chat</span>
+                Consultar por WhatsApp
+            </a>
+        </div>
+        <div class="nos-trust-row">
+            <div class="nos-trust-item">
+                <span class="material-symbols-outlined" style="color: #facc15; font-size: 22px;">handyman</span>
+                <div>
+                    <strong>Somos fabricantes</strong>
+                    <span>Precio directo de taller</span>
                 </div>
-
-                <!-- 2. Guía Interactiva: ¿Cómo usar nuestra web y comprar súper fácil? -->
-                <section class="nosotros-section-card">
-                    <div class="nosotros-section-header">
-                        <div class="nosotros-section-icon" style="background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa;">
-                            <span class="material-symbols-outlined">touch_app</span>
-                        </div>
-                        <div>
-                            <h3 style="margin: 0; font-size: 1.15rem; font-weight: 800; color: #0f172a;">¿Cómo usar nuestra web?</h3>
-                            <p style="margin: 2px 0 0 0; font-size: 0.8rem; color: #64748b;">Seguí estos 4 pasos simples para armar tu pedido en segundos</p>
-                        </div>
-                    </div>
-
-                    <div class="nosotros-guide-grid">
-                        <!-- Paso 1 -->
-                        <div class="nosotros-step-card">
-                            <div style="display: flex; align-items: center; justify-content: space-between;">
-                                <span class="nosotros-step-num">1</span>
-                                <span class="material-symbols-outlined" style="color: #0284c7; font-size: 22px;">manage_search</span>
-                            </div>
-                            <strong style="font-size: 0.92rem; color: #0f172a;">Explorá y Buscá</strong>
-                            <p style="font-size: 0.8rem; color: #475569; margin: 0; line-height: 1.45;">
-                                Usá el <strong>buscador de arriba</strong> (podés buscar por mueble, color o medida), navegá por <strong>Categorías</strong> o desplegá el <strong>Catálogo Completo</strong> al final del Inicio.
-                            </p>
-                        </div>
-
-                        <!-- Paso 2 -->
-                        <div class="nosotros-step-card">
-                            <div style="display: flex; align-items: center; justify-content: space-between;">
-                                <span class="nosotros-step-num">2</span>
-                                <span class="material-symbols-outlined" style="color: #d97706; font-size: 22px;">palette</span>
-                            </div>
-                            <strong style="font-size: 0.92rem; color: #0f172a;">Elegí Acabado y Medida</strong>
-                            <p style="font-size: 0.8rem; color: #475569; margin: 0; line-height: 1.45;">
-                                Dentro de cada producto podés elegir el acabado (<strong>Natural, Barnizado, Blanco</strong>, etc.) y la medida. El precio y las promociones por cantidad se actualizan solos.
-                            </p>
-                        </div>
-
-                        <!-- Paso 3 -->
-                        <div class="nosotros-step-card">
-                            <div style="display: flex; align-items: center; justify-content: space-between;">
-                                <span class="nosotros-step-num">3</span>
-                                <span class="material-symbols-outlined" style="color: #16a34a; font-size: 22px;">local_shipping</span>
-                            </div>
-                            <strong style="font-size: 0.92rem; color: #0f172a;">Cotizá tu Envío con tu CP</strong>
-                            <p style="font-size: 0.8rem; color: #475569; margin: 0; line-height: 1.45;">
-                                Ingresá tu <strong>Código Postal</strong> para ver al instante el costo de envío a domicilio, flete particular o si tenés <strong>¡ENVÍO GRATIS!</strong> (también podés retirar gratis en Hurlingham).
-                            </p>
-                        </div>
-
-                        <!-- Paso 4 -->
-                        <div class="nosotros-step-card">
-                            <div style="display: flex; align-items: center; justify-content: space-between;">
-                                <span class="nosotros-step-num">4</span>
-                                <span class="material-symbols-outlined" style="color: #15803d; font-size: 22px;">shopping_cart_checkout</span>
-                            </div>
-                            <strong style="font-size: 0.92rem; color: #0f172a;">Pedí por WhatsApp o Carrito</strong>
-                            <p style="font-size: 0.8rem; color: #475569; margin: 0; line-height: 1.45;">
-                                Sumá varios productos al <strong>Carrito 🛒</strong> o tocá <strong>Comprar ahora</strong>. Tu pedido nos llega armado por WhatsApp y te damos un <strong>código de seguimiento</strong> en vivo.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Atajos Rápidos Interactivos -->
-                    <div style="margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dashed #e2e8f0;">
-                        <div style="font-size: 0.75rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 0.65rem; text-align: center;">
-                            ⚡ Accesos rápidos a las herramientas de la tienda
-                        </div>
-                        <div class="nosotros-shortcuts-grid">
-                            <button type="button" class="nosotros-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-categories');">
-                                <span class="material-symbols-outlined" style="font-size: 24px; color: #c0510a;">grid_view</span>
-                                <strong style="font-size: 0.82rem;">Ver Categorías</strong>
-                                <span style="font-size: 0.7rem; color: #64748b;">Muebles por rubro</span>
-                            </button>
-                            <button type="button" class="nosotros-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-catalogo');">
-                                <span class="material-symbols-outlined" style="font-size: 24px; color: #0284c7;">list_alt</span>
-                                <strong style="font-size: 0.82rem;">Catálogo A-Z</strong>
-                                <span style="font-size: 0.7rem; color: #64748b;">Listado rápido de precios</span>
-                            </button>
-                            <button type="button" class="nosotros-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-profile');">
-                                <span class="material-symbols-outlined" style="font-size: 24px; color: #16a34a;">shopping_cart</span>
-                                <strong style="font-size: 0.82rem;">Mi Carrito y Perfil</strong>
-                                <span style="font-size: 0.7rem; color: #64748b;">Tus datos y deseos</span>
-                            </button>
-                            <button type="button" class="nosotros-shortcut-btn" onclick="if(window.openTrackingSheet) window.openTrackingSheet(); else if(window.navigateToView) window.navigateToView('view-pedidos');">
-                                <span class="material-symbols-outlined" style="font-size: 24px; color: #7c3aed;">local_shipping</span>
-                                <strong style="font-size: 0.82rem;">Seguir mi Pedido</strong>
-                                <span style="font-size: 0.7rem; color: #64748b;">Estado en tiempo real</span>
-                            </button>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 3. Tarjeta Oficial de Distinción MercadoLíder Platinum -->
-                <article class="nosotros-platinum-card" style="background: linear-gradient(145deg, #0f172a 0%, #1e293b 55%, #0c4a6e 100%); border: 1.5px solid rgba(56, 189, 248, 0.38); border-radius: 20px; padding: 1.75rem 1.5rem; color: #f8fafc; box-shadow: 0 14px 32px rgba(15, 23, 42, 0.25), 0 0 24px rgba(56, 189, 248, 0.14); position: relative; overflow: hidden; text-align: center;">
-                    <!-- Destello decorativo superior -->
-                    <div style="position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #0284c7, #38bdf8, #e0f2fe, #38bdf8, #0284c7);"></div>
-
-                    <!-- Medalla central destacada -->
-                    <div style="display: flex; justify-content: center; margin-bottom: 0.9rem;">
-                        <img src="img/Platinum.png" alt="Medalla MercadoLíder Platinum" style="width: 116px; height: 116px; object-fit: contain; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.5)) drop-shadow(0 0 16px rgba(56, 189, 248, 0.45));">
-                    </div>
-
-                    <span style="display: inline-block; background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(56, 189, 248, 0.4); color: #7dd3fc; font-size: 0.7rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 50px; margin-bottom: 0.6rem;">
-                        🏆 Máxima Distinción Oficial
-                    </span>
-
-                    <h2 style="font-size: 1.35rem; font-weight: 800; color: #ffffff; margin: 0 0 0.65rem 0; line-height: 1.25;">
-                        ¡Somos MercadoLíder Platinum!
-                    </h2>
-
-                    <p style="font-size: 0.9rem; color: #cbd5e1; line-height: 1.6; max-width: 580px; margin: 0 auto 1.25rem auto;">
-                        El sello <strong>MercadoLíder Platinum</strong> es el máximo reconocimiento que otorga Mercado Libre a los vendedores con mejor trayectoria, volumen de ventas y excelencia en el país. En <strong>La Tarima</strong>, esta medalla respalda nuestro compromiso real con vos:
-                    </p>
-
-                    <!-- Pilares de lo que representa -->
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; text-align: left; margin-bottom: 1.4rem;">
-                        <div style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 0.75rem 0.9rem; display: flex; align-items: flex-start; gap: 10px;">
-                            <span class="material-symbols-outlined" style="color: #38bdf8; font-size: 22px; flex-shrink: 0;">verified</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.83rem; color: #ffffff; margin-bottom: 2px;">Miles de ventas exitosas</strong>
-                                <span style="font-size: 0.76rem; color: #94a3b8; line-height: 1.35; display: block;">Trayectoria comprobada entregando muebles en todo el país.</span>
-                            </div>
-                        </div>
-                        <div style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 0.75rem 0.9rem; display: flex; align-items: flex-start; gap: 10px;">
-                            <span class="material-symbols-outlined" style="color: #4ade80; font-size: 22px; flex-shrink: 0;">schedule</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.83rem; color: #ffffff; margin-bottom: 2px;">Despachos en tiempo y forma</strong>
-                                <span style="font-size: 0.76rem; color: #94a3b8; line-height: 1.35; display: block;">Cumplimiento estricto en los plazos de fabricación y envío.</span>
-                            </div>
-                        </div>
-                        <div style="background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 0.75rem 0.9rem; display: flex; align-items: flex-start; gap: 10px;">
-                            <span class="material-symbols-outlined" style="color: #facc15; font-size: 22px; flex-shrink: 0;">workspace_premium</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.83rem; color: #ffffff; margin-bottom: 2px;">Atención y postventa 5 estrellas</strong>
-                                <span style="font-size: 0.76rem; color: #94a3b8; line-height: 1.35; display: block;">Acompañamiento directo de fábrica antes y después de tu compra.</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Botón directo a la tienda oficial en Mercado Libre -->
-                    <a href="https://www.mercadolibre.com.ar/pagina/latarima" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, #ffe600 0%, #facc15 100%); color: #0f172a; font-weight: 800; font-size: 0.92rem; padding: 0.8rem 1.5rem; border-radius: 50px; text-decoration: none; box-shadow: 0 6px 18px rgba(250, 204, 21, 0.35); transition: transform 0.2s ease, box-shadow 0.2s ease;" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 22px rgba(250, 204, 21, 0.5)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 6px 18px rgba(250, 204, 21, 0.35)';">
-                        <span class="material-symbols-outlined" style="font-size: 20px;">storefront</span>
-                        <span>Visitar nuestra Tienda en Mercado Libre</span>
-                        <span class="material-symbols-outlined" style="font-size: 18px;">open_in_new</span>
-                    </a>
-                </article>
-
-                <!-- 4. Contenedor dinámico de bloques de Nosotros (Fotos del Taller, Mapa de Hurlingham, etc.) -->
-                <div id="nosotros-blocks-container">
-                    <!-- Inyectado dinámicamente por JS -->
-                </div>
-
-                <!-- 5. Preguntas Frecuentes Rápidas (FAQ para Clientes) -->
-                <section class="nosotros-section-card">
-                    <div class="nosotros-section-header">
-                        <div class="nosotros-section-icon" style="background: #f0fdf4; color: #16a34a; border: 1px solid #bbf7d0;">
-                            <span class="material-symbols-outlined">help</span>
-                        </div>
-                        <div>
-                            <h3 style="margin: 0; font-size: 1.15rem; font-weight: 800; color: #0f172a;">Preguntas Frecuentes</h3>
-                            <p style="margin: 2px 0 0 0; font-size: 0.8rem; color: #64748b;">Todo lo que necesitás saber antes de hacer tu pedido</p>
-                        </div>
-                    </div>
-
-                    <div class="nosotros-faq-list">
-                        <details class="nosotros-faq-item">
-                            <summary>
-                                <span>💰 ¿Por qué conviene comprar directo desde esta web?</span>
-                                <span class="material-symbols-outlined" style="font-size: 18px; color: #64748b;">expand_more</span>
-                            </summary>
-                            <p>
-                                Los precios publicados en esta web son exclusivos de <strong>compra directa de fábrica</strong>, sin las comisiones ni recargos de plataformas externas. Además tenés descuentos automáticos por cantidad y promociones de envío bonificado.
-                            </p>
-                        </details>
-                        <details class="nosotros-faq-item">
-                            <summary>
-                                <span>🚚 ¿Cómo funcionan los envíos y el retiro por el taller?</span>
-                                <span class="material-symbols-outlined" style="font-size: 18px; color: #64748b;">expand_more</span>
-                            </summary>
-                            <p>
-                                Podés retirar <strong>sin cargo por nuestro taller en Hurlingham</strong> coordinando horario, o pedir envío a domicilio mediante Logística Rápida (CABA y GBA), Flete Particular o Expreso a todo el país. ¡Poniendo tu Código Postal en cualquier producto ves las opciones al instante!
-                            </p>
-                        </details>
-                        <details class="nosotros-faq-item">
-                            <summary>
-                                <span>🪚 ¿Hacen cortes de madera o cajones a medida?</span>
-                                <span class="material-symbols-outlined" style="font-size: 18px; color: #64748b;">expand_more</span>
-                            </summary>
-                            <p>
-                                ¡Sí! Contamos con cotizadores automáticos de cortes a medida y cajones dentro del catálogo, o podés escribirnos directamente por WhatsApp con las medidas que necesitás para que un asesor te arme el presupuesto.
-                            </p>
-                        </details>
-                        <details class="nosotros-faq-item">
-                            <summary>
-                                <span>📦 ¿Cómo sigo el estado de mi pedido?</span>
-                                <span class="material-symbols-outlined" style="font-size: 18px; color: #64748b;">expand_more</span>
-                            </summary>
-                            <p>
-                                Una vez confirmado tu pedido, te asignamos un número de orden. Tocando el botón flotante del camioncito 🚚 (o escribiendo tu número en el buscador) podés ver en qué etapa de fabricación o envío está tu compra.
-                            </p>
-                        </details>
-                    </div>
-
-                    <!-- Banner de contacto directo por WhatsApp -->
-                    <div style="margin-top: 1.25rem; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border: 1.5px solid #86efac; border-radius: 16px; padding: 1rem 1.2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
-                        <div style="display: flex; align-items: center; gap: 10px;">
-                            <span class="material-symbols-outlined" style="font-size: 28px; color: #15803d;">support_agent</span>
-                            <div>
-                                <strong style="display: block; font-size: 0.92rem; color: #14532d;">¿Tenés alguna duda o consulta especial?</strong>
-                                <span style="font-size: 0.8rem; color: #166534;">Hablá directo con nosotros por WhatsApp, ¡te respondemos enseguida!</span>
-                            </div>
-                        </div>
-                        <a href="https://wa.me/5491167007723?text=%C2%A1Hola%20La%20Tarima!%20Tengo%20una%20consulta%20desde%20la%20web" target="_blank" rel="noopener" style="background: #16a34a; color: #ffffff; font-weight: 800; font-size: 0.85rem; padding: 0.65rem 1.2rem; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3);">
-                            <span class="material-symbols-outlined" style="font-size: 18px;">chat</span>
-                            <span>Escribir por WhatsApp</span>
-                        </a>
-                    </div>
-                </section>
-
             </div>
-            <div class="social-links-container" style="padding-bottom: 2rem;"></div>
+            <div class="nos-trust-item">
+                <span class="material-symbols-outlined" style="color: #38bdf8; font-size: 22px;">verified</span>
+                <div>
+                    <strong>MercadoLíder Platinum</strong>
+                    <span>Miles de ventas entregadas</span>
+                </div>
+            </div>
+            <div class="nos-trust-item">
+                <span class="material-symbols-outlined" style="color: #4ade80; font-size: 22px;">local_shipping</span>
+                <div>
+                    <strong>Envíos a todo el país</strong>
+                    <span>O retiro gratis en Hurlingham</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Cómo comprar en 3 pasos simples -->
+    <section id="nos-sec-como-comprar" class="nos-card">
+        <div class="nos-card-head">
+            <div class="nos-card-icon" style="background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa;">
+                <span class="material-symbols-outlined">touch_app</span>
+            </div>
+            <div>
+                <h3 class="nos-card-title">¿Cómo comprar en la web?</h3>
+                <p class="nos-card-sub">En 3 pasos rápidos armás tu pedido y conocés el costo de envío</p>
+            </div>
+        </div>
+
+        <div class="nos-steps-grid">
+            <div class="nos-step">
+                <div class="nos-step-top">
+                    <span class="nos-step-num">1</span>
+                    <span class="material-symbols-outlined" style="color: #0284c7; font-size: 22px;">palette</span>
+                </div>
+                <strong>Elegí tu mueble</strong>
+                <p>Buscá por nombre o categoría, elegí la medida y el acabado (Natural, Barnizado, Blanco, etc.). El precio se actualiza al instante.</p>
+            </div>
+            <div class="nos-step">
+                <div class="nos-step-top">
+                    <span class="nos-step-num">2</span>
+                    <span class="material-symbols-outlined" style="color: #16a34a; font-size: 22px;">local_shipping</span>
+                </div>
+                <strong>Cotizá tu envío</strong>
+                <p>Ingresá tu Código Postal en el producto para ver envío a domicilio, flete o expreso. También podés retirar gratis por Hurlingham.</p>
+            </div>
+            <div class="nos-step">
+                <div class="nos-step-top">
+                    <span class="nos-step-num">3</span>
+                    <span class="material-symbols-outlined" style="color: #a0715b; font-size: 22px;">shopping_cart_checkout</span>
+                </div>
+                <strong>Confirmá tu pedido</strong>
+                <p>Sumá al carrito o tocá <strong>Comprar</strong>. Recibimos tu pedido ordenado por WhatsApp y te damos un código para seguirlo en vivo.</p>
+            </div>
+        </div>
+
+        <div class="nos-shortcuts">
+            <button type="button" class="nos-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-categories');">
+                <span class="material-symbols-outlined" style="font-size: 24px; color: #c0510a;">grid_view</span>
+                <strong>Categorías</strong>
+                <span class="nos-sc-sub">Muebles por rubro</span>
+            </button>
+            <button type="button" class="nos-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-catalogo');">
+                <span class="material-symbols-outlined" style="font-size: 24px; color: #0284c7;">list_alt</span>
+                <strong>Catálogo A-Z</strong>
+                <span class="nos-sc-sub">Lista rápida de precios</span>
+            </button>
+            <button type="button" class="nos-shortcut-btn" onclick="if(window.navigateToView) window.navigateToView('view-profile');">
+                <span class="material-symbols-outlined" style="font-size: 24px; color: #16a34a;">shopping_cart</span>
+                <strong>Mi Carrito</strong>
+                <span class="nos-sc-sub">Tus elegidos y perfil</span>
+            </button>
+            <button type="button" class="nos-shortcut-btn" onclick="if(window.openTrackingSheet) window.openTrackingSheet(); else if(window.navigateToView) window.navigateToView('view-my-orders');">
+                <span class="material-symbols-outlined" style="font-size: 24px; color: #7c3aed;">package_2</span>
+                <strong>Seguir Pedido</strong>
+                <span class="nos-sc-sub">Estado en tiempo real</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- 3. Precios Directos y MercadoLíder Platinum -->
+    <section id="nos-sec-precios" class="nos-card">
+        <div class="nos-card-head">
+            <div class="nos-card-icon" style="background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">
+                <span class="material-symbols-outlined">savings</span>
+            </div>
+            <div>
+                <h3 class="nos-card-title">Precios y venta online</h3>
+                <p class="nos-card-sub">Transparente y sin sorpresas</p>
+            </div>
+        </div>
+
+        <div class="nos-precios-layout">
+            <div class="nos-price-points">
+                <div class="nos-price-row">
+                    <span class="material-symbols-outlined" style="color: #16a34a; font-size: 20px; flex-shrink: 0;">check_circle</span>
+                    <div>
+                        <strong>Precios directos de fábrica</strong>
+                        <p>Los valores publicados en esta web son exclusivos de compra directa con nosotros, sin comisiones de terceros.</p>
+                    </div>
+                </div>
+                <div class="nos-price-row">
+                    <span class="material-symbols-outlined" style="color: #d97706; font-size: 20px; flex-shrink: 0;">info</span>
+                    <div>
+                        <strong>Compras en otras plataformas</strong>
+                        <p>Si elegís comprar a través de Mercado Libre u otra tienda externa, a estos precios se suman las comisiones e impuestos propios de cada plataforma.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nos-ml-box">
+                <div class="nos-ml-top">
+                    <img src="img/Platinum.png" alt="Medalla MercadoLíder Platinum" class="nos-ml-medal">
+                    <div>
+                        <span class="nos-ml-badge">Máxima distinción oficial</span>
+                        <h4>Somos MercadoLíder Platinum</h4>
+                        <p>Respaldo real en trayectoria, despachos en tiempo y forma y atención 5 estrellas.</p>
+                    </div>
+                </div>
+                <a href="https://www.mercadolibre.com.ar/pagina/latarima" target="_blank" rel="noopener noreferrer" class="nos-ml-btn">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">storefront</span>
+                    Ver tienda en Mercado Libre
+                    <span class="material-symbols-outlined" style="font-size: 16px;">open_in_new</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Dónde encontrarnos: Sucursales, Talleres y Próximos Locales -->
+    <section id="nos-sec-ubicacion" class="nos-card">
+        <div class="nos-card-head">
+            <div class="nos-card-icon" style="background: #fef2f2; color: #dc2626; border: 1px solid #fecaca;">
+                <span class="material-symbols-outlined">location_on</span>
+            </div>
+            <div>
+                <h3 class="nos-card-title">Dónde encontrarnos</h3>
+                <p class="nos-card-sub">Nuestro taller actual y los próximos espacios que estamos preparando</p>
+            </div>
+        </div>
+
+        <div id="nos-locations-grid" class="nos-locations-grid">
+            <!-- Renderizado dinámicamente desde js/data/locations-config.js -->
+        </div>
+    </section>
+
+    <!-- 4. Preguntas Frecuentes -->
+    <section id="nos-sec-faq" class="nos-card">
+        <div class="nos-card-head">
+            <div class="nos-card-icon" style="background: #f0fdf4; color: #16a34a; border: 1px solid #bbf7d0;">
+                <span class="material-symbols-outlined">help</span>
+            </div>
+            <div>
+                <h3 class="nos-card-title">Preguntas Frecuentes</h3>
+                <p class="nos-card-sub">Respuestas rápidas a las dudas más comunes</p>
+            </div>
+        </div>
+
+        <div class="nos-faq-list">
+            <details class="nos-faq-item">
+                <summary>
+                    <span>💰 ¿Por qué conviene comprar directo desde esta web?</span>
+                    <span class="material-symbols-outlined nos-faq-chevron">expand_more</span>
+                </summary>
+                <p>
+                    Porque son precios exclusivos de <strong>compra directa de fábrica</strong>, sin comisiones de plataformas externas. Además aplican descuentos automáticos por cantidad y promociones de envío bonificado.
+                </p>
+            </details>
+            <details class="nos-faq-item">
+                <summary>
+                    <span>🚚 ¿Cómo funcionan los envíos y el retiro por el taller?</span>
+                    <span class="material-symbols-outlined nos-faq-chevron">expand_more</span>
+                </summary>
+                <p>
+                    Podés retirar <strong>gratis por nuestro taller en Hurlingham</strong> coordinando horario, o pedir envío con Logística Rápida (CABA y GBA), Flete Particular o Expreso a todo el país. Ingresando tu Código Postal en cualquier producto ves las opciones y costos al instante.
+                </p>
+            </details>
+            <details class="nos-faq-item">
+                <summary>
+                    <span>🪚 ¿Hacen cortes de madera o cajones a medida?</span>
+                    <span class="material-symbols-outlined nos-faq-chevron">expand_more</span>
+                </summary>
+                <p>
+                    ¡Sí! Tenemos cotizadores automáticos de cortes y cajones a medida en el catálogo, o podés escribirnos directo por WhatsApp con tus medidas y te pasamos el presupuesto enseguida.
+                </p>
+            </details>
+            <details class="nos-faq-item">
+                <summary>
+                    <span>📦 ¿Cómo sigo el estado de mi pedido?</span>
+                    <span class="material-symbols-outlined nos-faq-chevron">expand_more</span>
+                </summary>
+                <p>
+                    Al confirmar tu compra te damos un número de orden. Podés consultar el avance en cualquier momento desde
+                    <button type="button" class="nos-inline-link" onclick="if(window.openTrackingSheet) window.openTrackingSheet(); else if(window.navigateToView) window.navigateToView('view-my-orders');">Seguir mi Pedido</button>.
+                </p>
+            </details>
+        </div>
+    </section>
+
+    <!-- 5. Contacto directo -->
+    <section id="nos-sec-contacto" class="nos-contact-cta">
+        <div class="nos-contact-left">
+            <span class="material-symbols-outlined" style="font-size: 30px; color: #15803d;">support_agent</span>
+            <div>
+                <strong>¿Te quedó alguna duda o buscás algo a medida?</strong>
+                <span>Escribinos directo por WhatsApp y te asesoramos al momento.</span>
+            </div>
+        </div>
+        <a href="https://wa.me/5491167007723?text=%C2%A1Hola%20La%20Tarima!%20Tengo%20una%20consulta%20desde%20la%20web" target="_blank" rel="noopener noreferrer" class="nos-btn-whatsapp">
+            <span class="material-symbols-outlined" style="font-size: 18px;">chat</span>
+            Escribir por WhatsApp
+        </a>
+    </section>
+</div>
+<div class="social-links-container" style="padding-bottom: 2rem;"></div>

@@ -81,7 +81,13 @@ window.loadAboutPartialOnDemand = function() {
     if (aboutEl && aboutEl.children.length > 0) {
         return Promise.resolve();
     }
-    _aboutPartialPromise = loadPartial('partials/view-about.html', '#view-about', 'innerHTML').then(() => {
+    _aboutPartialPromise = Promise.all([
+        loadPartial('partials/view-about.html', '#view-about', 'innerHTML'),
+        loadScriptOnDemand('js/data/locations-config.js?v=1')
+    ]).then(() => {
+        if (typeof window.renderNosotrosLocations === 'function') {
+            window.renderNosotrosLocations();
+        }
         if (typeof window.renderNosotrosBlocksCliente === 'function') {
             window.renderNosotrosBlocksCliente();
         }
