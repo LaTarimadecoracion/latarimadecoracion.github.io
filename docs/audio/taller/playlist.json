@@ -1,5 +1,69 @@
 {
-  "title": "Música del taller",
-  "subtitle": "La playlist que suena en el taller de La Tarima mientras fabricamos tus muebles — edición Fiestas.",
-  "tracks": []
+    "title":  "Música del taller",
+    "subtitle":  "La playlist que suena en el taller de La Tarima mientras fabricamos tus muebles — edición Fiestas.",
+    "tracks":  [
+                   {
+                       "id":  "tm-cumbia-2026",
+                       "title":  "Cumbia 2026",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Cumbia",
+                       "src":  "audio/taller/cumbia-2026.m4a"
+                   },
+                   {
+                       "id":  "tm-cumbia-retro-v1",
+                       "title":  "Cumbia Retro 2023 (Vol. 1)",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Cumbia",
+                       "src":  "audio/taller/cumbia-retro-2023-vol1.m4a"
+                   },
+                   {
+                       "id":  "tm-cumbia-retro-v2",
+                       "title":  "Cumbia Retro 2023 (Vol. 2)",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Cumbia",
+                       "src":  "audio/taller/cumbia-retro-2023-vol2.m4a"
+                   },
+                   {
+                       "id":  "tm-cuarteto",
+                       "title":  "Cuarteto",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Cuarteto",
+                       "src":  "audio/taller/cuarteto.m4a"
+                   },
+                   {
+                       "id":  "tm-saya",
+                       "title":  "Saya",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Saya",
+                       "src":  "audio/taller/saya.m4a"
+                   },
+                   {
+                       "id":  "tm-electronica-retro",
+                       "title":  "Electrónica Retro",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Electrónica",
+                       "src":  "audio/taller/electronica-retro.m4a"
+                   },
+                   {
+                       "id":  "tm-tech-2",
+                       "title":  "Tech 2",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "Tech",
+                       "src":  "audio/taller/tech-2.m4a"
+                   },
+                   {
+                       "id":  "tm-150-kick-final",
+                       "title":  "150 Kick (Final)",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "150 Kick",
+                       "src":  "audio/taller/150-kick-final.m4a"
+                   },
+                   {
+                       "id":  "tm-150-kick-2",
+                       "title":  "150 Kick (Vol. 2)",
+                       "artist":  "Jonatan in the Mix",
+                       "tag":  "150 Kick",
+                       "src":  "audio/taller/150-kick-2.m4a"
+                   }
+               ]
 }

@@ -1478,9 +1478,10 @@
                 // Sincronizar opciones con el cálculo exacto del Carrito (Multi-producto, bultos y deshabilitaciones)
                 if (cartShipCtx.logisticaAvailable && cpRes.logistica && cpRes.logistica.active !== false) {
                     const isFreeByQty = !!(isLocalLogisticaCoverage && cartShipCtx.isFlexFreeByQty);
-                    const packages = cartShipCtx.totalLogisticaPackages || 1;
+                    const packages = Math.max(1, cartShipCtx.totalLogisticaPackages || 1);
                     const sysCost = cpRes.logistica.cost || 0;
-                    const cost = isFreeByQty ? 0 : (isLocalLogisticaCoverage ? (cartShipCtx.totalFlexCost !== null && cartShipCtx.totalFlexCost !== undefined ? cartShipCtx.totalFlexCost : (sysCost * packages)) : 0);
+                    // Recalcular siempre con la tarifa vigente del CP ingresado en el checkout
+                    const cost = isFreeByQty ? 0 : (isLocalLogisticaCoverage ? (sysCost * packages) : 0);
                     let zoneName = cpRes.logistica.zoneName || 'Zona';
                     let detailText = zoneName;
                     if (isFreeByQty) {
@@ -1507,9 +1508,10 @@
 
                 if (cartShipCtx.fleteAvailable && isLocalFleteCoverage) {
                     const isFreeByQty = !!(isLocalFleteCoverage && cartShipCtx.isFleteFreeByQty);
-                    const packages = cartShipCtx.totalFletePackages || 1;
+                    const packages = Math.max(1, cartShipCtx.totalFletePackages || 1);
                     const sysCost = cpRes.flete.cost || 0;
-                    const cost = isFreeByQty ? 0 : (cartShipCtx.totalFleteCost !== null && cartShipCtx.totalFleteCost !== undefined ? cartShipCtx.totalFleteCost : (sysCost * packages));
+                    // Recalcular siempre con la tarifa vigente del CP ingresado en el checkout
+                    const cost = isFreeByQty ? 0 : (sysCost * packages);
                     let zoneName = cpRes.flete.zoneName || 'Zona';
                     let detailText = zoneName;
                     if (isFreeByQty) {
