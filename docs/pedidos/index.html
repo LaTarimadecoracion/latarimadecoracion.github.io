@@ -513,6 +513,28 @@
             border-top: 1px dashed rgba(160, 113, 91, 0.16);
             white-space: pre-line;
         }
+
+        .conditions-general-rule {
+            margin-top: 1rem;
+            padding: 0.8rem 0.95rem;
+            background: #faf7f2;
+            border: 1px solid rgba(160, 113, 91, 0.25);
+            border-left: 3px solid #a0715b;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.83rem;
+            line-height: 1.5;
+            color: #4a4038;
+        }
+
+        .conditions-general-rule .material-symbols-outlined {
+            font-size: 19px;
+            color: #a0715b;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
         
         .client-footer {
             background: var(--surface-color);
@@ -832,7 +854,7 @@
         })();
     </script>
     <script src="../js/data/orders-data.js?v=26"></script>
-    <script src="../js/data/orders-config.js?v=38"></script>
+    <script src="../js/data/orders-config.js?v=40"></script>
     <script src="../js/data/site-config.js?v=26"></script>
     <script src="../js/data/shipping-config.js?v=26"></script>
     <script src="../js/modules/postal-lookup.js?v=26"></script>
@@ -1540,6 +1562,12 @@
                             </div>
                         </div>`;
                         }).join('')}
+                    </div>
+                    <div class="conditions-general-rule">
+                        <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                        <div>
+                            <strong style="color: #2c2520;">Regla general de entregas:</strong> Por seguridad del personal de transporte, todos los pedidos se entregan únicamente en la entrada/puerta del domicilio indicado (sin ingreso a la vivienda). En barrios cerrados, countries o complejos con acceso restringido, la entrega se realiza en la recepción o guardia de ingreso.
+                        </div>
                     </div>
                     ${(order.status !== 'entregado' && order.status !== 'cancelado') ? `
                     <div style="margin-top: 1.25rem; padding-top: 1rem; border-top: 1px dashed rgba(160, 113, 91, 0.25); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
