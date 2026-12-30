@@ -514,26 +514,11 @@
             white-space: pre-line;
         }
 
-        .conditions-general-rule {
-            margin-top: 1rem;
+        .condition-highlight-box {
+            margin: 0.85rem -0.95rem -0.9rem -0.95rem;
             padding: 0.8rem 0.95rem;
-            background: #faf7f2;
-            border: 1px solid rgba(160, 113, 91, 0.25);
-            border-left: 3px solid #a0715b;
-            border-radius: 8px;
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 0.83rem;
-            line-height: 1.5;
+            background: #f5efe6;
             color: #4a4038;
-        }
-
-        .conditions-general-rule .material-symbols-outlined {
-            font-size: 19px;
-            color: #a0715b;
-            flex-shrink: 0;
-            margin-top: 1px;
         }
         
         .client-footer {
@@ -854,7 +839,7 @@
         })();
     </script>
     <script src="../js/data/orders-data.js?v=26"></script>
-    <script src="../js/data/orders-config.js?v=40"></script>
+    <script src="../js/data/orders-config.js?v=45"></script>
     <script src="../js/data/site-config.js?v=26"></script>
     <script src="../js/data/shipping-config.js?v=26"></script>
     <script src="../js/modules/postal-lookup.js?v=26"></script>
@@ -1548,7 +1533,8 @@
                             const cleanTitle = String(c.title || 'Condición').trim().replace(/:+\s*$/, '');
                             const panelId = `condition-panel-${idx}`;
                             const formattedText = escapeHtml(c.text || '')
-                                .replace(/(^|\n)(\s*[•\-]\s+)([^:\n]{2,65}:)/g, '$1$2<strong style="color:#2c2520;">$3</strong>');
+                                .replace(/(^|\n)(\s*[•\-]\s+)([^:\n]{2,65}:)/g, '$1$2<strong style="color:#2c2520;">$3</strong>')
+                                .replace(/\n\n(•\s*<strong[^>]*>Regla general[\s\S]*)$/i, '<div class="condition-highlight-box">$1</div>');
                             return `
                         <div class="condition-item">
                             <button type="button" class="condition-btn" aria-expanded="false" aria-controls="${panelId}">
@@ -1557,17 +1543,11 @@
                             </button>
                             <div class="condition-panel" id="${panelId}" role="region">
                                 <div class="condition-panel-inner">
-                                    <p class="condition-panel-text">${formattedText}</p>
+                                    <div class="condition-panel-text">${formattedText}</div>
                                 </div>
                             </div>
                         </div>`;
                         }).join('')}
-                    </div>
-                    <div class="conditions-general-rule">
-                        <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
-                        <div>
-                            <strong style="color: #2c2520;">Regla general de entregas:</strong> Por seguridad del personal de transporte, todos los pedidos se entregan únicamente en la entrada/puerta del domicilio indicado (sin ingreso a la vivienda). En barrios cerrados, countries o complejos con acceso restringido, la entrega se realiza en la recepción o guardia de ingreso.
-                        </div>
                     </div>
                     ${(order.status !== 'entregado' && order.status !== 'cancelado') ? `
                     <div style="margin-top: 1.25rem; padding-top: 1rem; border-top: 1px dashed rgba(160, 113, 91, 0.25); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
