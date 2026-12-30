@@ -24,7 +24,6 @@
           "iconType": "local_shipping",
           "highlight": false,
           "price": 140000,
-          "cost_price": 140000,
           "legend": "",
           "showPrice": true,
           "logisticaEnabled": true,
